@@ -1,6 +1,14 @@
 mod core;
 
-use core::{compare_versions, mirror_url, safe_zip_entry, split_args, MIRRORS};
+use core::{
+    choose_uninstall_plan, compare_versions, decide_update, derive_install_root,
+    display_name_score, mirror_url, normalize_product_code, normalize_win_path, notes_summary,
+    parse_self_release, process_image_running, remove_installed_record, restart_helper_script,
+    safe_zip_entry, shortcut_file_name, silent_install_args, sort_uninstaller_candidates,
+    split_args, synthesize_release_from_tag, tag_from_release_url,
+    uninstall_exit_ok, validate_portable_delete_dir, verify_download, UninstallKind,
+    UninstallPlan, UninstallProbe, UpdateStatus, VerifyOutcome, MIRRORS,
+};
 use futures_util::StreamExt;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
@@ -31,6 +39,16 @@ struct InstalledApp {
     exe_path: String,
     installed_at: String,
     install_type: String,
+    /// 安装时用户所选根目录（便携删除的范围校验依据）；旧记录缺失时按设置推导。
+    #[serde(default)]
+    install_root: String,
+    /// 安装后从注册表捕获的卸载信息（exe/msi/wizard），卸载时优先使用。
+    #[serde(default)]
+    uninstall_string: String,
+    #[serde(default)]
+    quiet_uninstall_string: String,
+    #[serde(default)]
+    product_code: String,
 }
 
 #[derive(Default, Serialize, Deserialize)]
@@ -96,9 +114,12 @@ fn get_catalog() -> serde_json::Value {
 #[tauri::command]
 fn get_state(state: State<Shared>) -> serde_json::Value {
     let s = state.lock().unwrap();
+    let (portable, _install_dir) = detect_install_mode();
     serde_json::json!({
         "settings": s.settings,
         "installed": s.installed,
+        "appVersion": env!("CARGO_PKG_VERSION"),
+        "portable": portable,
         "mirrors": MIRRORS.iter().map(|(n,p)| serde_json::json!({"name":n,"prefix":p})).collect::<Vec<_>>()
     })
 }
@@ -123,7 +144,7 @@ async fn pick_directory(app: AppHandle) -> Option<String> {
 
 fn http_client() -> reqwest::Client {
     reqwest::Client::builder()
-        .user_agent("OpenVault/0.1")
+        .user_agent(concat!("OpenVault/", env!("CARGO_PKG_VERSION")))
         .connect_timeout(Duration::from_secs(10))
         .build()
         .unwrap_or_default()
@@ -202,8 +223,13 @@ async fn candidate_urls(client: &reqwest::Client, settings: &Settings, original:
 }
 
 fn emit_progress(app: &AppHandle, id: &str, phase: &str, percent: f64, downloaded: u64, total: u64, speed: u64, message: &str) {
+    emit_progress_event(app, "install-progress", id, phase, percent, downloaded, total, speed, message)
+}
+
+#[allow(clippy::too_many_arguments)]
+fn emit_progress_event(app: &AppHandle, event: &str, id: &str, phase: &str, percent: f64, downloaded: u64, total: u64, speed: u64, message: &str) {
     let _ = app.emit(
-        "install-progress",
+        event,
         serde_json::json!({"id":id,"phase":phase,"percent":percent,"downloaded":downloaded,"total":total,"speed":speed,"message":message}),
     );
 }
@@ -231,8 +257,22 @@ async fn download_with_fallback(
     dest: &Path,
     cancel: Arc<AtomicBool>,
 ) -> Result<String, String> {
+    download_with_fallback_event(app, "install-progress", id, settings, original_url, total_expected, dest, cancel).await
+}
+
+#[allow(clippy::too_many_arguments)]
+async fn download_with_fallback_event(
+    app: &AppHandle,
+    event: &str,
+    id: &str,
+    settings: &Settings,
+    original_url: &str,
+    total_expected: u64,
+    dest: &Path,
+    cancel: Arc<AtomicBool>,
+) -> Result<String, String> {
     let client = http_client();
-    emit_progress(app, id, "测速选线", 0.0, 0, total_expected, 0, "正在测速选择镜像线路…");
+    emit_progress_event(app, event, id, "测速选线", 0.0, 0, total_expected, 0, "正在测速选择镜像线路…");
     let candidates = candidate_urls(&client, settings, original_url).await;
     let part = dest.with_extension("part");
     let mut last_err = String::new();
@@ -240,7 +280,7 @@ async fn download_with_fallback(
         if cancel.load(Ordering::SeqCst) {
             return Err("已取消".into());
         }
-        match download_one(app, id, &client, &url, total_expected, &part, cancel.clone(), &line_name).await {
+        match download_one(app, event, id, &client, &url, total_expected, &part, cancel.clone(), &line_name).await {
             Ok(()) => {
                 std::fs::rename(&part, dest).map_err(|e| e.to_string())?;
                 return Ok(line_name);
@@ -250,7 +290,7 @@ async fn download_with_fallback(
                     return Err(e);
                 }
                 last_err = format!("{}: {}", line_name, e);
-                emit_progress(app, id, "下载中", 0.0, 0, total_expected, 0, &format!("线路 {} 失败，切换下一条…", line_name));
+                emit_progress_event(app, event, id, "下载中", 0.0, 0, total_expected, 0, &format!("线路 {} 失败，切换下一条…", line_name));
             }
         }
     }
@@ -259,6 +299,7 @@ async fn download_with_fallback(
 
 async fn download_one(
     app: &AppHandle,
+    event: &str,
     id: &str,
     client: &reqwest::Client,
     url: &str,
@@ -309,7 +350,7 @@ async fn download_one(
             let secs = start.elapsed().as_secs_f64().max(0.1);
             let speed = ((downloaded - start_bytes) as f64 / secs) as u64;
             let percent = if total > 0 { downloaded as f64 * 100.0 / total as f64 } else { 0.0 };
-            emit_progress(app, id, "下载中", percent.min(100.0), downloaded, total, speed, &format!("经 {} 下载中", line_name));
+            emit_progress_event(app, event, id, "下载中", percent.min(100.0), downloaded, total, speed, &format!("经 {} 下载中", line_name));
         }
     }
     file.flush().map_err(|e| e.to_string())?;
@@ -400,7 +441,7 @@ fn find_exe(dir: &Path, exe_name: &str) -> Option<PathBuf> {
 fn create_shortcut(exe: &Path, name: &str) {
     let script = format!(
         "$s=(New-Object -ComObject WScript.Shell).CreateShortcut([Environment]::GetFolderPath('Desktop')+'\\{}.lnk');$s.TargetPath='{}';$s.WorkingDirectory='{}';$s.Save()",
-        name.replace('\'', ""),
+        shortcut_file_name(name).map(|f| f.trim_end_matches(".lnk").to_string()).unwrap_or_else(|| name.replace('\'', "")),
         exe.display(),
         exe.parent().map(|p| p.display().to_string()).unwrap_or_default()
     );
@@ -437,7 +478,13 @@ async fn install_app(app: AppHandle, state: State<'_, Shared>, id: String, dir: 
     let mut s = state.lock().unwrap();
     s.cancels.remove(&id);
     match result {
-        Ok(installed) => {
+        Ok(mut installed) => {
+            // exe/msi/wizard：安装后立刻从注册表捕获卸载信息，卸载时不必再猜
+            if !installed.install_type.starts_with("portable") {
+                if let Some(meta) = find_app(&id) {
+                    capture_registry_uninstall(&meta, &mut installed);
+                }
+            }
             s.installed.insert(id.clone(), installed);
             save_persist(&s);
             emit_progress(&app, &id, "完成", 100.0, 0, 0, 0, "安装完成");
@@ -538,6 +585,10 @@ async fn install_inner(
                 exe_path: find_exe(&target_dir, &exe_name).map(|p| p.display().to_string()).unwrap_or_default(),
                 installed_at: now_string(),
                 install_type,
+                install_root: derive_install_root(dir, &settings.default_dir),
+                uninstall_string: String::new(),
+                quiet_uninstall_string: String::new(),
+                product_code: String::new(),
             });
         }
     }
@@ -557,6 +608,10 @@ async fn install_inner(
         exe_path: exe_path.map(|p| p.display().to_string()).unwrap_or_default(),
         installed_at: now_string(),
         install_type,
+        install_root: derive_install_root(dir, &settings.default_dir),
+        uninstall_string: String::new(),
+        quiet_uninstall_string: String::new(),
+        product_code: String::new(),
     })
 }
 
@@ -568,56 +623,588 @@ fn cancel_install(state: State<Shared>, id: String) {
     }
 }
 
-#[tauri::command]
-fn uninstall_app(state: State<Shared>, id: String) -> serde_json::Value {
-    let mut s = state.lock().unwrap();
-    let rec = match s.installed.remove(&id) {
-        Some(r) => r,
-        None => return serde_json::json!({"ok": false, "message": "未找到已安装记录"}),
+/* ---------------- 卸载 ----------------
+   流程：探测（配方 → MSI ProductCode → 目录内卸载程序 → 注册表）→
+   运行中检查 → 执行卸载/删便携目录 → 验证主程序已消失 →
+   成功后才清本地记录与桌面快捷方式。失败保留已装状态，
+   找不到卸载程序如实报 not-found，绝不只删记录冒充卸载。 */
+
+#[derive(Clone, Default)]
+struct RegistryUninstallEntry {
+    display_name: String,
+    uninstall_string: String,
+    quiet_uninstall_string: String,
+    install_location: String,
+    key_name: String,
+}
+
+/// 读取注册表三处 Uninstall 项（HKCU / HKLM / HKLM WOW6432Node）。
+#[cfg(windows)]
+fn registry_uninstall_entries() -> Vec<RegistryUninstallEntry> {
+    use std::os::windows::process::CommandExt;
+    let script = "$roots=@('HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*',\
+        'HKLM:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*',\
+        'HKLM:\\Software\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*'); \
+        $items=@(); foreach($r in $roots){ $items += Get-ItemProperty $r -ErrorAction SilentlyContinue | \
+        Where-Object { $_.DisplayName } | ForEach-Object { [PSCustomObject]@{ \
+        displayName=[string]$_.DisplayName; uninstallString=[string]$_.UninstallString; \
+        quietUninstallString=[string]$_.QuietUninstallString; \
+        installLocation=[string]$_.InstallLocation; keyName=[string]$_.PSChildName } } }; \
+        $items | ConvertTo-Json -Compress -Depth 3";
+    let out = match std::process::Command::new("powershell")
+        .args(["-NoProfile", "-NonInteractive", "-WindowStyle", "Hidden", "-Command", script])
+        .creation_flags(0x0800_0000) // CREATE_NO_WINDOW
+        .output()
+    {
+        Ok(o) => o,
+        Err(_) => return Vec::new(),
     };
-    save_persist(&s);
-    drop(s);
-    let dir = PathBuf::from(&rec.dir);
-    let mut message = "已卸载".to_string();
-    if rec.install_type == "exe-silent" || rec.install_type == "msi-silent" || rec.install_type == "wizard" {
-        // 尝试运行目录内的卸载程序
-        let mut ran = false;
-        if let Ok(entries) = std::fs::read_dir(&dir) {
-            for e in entries.flatten() {
-                let name = e.file_name().to_string_lossy().to_ascii_lowercase();
-                if name.starts_with("unins") && name.ends_with(".exe") {
-                    let _ = std::process::Command::new(e.path()).args(["/VERYSILENT", "/SUPPRESSMSGBOXES"]).status();
-                    ran = true;
-                    break;
-                }
-                if name.contains("uninstall") && name.ends_with(".exe") {
-                    let _ = std::process::Command::new(e.path()).arg("/S").status();
-                    ran = true;
-                    break;
-                }
+    let text = String::from_utf8_lossy(&out.stdout);
+    let v: serde_json::Value = match serde_json::from_str(text.trim()) {
+        Ok(v) => v,
+        Err(_) => return Vec::new(),
+    };
+    let arr = match v {
+        serde_json::Value::Array(a) => a,
+        other @ serde_json::Value::Object(_) => vec![other],
+        _ => Vec::new(),
+    };
+    arr.iter()
+        .map(|e| RegistryUninstallEntry {
+            display_name: e["displayName"].as_str().unwrap_or("").to_string(),
+            uninstall_string: e["uninstallString"].as_str().unwrap_or("").to_string(),
+            quiet_uninstall_string: e["quietUninstallString"].as_str().unwrap_or("").to_string(),
+            install_location: e["installLocation"].as_str().unwrap_or("").to_string(),
+            key_name: e["keyName"].as_str().unwrap_or("").to_string(),
+        })
+        .collect()
+}
+
+#[cfg(not(windows))]
+fn registry_uninstall_entries() -> Vec<RegistryUninstallEntry> {
+    Vec::new()
+}
+
+/// 在注册表项中找与软件最匹配的一条：DisplayName 评分 + InstallLocation
+/// 与记录目录/主程序目录一致加权。低于阈值视为没找到，避免误卸别的软件。
+fn match_registry_entry(
+    entries: &[RegistryUninstallEntry],
+    app_name: &str,
+    exe_name: &str,
+    dir: &str,
+    exe_path: &str,
+) -> Option<RegistryUninstallEntry> {
+    let exe_dir = Path::new(exe_path)
+        .parent()
+        .map(|p| p.display().to_string())
+        .unwrap_or_default();
+    let mut best: Option<(u32, RegistryUninstallEntry)> = None;
+    for e in entries {
+        let mut score = display_name_score(&e.display_name, app_name, exe_name);
+        let loc = normalize_win_path(&e.install_location);
+        if !e.install_location.trim().is_empty()
+            && (loc == normalize_win_path(dir)
+                || (!exe_dir.is_empty() && loc == normalize_win_path(&exe_dir)))
+        {
+            score += 100;
+        } else if !dir.trim().is_empty()
+            && e.uninstall_string
+                .to_ascii_lowercase()
+                .contains(&dir.trim().trim_end_matches(['\\', '/']).to_ascii_lowercase())
+        {
+            score += 40;
+        }
+        if score >= 50 && best.as_ref().map(|(s, _)| score > *s).unwrap_or(true) {
+            best = Some((score, e.clone()));
+        }
+    }
+    best.map(|(_, e)| e)
+}
+
+/// 安装后捕获注册表卸载信息写入记录（找不到不阻塞安装）。
+fn capture_registry_uninstall(meta: &serde_json::Value, rec: &mut InstalledApp) {
+    let entries = registry_uninstall_entries();
+    let app_name = meta["name"].as_str().unwrap_or("");
+    let exe_name = meta["install"]["exe"].as_str().unwrap_or("");
+    if let Some(e) = match_registry_entry(&entries, app_name, exe_name, &rec.dir, &rec.exe_path) {
+        rec.uninstall_string = e.uninstall_string;
+        rec.quiet_uninstall_string = e.quiet_uninstall_string;
+        if let Some(code) = normalize_product_code(&e.key_name) {
+            rec.product_code = code;
+        }
+    }
+}
+
+/// 扫描目录（限深 2 层）收集卸载程序候选完整路径。
+fn scan_uninstallers(dir: &Path, depth: usize, out: &mut Vec<String>) {
+    if depth > 2 {
+        return;
+    }
+    if let Ok(entries) = std::fs::read_dir(dir) {
+        for e in entries.flatten() {
+            let p = e.path();
+            if p.is_dir() {
+                scan_uninstallers(&p, depth + 1, out);
+            } else if p.extension().map(|x| x.eq_ignore_ascii_case("exe")).unwrap_or(false) {
+                out.push(p.display().to_string());
             }
         }
-        if !ran {
-            message = "已移除记录；未找到卸载程序，请在 Windows 设置中卸载或手动删除目录".into();
+    }
+}
+
+/// 当前运行进程镜像名（tasklist）。
+#[cfg(windows)]
+fn running_image_names() -> Vec<String> {
+    use std::os::windows::process::CommandExt;
+    let out = match std::process::Command::new("tasklist")
+        .args(["/FO", "CSV", "/NH"])
+        .creation_flags(0x0800_0000)
+        .output()
+    {
+        Ok(o) => o,
+        Err(_) => return Vec::new(),
+    };
+    String::from_utf8_lossy(&out.stdout)
+        .lines()
+        .filter_map(|l| l.trim().strip_prefix('"'))
+        .filter_map(|l| l.split('"').next().map(|s| s.to_string()))
+        .collect()
+}
+
+#[cfg(not(windows))]
+fn running_image_names() -> Vec<String> {
+    Vec::new()
+}
+
+/// 经用户确认后结束主程序进程（按完整路径匹配，避免误杀同名程序）。
+#[cfg(windows)]
+fn kill_process_by_path(exe_path: &str) -> Result<(), String> {
+    use std::os::windows::process::CommandExt;
+    if exe_path.trim().is_empty() {
+        return Err("不知道主程序路径，无法自动结束进程，请手动关闭后重试".into());
+    }
+    let script = format!(
+        "Get-Process -ErrorAction SilentlyContinue | Where-Object {{ $_.Path -eq '{}' }} | Stop-Process -Force -ErrorAction SilentlyContinue",
+        exe_path.replace('\'', "''")
+    );
+    let _ = std::process::Command::new("powershell")
+        .args(["-NoProfile", "-NonInteractive", "-WindowStyle", "Hidden", "-Command", &script])
+        .creation_flags(0x0800_0000)
+        .status();
+    for _ in 0..25 {
+        if !process_image_running(exe_path, &running_image_names()) {
+            return Ok(());
+        }
+        std::thread::sleep(Duration::from_millis(200));
+    }
+    Err("程序仍在运行，未能自动结束，请手动关闭后重试".into())
+}
+
+#[cfg(not(windows))]
+fn kill_process_by_path(_exe_path: &str) -> Result<(), String> {
+    Err("当前平台不支持自动结束进程".into())
+}
+
+fn ps_single_quote(s: &str) -> String {
+    format!("'{}'", s.replace('\'', "''"))
+}
+
+/// 运行卸载命令并等待完成（超时 10 分钟）。需要管理员权限（740）时
+/// 经 UAC 提权重试一次。返回退出码。
+fn run_uninstall_command(program: &str, args: &[String]) -> Result<Option<i32>, String> {
+    let mut child = match std::process::Command::new(program).args(args).spawn() {
+        Ok(c) => c,
+        Err(e) if e.raw_os_error() == Some(740) => {
+            // ERROR_ELEVATION_REQUIRED：提权重试
+            #[cfg(windows)]
+            {
+                use std::os::windows::process::CommandExt;
+                let arg_list = args
+                    .iter()
+                    .map(|a| ps_single_quote(a))
+                    .collect::<Vec<_>>()
+                    .join(",");
+                let script = if args.is_empty() {
+                    format!(
+                        "$p=Start-Process -FilePath {} -Verb RunAs -Wait -PassThru; exit $p.ExitCode",
+                        ps_single_quote(program)
+                    )
+                } else {
+                    format!(
+                        "$p=Start-Process -FilePath {} -ArgumentList @({}) -Verb RunAs -Wait -PassThru; exit $p.ExitCode",
+                        ps_single_quote(program),
+                        arg_list
+                    )
+                };
+                return match std::process::Command::new("powershell")
+                    .args(["-NoProfile", "-NonInteractive", "-WindowStyle", "Hidden", "-Command", &script])
+                    .creation_flags(0x0800_0000)
+                    .status()
+                {
+                    Ok(st) => Ok(st.code()),
+                    Err(e2) => Err(format!("提权启动卸载程序失败: {}", e2)),
+                };
+            }
+            #[cfg(not(windows))]
+            {
+                return Err(format!("启动卸载程序失败: {}", e));
+            }
+        }
+        Err(e) => return Err(format!("启动卸载程序失败: {}", e)),
+    };
+    let start = Instant::now();
+    loop {
+        match child.try_wait() {
+            Ok(Some(status)) => return Ok(status.code()),
+            Ok(None) => {
+                if start.elapsed() > Duration::from_secs(600) {
+                    let _ = child.kill();
+                    return Err("卸载程序运行超过 10 分钟，已停止等待；请确认软件是否已卸载".into());
+                }
+                std::thread::sleep(Duration::from_millis(250));
+            }
+            Err(e) => return Err(format!("等待卸载程序失败: {}", e)),
         }
     }
-    // 便携版或卸载后残留：删除目录（仅当目录在记录路径内）
-    if dir.exists() && (rec.install_type.starts_with("portable") || message == "已卸载") {
-        let _ = std::fs::remove_dir_all(&dir);
-    }
-    // 删除桌面快捷方式
+}
+
+/// 删除桌面快捷方式（用户桌面 / 公共桌面 / OneDrive 桌面），返回是否删掉过。
+fn remove_desktop_shortcut(app_name: &str) -> bool {
+    let file = match shortcut_file_name(app_name) {
+        Some(f) => f,
+        None => return false,
+    };
+    let mut removed = false;
     #[cfg(windows)]
     {
-        if let Some(meta) = find_app(&id) {
-            if let Some(name) = meta["name"].as_str() {
-                if let Ok(home) = std::env::var("USERPROFILE") {
-                    let _ = std::fs::remove_file(PathBuf::from(home).join("Desktop").join(format!("{}.lnk", name)));
+        let mut dirs: Vec<PathBuf> = Vec::new();
+        if let Ok(home) = std::env::var("USERPROFILE") {
+            dirs.push(PathBuf::from(&home).join("Desktop"));
+            dirs.push(PathBuf::from(&home).join("OneDrive").join("Desktop"));
+        }
+        if let Ok(public) = std::env::var("PUBLIC") {
+            dirs.push(PathBuf::from(public).join("Desktop"));
+        }
+        for d in dirs {
+            if std::fs::remove_file(d.join(&file)).is_ok() {
+                removed = true;
+            }
+        }
+    }
+    removed
+}
+
+fn uninstall_result(ok: bool, status: &str, message: String) -> serde_json::Value {
+    serde_json::json!({"ok": ok, "status": status, "message": message})
+}
+
+/// 卸载主体（阻塞执行，放 spawn_blocking）。成功才清记录与快捷方式。
+fn uninstall_inner(
+    app: &AppHandle,
+    state: &Shared,
+    id: &str,
+    force_kill: bool,
+) -> serde_json::Value {
+    let (rec, settings_root) = {
+        let s = state.lock().unwrap();
+        match s.installed.get(id) {
+            Some(r) => (r.clone(), s.settings.default_dir.clone()),
+            None => return uninstall_result(false, "no-record", "未找到已安装记录".into()),
+        }
+    };
+    let meta = find_app(id);
+    let app_name = meta
+        .as_ref()
+        .and_then(|m| m["name"].as_str())
+        .unwrap_or(id)
+        .to_string();
+    let exe_name = meta
+        .as_ref()
+        .and_then(|m| m["install"]["exe"].as_str())
+        .unwrap_or("")
+        .to_string();
+    let install_root = if rec.install_root.trim().is_empty() {
+        derive_install_root(&rec.dir, &settings_root)
+    } else {
+        rec.install_root.clone()
+    };
+    let emit = |phase: &str, percent: f64, message: &str| {
+        emit_progress_event(app, "uninstall-progress", id, phase, percent, 0, 0, 0, message);
+    };
+
+    // 程序运行中：未确认结束进程时先返回，让前端弹确认
+    let image_probe = if !rec.exe_path.trim().is_empty() {
+        rec.exe_path.clone()
+    } else {
+        exe_name.clone()
+    };
+    if process_image_running(&image_probe, &running_image_names()) {
+        if !force_kill {
+            return uninstall_result(
+                false,
+                "running",
+                format!("{} 正在运行，请先关闭它，或确认结束进程后继续卸载", app_name),
+            );
+        }
+        emit("结束进程", 10.0, "正在结束运行中的程序…");
+        if let Err(e) = kill_process_by_path(&rec.exe_path) {
+            return uninstall_result(false, "failed", e);
+        }
+    }
+
+    emit("探测卸载方式", 20.0, "正在查找卸载程序…");
+    // 目录内探测：记录目录 + 主程序所在目录
+    let mut candidates: Vec<String> = Vec::new();
+    scan_uninstallers(Path::new(&rec.dir), 0, &mut candidates);
+    if let Some(parent) = Path::new(&rec.exe_path).parent() {
+        if normalize_win_path(&parent.display().to_string()) != normalize_win_path(&rec.dir) {
+            scan_uninstallers(parent, 0, &mut candidates);
+        }
+    }
+    // 注册表：记录里已有卸载串则用记录的，否则实时查注册表匹配
+    let (mut reg_uninstall, mut reg_quiet, mut product_code) = (
+        (!rec.uninstall_string.trim().is_empty()).then(|| rec.uninstall_string.clone()),
+        (!rec.quiet_uninstall_string.trim().is_empty()).then(|| rec.quiet_uninstall_string.clone()),
+        (!rec.product_code.trim().is_empty()).then(|| rec.product_code.clone()),
+    );
+    if reg_uninstall.is_none() && reg_quiet.is_none() && !rec.install_type.starts_with("portable") {
+        let entries = registry_uninstall_entries();
+        if let Some(e) = match_registry_entry(&entries, &app_name, &exe_name, &rec.dir, &rec.exe_path) {
+            if !e.uninstall_string.trim().is_empty() {
+                reg_uninstall = Some(e.uninstall_string);
+            }
+            if !e.quiet_uninstall_string.trim().is_empty() {
+                reg_quiet = Some(e.quiet_uninstall_string);
+            }
+            if product_code.is_none() {
+                product_code = normalize_product_code(&e.key_name);
+            }
+        }
+    }
+    let install_meta = meta.as_ref().map(|m| m["install"].clone()).unwrap_or_default();
+    let recipe_str = |keys: &[&str]| -> Option<String> {
+        keys.iter()
+            .find_map(|k| install_meta[*k].as_str())
+            .map(|s| s.trim().to_string())
+            .filter(|s| !s.is_empty())
+    };
+    let probe = UninstallProbe {
+        install_type: rec.install_type.clone(),
+        dir: rec.dir.clone(),
+        install_root: install_root.clone(),
+        recipe_exe: recipe_str(&["uninstallExe", "uninstall_exe"])
+            .or_else(|| install_meta["uninstall"]["exe"].as_str().map(|s| s.to_string())),
+        recipe_args: recipe_str(&["uninstallArgs", "uninstall_args"])
+            .or_else(|| install_meta["uninstall"]["args"].as_str().map(|s| s.to_string())),
+        recipe_product_code: recipe_str(&["productCode", "product_code"]),
+        product_code,
+        dir_uninstallers: sort_uninstaller_candidates(candidates),
+        registry_uninstall: reg_uninstall,
+        registry_quiet: reg_quiet,
+    };
+
+    let mut notes: Vec<String> = Vec::new();
+    match choose_uninstall_plan(&probe) {
+        UninstallPlan::NotFound { reason } => {
+            emit("失败", 0.0, &reason);
+            uninstall_result(false, "not-found", format!(
+                "未找到 {} 的卸载程序（{}）。已保留已安装状态；可在 Windows 设置或控制面板中卸载。",
+                app_name, reason
+            ))
+        }
+        UninstallPlan::PortableDelete { dir } => {
+            // choose 已校验，删除前再校验一次（防探测与删除之间记录被改）
+            if let Err(e) = validate_portable_delete_dir(&dir, &install_root) {
+                return uninstall_result(false, "invalid-path", e);
+            }
+            emit("删除目录", 55.0, "正在删除便携版安装目录…");
+            let path = PathBuf::from(&dir);
+            if path.exists() {
+                if let Err(e) = std::fs::remove_dir_all(&path) {
+                    emit("失败", 0.0, &e.to_string());
+                    return uninstall_result(false, "failed", format!(
+                        "删除安装目录失败：{}。文件可能被占用，请关闭相关程序后重试；已保留已安装状态。",
+                        e
+                    ));
+                }
+            } else {
+                notes.push("安装目录已不存在".into());
+            }
+            finish_uninstall_success(app, state, id, &app_name, notes)
+        }
+        UninstallPlan::Run(cmd) => {
+            emit("运行卸载程序", 45.0, &format!("{}，正在卸载…", cmd.source));
+            // 配方/注册表指向的卸载程序不存在时如实失败，不删记录
+            if cmd.kind != UninstallKind::Msi
+                && is_drive_absolute_path(&cmd.program)
+                && !Path::new(&cmd.program).exists()
+            {
+                let msg = format!("卸载程序不存在：{}。已保留已安装状态。", cmd.program);
+                emit("失败", 0.0, &msg);
+                return uninstall_result(false, "not-found", msg);
+            }
+            match run_uninstall_command(&cmd.program, &cmd.args) {
+                Err(e) => {
+                    emit("失败", 0.0, &e);
+                    uninstall_result(false, "failed", format!("{}。已保留已安装状态。", e))
+                }
+                Ok(code) if !uninstall_exit_ok(cmd.kind, code) => {
+                    let hint = if cmd.kind == UninstallKind::Msi
+                        && matches!(code, Some(1603) | Some(1925) | Some(1625))
+                    {
+                        "（可能需要管理员权限，可在 Windows 设置中卸载）"
+                    } else {
+                        ""
+                    };
+                    let msg = format!(
+                        "卸载程序退出码异常：{}{}。已保留已安装状态。",
+                        code.map(|c| c.to_string()).unwrap_or_else(|| "未知".into()),
+                        hint
+                    );
+                    emit("失败", 0.0, &msg);
+                    uninstall_result(false, "failed", msg)
+                }
+                Ok(_) => {
+                    // 验证主程序确实消失（防卸载向导被取消却退出码为 0）
+                    emit("验证卸载", 82.0, "正在确认程序已移除…");
+                    if !rec.exe_path.trim().is_empty() && Path::new(&rec.exe_path).exists() {
+                        let mut gone = false;
+                        for _ in 0..32 {
+                            std::thread::sleep(Duration::from_millis(250));
+                            if !Path::new(&rec.exe_path).exists() {
+                                gone = true;
+                                break;
+                            }
+                        }
+                        if !gone {
+                            let msg = format!(
+                                "卸载程序已运行，但主程序仍存在（{}），可能卸载未完成或被取消。已保留已安装状态。",
+                                rec.exe_path
+                            );
+                            emit("失败", 0.0, &msg);
+                            return uninstall_result(false, "failed", msg);
+                        }
+                    }
+                    // 清理残留目录：仅当路径通过便携删除校验（在所选根内、非系统目录）
+                    let dir_path = PathBuf::from(&rec.dir);
+                    if dir_path.exists()
+                        && validate_portable_delete_dir(&rec.dir, &install_root).is_ok()
+                    {
+                        emit("清理残留", 92.0, "正在清理残留文件…");
+                        if std::fs::remove_dir_all(&dir_path).is_err() {
+                            notes.push(format!("残留目录 {} 未能删除，可手动删除", rec.dir));
+                        }
+                    } else if dir_path.exists() {
+                        notes.push(format!("安装目录 {} 已保留（如含个人数据可手动处理）", rec.dir));
+                    }
+                    finish_uninstall_success(app, state, id, &app_name, notes)
                 }
             }
         }
     }
-    serde_json::json!({"ok": true, "message": message})
 }
+
+fn is_drive_absolute_path(p: &str) -> bool {
+    let n = normalize_win_path(p);
+    n.len() >= 3 && n.as_bytes()[1] == b':' && n.as_bytes()[2] == b'\\'
+}
+
+/// 卸载已确认成功后：清本地记录 + 桌面快捷方式 + Toast 文案。
+fn finish_uninstall_success(
+    app: &AppHandle,
+    state: &Shared,
+    id: &str,
+    app_name: &str,
+    mut notes: Vec<String>,
+) -> serde_json::Value {
+    {
+        let mut s = state.lock().unwrap();
+        remove_installed_record(&mut s.installed, id);
+        save_persist(&s);
+    }
+    if remove_desktop_shortcut(app_name) {
+        notes.push("桌面快捷方式已删除".into());
+    }
+    let message = if notes.is_empty() {
+        format!("已卸载 {}", app_name)
+    } else {
+        format!("已卸载 {}（{}）", app_name, notes.join("；"))
+    };
+    emit_progress_event(app, "uninstall-progress", id, "完成", 100.0, 0, 0, 0, &message);
+    uninstall_result(true, "done", message)
+}
+
+#[tauri::command]
+async fn uninstall_app(
+    app: AppHandle,
+    state: State<'_, Shared>,
+    id: String,
+    force: Option<bool>,
+) -> Result<serde_json::Value, String> {
+    let busy_key = format!("uninstall:{}", id);
+    {
+        let mut s = state.lock().unwrap();
+        if s.cancels.contains_key(&id) {
+            return Ok(uninstall_result(false, "busy", "该软件正在安装中，请等安装完成后再卸载".into()));
+        }
+        if s.cancels.contains_key(&busy_key) {
+            return Ok(uninstall_result(false, "busy", "该软件正在卸载中".into()));
+        }
+        s.cancels.insert(busy_key.clone(), Arc::new(AtomicBool::new(false)));
+    }
+    // 阻塞卸载放 spawn_blocking，真实状态通过 app.state 取
+    let app2 = app.clone();
+    let id2 = id.clone();
+    let force_kill = force.unwrap_or(false);
+    let result = tokio::task::spawn_blocking(move || {
+        let st = app2.state::<Shared>();
+        uninstall_inner(&app2, &st, &id2, force_kill)
+    })
+    .await
+    .unwrap_or_else(|e| uninstall_result(false, "failed", format!("卸载任务异常: {}", e)));
+    state.lock().unwrap().cancels.remove(&busy_key);
+    Ok(result)
+}
+
+/// 仅移除本应用的已安装记录（不卸载软件本身）。仅在找不到卸载程序时
+/// 由用户明确选择，避免把「删记录」冒充「已卸载」。
+#[tauri::command]
+fn remove_installed_record_cmd(state: State<Shared>, id: String) -> serde_json::Value {
+    let mut s = state.lock().unwrap();
+    match remove_installed_record(&mut s.installed, &id) {
+        Some(_) => {
+            save_persist(&s);
+            serde_json::json!({"ok": true, "status": "record-removed",
+                "message": "已移除本应用的安装记录（软件本身未卸载）"})
+        }
+        None => serde_json::json!({"ok": false, "status": "no-record", "message": "未找到已安装记录"}),
+    }
+}
+
+/// 打开 Windows 设置「应用」页或控制面板「程序和功能」。
+#[tauri::command]
+fn open_system_uninstall(target: String) -> serde_json::Value {
+    #[cfg(windows)]
+    {
+        let spawned = if target == "control" {
+            std::process::Command::new("control.exe").arg("appwiz.cpl").spawn()
+        } else {
+            std::process::Command::new("cmd")
+                .args(["/c", "start", "", "ms-settings:appsfeatures"])
+                .spawn()
+        };
+        match spawned {
+            Ok(_) => serde_json::json!({"ok": true}),
+            Err(e) => serde_json::json!({"ok": false, "message": format!("打开失败: {}", e)}),
+        }
+    }
+    #[cfg(not(windows))]
+    {
+        let _ = target;
+        serde_json::json!({"ok": false, "message": "当前平台没有 Windows 设置"})
+    }
+}
+
 
 #[tauri::command]
 fn open_path(path: String) -> serde_json::Value {
@@ -704,6 +1291,323 @@ async fn check_updates(state: State<'_, Shared>) -> Result<serde_json::Value, St
     Ok(serde_json::Value::Array(out))
 }
 
+/* ---------------- 自更新（开源宝库本体） ---------------- */
+
+const SELF_UPDATE_ID: &str = "__self_update__";
+
+/// 检测安装模式：返回 (是否便携版, 安装目录)。
+/// 判据：exe 同目录有 uninstall.exe（NSIS 安装版标志），或注册表卸载项
+/// InstallLocation 与 exe 目录一致 → 安装版；否则便携版。非 Windows 一律便携。
+fn detect_install_mode() -> (bool, PathBuf) {
+    // 注册表查询较慢，结果缓存（运行期间安装模式不会变）
+    static CACHE: std::sync::OnceLock<(bool, PathBuf)> = std::sync::OnceLock::new();
+    CACHE.get_or_init(detect_install_mode_uncached).clone()
+}
+
+fn detect_install_mode_uncached() -> (bool, PathBuf) {
+    let exe = std::env::current_exe().unwrap_or_default();
+    let exe_dir = exe.parent().map(|p| p.to_path_buf()).unwrap_or_default();
+    #[cfg(windows)]
+    {
+        let has_uninstall = exe_dir.join("uninstall.exe").exists();
+        let reg_loc = registry_install_location();
+        let portable = core::is_portable_install(
+            &exe_dir.display().to_string(),
+            has_uninstall,
+            reg_loc.as_deref(),
+        );
+        (portable, exe_dir)
+    }
+    #[cfg(not(windows))]
+    {
+        (true, exe_dir)
+    }
+}
+
+/// 从注册表卸载项里找本应用的 InstallLocation（HKCU 优先，currentUser 安装）。
+#[cfg(windows)]
+fn registry_install_location() -> Option<String> {
+    use std::os::windows::process::CommandExt;
+    let script = "$roots=@('HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*',\
+        'HKLM:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*'); \
+        foreach($r in $roots){ Get-ItemProperty $r -ErrorAction SilentlyContinue | \
+        Where-Object { $_.DisplayName -like '*开源宝库*' -or $_.DisplayName -like '*OpenVault*' } | \
+        ForEach-Object { if($_.InstallLocation){ $_.InstallLocation } } }";
+    let out = std::process::Command::new("powershell")
+        .args(["-NoProfile", "-NonInteractive", "-WindowStyle", "Hidden", "-Command", script])
+        .creation_flags(0x0800_0000) // CREATE_NO_WINDOW
+        .output()
+        .ok()?;
+    let text = String::from_utf8_lossy(&out.stdout);
+    text.lines().map(|l| l.trim()).find(|l| !l.is_empty()).map(|l| l.to_string())
+}
+
+/// 拉取最新 Release：官方 API → 镜像前缀 API → 网页 /releases/latest 跳转 tag 构造。
+/// 全部失败返回 Err（如实报错，不假装已是最新）。
+async fn fetch_latest_release(client: &reqwest::Client) -> Result<core::SelfRelease, String> {
+    let api = format!("https://api.github.com/repos/{}/releases/latest", core::SELF_REPO);
+    let mut urls = vec![api.clone()];
+    for (_, prefix) in MIRRORS.iter().skip(1) {
+        urls.push(format!("{}{}", prefix, api));
+    }
+    let mut last_err = String::new();
+    for u in &urls {
+        match client
+            .get(u)
+            .header("Accept", "application/vnd.github+json")
+            .timeout(Duration::from_secs(12))
+            .send()
+            .await
+        {
+            Ok(resp) if resp.status().is_success() => {
+                if let Ok(t) = resp.text().await {
+                    if let Ok(v) = serde_json::from_str::<serde_json::Value>(&t) {
+                        if let Some(rel) = parse_self_release(&v) {
+                            return Ok(rel);
+                        }
+                        last_err = "Release 数据解析失败".into();
+                    }
+                }
+            }
+            Ok(resp) => last_err = format!("HTTP {}", resp.status().as_u16()),
+            Err(e) => last_err = e.to_string(),
+        }
+    }
+    // 备用路径：网页最新版跳转（官方 + 镜像），只取 tag 构造资产地址（无 digest，UI 标注未校验）
+    let web = format!("https://github.com/{}/releases/latest", core::SELF_REPO);
+    let mut web_urls = vec![web.clone()];
+    for (_, prefix) in MIRRORS.iter().skip(1) {
+        web_urls.push(format!("{}{}", prefix, web));
+    }
+    for u in &web_urls {
+        if let Ok(resp) = client.get(u).timeout(Duration::from_secs(12)).send().await {
+            if let Some(tag) = tag_from_release_url(resp.url().as_str()) {
+                if let Some(rel) = synthesize_release_from_tag(&tag) {
+                    return Ok(rel);
+                }
+            }
+        }
+    }
+    Err(if last_err.is_empty() { "网络不可用".into() } else { last_err })
+}
+
+fn self_update_json(
+    decision: &core::UpdateDecision,
+    release: Option<&core::SelfRelease>,
+    portable: bool,
+) -> serde_json::Value {
+    serde_json::json!({
+        "status": decision.status.as_str(),
+        "currentVersion": env!("CARGO_PKG_VERSION"),
+        "latestVersion": decision.latest_version,
+        "message": decision.message,
+        "portable": portable,
+        "notes": release.map(|r| notes_summary(&r.notes, 600)).unwrap_or_default(),
+        "releaseUrl": release.map(|r| r.html_url.clone()).unwrap_or_default(),
+        "asset": decision.asset.as_ref().map(|a| serde_json::json!({
+            "name": a.name,
+            "size": a.size,
+            "hasDigest": a.digest.as_deref().map(|d| d.starts_with("sha256:")).unwrap_or(false),
+        })),
+    })
+}
+
+#[tauri::command]
+async fn check_self_update() -> serde_json::Value {
+    let (portable, _) = detect_install_mode();
+    let client = http_client();
+    match fetch_latest_release(&client).await {
+        Ok(rel) => {
+            let d = decide_update(env!("CARGO_PKG_VERSION"), portable, Some(&rel), None);
+            self_update_json(&d, Some(&rel), portable)
+        }
+        Err(e) => {
+            let d = decide_update(env!("CARGO_PKG_VERSION"), portable, None, Some(&e));
+            self_update_json(&d, None, portable)
+        }
+    }
+}
+
+#[tauri::command]
+fn cancel_self_update(state: State<Shared>) {
+    let s = state.lock().unwrap();
+    if let Some(c) = s.cancels.get(SELF_UPDATE_ID) {
+        c.store(true, Ordering::SeqCst);
+    }
+}
+
+/// 下载并应用自更新。安装版：镜像下载 setup.exe → 校验 → 静默覆盖安装 →
+/// 辅助脚本等安装器退出后自动重启新版，本应用退出。便携版：下载 zip 后
+/// 返回路径与手动替换步骤，不假装已覆盖。
+#[tauri::command]
+async fn download_self_update(app: AppHandle, state: State<'_, Shared>) -> Result<serde_json::Value, String> {
+    let (settings, data_dir, cancel) = {
+        let mut s = state.lock().unwrap();
+        if s.cancels.contains_key(SELF_UPDATE_ID) {
+            return Ok(serde_json::json!({"status":"busy","message":"已有更新任务进行中"}));
+        }
+        let cancel = Arc::new(AtomicBool::new(false));
+        s.cancels.insert(SELF_UPDATE_ID.to_string(), cancel.clone());
+        (s.settings.clone(), s.data_dir.clone(), cancel)
+    };
+    let result = download_self_update_inner(&app, &settings, &data_dir, cancel).await;
+    state.lock().unwrap().cancels.remove(SELF_UPDATE_ID);
+    Ok(result)
+}
+
+async fn download_self_update_inner(
+    app: &AppHandle,
+    settings: &Settings,
+    data_dir: &Path,
+    cancel: Arc<AtomicBool>,
+) -> serde_json::Value {
+    let (portable, install_dir) = detect_install_mode();
+    let client = http_client();
+    emit_progress_event(app, "self-update-progress", SELF_UPDATE_ID, "检查更新", 0.0, 0, 0, 0, "正在获取最新版本信息…");
+    let release = match fetch_latest_release(&client).await {
+        Ok(r) => r,
+        Err(e) => {
+            let d = decide_update(env!("CARGO_PKG_VERSION"), portable, None, Some(&e));
+            return self_update_json(&d, None, portable);
+        }
+    };
+    let decision = decide_update(env!("CARGO_PKG_VERSION"), portable, Some(&release), None);
+    if decision.status != UpdateStatus::UpdateAvailable {
+        return self_update_json(&decision, Some(&release), portable);
+    }
+    let asset = decision.asset.clone().unwrap();
+    let dl_dir = data_dir.join("updates");
+    if let Err(e) = std::fs::create_dir_all(&dl_dir) {
+        return serde_json::json!({"status":"error","message":format!("创建更新目录失败: {}", e)});
+    }
+    let pkg = dl_dir.join(&asset.name);
+    // 已下载且校验通过则复用，避免重复下载
+    let reuse = pkg.exists()
+        && matches!(
+            verify_download(
+                asset.digest.as_deref(),
+                &sha256_file(&pkg).unwrap_or_default(),
+                asset.size,
+                std::fs::metadata(&pkg).map(|m| m.len()).unwrap_or(0),
+            ),
+            VerifyOutcome::Verified
+        );
+    if !reuse {
+        if let Err(e) = download_with_fallback_event(
+            app, "self-update-progress", SELF_UPDATE_ID, settings, &asset.url, asset.size, &pkg, cancel,
+        )
+        .await
+        {
+            let status = if e == "已取消" { "cancelled" } else { "network-error" };
+            return serde_json::json!({
+                "status": status,
+                "currentVersion": env!("CARGO_PKG_VERSION"),
+                "latestVersion": release.version,
+                "portable": portable,
+                "message": if e == "已取消" { "已取消更新".to_string() } else { format!("下载更新失败：{}", e) },
+            });
+        }
+    }
+    emit_progress_event(app, "self-update-progress", SELF_UPDATE_ID, "校验中", 100.0, asset.size, asset.size, 0, "正在校验更新包…");
+    let actual_size = std::fs::metadata(&pkg).map(|m| m.len()).unwrap_or(0);
+    let actual_sha = sha256_file(&pkg).unwrap_or_default();
+    let verified = match verify_download(asset.digest.as_deref(), &actual_sha, asset.size, actual_size) {
+        VerifyOutcome::Verified => true,
+        VerifyOutcome::UnverifiedSizeOk => false,
+        VerifyOutcome::Failed(msg) => {
+            let _ = std::fs::remove_file(&pkg);
+            emit_progress_event(app, "self-update-progress", SELF_UPDATE_ID, "失败", 0.0, 0, asset.size, 0, &msg);
+            return serde_json::json!({
+                "status": UpdateStatus::VerifyFailed.as_str(),
+                "currentVersion": env!("CARGO_PKG_VERSION"),
+                "latestVersion": release.version,
+                "portable": portable,
+                "message": msg,
+            });
+        }
+    };
+    let verify_note = if verified { "SHA256 校验通过" } else { "未校验（Release 未提供校验值，仅核对了文件大小）" };
+
+    if portable {
+        emit_progress_event(app, "self-update-progress", SELF_UPDATE_ID, "完成", 100.0, actual_size, actual_size, 0, "便携版更新包已下载");
+        return serde_json::json!({
+            "status": "portable-downloaded",
+            "currentVersion": env!("CARGO_PKG_VERSION"),
+            "latestVersion": release.version,
+            "portable": true,
+            "verified": verified,
+            "path": pkg.display().to_string(),
+            "dir": dl_dir.display().to_string(),
+            "message": format!(
+                "新版便携包已下载（{}）。你当前运行的是便携版，无法自动覆盖：请退出本应用，解压 {}，用其中的新版程序替换当前程序后再打开；或改用安装版以便今后一键更新。",
+                verify_note, asset.name
+            ),
+        });
+    }
+
+    // 安装版：静默覆盖安装 + 等安装器退出后自动重启新版
+    #[cfg(windows)]
+    {
+        use std::os::windows::process::CommandExt;
+        let exe_name = std::env::current_exe()
+            .ok()
+            .and_then(|p| p.file_name().map(|n| n.to_string_lossy().to_string()))
+            .unwrap_or_else(|| "open-source-store.exe".to_string());
+        let new_exe = install_dir.join(&exe_name);
+        let args = silent_install_args(&install_dir.display().to_string());
+        emit_progress_event(app, "self-update-progress", SELF_UPDATE_ID, "安装中", 100.0, actual_size, actual_size, 0, "正在启动安装器，应用即将退出…");
+        match std::process::Command::new(&pkg).args(&args).spawn() {
+            Ok(child) => {
+                let script = restart_helper_script(child.id(), &new_exe.display().to_string());
+                let _ = std::process::Command::new("powershell")
+                    .args(["-NoProfile", "-NonInteractive", "-WindowStyle", "Hidden", "-Command", &script])
+                    .creation_flags(0x0800_0000) // CREATE_NO_WINDOW
+                    .spawn();
+                // 给前端留出显示提示的时间，随后退出让安装器覆盖文件
+                let app2 = app.clone();
+                tokio::spawn(async move {
+                    tokio::time::sleep(Duration::from_millis(1500)).await;
+                    app2.exit(0);
+                });
+                serde_json::json!({
+                    "status": "installing",
+                    "currentVersion": env!("CARGO_PKG_VERSION"),
+                    "latestVersion": release.version,
+                    "portable": false,
+                    "verified": verified,
+                    "message": format!(
+                        "更新包{}，正在静默覆盖安装到原目录，应用即将退出；安装完成后会自动重新打开新版，如未自动打开请手动启动。",
+                        verify_note
+                    ),
+                })
+            }
+            Err(e) => serde_json::json!({
+                "status": "error",
+                "currentVersion": env!("CARGO_PKG_VERSION"),
+                "latestVersion": release.version,
+                "portable": false,
+                "verified": verified,
+                "message": format!("启动安装器失败：{}。更新包已保留在 {}，可手动运行安装。", e, pkg.display()),
+            }),
+        }
+    }
+    #[cfg(not(windows))]
+    {
+        let _ = install_dir;
+        serde_json::json!({
+            "status": "portable-downloaded",
+            "currentVersion": env!("CARGO_PKG_VERSION"),
+            "latestVersion": release.version,
+            "portable": true,
+            "verified": verified,
+            "path": pkg.display().to_string(),
+            "dir": dl_dir.display().to_string(),
+            "message": format!("更新包已下载（{}）：{}", verify_note, pkg.display()),
+        })
+    }
+}
+
+
 pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
@@ -728,9 +1632,14 @@ pub fn run() {
             install_app,
             cancel_install,
             uninstall_app,
+            remove_installed_record_cmd,
+            open_system_uninstall,
             open_path,
             launch_app,
-            check_updates
+            check_updates,
+            check_self_update,
+            download_self_update,
+            cancel_self_update
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

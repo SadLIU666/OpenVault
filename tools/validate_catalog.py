@@ -14,7 +14,7 @@ import requests
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CATEGORIES = {"AI工具", "视频剪辑", "图片设计", "效率工具", "办公学习", "影音播放", "开发工具", "系统工具", "网络通讯"}
+CATEGORIES = {"AI工具", "视频剪辑", "图片设计", "效率工具", "办公学习", "影音播放", "开发工具", "桌面美化", "开源游戏", "系统工具", "网络通讯"}
 INSTALL_TYPES = {"portable-zip", "portable-exe", "exe-silent", "msi-silent", "wizard"}
 
 

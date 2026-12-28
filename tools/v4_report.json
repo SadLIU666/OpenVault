@@ -1,0 +1,2766 @@
+{
+  "pool_used": [
+    "defold",
+    "meshlab",
+    "bambu-studio",
+    "tribler",
+    "simplenote",
+    "angry-ip-scanner",
+    "ldtk",
+    "freeplane",
+    "buttercup",
+    "surge-xt",
+    "cherrytree",
+    "furnace",
+    "novelwriter",
+    "roundedtb",
+    "jpegview",
+    "mypaint",
+    "thorium",
+    "trenchbroom",
+    "lightbulb",
+    "ungoogled-chromium",
+    "rpi-imager",
+    "antares",
+    "universal-media-server",
+    "nheko",
+    "dngrep",
+    "tuxguitar",
+    "rocket-chat",
+    "pdf4qt",
+    "session",
+    "mongodb-compass",
+    "owncloud-desktop",
+    "fedora-media-writer",
+    "beeftext",
+    "wire",
+    "lazpaint",
+    "filen",
+    "internxt"
+  ],
+  "pool_excluded": {
+    "ballons-translator": "zip 仅 bat 启动器+子目录 pythonw.exe，无可启动主程序 exe，配方不成立"
+  },
+  "reclassified": [
+    "lively-wallpaper",
+    "quicklook",
+    "translucenttb",
+    "rainmeter",
+    "explorerpatcher",
+    "glazewm",
+    "windhawk",
+    "open-shell",
+    "elevenclock",
+    "everythingtoolbar",
+    "taskbarx"
+  ],
+  "game_reclassified": [
+    "godot",
+    "gdevelop",
+    "love2d",
+    "renpy"
+  ],
+  "selected_new": [
+    "traffic-monitor",
+    "seelen-ui",
+    "winrust",
+    "komorebi",
+    "smooth-shell",
+    "auto-dark-mode",
+    "altsnap",
+    "win-dynamic-desktop",
+    "dwm-blur-glass",
+    "retrobar",
+    "cairo-shell",
+    "hain",
+    "secure-ux-theme",
+    "lume-desktop",
+    "sidebar-diagnostics",
+    "frame-rust",
+    "pixel-perch",
+    "muelle",
+    "winpaletter",
+    "t-clock",
+    "workspacer",
+    "system-tray-menu",
+    "opentaskbar",
+    "deskglaze",
+    "lucent",
+    "azr",
+    "atoll",
+    "folder-painter",
+    "macdesk",
+    "iconger",
+    "icon-swapper-gui",
+    "windows-dynamic-island",
+    "dynamic-island-kodali",
+    "atelier",
+    "shadps4",
+    "openra",
+    "magpie",
+    "openrct2",
+    "pcsx2",
+    "ppsspp",
+    "playnite",
+    "luanti",
+    "cataclysm-dda",
+    "heroic",
+    "unciv",
+    "prism-launcher",
+    "hmcl",
+    "duckstation",
+    "mame",
+    "cemu",
+    "endless-sky",
+    "veloren",
+    "ludusavi",
+    "tic80",
+    "vita3k",
+    "tmodloader",
+    "supertuxkart",
+    "melonds",
+    "betterjoy",
+    "antimicrox",
+    "dosbox-x",
+    "desmume",
+    "mod-organizer-2",
+    "gzdoom",
+    "bizhawk",
+    "smapi",
+    "flycast",
+    "ckan",
+    "modrinth-app",
+    "r2modman",
+    "sameboy",
+    "dosbox-staging",
+    "loot",
+    "hidhide",
+    "vortex",
+    "capframex",
+    "gdlauncher",
+    "atlauncher",
+    "deno",
+    "bun",
+    "uv",
+    "caddy",
+    "rclone",
+    "chatgpt-desktop",
+    "dive",
+    "lazydocker",
+    "ruff",
+    "nvm-windows",
+    "pandoc",
+    "aria2",
+    "restic",
+    "pnpm",
+    "k9s",
+    "nginx-windows",
+    "pear-desktop",
+    "brackets",
+    "minikube",
+    "lux-downloader",
+    "barrier",
+    "micro-editor",
+    "void-editor",
+    "unigetui",
+    "fnm",
+    "cmder",
+    "pulumi",
+    "radare2",
+    "super-productivity",
+    "fancontrol",
+    "dism-plus-plus",
+    "imagemagick",
+    "cryptomator",
+    "bbdown",
+    "volta",
+    "dust",
+    "ffmpeg-builds",
+    "lighttable",
+    "chocolatey",
+    "piper-tts",
+    "redis-windows",
+    "sioyek",
+    "open-video-downloader",
+    "lf-file-manager",
+    "spyder",
+    "redis-insight",
+    "git-extensions",
+    "mockoon",
+    "stable-diffusion-cpp",
+    "pinokio",
+    "suwayomi",
+    "fontforge",
+    "rio-terminal",
+    "headlamp",
+    "caprine",
+    "sigil",
+    "sharpkeys",
+    "little-big-mouse",
+    "librecad",
+    "gephi",
+    "dua-cli",
+    "qownnotes",
+    "duplicacy",
+    "panda3d",
+    "kmonad",
+    "ghostwriter",
+    "cyberduck",
+    "fxsound",
+    "mpc-be",
+    "ferdium",
+    "franz",
+    "pdfsam",
+    "rizin",
+    "pe-bear",
+    "fort-firewall",
+    "privatezilla",
+    "detect-it-easy",
+    "ksnip",
+    "contour-terminal",
+    "dev-cpp",
+    "gitnuro",
+    "picotorrent",
+    "firecamp",
+    "unetbootin",
+    "vim"
+  ],
+  "unselected_ok": [
+    {
+      "id": "far-manager",
+      "stars": 2288,
+      "category": "系统工具"
+    },
+    {
+      "id": "museeks",
+      "stars": 2141,
+      "category": "影音播放"
+    },
+    {
+      "id": "hashcheck",
+      "stars": 2124,
+      "category": "系统工具"
+    },
+    {
+      "id": "opencomic",
+      "stars": 2103,
+      "category": "办公学习"
+    },
+    {
+      "id": "gimagereader",
+      "stars": 2031,
+      "category": "AI工具"
+    },
+    {
+      "id": "biglybt",
+      "stars": 2005,
+      "category": "系统工具"
+    },
+    {
+      "id": "gitahead",
+      "stars": 1962,
+      "category": "开发工具"
+    },
+    {
+      "id": "crow-translate",
+      "stars": 1956,
+      "category": "AI工具"
+    },
+    {
+      "id": "sonixd",
+      "stars": 1900,
+      "category": "影音播放"
+    },
+    {
+      "id": "kitty-ssh",
+      "stars": 1842,
+      "category": "开发工具"
+    },
+    {
+      "id": "quodlibet",
+      "stars": 1780,
+      "category": "影音播放"
+    },
+    {
+      "id": "red-panda-cpp",
+      "stars": 1515,
+      "category": "开发工具"
+    },
+    {
+      "id": "yacreader",
+      "stars": 1472,
+      "category": "办公学习"
+    },
+    {
+      "id": "mucommander",
+      "stars": 1303,
+      "category": "系统工具"
+    },
+    {
+      "id": "jasp",
+      "stars": 1035,
+      "category": "办公学习"
+    },
+    {
+      "id": "revolt-desktop",
+      "stars": 1028,
+      "category": "网络通讯"
+    },
+    {
+      "id": "avidemux",
+      "stars": 1021,
+      "category": "视频剪辑"
+    },
+    {
+      "id": "hamsket",
+      "stars": 863,
+      "category": "网络通讯"
+    },
+    {
+      "id": "cytoscape",
+      "stars": 753,
+      "category": "开发工具"
+    },
+    {
+      "id": "http-toolkit",
+      "stars": 746,
+      "category": "开发工具"
+    },
+    {
+      "id": "mnemosyne",
+      "stars": 609,
+      "category": "办公学习"
+    },
+    {
+      "id": "schildichat",
+      "stars": 462,
+      "category": "网络通讯"
+    }
+  ],
+  "failures": {
+    "dynamic-island": "仓库星标未取到（0）",
+    "fluent-flyout": "release 无资产",
+    "taskbar-groups": "无 latest release（HTTP 406 -> 无重定向）",
+    "classic-shell": "无 latest release（HTTP 404 -> 无重定向）",
+    "winlaunch": "无 latest release（HTTP 404 -> 无重定向）",
+    "mica-for-everyone": "无匹配 Windows 资产，资产列表: bundle.msixbundle, MicaForEveryone.appinstaller, Microsoft.WindowsAppRuntime.2.arm64.msix, Microsoft.WindowsAppRuntime.2.x64.msix, Microsoft.WindowsAppRuntime.2.x86.msix",
+    "explorer-blur-mica": "zip 内无 exe！",
+    "translucent-flyouts": "无匹配 Windows 资产，资产列表: Scripts_For_StartAllBack_Users.rar, TranslucentFlyouts.Win32.V3.x64.rar, TranslucentFlyouts.Win32.V3.x86.optional.rar",
+    "screenplay": "release 无资产",
+    "rectify11": "release 无资产",
+    "fancywm": "无匹配 Windows 资产，资产列表: FancyWM.Debug.x64.zip, FancyWM.Debug.x64.zip.sha256sum, FancyWM.Package_2.19.0.0_x64.cer, FancyWM.Package_2.19.0.0_x64.msixbundle, FancyWM.Release.x64.zip, FancyWM.Release.x64.zip.sha256sum",
+    "whim": "无 latest release（HTTP 406 -> 无重定向）",
+    "bugn": "release 无资产",
+    "gammy": "无 latest release（HTTP 404 -> 无重定向）",
+    "monitorian": "zip 内无 exe！",
+    "winquicklook": "release 无资产",
+    "character-map-uwp": "无 latest release（HTTP 406 -> 无重定向）",
+    "llama-cpp": "无匹配 Windows 资产，资产列表: nightly-tag.txt",
+    "whisper-cpp": "release 无资产",
+    "comfyui": "无匹配 Windows 资产，资产列表: ComfyUI_windows_portable_amd.7z, ComfyUI_windows_portable_intel.7z, ComfyUI_windows_portable_nvidia.7z, ComfyUI_windows_portable_nvidia_arm64.7z, ComfyUI_windows_portable_nvidia_cu126.7z",
+    "nodejs": "release 无资产",
+    "gitui": "资产类型 .gz 不支持（gitui-win.tar.gz）",
+    "openlens": "无 latest release（HTTP 404 -> 无重定向）",
+    "kind": "无匹配 Windows 资产，资产列表: kind-darwin-amd64, kind-darwin-amd64.sha256sum, kind-darwin-arm64, kind-darwin-arm64.sha256sum, kind-linux-amd64, kind-linux-amd64.sha256sum, kind-linux-arm64, kind-linux-arm64.sha256sum, kind-windows-amd64, kind-windows-amd64.sha256sum",
+    "helm": "无匹配 Windows 资产，资产列表: helm-v4.3.3-darwin-amd64.tar.gz.asc, helm-v4.3.3-darwin-amd64.tar.gz.sha256.asc, helm-v4.3.3-darwin-amd64.tar.gz.sha256sum.asc, helm-v4.3.3-darwin-arm64.tar.gz.asc, helm-v4.3.3-darwin-arm64.tar.gz.sha256.asc, helm-v4.3.3-darwin-arm64.tar.gz.sha256sum.asc, helm-v4.3.3-linux-386.tar.gz.asc, helm-v4.3.3-linux-386.tar.gz.sha256.asc, helm-v4.3.3-linux-386.tar.gz.sha256sum.asc, helm-v4.3.3-linux-amd64.tar.gz.asc, helm-v4.3.3-linux-amd64.tar.gz.sha256.asc, helm-v4.3.3-linux-amd64.tar.gz.sha256sum.asc, helm-v4.3.3-linux-arm.tar.gz.asc, helm-v4.3.3-linux-arm.tar.gz.sha256.asc, helm-v4.3.3-linux-arm.tar.gz.sha256sum.asc, helm-v4.3.3-linux-arm64.tar.gz.asc, helm-v4.3.3-linux-arm64.tar.gz.sha256.asc, helm-v4.3.3-linux-arm64.tar.gz.sha256sum.asc, helm-v4.3.3-linux-loong64.tar.gz.asc, helm-v4.3.3-linux-loong64.tar.gz.sha256.asc, helm-v4.3.3-linux-loong64.tar.gz.sha256sum.asc, helm-v4.3.3-linux-ppc64le.tar.gz.asc, helm-v4.3.3-linux-ppc64le.tar.gz.sha256.asc, helm-v4.3.3-linux-ppc64le.tar.gz.sha256sum.asc, helm-v4.3.3-linux-riscv64.tar.gz.asc",
+    "terraform": "release 无资产",
+    "ilspy": "zip 内无 exe！",
+    "restfox": "无 latest release（HTTP 404 -> 无重定向）",
+    "requestly": "release 无资产",
+    "devtoys": "无匹配 Windows 资产，资产列表: 64360VelerSoftware.DevToys_1.0.13.0_neutral_._j80j2txgjg9dj.msixbundle",
+    "conemu": "资产类型 .7z 不支持（ConEmuPack.230724.7z）",
+    "fluent-terminal": "zip 内无 exe！",
+    "resp-app": "release 无资产",
+    "winscp": "无 latest release（HTTP 406 -> 无重定向）",
+    "pearai": "无匹配 Windows 资产，资产列表: PearAI-linux-beta.tar.gz, PearAI-linux.tar.gz",
+    "rstudio": "无 latest release（HTTP 406 -> 无重定向）",
+    "positron": "release 无资产",
+    "netbeans": "release 无资产",
+    "graphviz": "无 latest release（HTTP 406 -> 无重定向）",
+    "d2-diagram": "无匹配 Windows 资产，资产列表: d2-0.12.1-1.aarch64.rpm, d2-0.12.1-1.x86_64.rpm, d2-v0.12.1-linux-amd64.tar.gz, d2-v0.12.1-linux-arm64.tar.gz, d2-v0.12.1-macos-amd64.tar.gz, d2-v0.12.1-macos-arm64.tar.gz, d2-v0.12.1-provenance.sigstore.json, d2-v0.12.1-windows-amd64-user.msi, d2-v0.12.1-windows-amd64.msi, d2-v0.12.1-windows-amd64.tar.gz, d2-v0.12.1-windows-arm64.tar.gz, d2.spdx.json, d2_0.12.1_amd64.deb, d2_0.12.1_arm64.deb, SHA256SUMS",
+    "archi": "无 latest release（HTTP 406 -> 无重定向）",
+    "grafana": "无匹配 Windows 资产，资产列表: grafana-enterprise-rpi_13.4.1_50820429376_linux_arm-6.deb, grafana-enterprise_13.4.1_50820429376_linux_amd64.deb, grafana-enterprise_13.4.1_50820429376_linux_amd64.rpm, grafana-enterprise_13.4.1_50820429376_linux_arm-7.deb, grafana-enterprise_13.4.1_50820429376_linux_arm64.deb, grafana-enterprise_13.4.1_50820429376_linux_arm64.rpm, grafana-rpi_13.4.1_50820429376_linux_arm-6.deb, grafana-v13.4.1.spdx.json, grafana_13.4.1_50820429376_linux_amd64.deb, grafana_13.4.1_50820429376_linux_amd64.rpm, grafana_13.4.1_50820429376_linux_arm-7.deb, grafana_13.4.1_50820429376_linux_arm64.deb, grafana_13.4.1_50820429376_linux_arm64.rpm",
+    "monogame": "配方 wizard 但资产是 .zip（MonoGame.3.8.6.1.zip）",
+    "stride-engine": "无匹配 Windows 资产，资产列表: Stride.AssetCompiler.4.4.5.nupkg, Stride.Assets.4.4.5.nupkg, Stride.Assets.Generators.4.4.5.nupkg, Stride.Assets.Models.4.4.5.nupkg, Stride.Assets.Presentation.4.4.5.nupkg, Stride.Audio.4.4.5.nupkg, Stride.BepuPhysics.4.4.5.nupkg, Stride.BepuPhysics.Debug.4.4.5.nupkg, Stride.ConnectionRouter.4.4.5.nupkg, Stride.Core.4.4.5.nupkg, Stride.Core.Assets.4.4.5.nupkg, Stride.Core.Assets.Editor.4.4.5.nupkg, Stride.Core.Assets.Quantum.4.4.5.nupkg, Stride.Core.BuildEngine.Common.4.4.5.nupkg, Stride.Core.CompilerServices.4.4.5.nupkg, Stride.Core.Design.4.4.5.nupkg, Stride.Core.IO.4.4.5.nupkg, Stride.Core.Mathematics.4.4.5.nupkg, Stride.Core.MicroThreading.4.4.5.nupkg, Stride.Core.Packages.4.4.5.nupkg, Stride.Core.Presentation.4.4.5.nupkg, Stride.Core.Presentation.Dialogs.4.4.5.nupkg, Stride.Core.Presentation.Graph.4.4.5.nupkg, Stride.Core.Presentation.Quantum.4.4.5.nupkg, Stride.Core.Presentation.Wpf.4.4.5.nupkg",
+    "flax-engine": "release 无资产",
+    "o3de": "无匹配 Windows 资产，资产列表: o3de-2610.0-lfs.tar.gz, o3de-2610.0-lfs.zip, o3de_2610.0_lfs.tar.gz",
+    "armory3d": "release 无资产",
+    "raylib": "zip 内无 exe！",
+    "mindustry": "无匹配 Windows 资产，资产列表: assets.jar, dependencies.jar, Mindustry.jar, server-release.jar",
+    "thisiswin11": "无匹配 Windows 资产，资产列表: TIW11.zip, TIW11_updateonly.exe",
+    "gdu": "无匹配 Windows 资产，资产列表: gdu-6.0.0.tgz, gdu.1.tgz, gdu_android_arm64.tgz, gdu_darwin_amd64.tgz, gdu_darwin_arm64.tgz, gdu_freebsd_386.tgz, gdu_freebsd_amd64.tgz, gdu_freebsd_arm.tgz, gdu_linux_386.tgz, gdu_linux_amd64.tgz, gdu_linux_amd64_static.tgz, gdu_linux_arm.tgz, gdu_linux_arm64.tgz, gdu_linux_armv5l.tgz, gdu_linux_armv6l.tgz, gdu_linux_armv7l.tgz, gdu_linux_mips.tgz, gdu_linux_mips64.tgz, gdu_linux_mips64le.tgz, gdu_linux_mipsle.tgz, gdu_linux_ppc64.tgz, gdu_linux_ppc64le.tgz, gdu_linux_s390x.tgz, gdu_netbsd_386.tgz, gdu_netbsd_amd64.tgz",
+    "openhashtab": "无匹配 Windows 资产，资产列表: OpenHashTab_Machine_ARM64.msi, OpenHashTab_Machine_x64.msi, OpenHashTab_Machine_x86.msi, OpenHashTab_User_ARM64.msi, OpenHashTab_User_x64.msi, OpenHashTab_User_x86.msi, portable.zip, symbols.zip",
+    "ds4windows": "无 latest release（HTTP 404 -> 无重定向）",
+    "vigembus": "无匹配 Windows 资产，资产列表: ViGEmBus_1.22.0_x64_x86_arm64.exe",
+    "sunshine": "无匹配 Windows 资产，资产列表: flathub.tar.gz, sunshine-2026.914.233613-1-x86_64.pkg.tar.zst, Sunshine-2026.914.233613-1.fc43.aarch64.rpm, Sunshine-2026.914.233613-1.fc43.x86_64.rpm, Sunshine-2026.914.233613-1.fc44.aarch64.rpm, Sunshine-2026.914.233613-1.fc44.x86_64.rpm, Sunshine-2026.914.233613-1.fc45.aarch64.rpm, Sunshine-2026.914.233613-1.fc45.x86_64.rpm, Sunshine-2026.914.233613-1.fc46.aarch64.rpm, Sunshine-2026.914.233613-1.fc46.x86_64.rpm, Sunshine-2026.914.233613-1.suse.lp160.aarch64.rpm, Sunshine-2026.914.233613-1.suse.lp160.x86_64.rpm, Sunshine-2026.914.233613-1.suse.tw.aarch64.rpm, Sunshine-2026.914.233613-1.suse.tw.x86_64.rpm, Sunshine-FreeBSD-15.1-amd64.pkg, Sunshine-macOS-arm64.dmg, Sunshine-macOS-x86_64.dmg, Sunshine-Windows-AMD64-debuginfo.7z, Sunshine-Windows-AMD64-installer.msi, Sunshine-Windows-AMD64-lite.zip, Sunshine-Windows-ARM64-debuginfo.7z, Sunshine-Windows-ARM64-installer.msi, Sunshine-Windows-ARM64-lite.zip, sunshine.pkg.tar.gz, sunshine.rb",
+    "input-leap": "无匹配 Windows 资产，资产列表: input-leap-debian-12-latest-libei-v3.0.3.tar.gz, input-leap-debian-12-v3.0.3.tar.gz, input-leap-rpms-fedora-v3.0.3.tar.gz, input-leap-rpms-suse_version-v3.0.3.tar.gz, input-leap-ubuntu-20-04-v3.0.3.tar.gz, input-leap-ubuntu-22-04-clang-v3.0.3.tar.gz, input-leap-ubuntu-22-04-v3.0.3.tar.gz, input-leap-ubuntu-24-04-v3.0.3.tar.gz, input-leap-ubuntu-24-10-v3.0.3.tar.gz, macOS-Apple_Silicon-debug-v3.0.3.tar.gz, macOS-Universal-debug-v3.0.3.tar.gz, macOS-x86_64-debug-v3.0.3.tar.gz, windows-2019-Debug-v3.0.3.tar.gz, windows-2022-Debug-v3.0.3.tar.gz",
+    "pulover-macro": "无 latest release（HTTP 404 -> 无重定向）",
+    "kanata": "无匹配 Windows 资产，资产列表: linux-binaries-arm64.zip, linux-binaries-x64.zip, macos-binaries-arm64.zip, macos-binaries-x64.zip, windows-binaries-arm64.zip, windows-binaries-x64.zip",
+    "broot": "无匹配 Windows 资产，资产列表: broot_1.63.0.zip",
+    "crystaldiskinfo": "无 latest release（HTTP 406 -> 无重定向）",
+    "crystaldiskmark": "无 latest release（HTTP 406 -> 无重定向）",
+    "openhardwaremonitor": "无 latest release（HTTP 406 -> 无重定向）",
+    "testdisk": "无 latest release（HTTP 406 -> 无重定向）",
+    "focalboard": "无匹配 Windows 资产，资产列表: mattermost-plugin-focalboard-v8.0.0-darwin-amd64.tar.gz, mattermost-plugin-focalboard-v8.0.0-darwin-amd64.tar.gz.asc, mattermost-plugin-focalboard-v8.0.0-darwin-amd64.tar.gz.sig, mattermost-plugin-focalboard-v8.0.0-darwin-arm64.tar.gz, mattermost-plugin-focalboard-v8.0.0-darwin-arm64.tar.gz.asc, mattermost-plugin-focalboard-v8.0.0-darwin-arm64.tar.gz.sig, mattermost-plugin-focalboard-v8.0.0-linux-amd64.tar.gz, mattermost-plugin-focalboard-v8.0.0-linux-amd64.tar.gz.asc, mattermost-plugin-focalboard-v8.0.0-linux-amd64.tar.gz.sig, mattermost-plugin-focalboard-v8.0.0-linux-arm64.tar.gz, mattermost-plugin-focalboard-v8.0.0-linux-arm64.tar.gz.asc, mattermost-plugin-focalboard-v8.0.0-linux-arm64.tar.gz.sig, mattermost-plugin-focalboard-v8.0.0-windows-amd64.tar.gz, mattermost-plugin-focalboard-v8.0.0-windows-amd64.tar.gz.asc, mattermost-plugin-focalboard-v8.0.0-windows-amd64.tar.gz.sig, mattermost-plugin-focalboard.tar.gz, mattermost-plugin-focalboard.tar.gz.asc, mattermost-plugin-focalboard.tar.gz.sig",
+    "cap-recorder": "release 无资产",
+    "losslesscut": "无匹配 Windows 资产，资产列表: latest-linux.yml, latest-mac.yml, licenses.txt, LosslessCut-linux-arm64.tar.bz2, LosslessCut-linux-armv7l.tar.bz2, LosslessCut-linux-x64.tar.bz2, LosslessCut-linux-x86_64.AppImage, LosslessCut-mac-arm64.dmg, LosslessCut-mac-arm64.dmg.blockmap, LosslessCut-mac-universal-DONT-USE-THIS-FILE.pkg, LosslessCut-mac-x64.dmg, LosslessCut-mac-x64.dmg.blockmap, LosslessCut-win-arm64-DONT-USE-THIS-FILE.appx, LosslessCut-win-arm64.7z, LosslessCut-win-x64-DONT-USE-THIS-FILE.appx, LosslessCut-win-x64.7z",
+    "zotero": "无 latest release（HTTP 406 -> 无重定向）",
+    "zim-wiki": "无 latest release（HTTP 406 -> 无重定向）",
+    "miktex": "release 无资产",
+    "jamovi": "release 无资产",
+    "openoffice": "无 latest release（HTTP 406 -> 无重定向）",
+    "rambox": "无 latest release（HTTP 404 -> 无重定向）",
+    "quaternion": "无 latest release（HTTP 404 -> 无重定向）",
+    "ytmdesktop": "无匹配 Windows 资产，资产列表: RELEASES, youtube-music-desktop-app-2.1.0-1.arm64.rpm, youtube-music-desktop-app-2.1.0-1.x86_64.rpm, youtube-music-desktop-app_2.1.0_amd64.deb, youtube-music-desktop-app_2.1.0_arm64.deb, YouTube.Music.Desktop.App-2.1.0.Setup.exe, YouTube.Music.Desktop.App-darwin-arm64-2.1.0.zip, YouTube.Music.Desktop.App-darwin-x64-2.1.0.zip, youtube_music_desktop_app-2.1.0-full.nupkg",
+    "stremio": "release 无资产",
+    "strawberry": "无匹配 Windows 资产，资产列表: strawberry-1.2.31-1.fc43.src.rpm, strawberry-1.2.31-1.fc43.x86_64.rpm, strawberry-1.2.31-1.fc44.src.rpm, strawberry-1.2.31-1.fc44.x86_64.rpm, strawberry-1.2.31-1.fc45.src.rpm, strawberry-1.2.31-1.fc45.x86_64.rpm, strawberry-1.2.31-1.lp160.src.rpm, strawberry-1.2.31-1.lp160.x86_64.rpm, strawberry-1.2.31-1.mga10.src.rpm, strawberry-1.2.31-1.mga10.x86_64.rpm, strawberry-1.2.31-1.mga9.src.rpm, strawberry-1.2.31-1.mga9.x86_64.rpm, strawberry-1.2.31.tar.xz, strawberry-dbgsym_1.2.31-bookworm_amd64.deb, strawberry-dbgsym_1.2.31-forky_amd64.deb, strawberry-dbgsym_1.2.31-noble_amd64.ddeb, strawberry-dbgsym_1.2.31-resolute_amd64.ddeb, strawberry-dbgsym_1.2.31-stonking_amd64.ddeb, strawberry-dbgsym_1.2.31-trixie_amd64.deb, strawberry-debuginfo-1.2.31-1.fc43.x86_64.rpm, strawberry-debuginfo-1.2.31-1.fc44.x86_64.rpm, strawberry-debuginfo-1.2.31-1.fc45.x86_64.rpm, strawberry-debuginfo-1.2.31-1.lp160.x86_64.rpm, strawberry-debuginfo-1.2.31-1.mga10.x86_64.rpm, strawberry-debuginfo-1.2.31-1.mga9.x86_64.rpm",
+    "cloudcompare": "无匹配 Windows 资产，资产列表: CloudCompare-v2.14.0-macOS-arm64.dmg, CloudCompare-v2.14.0-macOS-arm64.dmg.sha256, CloudCompare-v2.14.0.tar.gz, CloudCompare-v2.14.0.tar.gz.sha256sum",
+    "solvespace": "无匹配 Windows 资产，资产列表: solvespace-3.3.tar.xz, SolveSpace.dmg, solvespace_single_core_x64.exe, solvespace_single_core_x86.exe, solvespace_x64.exe, solvespace_x86.exe",
+    "brlcad": "无 latest release（HTTP 406 -> 无重定向）",
+    "birdfont": "无匹配 Windows 资产，资产列表: Birdfont-8eeace3-x86_64.AppImage, Birdfont-8eeace3-x86_64.AppImage.zsync",
+    "multimc": "release 无资产",
+    "wesnoth": "无 latest release（HTTP 406 -> 无重定向）",
+    "openttd": "release 无资产",
+    "mgba": "资产类型 .7z 不支持（mGBA-0.11.0-win64.7z）",
+    "xenia": "无 latest release（HTTP 404 -> 无重定向）",
+    "scummvm": "release 无资产",
+    "exiftool": "无 latest release（HTTP 406 -> 无重定向）",
+    "gallery-dl": "release 无资产",
+    "curl": "无匹配 Windows 资产，资产列表: curl-8.24.0.tar.bz2, curl-8.24.0.tar.bz2.asc, curl-8.24.0.tar.gz, curl-8.24.0.tar.gz.asc, curl-8.24.0.tar.xz, curl-8.24.0.tar.xz.asc, curl-8.24.0.zip, curl-8.24.0.zip.asc",
+    "duckdb": "无匹配 Windows 资产，资产列表: duckdb-cli-linux-amd64-musl.tar.gz, duckdb-cli-linux-amd64.tar.gz, duckdb-cli-linux-arm64-musl.tar.gz, duckdb-cli-linux-arm64.tar.gz, duckdb-cli-osx-amd64.tar.gz, duckdb-cli-osx-arm64.tar.gz, duckdb-cli-osx-universal.tar.gz, duckdb-cli-windows-amd64.tar.gz, duckdb-cli-windows-amd64.zip, duckdb-cli-windows-arm64.tar.gz, duckdb-cli-windows-arm64.zip, duckdb-shared-libs-linux-amd64-musl.tar.gz, duckdb-shared-libs-linux-amd64.tar.gz, duckdb-shared-libs-linux-arm64-musl.tar.gz, duckdb-shared-libs-linux-arm64.tar.gz, duckdb-shared-libs-osx-amd64.tar.gz, duckdb-shared-libs-osx-arm64.tar.gz, duckdb-shared-libs-osx-universal.tar.gz, duckdb-shared-libs-windows-amd64.tar.gz, duckdb-shared-libs-windows-arm64.tar.gz, duckdb-static-libs-linux-amd64-musl.tar.gz, duckdb-static-libs-linux-amd64.tar.gz, duckdb-static-libs-linux-arm64-musl.tar.gz, duckdb-static-libs-linux-arm64.tar.gz, duckdb-static-libs-osx-amd64.tar.gz",
+    "elasticsearch": "release 无资产",
+    "opensearch": "release 无资产",
+    "meilisearch": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /meilisearch/meilisearch/releases/download/v1.60.2/meilisearch-windows-amd64.exe (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))",
+    "mariadb": "release 无资产",
+    "retroarch": "无匹配 Windows 资产，资产列表: retroarch-sourceonly-1.22.2.tar.xz",
+    "dolphin-emu": "无 latest release（HTTP 406 -> 无重定向）",
+    "rpcs3": "release 无资产",
+    "ryujinx": "无 latest release（HTTP 404 -> 无重定向）",
+    "cocos-engine": "release 无资产",
+    "sourcetree-alt": "资产类型 .war 不支持（gitbucket.war）",
+    "gitea": "无匹配 Windows 资产，资产列表: gitea-28.5.0-darwin-amd64, gitea-28.5.0-darwin-amd64.asc, gitea-28.5.0-darwin-amd64.sha256, gitea-28.5.0-darwin-amd64.sha256.asc, gitea-28.5.0-darwin-amd64.sha256.sigstore.json, gitea-28.5.0-darwin-amd64.sigstore.json, gitea-28.5.0-darwin-amd64.xz, gitea-28.5.0-darwin-amd64.xz.asc, gitea-28.5.0-darwin-amd64.xz.sha256, gitea-28.5.0-darwin-amd64.xz.sha256.asc, gitea-28.5.0-darwin-amd64.xz.sha256.sigstore.json, gitea-28.5.0-darwin-amd64.xz.sigstore.json, gitea-28.5.0-darwin-arm64, gitea-28.5.0-darwin-arm64.asc, gitea-28.5.0-darwin-arm64.sha256, gitea-28.5.0-darwin-arm64.sha256.asc, gitea-28.5.0-darwin-arm64.sha256.sigstore.json, gitea-28.5.0-darwin-arm64.sigstore.json, gitea-28.5.0-darwin-arm64.xz, gitea-28.5.0-darwin-arm64.xz.asc, gitea-28.5.0-darwin-arm64.xz.sha256, gitea-28.5.0-darwin-arm64.xz.sha256.asc, gitea-28.5.0-darwin-arm64.xz.sha256.sigstore.json, gitea-28.5.0-darwin-arm64.xz.sigstore.json, gitea-28.5.0-freebsd-amd64",
+    "forgejo": "无 latest release（HTTP 404 -> 无重定向）",
+    "minio": "release 无资产",
+    "syncthing-tray": "无匹配 Windows 资产，资产列表: syncthingctl-2.1.10-aarch64-w64-mingw32.exe.zip, syncthingctl-2.1.10-aarch64-w64-mingw32.exe.zip.sig, syncthingctl-2.1.10-x86_64-pc-linux-gnu.tar.xz, syncthingctl-2.1.10-x86_64-pc-linux-gnu.tar.xz.sig, syncthingctl-2.1.10-x86_64-w64-mingw32.exe.zip, syncthingctl-2.1.10-x86_64-w64-mingw32.exe.zip.sig, syncthingctl-qt5-2.1.10-i686-w64-mingw32.exe.zip, syncthingctl-qt5-2.1.10-i686-w64-mingw32.exe.zip.sig, syncthingctl-qt5-2.1.10-x86_64-w64-mingw32.exe.zip, syncthingctl-qt5-2.1.10-x86_64-w64-mingw32.exe.zip.sig, syncthingtray-2.1.10-aarch64-linux-android28.apk.zip, syncthingtray-2.1.10-aarch64-linux-android28.apk.zip.sig, syncthingtray-2.1.10-aarch64-w64-mingw32.exe.zip, syncthingtray-2.1.10-aarch64-w64-mingw32.exe.zip.sig, syncthingtray-2.1.10-x86_64-linux-android28.apk.zip, syncthingtray-2.1.10-x86_64-linux-android28.apk.zip.sig, syncthingtray-2.1.10-x86_64-pc-linux-gnu.tar.xz, syncthingtray-2.1.10-x86_64-pc-linux-gnu.tar.xz.sig, syncthingtray-2.1.10-x86_64-w64-mingw32.exe.zip, syncthingtray-2.1.10-x86_64-w64-mingw32.exe.zip.sig, syncthingtray-qt5-2.1.10-i686-w64-mingw32.exe.zip, syncthingtray-qt5-2.1.10-i686-w64-mingw32.exe.zip.sig, syncthingtray-qt5-2.1.10-x86_64-w64-mingw32.exe.zip, syncthingtray-qt5-2.1.10-x86_64-w64-mingw32.exe.zip.sig",
+    "keepass": "无 latest release（HTTP 404 -> 无重定向）",
+    "enpass-alt": "无 latest release（HTTP 406 -> 无重定向）",
+    "ente-auth-desktop": "无匹配 Windows 资产，资产列表: ente-photos-v1.3.73.apk, SHA256SUMS",
+    "authpass": "HTTPSConnectionPool(host='release-assets.githubusercontent.com', port=443): Read timed out. (read timeout=60)",
+    "0ad": "release 无资产",
+    "ares-emu": "zip 内无 exe！",
+    "special-k": "资产类型 .7z 不支持（SpecialK.7z）",
+    "reshade": "无 latest release（HTTP 406 -> 无重定向）",
+    "solarus": "无 latest release（HTTP 406 -> 无重定向）",
+    "openbor": "无匹配 Windows 资产，资产列表: OpenBOR-Android.v4.0.Build.7533.apk, OpenBOR-Linux-x64-v4.0.Build.7533.AppImage, OpenBOR-Linux-x86-v4.0.Build.7533.AppImage, OpenBOR.v4.0.Build.7533.rar"
+  },
+  "failure_kinds": {
+    "星标未取到": 1,
+    "release 无资产": 29,
+    "无 latest release": 34,
+    "无匹配 Windows 资产": 36,
+    "zip 内无 exe": 6,
+    "资产类型不支持(7z/msix等)": 5,
+    "配方与资产不一致": 1,
+    "其他/网络": 2
+  },
+  "stars_distribution_added": {
+    "count": 300,
+    "min": 1,
+    "median": 7836,
+    "max": 219458,
+    "over_10k": 128,
+    "over_50k": 28,
+    "under_3k": 70
+  },
+  "category_added": {
+    "开源游戏": 47,
+    "图片设计": 17,
+    "系统工具": 30,
+    "办公学习": 17,
+    "效率工具": 16,
+    "视频剪辑": 13,
+    "桌面美化": 39,
+    "网络通讯": 29,
+    "开发工具": 55,
+    "影音播放": 7,
+    "AI工具": 30
+  },
+  "category_total": {
+    "AI工具": 44,
+    "视频剪辑": 27,
+    "效率工具": 37,
+    "办公学习": 40,
+    "影音播放": 19,
+    "桌面美化": 50,
+    "开发工具": 95,
+    "系统工具": 54,
+    "图片设计": 36,
+    "网络通讯": 47,
+    "开源游戏": 51
+  },
+  "install_types_total": {
+    "portable-zip": 229,
+    "exe-silent": 134,
+    "wizard": 76,
+    "msi-silent": 36,
+    "portable-exe": 25
+  },
+  "desktop": {
+    "total": 50,
+    "reclassified": 11,
+    "new": 39,
+    "new_ids": [
+      "roundedtb",
+      "lightbulb",
+      "traffic-monitor",
+      "seelen-ui",
+      "winrust",
+      "komorebi",
+      "smooth-shell",
+      "auto-dark-mode",
+      "altsnap",
+      "win-dynamic-desktop",
+      "dwm-blur-glass",
+      "retrobar",
+      "cairo-shell",
+      "hain",
+      "secure-ux-theme",
+      "lume-desktop",
+      "sidebar-diagnostics",
+      "frame-rust",
+      "pixel-perch",
+      "muelle",
+      "winpaletter",
+      "t-clock",
+      "workspacer",
+      "system-tray-menu",
+      "opentaskbar",
+      "deskglaze",
+      "lucent",
+      "azr",
+      "atoll",
+      "folder-painter",
+      "macdesk",
+      "iconger",
+      "icon-swapper-gui",
+      "windows-dynamic-island",
+      "dynamic-island-kodali",
+      "atelier",
+      "cat-cursor",
+      "phonebox",
+      "wireless-device-battery-monitor"
+    ],
+    "groups": {
+      "壁纸与主题": [
+        "lively-wallpaper",
+        "windhawk",
+        "lightbulb",
+        "auto-dark-mode",
+        "win-dynamic-desktop",
+        "dwm-blur-glass",
+        "secure-ux-theme",
+        "lume-desktop",
+        "frame-rust",
+        "winpaletter",
+        "azr",
+        "macdesk",
+        "atelier"
+      ],
+      "小部件与启动器": [
+        "quicklook",
+        "rainmeter",
+        "hain",
+        "sidebar-diagnostics",
+        "t-clock",
+        "phonebox"
+      ],
+      "任务栏与Dock": [
+        "translucenttb",
+        "explorerpatcher",
+        "open-shell",
+        "elevenclock",
+        "everythingtoolbar",
+        "taskbarx",
+        "roundedtb",
+        "traffic-monitor",
+        "winrust",
+        "smooth-shell",
+        "retrobar",
+        "cairo-shell",
+        "muelle",
+        "system-tray-menu",
+        "opentaskbar",
+        "deskglaze",
+        "lucent",
+        "wireless-device-battery-monitor"
+      ],
+      "窗口管理": [
+        "glazewm",
+        "seelen-ui",
+        "komorebi",
+        "altsnap",
+        "workspacer"
+      ],
+      "灵动岛": [
+        "pixel-perch",
+        "atoll",
+        "windows-dynamic-island",
+        "dynamic-island-kodali"
+      ],
+      "图标与文件夹": [
+        "folder-painter",
+        "iconger",
+        "icon-swapper-gui",
+        "cat-cursor"
+      ]
+    }
+  },
+  "game": {
+    "total": 51,
+    "reclassified": 4,
+    "new": 47,
+    "new_ids": [
+      "defold",
+      "shadps4",
+      "openra",
+      "magpie",
+      "openrct2",
+      "pcsx2",
+      "ppsspp",
+      "playnite",
+      "luanti",
+      "cataclysm-dda",
+      "heroic",
+      "unciv",
+      "prism-launcher",
+      "hmcl",
+      "duckstation",
+      "mame",
+      "cemu",
+      "endless-sky",
+      "veloren",
+      "ludusavi",
+      "tic80",
+      "vita3k",
+      "tmodloader",
+      "supertuxkart",
+      "melonds",
+      "betterjoy",
+      "antimicrox",
+      "dosbox-x",
+      "desmume",
+      "mod-organizer-2",
+      "gzdoom",
+      "bizhawk",
+      "smapi",
+      "flycast",
+      "ckan",
+      "modrinth-app",
+      "r2modman",
+      "sameboy",
+      "dosbox-staging",
+      "loot",
+      "hidhide",
+      "vortex",
+      "capframex",
+      "gdlauncher",
+      "atlauncher",
+      "horizon",
+      "lichii"
+    ],
+    "groups": {
+      "引擎": [
+        "godot",
+        "gdevelop",
+        "love2d",
+        "renpy",
+        "defold",
+        "tic80"
+      ],
+      "模拟器": [
+        "shadps4",
+        "pcsx2",
+        "ppsspp",
+        "duckstation",
+        "mame",
+        "cemu",
+        "vita3k",
+        "melonds",
+        "dosbox-x",
+        "desmume",
+        "bizhawk",
+        "flycast",
+        "sameboy",
+        "dosbox-staging"
+      ],
+      "游戏本体": [
+        "openra",
+        "openrct2",
+        "luanti",
+        "cataclysm-dda",
+        "unciv",
+        "endless-sky",
+        "veloren",
+        "supertuxkart",
+        "gzdoom",
+        "horizon",
+        "lichii"
+      ],
+      "启动器与工具": [
+        "magpie",
+        "playnite",
+        "heroic",
+        "prism-launcher",
+        "hmcl",
+        "ludusavi",
+        "tmodloader",
+        "betterjoy",
+        "antimicrox",
+        "mod-organizer-2",
+        "smapi",
+        "ckan",
+        "modrinth-app",
+        "r2modman",
+        "loot",
+        "hidhide",
+        "vortex",
+        "capframex",
+        "gdlauncher",
+        "atlauncher"
+      ]
+    }
+  },
+  "trending": {
+    "selected": 100,
+    "candidates": 144,
+    "passed": 125,
+    "failures": {
+      "rustyfiles": "zip 内无 exe！",
+      "voicestudio": "zip 内无 exe！",
+      "opencode": "zip 内无 exe！",
+      "openbot": "许可证未确认",
+      "locally-uncensored": "zip 内无 exe！",
+      "openmausbot": "zip 内无 exe！",
+      "multica": "许可证未确认",
+      "folia-major": "zip 内无 exe！",
+      "tela": "许可证未确认",
+      "ardia": "zip 内无 exe！",
+      "vphone-windows": "许可证未确认",
+      "atomic-chat": "许可证未确认",
+      "voicebox": "zip 内无 exe！",
+      "prompt-optimizer": "许可证未确认",
+      "toyxyz-rgbmocap": "许可证未确认",
+      "nsh": "许可证未确认",
+      "plexo": "zip 内无 exe！",
+      "raea": "许可证未确认",
+      "mimvox": "许可证未确认"
+    },
+    "failure_kinds": {
+      "zip 内无 exe": 9,
+      "许可证未确认": 10
+    },
+    "unselected_ok": [
+      "deskbox",
+      "niubigeo",
+      "qingjian",
+      "buadive",
+      "figcraft",
+      "craft-launcher",
+      "veyra-nrvideo",
+      "designcraft",
+      "openwhispr",
+      "openlogi",
+      "kurocat",
+      "deckcraft",
+      "yogurt",
+      "eglantine",
+      "roomy",
+      "soundcraft",
+      "jasna",
+      "llmfit",
+      "ragflow",
+      "worktrunk",
+      "net-merge",
+      "cicada",
+      "openboard",
+      "quiet-md",
+      "goose"
+    ],
+    "velocity_median": 5784,
+    "velocity_min": 305,
+    "velocity_max": 76287,
+    "periods": {
+      "近30天": 77,
+      "近90天": 15,
+      "近24小时": 2,
+      "近7天": 6
+    },
+    "source": "GitNova trends/top API（2026-12-28 查询，past_month/past_90_days velocity 为窗口内增星量）",
+    "head": [
+      {
+        "id": "orca",
+        "trending": "近30天 +76,287 星"
+      },
+      {
+        "id": "freefall",
+        "trending": "近30天 +46,035 星"
+      },
+      {
+        "id": "sculta",
+        "trending": "近30天 +41,009 星"
+      },
+      {
+        "id": "argus",
+        "trending": "近30天 +38,153 星"
+      },
+      {
+        "id": "t3code",
+        "trending": "近30天 +32,790 星"
+      },
+      {
+        "id": "arke",
+        "trending": "近30天 +28,182 星"
+      },
+      {
+        "id": "strata",
+        "trending": "近30天 +22,084 星"
+      },
+      {
+        "id": "tailremote",
+        "trending": "近30天 +19,201 星"
+      },
+      {
+        "id": "blood",
+        "trending": "近30天 +18,830 星"
+      },
+      {
+        "id": "magnitude",
+        "trending": "近30天 +16,746 星"
+      },
+      {
+        "id": "rscode",
+        "trending": "近30天 +16,676 星"
+      },
+      {
+        "id": "artcraft",
+        "trending": "近90天 +41,918 星"
+      },
+      {
+        "id": "cat-cursor",
+        "trending": "近24小时 +464 星"
+      },
+      {
+        "id": "noca",
+        "trending": "近30天 +13,918 星"
+      },
+      {
+        "id": "phonebox",
+        "trending": "近30天 +12,133 星"
+      }
+    ],
+    "ids": [
+      "orca",
+      "freefall",
+      "sculta",
+      "argus",
+      "t3code",
+      "arke",
+      "strata",
+      "tailremote",
+      "blood",
+      "magnitude",
+      "rscode",
+      "artcraft",
+      "cat-cursor",
+      "noca",
+      "phonebox",
+      "craft-anything",
+      "hindsight",
+      "freellmapi",
+      "magpie-agent",
+      "opensky",
+      "pi-web",
+      "wsm",
+      "misterdownloadmanager",
+      "ace-music-v1-flash",
+      "basalt",
+      "xerj",
+      "filee",
+      "cc-switch",
+      "rust-anything",
+      "autoclip",
+      "concat",
+      "openidea",
+      "zword",
+      "deskdive",
+      "filmcraft",
+      "omniroute",
+      "wordcraft",
+      "learnharness",
+      "crossdesk",
+      "pi",
+      "ghost-downloader-3",
+      "reims-go",
+      "deeptutor",
+      "nekodrop",
+      "lightcraft",
+      "kiri",
+      "open-code-review",
+      "aeri",
+      "moneyprinterturbo",
+      "worldmonitor",
+      "prism-download-manager",
+      "anarlog",
+      "photocraft",
+      "rustyrar",
+      "bob",
+      "horizon",
+      "solidcraft",
+      "vectorcraft",
+      "codex",
+      "cua",
+      "colibri",
+      "rusty-teams",
+      "blood-browser",
+      "funes",
+      "aidlc-workflows",
+      "dbx",
+      "open-generative-ai",
+      "apkstart",
+      "mail",
+      "fast-anything",
+      "rtk",
+      "nectarlink",
+      "lichii",
+      "handy",
+      "herdr",
+      "tern",
+      "effectcraft",
+      "rustyard",
+      "openuu",
+      "hex",
+      "openfilm",
+      "dsh-desktop",
+      "twindesk",
+      "genoffice",
+      "cadcraft",
+      "jcode",
+      "wireless-device-battery-monitor",
+      "fastsh",
+      "h3-ncnn-vulkan",
+      "pdfcraft",
+      "opentv",
+      "gridcraft",
+      "spotifast",
+      "wsa-next",
+      "gopeed",
+      "hyperbox",
+      "winc",
+      "tdl-next",
+      "tools3000",
+      "openbar"
+    ]
+  },
+  "details": {
+    "defold": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 defold",
+      "zip_note": "zip 内主程序路径 Defold/Defold.exe",
+      "note": "官方便携 zip。"
+    },
+    "meshlab": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 cnr-isti-vclab",
+      "zip_note": "",
+      "note": "Inno Setup 推断。"
+    },
+    "bambu-studio": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 bambulab",
+      "zip_note": "",
+      "note": "NSIS 推断。"
+    },
+    "tribler": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Tribler",
+      "zip_note": "",
+      "note": "NSIS 推断。"
+    },
+    "simplenote": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Automattic",
+      "zip_note": "",
+      "note": "electron-builder NSIS。"
+    },
+    "angry-ip-scanner": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 angryip",
+      "zip_note": "",
+      "note": "Inno Setup 推断。"
+    },
+    "ldtk": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 deepnight",
+      "zip_note": "",
+      "note": "便携 zip 待核实。"
+    },
+    "freeplane": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 freeplane",
+      "zip_note": "",
+      "note": "Inno Setup 推断。"
+    },
+    "buttercup": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 buttercup",
+      "zip_note": "",
+      "note": "electron-builder NSIS。"
+    },
+    "surge-xt": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 surge-synthesizer",
+      "zip_note": "zip 内主程序路径 Surge XT.exe",
+      "note": "便携 zip 待核实。"
+    },
+    "cherrytree": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 giuspen",
+      "zip_note": "",
+      "note": "Inno Setup 推断。"
+    },
+    "furnace": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 tildearrow",
+      "zip_note": "zip 内主程序路径 furnace.exe",
+      "note": "官方便携 zip。"
+    },
+    "novelwriter": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 vkbo",
+      "zip_note": "",
+      "note": "Inno Setup 推断。"
+    },
+    "roundedtb": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 torchgm",
+      "zip_note": "zip 内主程序路径 RoundedTB.exe",
+      "note": "便携 zip 待核实。"
+    },
+    "jpegview": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 sylikc",
+      "zip_note": "",
+      "note": "官方便携 zip。"
+    },
+    "mypaint": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 mypaint",
+      "zip_note": "",
+      "note": "Inno Setup 推断。"
+    },
+    "thorium": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 edrlab",
+      "zip_note": "",
+      "note": "electron-builder NSIS。"
+    },
+    "trenchbroom": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 TrenchBroom",
+      "zip_note": "zip 内主程序路径 TrenchBroom.exe",
+      "note": "官方便携 zip。"
+    },
+    "lightbulb": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Tyrrrz",
+      "zip_note": "zip 内主程序路径 LightBulb.exe",
+      "note": "官方便携 zip。"
+    },
+    "ungoogled-chromium": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 ungoogled-software",
+      "zip_note": "zip 内主程序路径 ungoogled-chromium_159.0.8154.112-1.1_windows_x64/chrome.exe",
+      "note": "官方便携 zip。"
+    },
+    "rpi-imager": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 raspberrypi",
+      "zip_note": "",
+      "note": "Inno Setup 推断。"
+    },
+    "antares": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 antares-sql",
+      "zip_note": "",
+      "note": "electron-builder NSIS。"
+    },
+    "universal-media-server": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 UniversalMediaServer",
+      "zip_note": "",
+      "note": "Inno Setup 推断。"
+    },
+    "nheko": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Nheko-Reborn",
+      "zip_note": "zip 内主程序路径 nheko.exe",
+      "note": "便携 zip 待核实。"
+    },
+    "dngrep": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 dnGrep",
+      "zip_note": "zip 内主程序路径 dnGREP.exe",
+      "note": "官方便携 zip。"
+    },
+    "tuxguitar": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 helge17",
+      "zip_note": "zip 内主程序路径 tuxguitar-2.1.1-windows-swt-x86_64/tuxguitar.exe",
+      "note": "便携 zip 待核实。"
+    },
+    "rocket-chat": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 RocketChat",
+      "zip_note": "",
+      "note": "electron-builder NSIS。"
+    },
+    "pdf4qt": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 JakubMelka",
+      "zip_note": "zip 内主程序路径 Pdf4QtPageMaster.exe",
+      "note": "便携 zip 待核实。"
+    },
+    "session": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 oxen-io",
+      "zip_note": "",
+      "note": "electron-builder NSIS。"
+    },
+    "mongodb-compass": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 mongodb-js",
+      "zip_note": "",
+      "note": "Squirrel 固定目录。"
+    },
+    "owncloud-desktop": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 owncloud",
+      "zip_note": "",
+      "note": "MSI 安装器。"
+    },
+    "fedora-media-writer": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 FedoraQt",
+      "zip_note": "",
+      "note": "Inno Setup 推断。"
+    },
+    "beeftext": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 xmichelo",
+      "zip_note": "zip 内主程序路径 BeeftextPortableEdition/Beeftext.exe",
+      "note": "官方便携 zip。"
+    },
+    "wire": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 wireapp",
+      "zip_note": "",
+      "note": "Squirrel 固定目录。"
+    },
+    "lazpaint": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 bgrabitmap",
+      "zip_note": "zip 内主程序路径 lazpaint64/lazpaint.exe",
+      "note": "便携 zip 待核实。"
+    },
+    "filen": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 FilenCloudDienste",
+      "zip_note": "",
+      "note": "electron-builder NSIS。"
+    },
+    "internxt": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 internxt",
+      "zip_note": "",
+      "note": "electron-builder NSIS。"
+    },
+    "traffic-monitor": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 zhongyang219",
+      "zip_note": "zip 内主程序路径 TrafficMonitor/TrafficMonitor.exe",
+      "note": "便携 zip；排除 lite 版优先全功能版。"
+    },
+    "seelen-ui": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 eythaann",
+      "zip_note": "",
+      "note": "Tauri/NSIS 推断。"
+    },
+    "winrust": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 HuhDept",
+      "zip_note": "",
+      "note": "官方称单安装 exe。"
+    },
+    "komorebi": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 LGUG2Z",
+      "zip_note": "zip 内主程序路径 komorebi.exe",
+      "note": "便携 zip。"
+    },
+    "smooth-shell": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 fursonek",
+      "zip_note": "",
+      "note": "安装形态未确认标 wizard。"
+    },
+    "auto-dark-mode": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 AutoDarkMode",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "altsnap": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 RamonUnch",
+      "zip_note": "zip 内主程序路径 AltSnap.exe",
+      "note": "v0.3.0 配方误标 exe-silent 淘汰，本轮按便携 zip 重核。"
+    },
+    "win-dynamic-desktop": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 t1m0thyj",
+      "zip_note": "",
+      "note": "若仅商店/msix 则淘汰。"
+    },
+    "dwm-blur-glass": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 Maplespe",
+      "zip_note": "zip 内主程序路径 Release/DWMBlurGlass.exe（解压后在子目录 Release/）",
+      "note": "修改 DWM 渲染类。"
+    },
+    "retrobar": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 dremin",
+      "zip_note": "zip 内主程序路径 RetroBarInstaller.exe",
+      "note": "便携 zip。"
+    },
+    "cairo-shell": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 cairoshell",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "hain": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 appetizermonster",
+      "zip_note": "",
+      "note": "v0.3.0 pattern 误配淘汰，本轮按 x64 安装包重核；electron-builder NSIS。"
+    },
+    "secure-ux-theme": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 namazso",
+      "zip_note": "",
+      "note": "修改主题签名校验，系统更新可能失效/蓝屏风险自担。"
+    },
+    "lume-desktop": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 HloongDev",
+      "zip_note": "",
+      "note": "安装形态未确认标 wizard。"
+    },
+    "sidebar-diagnostics": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 ArcadeRenegade",
+      "zip_note": "",
+      "note": "安装器类型未确认标 wizard。"
+    },
+    "frame-rust": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 aliumutidiz",
+      "zip_note": "zip 内主程序路径 frame-rust.exe",
+      "note": "便携 zip。"
+    },
+    "pixel-perch": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Rover1218",
+      "zip_note": "",
+      "note": "安装形态未确认标 wizard。"
+    },
+    "muelle": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 crafter-station",
+      "zip_note": "",
+      "note": "安装形态未确认标 wizard。"
+    },
+    "winpaletter": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Abdelrhman-AK",
+      "zip_note": "",
+      "note": "便携单 exe 推断。"
+    },
+    "t-clock": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 White-Tiger",
+      "zip_note": "zip 内主程序路径 Win32/Clock.exe（解压后在子目录 Win32/）",
+      "note": "便携 zip 待核实。"
+    },
+    "workspacer": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 workspacer",
+      "zip_note": "zip 内主程序路径 workspacer.exe",
+      "note": "便携 zip 待核实。"
+    },
+    "system-tray-menu": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 Hofknecht",
+      "zip_note": "zip 内主程序路径 SystemTrayMenu.exe",
+      "note": "便携 zip 待核实。"
+    },
+    "opentaskbar": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 alztrk",
+      "zip_note": "",
+      "note": "安装形态未确认标 wizard。"
+    },
+    "deskglaze": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 perfree",
+      "zip_note": "zip 内主程序路径 DeskGlaze/deskglaze.exe",
+      "note": "便携 zip。"
+    },
+    "lucent": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Ayoub-Yone",
+      "zip_note": "",
+      "note": "Tauri/NSIS 推断。"
+    },
+    "azr": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Ericismee",
+      "zip_note": "",
+      "note": "安装形态未确认标 wizard。"
+    },
+    "atoll": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Fuwni",
+      "zip_note": "zip 内主程序路径 DynamicIsland.exe",
+      "note": "便携 zip；另有 setup 版。"
+    },
+    "folder-painter": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 sizwinz",
+      "zip_note": "",
+      "note": "Rust 原生；安装形态未确认标 wizard。"
+    },
+    "macdesk": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 ibi6",
+      "zip_note": "zip 内主程序路径 macdesk.exe",
+      "note": "便携 zip。"
+    },
+    "iconger": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 rs4t",
+      "zip_note": "",
+      "note": "便携单 exe，不改应用本体。"
+    },
+    "icon-swapper-gui": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 aj-phillips",
+      "zip_note": "",
+      "note": "Velopack 安装器。"
+    },
+    "windows-dynamic-island": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 thimira20011",
+      "zip_note": "",
+      "note": "安装器类型未确认标 wizard。"
+    },
+    "dynamic-island-kodali": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 KODALIROSHAN2006",
+      "zip_note": "",
+      "note": "官方称单 exe 含全部文件、无需解压；未签名。"
+    },
+    "atelier": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 polichdev",
+      "zip_note": "",
+      "note": "Rust+Tauri；安装器未确认标 wizard。"
+    },
+    "shadps4": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 shadps4-emu",
+      "zip_note": "zip 内主程序路径 shadPS4.exe",
+      "note": "便携 zip。"
+    },
+    "openra": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 OpenRA",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "magpie": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Blinue",
+      "zip_note": "zip 内主程序路径 Magpie.exe",
+      "note": "便携 zip。"
+    },
+    "openrct2": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 OpenRCT2",
+      "zip_note": "zip 内主程序路径 openrct2.exe",
+      "note": "便携 zip 优先；需原版数据文件。"
+    },
+    "pcsx2": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 PCSX2",
+      "zip_note": "",
+      "note": "官方安装器（便携版为 7z 不收）。"
+    },
+    "ppsspp": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 hrydgard",
+      "zip_note": "zip 内主程序路径 PPSSPPWindows64.exe",
+      "note": "便携 zip。"
+    },
+    "playnite": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 JosefNemec",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "luanti": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 luanti-org",
+      "zip_note": "zip 内主程序路径 luanti-5.18.1-win64/bin/luanti.exe（解压后在子目录 bin/）",
+      "note": "便携 zip。"
+    },
+    "cataclysm-dda": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 CleverRaven",
+      "zip_note": "zip 内主程序路径 cataclysm-tiles.exe",
+      "note": "便携 zip。"
+    },
+    "heroic": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Heroic-Games-Launcher",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "unciv": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 yairm210",
+      "zip_note": "zip 内主程序路径 Unciv.exe",
+      "note": "便携 zip。"
+    },
+    "prism-launcher": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 PrismLauncher",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "hmcl": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 HMCL-dev",
+      "zip_note": "",
+      "note": "便携单 exe 推断。"
+    },
+    "duckstation": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 stenzek",
+      "zip_note": "zip 内主程序路径 duckstation-qt-x64-ReleaseLTCG.exe",
+      "note": "便携 zip；许可证非商业再分发限制需注意。"
+    },
+    "mame": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 mamedev",
+      "zip_note": "",
+      "note": "自解压包标 wizard。"
+    },
+    "cemu": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 cemu-project",
+      "zip_note": "zip 内主程序路径 Cemu_2.6/Cemu.exe",
+      "note": "便携 zip。"
+    },
+    "endless-sky": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 endless-sky",
+      "zip_note": "zip 内主程序路径 Endless Sky.exe",
+      "note": "便携 zip 优先。"
+    },
+    "veloren": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 veloren",
+      "zip_note": "zip 内主程序路径 veloren-voxygen.exe",
+      "note": "便携 zip 待核实。"
+    },
+    "ludusavi": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 mtkennerly",
+      "zip_note": "zip 内主程序路径 ludusavi.exe",
+      "note": "便携 zip。"
+    },
+    "tic80": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 nesbox",
+      "zip_note": "zip 内主程序路径 tic80.exe",
+      "note": "便携 zip 优先。"
+    },
+    "vita3k": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Vita3K",
+      "zip_note": "zip 内主程序路径 Vita3K.exe",
+      "note": "便携 zip。"
+    },
+    "tmodloader": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 tModLoader",
+      "zip_note": "zip 内主程序路径 LaunchUtils/QuickEditDisable.exe（解压后在子目录 LaunchUtils/）",
+      "note": "便携 zip；需自备泰拉瑞亚。"
+    },
+    "supertuxkart": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 supertuxkart",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "melonds": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 melonDS-emu",
+      "zip_note": "zip 内主程序路径 melonDS.exe",
+      "note": "便携 zip。"
+    },
+    "betterjoy": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 Davidobot",
+      "zip_note": "zip 内主程序路径 BetterJoyForCemu.exe",
+      "note": "便携 zip。"
+    },
+    "antimicrox": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 AntiMicroX",
+      "zip_note": "zip 内主程序路径 antimicrox-3.6.2-PortableWindows-AMD64/bin/antimicrox.exe（解压后在子目录 bin/）",
+      "note": "便携 zip 优先。"
+    },
+    "dosbox-x": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 joncampbell123",
+      "zip_note": "zip 内主程序路径 bin/x64/Release/dosbox-x.exe（解压后在子目录 bin/x64/Release/）",
+      "note": "便携 zip。"
+    },
+    "desmume": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 TASEmulators",
+      "zip_note": "zip 内主程序路径 DeSmuME_0.9.13_x64.exe",
+      "note": "便携 zip。"
+    },
+    "mod-organizer-2": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 ModOrganizer2",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "gzdoom": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 ZDoom",
+      "zip_note": "zip 内主程序路径 gzdoom.exe",
+      "note": "便携 zip；需自备游戏 WAD。"
+    },
+    "bizhawk": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 TASEmulators",
+      "zip_note": "zip 内主程序路径 EmuHawk.exe",
+      "note": "便携 zip。"
+    },
+    "smapi": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Pathoschild",
+      "zip_note": "zip 内主程序路径 SMAPI 4.5.2 installer/internal/windows/SMAPI.Installer.exe（解压后在子目录 internal/windows/）",
+      "note": "便携 zip 内为安装器。"
+    },
+    "flycast": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 flyinghead",
+      "zip_note": "zip 内主程序路径 flycast.exe",
+      "note": "便携 zip。"
+    },
+    "ckan": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 KSP-CKAN",
+      "zip_note": "",
+      "note": "便携单 exe。"
+    },
+    "modrinth-app": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 modrinth",
+      "zip_note": "",
+      "note": "安装器类型未确认标 wizard。"
+    },
+    "r2modman": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 ebkr",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "sameboy": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 LIJI32",
+      "zip_note": "zip 内主程序路径 sameboy.exe",
+      "note": "便携 zip。"
+    },
+    "dosbox-staging": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 dosbox-staging",
+      "zip_note": "zip 内主程序路径 dosbox-staging-v0.83.1/dosbox.exe",
+      "note": "便携 zip。"
+    },
+    "loot": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 loot",
+      "zip_note": "",
+      "note": "官方安装器（便携版为 7z 不收）。"
+    },
+    "hidhide": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 nefarius",
+      "zip_note": "",
+      "note": "官方安装器含驱动。"
+    },
+    "vortex": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Nexus-Mods",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "capframex": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 CXWorld",
+      "zip_note": "zip 内主程序路径 CapFrameX.exe",
+      "note": "便携 zip。"
+    },
+    "gdlauncher": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 gorilla-devs",
+      "zip_note": "",
+      "note": "安装器类型未确认标 wizard。"
+    },
+    "atlauncher": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 ATLauncher",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "deno": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 denoland",
+      "zip_note": "zip 内主程序路径 deno.exe",
+      "note": "官方便携 zip。"
+    },
+    "bun": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 oven-sh",
+      "zip_note": "zip 内主程序路径 bun-windows-x64/bun.exe",
+      "note": "官方便携 zip。"
+    },
+    "uv": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 astral-sh",
+      "zip_note": "zip 内主程序路径 uv.exe",
+      "note": "官方便携 zip。"
+    },
+    "caddy": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 caddyserver",
+      "zip_note": "zip 内主程序路径 caddy.exe",
+      "note": "官方便携 zip；服务型应用。"
+    },
+    "rclone": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 rclone",
+      "zip_note": "zip 内主程序路径 rclone-v1.76.1-windows-amd64/rclone.exe",
+      "note": "官方便携 zip。"
+    },
+    "chatgpt-desktop": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 lencx",
+      "zip_note": "",
+      "note": "Tauri MSI 推断；若资产为 exe 则配方不符淘汰。"
+    },
+    "dive": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 wagoodman",
+      "zip_note": "zip 内主程序路径 dive.exe",
+      "note": "官方便携 zip。"
+    },
+    "lazydocker": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 jesseduffield",
+      "zip_note": "zip 内主程序路径 lazydocker.exe",
+      "note": "官方便携 zip。"
+    },
+    "ruff": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 astral-sh",
+      "zip_note": "zip 内主程序路径 ruff.exe",
+      "note": "官方便携 zip。"
+    },
+    "nvm-windows": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 coreybutler",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "pandoc": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 jgm",
+      "zip_note": "zip 内主程序路径 pandoc-3.15/pandoc.exe",
+      "note": "便携 zip 优先。"
+    },
+    "aria2": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 aria2",
+      "zip_note": "zip 内主程序路径 aria2-1.37.0-win-64bit-build1/aria2c.exe",
+      "note": "官方便携 zip。"
+    },
+    "restic": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 restic",
+      "zip_note": "zip 内主程序路径 restic_0.20.0_windows_amd64.exe",
+      "note": "官方便携 zip。"
+    },
+    "pnpm": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 pnpm",
+      "zip_note": "zip 内主程序路径 pnpm.exe",
+      "note": "便携 zip（包名 win32 为平台名，x64 构建）。"
+    },
+    "k9s": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 derailed",
+      "zip_note": "zip 内主程序路径 k9s.exe",
+      "note": "官方便携 zip。"
+    },
+    "nginx-windows": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 nginx",
+      "zip_note": "zip 内主程序路径 nginx-1.31.11/nginx.exe",
+      "note": "便携 zip；服务型应用。"
+    },
+    "pear-desktop": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 th-ch",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "brackets": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 adobe",
+      "zip_note": "",
+      "note": "MSI 安装。"
+    },
+    "minikube": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 kubernetes",
+      "zip_note": "",
+      "note": "便携单 exe。"
+    },
+    "lux-downloader": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 iawia002",
+      "zip_note": "zip 内主程序路径 lux.exe",
+      "note": "官方便携 zip。"
+    },
+    "barrier": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 debauchee",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "micro-editor": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 zyedidia",
+      "zip_note": "zip 内主程序路径 micro-2.0.15/micro.exe",
+      "note": "官方便携 zip。"
+    },
+    "void-editor": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 voideditor",
+      "zip_note": "",
+      "note": "安装器类型未确认标 wizard。"
+    },
+    "unigetui": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 marticliment",
+      "zip_note": "",
+      "note": "Inno 推断。"
+    },
+    "fnm": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Schniz",
+      "zip_note": "zip 内主程序路径 fnm.exe",
+      "note": "官方便携 zip。"
+    },
+    "cmder": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 cmderdev",
+      "zip_note": "zip 内主程序路径 Cmder.exe",
+      "note": "便携 zip。"
+    },
+    "pulumi": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 pulumi",
+      "zip_note": "zip 内主程序路径 pulumi/bin/pulumi.exe（解压后在子目录 bin/）",
+      "note": "官方便携 zip。"
+    },
+    "radare2": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 radareorg",
+      "zip_note": "zip 内主程序路径 radare2-6.2.6-w64/bin/radare2.exe（解压后在子目录 bin/）",
+      "note": "官方便携 zip。"
+    },
+    "super-productivity": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 johannesjo",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "fancontrol": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Rem0o",
+      "zip_note": "zip 内主程序路径 FanControl.exe",
+      "note": "v0.2/v0.3 仓库名错误淘汰，本轮用 Releases 仓库重核。"
+    },
+    "dism-plus-plus": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 Chuyu-Team",
+      "zip_note": "zip 内主程序路径 Dism++x64.exe",
+      "note": "便携 zip；系统清理类慎用。"
+    },
+    "imagemagick": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 ImageMagick",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "cryptomator": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 cryptomator",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "bbdown": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 nilaoda",
+      "zip_note": "zip 内主程序路径 BBDown.exe",
+      "note": "官方便携 zip。"
+    },
+    "volta": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 volta-cli",
+      "zip_note": "zip 内主程序路径 volta.exe",
+      "note": "便携 zip 优先。"
+    },
+    "dust": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 bootandy",
+      "zip_note": "zip 内主程序路径 dust-v1.2.8-x86_64-pc-windows-msvc/dust.exe",
+      "note": "官方便携 zip。"
+    },
+    "ffmpeg-builds": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 BtbN",
+      "zip_note": "zip 内主程序路径 ffmpeg-master-latest-win64-gpl/bin/ffmpeg.exe（解压后在子目录 bin/）",
+      "note": "BtbN 自动构建便携 zip。"
+    },
+    "lighttable": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 LightTable",
+      "zip_note": "zip 内主程序路径 lighttable-0.8.1-windows/LightTable.exe",
+      "note": "便携 zip 待核实。"
+    },
+    "chocolatey": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 chocolatey",
+      "zip_note": "",
+      "note": "MSI 推断；若无 MSI 则淘汰。"
+    },
+    "piper-tts": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 rhasspy",
+      "zip_note": "zip 内主程序路径 piper/piper.exe",
+      "note": "官方便携 zip。"
+    },
+    "redis-windows": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 tporadowski",
+      "zip_note": "zip 列表读取失败，exe/strip 未核实",
+      "note": "便携 zip 优先。"
+    },
+    "sioyek": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 ahrm",
+      "zip_note": "zip 内主程序路径 sioyek-release-windows/sioyek.exe",
+      "note": "便携 zip。"
+    },
+    "open-video-downloader": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 jely2002",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "lf-file-manager": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 gokcehan",
+      "zip_note": "zip 内主程序路径 lf.exe",
+      "note": "官方便携 zip。"
+    },
+    "spyder": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 spyder-ide",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "redis-insight": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 redis",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "git-extensions": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 gitextensions",
+      "zip_note": "",
+      "note": "MSI 安装。"
+    },
+    "mockoon": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 mockoon",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "stable-diffusion-cpp": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 leejet",
+      "zip_note": "zip 内主程序路径 sd-cli.exe",
+      "note": "官方便携 zip。"
+    },
+    "pinokio": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 pinokiocomputer",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "suwayomi": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Suwayomi",
+      "zip_note": "zip 内主程序路径 Suwayomi-Server-v2.4.2373-windows-x64/electron/electron.exe（解压后在子目录 electron/）",
+      "note": "便携 zip 优先。"
+    },
+    "fontforge": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 fontforge",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "rio-terminal": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 raphamorim",
+      "zip_note": "",
+      "note": "MSI 推断；若资产为 exe 则配方不符淘汰。"
+    },
+    "headlamp": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 kubernetes-sigs",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "caprine": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 sindresorhus",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "sigil": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Sigil-Ebook",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "sharpkeys": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 randyrants",
+      "zip_note": "",
+      "note": "MSI 推断；若资产为 exe 则配方不符淘汰。"
+    },
+    "little-big-mouse": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 mgth",
+      "zip_note": "",
+      "note": "安装器类型未确认标 wizard。"
+    },
+    "librecad": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 LibreCAD",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "gephi": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 gephi",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "dua-cli": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Byron",
+      "zip_note": "zip 内主程序路径 dua-v3.2.0-x86_64-pc-windows-msvc/dua.exe",
+      "note": "官方便携 zip。"
+    },
+    "qownnotes": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 pbek",
+      "zip_note": "zip 内主程序路径 QOwnNotes.exe",
+      "note": "便携 zip。"
+    },
+    "duplicacy": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 gilbertchen",
+      "zip_note": "",
+      "note": "便携单 exe。"
+    },
+    "panda3d": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 panda3d",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "kmonad": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 kmonad",
+      "zip_note": "",
+      "note": "便携单 exe 推断。"
+    },
+    "ghostwriter": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 wereturtle",
+      "zip_note": "zip 内主程序路径 ghostwriter.exe",
+      "note": "v0.3.0 pattern 误配淘汰，本轮按便携包重核。"
+    },
+    "cyberduck": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 iterate-ch",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "fxsound": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 fxsound2",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "mpc-be": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Aleksoid1978",
+      "zip_note": "zip 内主程序路径 MPC-BE.1.9.3.x64.exe",
+      "note": "便携 zip 优先；若仅 7z 则淘汰。"
+    },
+    "ferdium": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 ferdium",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "franz": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 meetfranz",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "pdfsam": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 torakiki",
+      "zip_note": "",
+      "note": "MSI 推断；若资产为 exe 则配方不符淘汰。"
+    },
+    "rizin": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 rizinorg",
+      "zip_note": "zip 内主程序路径 rizin-win-installer-clang_cl-64/bin/rizin.exe（解压后在子目录 bin/）",
+      "note": "官方便携 zip。"
+    },
+    "pe-bear": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 hasherezade",
+      "zip_note": "zip 内主程序路径 PE-bear.exe",
+      "note": "便携 zip。"
+    },
+    "fort-firewall": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 tnodir",
+      "zip_note": "",
+      "note": "官方安装器含驱动。"
+    },
+    "privatezilla": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 builtbybel",
+      "zip_note": "zip 内主程序路径 Privatezilla.exe",
+      "note": "便携 zip。"
+    },
+    "detect-it-easy": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 horsicq",
+      "zip_note": "zip 内主程序路径 die.exe",
+      "note": "便携 zip 待核实。"
+    },
+    "ksnip": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 ksnip",
+      "zip_note": "zip 内主程序路径 ksnip.exe",
+      "note": "便携 zip 优先。"
+    },
+    "contour-terminal": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 contour-terminal",
+      "zip_note": "",
+      "note": "MSI 推断；若资产为 zip 则配方不符淘汰。"
+    },
+    "dev-cpp": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 Embarcadero",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "gitnuro": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 JetpackDuba",
+      "zip_note": "",
+      "note": "安装器类型未确认标 wizard。"
+    },
+    "picotorrent": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 picotorrent",
+      "zip_note": "",
+      "note": "安装器类型未确认标 wizard。"
+    },
+    "firecamp": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 firecamp-dev",
+      "zip_note": "",
+      "note": "electron-builder NSIS 推断。"
+    },
+    "unetbootin": {
+      "sha_src": "downloaded",
+      "icon_src": "GitHub 头像 unetbootin",
+      "zip_note": "",
+      "note": "便携单 exe。"
+    },
+    "vim": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 vim",
+      "zip_note": "",
+      "note": "官方安装器。"
+    },
+    "orca": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 stablyai",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=76287（2026-12-28 查询）。"
+    },
+    "freefall": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 walidboulanouar",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=46035（2026-12-28 查询）。"
+    },
+    "sculta": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 wrong-nebula",
+      "zip_note": "zip 内主程序路径 sculta.exe",
+      "note": "增星证据 GitNova past_month velocity=41009（2026-12-28 查询）。"
+    },
+    "argus": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Ray-lea",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=38153（2026-12-28 查询）。"
+    },
+    "t3code": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 pingdotgg",
+      "zip_note": "zip 内主程序路径 t3-0.1.18-win32-x64/t3.exe",
+      "note": "增星证据 GitNova past_month velocity=32790（2026-12-28 查询）。"
+    },
+    "arke": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Koimsurai",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=28182（2026-12-28 查询）。"
+    },
+    "strata": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Niko1221",
+      "zip_note": "zip 内主程序路径 python/pythonw.exe（解压后在子目录 python/）",
+      "note": "增星证据 GitNova past_month velocity=22084（2026-12-28 查询）。"
+    },
+    "tailremote": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 LewisOrton",
+      "zip_note": "zip 内主程序路径 TailRemote/TailRemote.exe",
+      "note": "增星证据 GitNova past_month velocity=19201（2026-12-28 查询）。"
+    },
+    "blood": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 anomalyco",
+      "zip_note": "zip 内主程序路径 bin/blood.exe（解压后在子目录 bin/）",
+      "note": "增星证据 GitNova past_month velocity=18830（2026-12-28 查询）。"
+    },
+    "magnitude": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 magnitudedev",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=16746（2026-12-28 查询）。"
+    },
+    "rscode": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 rokartur",
+      "zip_note": "zip 内主程序路径 rscode.exe",
+      "note": "增星证据 GitNova past_month velocity=16676（2026-12-28 查询）。"
+    },
+    "artcraft": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 storytold",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_90_days velocity=41918（2026-12-28 查询）。"
+    },
+    "cat-cursor": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 brocketdesign",
+      "zip_note": "zip 内主程序路径 Cat Cursor.exe",
+      "note": "增星证据 GitNova past_24_hours velocity=464（2026-12-28 查询）。"
+    },
+    "noca": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 NVIDIA",
+      "zip_note": "zip 内主程序路径 computer_controller.exe",
+      "note": "增星证据 GitNova past_month velocity=13918（2026-12-28 查询）。"
+    },
+    "phonebox": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 ersinkoc",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=12133（2026-12-28 查询）。"
+    },
+    "craft-anything": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 storytold",
+      "zip_note": "zip 内主程序路径 craft-anything-0.7.0-windows-x64-portable/craft-anything-cli.exe",
+      "note": "增星证据 GitNova past_month velocity=11575（2026-12-28 查询）。"
+    },
+    "hindsight": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 hindsightai",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_90_days velocity=32918（2026-12-28 查询）。"
+    },
+    "freellmapi": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 tashfeenahmed",
+      "zip_note": "zip 内主程序路径 FreeLLMAPI.exe",
+      "note": "增星证据 GitNova past_month velocity=10480（2026-12-28 查询）。"
+    },
+    "magpie-agent": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 yetone",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=10451（2026-12-28 查询）。"
+    },
+    "opensky": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 saadkamal",
+      "zip_note": "zip 内主程序路径 Opensky.exe",
+      "note": "增星证据 GitNova past_month velocity=9392（2026-12-28 查询）。"
+    },
+    "pi-web": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 agegr",
+      "zip_note": "zip 内主程序路径 Pi Web/Pi Web.exe",
+      "note": "增星证据 GitNova past_24_hours velocity=305（2026-12-28 查询）。"
+    },
+    "wsm": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 mxhm11cr",
+      "zip_note": "zip 内主程序路径 WSM-0.2.9-win64/bin/wsm.exe（解压后在子目录 bin/）",
+      "note": "增星证据 GitNova past_month velocity=8724（2026-12-28 查询）。"
+    },
+    "misterdownloadmanager": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 anefzaoui",
+      "zip_note": "zip 内主程序路径 MisterDownloadManager-0.6.1-portable-win7-x64/misterdownloadmanager.exe",
+      "note": "增星证据 GitNova past_month velocity=8618（2026-12-28 查询）。"
+    },
+    "ace-music-v1-flash": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 ACE-Music",
+      "zip_note": "zip 内主程序路径 acemusic-audio.exe",
+      "note": "增星证据 GitNova past_month velocity=8469（2026-12-28 查询）。"
+    },
+    "basalt": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 jesdga95",
+      "zip_note": "zip 内主程序路径 basalt-v0.11.0-windows-x64/bin/basalt.exe（解压后在子目录 bin/）",
+      "note": "增星证据 GitNova past_month velocity=8364（2026-12-28 查询）。"
+    },
+    "xerj": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 xerj-org",
+      "zip_note": "zip 内主程序路径 xerj-1.0.0-rc.107-x86_64-pc-windows-msvc/xerj.exe",
+      "note": "增星证据 GitNova past_90_days velocity=24933（2026-12-28 查询）。"
+    },
+    "filee": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 KnifeLemon",
+      "zip_note": "zip 内主程序路径 Filee.exe",
+      "note": "增星证据 GitNova past_month velocity=8188（2026-12-28 查询）。"
+    },
+    "cc-switch": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 farion1231",
+      "zip_note": "zip 内主程序路径 cc-switch.exe",
+      "note": "增星证据 GitNova past_month velocity=7627（2026-12-28 查询）。"
+    },
+    "rust-anything": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 erkamyaman",
+      "zip_note": "zip 内主程序路径 rust-anything-v6.4.1-x86_64-pc-windows-msvc/rust-anything.exe",
+      "note": "增星证据 GitNova past_month velocity=7454（2026-12-28 查询）。"
+    },
+    "autoclip": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 zhouxiaoka",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=7319（2026-12-28 查询）。"
+    },
+    "concat": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 jub0t",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=7252（2026-12-28 查询）。"
+    },
+    "openidea": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 l0ng-ai",
+      "zip_note": "zip 内主程序路径 openidea.exe",
+      "note": "增星证据 GitNova past_month velocity=7112（2026-12-28 查询）。"
+    },
+    "zword": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 sai2fast",
+      "zip_note": "zip 内主程序路径 zword-v0.2.6-x86_64-pc-windows-msvc/zword.exe",
+      "note": "增星证据 GitNova past_month velocity=7067（2026-12-28 查询）。"
+    },
+    "deskdive": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 lymvista",
+      "zip_note": "zip 内主程序路径 deskdive.exe",
+      "note": "增星证据 GitNova past_month velocity=6829（2026-12-28 查询）。"
+    },
+    "filmcraft": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 storytold",
+      "zip_note": "zip 内主程序路径 filmcraft-0.21.1-windows-x64-portable/filmcraft.exe",
+      "note": "增星证据 GitNova past_90_days velocity=20299（2026-12-28 查询）。"
+    },
+    "omniroute": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 cheaper-inference",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=6693（2026-12-28 查询）。"
+    },
+    "wordcraft": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 storytold",
+      "zip_note": "zip 内主程序路径 wordcraft-0.22.0-windows-x64-portable/wordcraft.exe",
+      "note": "增星证据 GitNova past_90_days velocity=19550（2026-12-28 查询）。"
+    },
+    "learnharness": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 amosblomqvist",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=6369（2026-12-28 查询）。"
+    },
+    "crossdesk": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 kunkundi",
+      "zip_note": "zip 内主程序路径 CrossDesk.exe",
+      "note": "增星证据 GitNova past_month velocity=6042（2026-12-28 查询）。"
+    },
+    "pi": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 earendil-works",
+      "zip_note": "zip 内主程序路径 pi.exe",
+      "note": "增星证据 GitNova past_month velocity=6034（2026-12-28 查询）。"
+    },
+    "ghost-downloader-3": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 XiaoYouChR",
+      "zip_note": "zip 内主程序路径 Ghost-Downloader-3.exe",
+      "note": "增星证据 GitNova past_month velocity=6001（2026-12-28 查询）。"
+    },
+    "reims-go": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Nwflower",
+      "zip_note": "zip 内主程序路径 reims-go-v0.3.1-windows-amd64.exe",
+      "note": "增星证据 GitNova past_month velocity=5788（2026-12-28 查询）。"
+    },
+    "deeptutor": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 HKUDS",
+      "zip_note": "zip 内主程序路径 Open DeepTutor-win32-x64/Open DeepTutor.exe",
+      "note": "增星证据 GitNova past_month velocity=5781（2026-12-28 查询）。"
+    },
+    "nekodrop": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 zheznanohana",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=5755（2026-12-28 查询）。"
+    },
+    "lightcraft": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 storytold",
+      "zip_note": "zip 内主程序路径 lightcraft-0.24.0-windows-x64-portable/lightcraft.exe",
+      "note": "增星证据 GitNova past_90_days velocity=17265（2026-12-28 查询）。"
+    },
+    "kiri": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 libracoder",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=5386（2026-12-28 查询）。"
+    },
+    "open-code-review": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 alibaba",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=5348（2026-12-28 查询）。"
+    },
+    "aeri": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 grapedjuice",
+      "zip_note": "zip 内主程序路径 ytm-rs.exe",
+      "note": "增星证据 GitNova past_month velocity=5330（2026-12-28 查询）。"
+    },
+    "moneyprinterturbo": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 harry0703",
+      "zip_note": "zip 内主程序路径 MoneyPrinterTurbo/lib/MoneyPrinterTurbo/python/lib/python3.11/site-packages/setuptools/gui-arm64.exe（解压后在子目录 lib/MoneyPrinterTurbo/python/lib/python3.11/site-packages/setuptools/）",
+      "note": "增星证据 GitNova past_month velocity=5328（2026-12-28 查询）。"
+    },
+    "worldmonitor": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 koala73",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=5309（2026-12-28 查询）。"
+    },
+    "prism-download-manager": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 FortoGraphy",
+      "zip_note": "zip 内主程序路径 prism-native-host.exe",
+      "note": "增星证据 GitNova past_month velocity=5100（2026-12-28 查询）。"
+    },
+    "anarlog": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 fastrepl",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=5091（2026-12-28 查询）。"
+    },
+    "photocraft": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 storytold",
+      "zip_note": "zip 内主程序路径 photocraft.exe",
+      "note": "增星证据 GitNova past_month velocity=4916（2026-12-28 查询）。"
+    },
+    "rustyrar": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Sujalx77",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_week velocity=1127（2026-12-28 查询）。"
+    },
+    "bob": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Bndrwe",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=4537（2026-12-28 查询）。"
+    },
+    "horizon": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 horizon-rust",
+      "zip_note": "zip 内主程序路径 horizon-windows-x64/horizon-prepare.exe",
+      "note": "增星证据 GitNova past_month velocity=4453（2026-12-28 查询）。"
+    },
+    "solidcraft": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 tangency-labs",
+      "zip_note": "zip 内主程序路径 solidcraft-0.76.0-windows-x64-portable/solidcraft.exe",
+      "note": "增星证据 GitNova past_month velocity=4379（2026-12-28 查询）。"
+    },
+    "vectorcraft": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 storytold",
+      "zip_note": "zip 内主程序路径 vectorcraft-0.27.0-windows-x64-portable/vectorcraft.exe",
+      "note": "增星证据 GitNova past_90_days velocity=12669（2026-12-28 查询）。"
+    },
+    "codex": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 openai",
+      "zip_note": "zip 内主程序路径 codex-windows-sandbox-setup-x86_64-pc-windows-msvc.exe",
+      "note": "增星证据 GitNova past_month velocity=4222（2026-12-28 查询）。"
+    },
+    "cua": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 trycua",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=4179（2026-12-28 查询）。"
+    },
+    "colibri": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 JustVugg",
+      "zip_note": "zip 内主程序路径 colibri-engine-2.5.0-windows-x86_64-cuda-colibri/colibri.exe",
+      "note": "增星证据 GitNova past_month velocity=4161（2026-12-28 查询）。"
+    },
+    "rusty-teams": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 danieldaeschle",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=3969（2026-12-28 查询）。"
+    },
+    "blood-browser": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 context-dot-dev",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=3962（2026-12-28 查询）。"
+    },
+    "funes": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 huggingface",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_week velocity=909（2026-12-28 查询）。"
+    },
+    "aidlc-workflows": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 awslabs",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_week velocity=906（2026-12-28 查询）。"
+    },
+    "dbx": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 t8y2",
+      "zip_note": "zip 内主程序路径 DBX.exe",
+      "note": "增星证据 GitNova past_90_days velocity=11654（2026-12-28 查询）。"
+    },
+    "open-generative-ai": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 Anil-matcha",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=3858（2026-12-28 查询）。"
+    },
+    "apkstart": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 RoutineMiku",
+      "zip_note": "zip 内主程序路径 ApkStart.exe",
+      "note": "增星证据 GitNova past_month velocity=3791（2026-12-28 查询）。"
+    },
+    "mail": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 flectar",
+      "zip_note": "zip 内主程序路径 flectar-mail.exe",
+      "note": "增星证据 GitNova past_month velocity=3727（2026-12-28 查询）。"
+    },
+    "fast-anything": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 EL4CTEO",
+      "zip_note": "zip 内主程序路径 fa-profiler.exe",
+      "note": "增星证据 GitNova past_month velocity=3679（2026-12-28 查询）。"
+    },
+    "rtk": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 rtk-ai",
+      "zip_note": "zip 内主程序路径 rtk.exe",
+      "note": "增星证据 GitNova past_month velocity=3673（2026-12-28 查询）。"
+    },
+    "nectarlink": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 thtbee",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=3654（2026-12-28 查询）。"
+    },
+    "lichii": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 zortos293",
+      "zip_note": "zip 内主程序路径 lichii.exe",
+      "note": "增星证据 GitNova past_90_days velocity=10819（2026-12-28 查询）。"
+    },
+    "handy": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 cjpais",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=3604（2026-12-28 查询）。"
+    },
+    "herdr": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 herdrdev",
+      "zip_note": "zip 内主程序路径 herdr.exe",
+      "note": "增星证据 GitNova past_month velocity=3576（2026-12-28 查询）。"
+    },
+    "tern": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 stencil-hq",
+      "zip_note": "zip 内主程序路径 tern/tern.exe",
+      "note": "增星证据 GitNova past_month velocity=3453（2026-12-28 查询）。"
+    },
+    "effectcraft": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 storytold",
+      "zip_note": "zip 内主程序路径 effectcraft-0.27.0-windows-x64-portable/effectcraft.exe",
+      "note": "增星证据 GitNova past_90_days velocity=10148（2026-12-28 查询）。"
+    },
+    "rustyard": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 rustyardorg",
+      "zip_note": "zip 内主程序路径 rustyard-v0.55.0-x86_64-pc-windows-msvc/rustyard.exe",
+      "note": "增星证据 GitNova past_week velocity=786（2026-12-28 查询）。"
+    },
+    "openuu": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 onekb",
+      "zip_note": "zip 内主程序路径 OpenUU.exe",
+      "note": "增星证据 GitNova past_month velocity=3291（2026-12-28 查询）。"
+    },
+    "hex": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 anomalyco",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=3260（2026-12-28 查询）。"
+    },
+    "openfilm": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 openfilm",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_90_days velocity=9678（2026-12-28 查询）。"
+    },
+    "dsh-desktop": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 dataelement",
+      "zip_note": "zip 内主程序路径 DSH Desktop.app/Contents/Resources/office-runtime/primary-runtime/dependencies/python/lib/python3.12/site-packages/pip/_vendor/distlib/w64-arm.exe（解压后在子目录 Contents/Resources/office-runtime/primary-runtime/dependencies/python/lib/python3.12/site-packages/pip/_vendor/distlib/）",
+      "note": "增星证据 GitNova past_month velocity=3187（2026-12-28 查询）。"
+    },
+    "twindesk": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 InukaAsith",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=3174（2026-12-28 查询）。"
+    },
+    "genoffice": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 genspark-ai",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=3070（2026-12-28 查询）。"
+    },
+    "cadcraft": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 storytold",
+      "zip_note": "zip 内主程序路径 cadcraft-0.22.1-windows-x64-portable/cadcraft.exe",
+      "note": "增星证据 GitNova past_90_days velocity=9173（2026-12-28 查询）。"
+    },
+    "jcode": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 1jehuang",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_week velocity=691（2026-12-28 查询）。"
+    },
+    "wireless-device-battery-monitor": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 krisgfx9",
+      "zip_note": "zip 内主程序路径 headsetcontrol.exe",
+      "note": "增星证据 GitNova past_month velocity=2903（2026-12-28 查询）。"
+    },
+    "fastsh": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 QwinkleTee",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=2894（2026-12-28 查询）。"
+    },
+    "h3-ncnn-vulkan": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 nihui",
+      "zip_note": "zip 内主程序路径 h3-ncnn-vulkan-20261222-windows/h3-ncnn-vulkan.exe",
+      "note": "增星证据 GitNova past_month velocity=2885（2026-12-28 查询）。"
+    },
+    "pdfcraft": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 storytold",
+      "zip_note": "zip 内主程序路径 pdfcraft-0.23.2-windows-x64-portable/pdfcraft.exe",
+      "note": "增星证据 GitNova past_month velocity=2873（2026-12-28 查询）。"
+    },
+    "opentv": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 nexu-io",
+      "zip_note": "",
+      "note": "增星证据 GitNova past_month velocity=2770（2026-12-28 查询）。"
+    },
+    "gridcraft": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 storytold",
+      "zip_note": "zip 内主程序路径 gridcraft-0.20.0-windows-x64-portable/gridcraft.exe",
+      "note": "增星证据 GitNova past_90_days velocity=8260（2026-12-28 查询）。"
+    },
+    "spotifast": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 crmne",
+      "zip_note": "zip 内主程序路径 spotifast-v0.19.0-x86_64-pc-windows-msvc/spotifast.exe",
+      "note": "增星证据 GitNova past_90_days velocity=8007（2026-12-28 查询）。"
+    },
+    "wsa-next": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 wesmar",
+      "zip_note": "zip 内主程序路径 WSA-Next.exe",
+      "note": "增星证据 GitNova past_month velocity=2637（2026-12-28 查询）。"
+    },
+    "gopeed": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 GopeedLab",
+      "zip_note": "zip 内主程序路径 gopeed.exe",
+      "note": "增星证据 GitNova past_month velocity=2583（2026-12-28 查询）。"
+    },
+    "hyperbox": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 daedlock",
+      "zip_note": "zip 内主程序路径 Hyperbox.exe",
+      "note": "增星证据 GitNova past_month velocity=2548（2026-12-28 查询）。"
+    },
+    "winc": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 DEEIX-AI",
+      "zip_note": "zip 内主程序路径 winc.exe",
+      "note": "增星证据 GitNova past_90_days velocity=7129（2026-12-28 查询）。"
+    },
+    "tdl-next": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 beautifulrem",
+      "zip_note": "zip 内主程序路径 tdln.exe",
+      "note": "增星证据 GitNova past_month velocity=2363（2026-12-28 查询）。"
+    },
+    "tools3000": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 yuan278501381",
+      "zip_note": "zip 内主程序路径 Tools3000.exe",
+      "note": "增星证据 GitNova past_month velocity=2357（2026-12-28 查询）。"
+    },
+    "openbar": {
+      "sha_src": "api-digest",
+      "icon_src": "GitHub 头像 margbug01",
+      "zip_note": "zip 内主程序路径 OpenBar/OpenBar.exe",
+      "note": "增星证据 GitNova past_week velocity=543（2026-12-28 查询）。"
+    }
+  }
+}

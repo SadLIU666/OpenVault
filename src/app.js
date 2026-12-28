@@ -12,7 +12,8 @@ const isPreview = !invoke;
 
 /* ---------------- 常量 ---------------- */
 
-const CATEGORIES = ["AI工具", "视频剪辑", "图片设计", "效率工具", "办公学习", "影音播放", "开发工具", "系统工具", "网络通讯"];
+const CATEGORIES = ["AI工具", "视频剪辑", "图片设计", "效率工具", "办公学习", "影音播放", "开发工具", "桌面美化", "开源游戏", "系统工具", "网络通讯"];
+const APP_VERSION = "0.4.0";
 // 目录里 category 写法未必与导航完全一致，用关键词兜底匹配
 const CATEGORY_KEYWORDS = {
   "AI工具": ["ai", "人工智能", "大模型"],
@@ -21,6 +22,8 @@ const CATEGORY_KEYWORDS = {
   "办公学习": ["办公", "学习", "office", "笔记", "阅读"],
   "影音播放": ["影音", "播放", "音乐", "media", "player"],
   "开发工具": ["开发", "编程", "dev", "ide", "终端"],
+  "桌面美化": ["桌面", "主题", "壁纸", "任务栏", "灵动岛", "美化", "图标包", "desktop", "theme", "wallpaper", "dock", "widget"],
+  "开源游戏": ["游戏", "模拟器", "game", "emulator", "mod", "手柄"],
   "系统工具": ["系统", "system", "清理", "驱动"],
   "图片设计": ["图片", "设计", "绘图", "摄影", "image", "photo"],
   "网络通讯": ["网络", "通讯", "聊天", "会议", "chat", "mail"],
@@ -35,6 +38,8 @@ const NAV_ITEMS = [
   { page: "办公学习", label: "办公学习", icon: "book" },
   { page: "影音播放", label: "影音播放", icon: "play" },
   { page: "开发工具", label: "开发工具", icon: "code" },
+  { page: "桌面美化", label: "桌面美化", icon: "desktop" },
+  { page: "开源游戏", label: "开源游戏", icon: "gamepad" },
   { page: "系统工具", label: "系统工具", icon: "wrench" },
   { page: "网络通讯", label: "网络通讯", icon: "chat" },
   { sep: true },
@@ -56,6 +61,8 @@ const ICONS = {
   download: '<path d="M12 3v11M7 10l5 5 5-5"/><path d="M4 19h16"/>',
   image: '<rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.8"/><path d="M21 15.5l-4.5-4.5L9 18.5"/>',
   chat: '<path d="M21 12a8 8 0 0 1-8 8H4l2.3-2.9A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/>',
+  desktop: '<rect x="3" y="4.5" width="18" height="12.5" rx="2.5"/><path d="M9.5 20.5h5M12 17v3.5"/><path d="M15.8 7.6l.7 1.9 1.9.7-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.7z"/>',
+  gamepad: '<path d="M7.5 8h9a4.5 4.5 0 0 1 4.4 5.6l-.7 2.6a2.4 2.4 0 0 1-4.2 1.1L14.6 15H9.4l-1.4 2.3a2.4 2.4 0 0 1-4.2-1.1l-.7-2.6A4.5 4.5 0 0 1 7.5 8z"/><path d="M7.8 11v3M6.3 12.5h3"/><circle cx="15.8" cy="11.6" r=".4" fill="currentColor"/><circle cx="17.8" cy="13.6" r=".4" fill="currentColor"/>',
   gear: '<circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/>',
 };
 
@@ -92,7 +99,14 @@ let drawerAppId = null;
 let speedResults = [];         // [{name, prefix, ms, ok}]
 let speedTesting = false;
 let checkingUpdates = false;
+let appVersion = APP_VERSION;
+let appPortable = null;        // true 便携版 / false 安装版 / null 未知（预览）
+let selfUpdate = null;         // 后端 check_self_update 结果
+let selfUpdateBusy = false;    // 检查或下载中
+let selfUpdateDir = "";        // 便携版更新包所在文件夹
 let barHideTimer = null;
+let uninstalling = new Set();  // 正在卸载的软件 id
+let uninstallTarget = null;    // 卸载弹窗当前软件 {app, force}
 let previewInstallTimer = null;
 
 /* ---------------- 工具 ---------------- */
@@ -238,6 +252,8 @@ function applyState(state) {
     };
   }
   installed = state.installed || {};
+  if (state.appVersion) appVersion = String(state.appVersion);
+  if (typeof state.portable === "boolean") appPortable = state.portable;
   if (Array.isArray(state.mirrors)) mirrors = state.mirrors;
 }
 
@@ -348,11 +364,15 @@ function cardActionHTML(app) {
   if (activeTask && activeTask.id === app.id && activeTask.status === "running") {
     return '<button type="button" class="btn btn-neutral" disabled>安装中…</button>';
   }
-  if (isInstalled(app.id) && hasUpdate(app.id)) {
-    return '<button type="button" class="btn btn-primary" data-action="install" data-id="' + esc(app.id) + '">更新</button>';
+  if (uninstalling.has(app.id)) {
+    return '<button type="button" class="btn btn-neutral" disabled>卸载中…</button>';
   }
   if (isInstalled(app.id)) {
-    return '<button type="button" class="btn btn-neutral" data-action="open" data-id="' + esc(app.id) + '">打开</button>';
+    const main = hasUpdate(app.id)
+      ? '<button type="button" class="btn btn-primary btn-small" data-action="install" data-id="' + esc(app.id) + '">更新</button>'
+      : '<button type="button" class="btn btn-neutral btn-small" data-action="open" data-id="' + esc(app.id) + '">打开</button>';
+    return '<span class="card-actions">' + main +
+      '<button type="button" class="btn btn-danger-outline btn-small" data-action="uninstall" data-id="' + esc(app.id) + '">卸载</button></span>';
   }
   return '<button type="button" class="btn btn-primary" data-action="install" data-id="' + esc(app.id) + '">一键安装</button>';
 }
@@ -360,6 +380,7 @@ function cardActionHTML(app) {
 function cardHTML(app, idx) {
   const type = installType(app);
   const tags = ['<span class="tag">' + esc(appCategory(app)) + "</span>"];
+  if (app.trending) tags.push('<span class="tag tag-trending">近期热门 ' + esc(app.trending) + "</span>");
   if (type === "wizard" && !isInstalled(app.id)) tags.push('<span class="tag tag-wizard">需向导安装</span>');
   if (isInstalled(app.id)) {
     tags.push('<span class="tag tag-installed">' + (hasUpdate(app.id) ? "有更新" : "已安装") + "</span>");
@@ -425,7 +446,10 @@ function renderInstalled() {
         '<div class="list-actions">' +
           '<button type="button" class="btn-row-neutral" data-action="open" data-id="' + esc(id) + '">打开</button>' +
           '<button type="button" class="btn-row-neutral" data-action="open-dir" data-id="' + esc(id) + '">打开目录</button>' +
-          '<button type="button" class="btn-row-neutral btn-row-danger" data-action="uninstall" data-id="' + esc(id) + '">卸载</button>' +
+          '<button type="button" class="btn-row-neutral" data-action="check-update" data-id="' + esc(id) + '">检查更新</button>' +
+          (uninstalling.has(id)
+            ? '<button type="button" class="btn-row-neutral btn-row-danger" disabled>卸载中…</button>'
+            : '<button type="button" class="btn-row-neutral btn-row-danger" data-action="uninstall" data-id="' + esc(id) + '">卸载</button>') +
         "</div></div>"
     );
   }).join("");
@@ -546,7 +570,8 @@ function renderDrawer() {
     '<div class="drawer-top"><div class="detail-head" style="margin:0">' + iconHTML(app, "large") +
       "<div><div class=\"detail-name\">" + esc(app.name) + "</div>" +
       '<div class="detail-stars"><span class="star">★</span> ' + fmtStars(app.stars) +
-      (app.starsDate ? " · 星标数据 " + esc(fmtDate(app.starsDate)) : "") + "</div></div></div>" +
+      (app.starsDate ? " · 星标数据 " + esc(fmtDate(app.starsDate)) : "") +
+      (app.trending ? " · 近期热门 " + esc(app.trending) : "") + "</div></div></div>" +
       '<button class="icon-btn" type="button" data-drawer-action="close" aria-label="关闭详情">' +
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>' +
     '<p class="detail-desc" style="margin-top:16px">' + esc(app.desc || "") + "</p>" +
@@ -573,8 +598,13 @@ function renderDrawer() {
     '<div class="drawer-actions">' + mainBtn +
       (rec
         ? '<div class="drawer-actions-row">' +
+            (upd && upd.hasUpdate
+              ? '<button type="button" class="btn btn-ghost" data-drawer-action="open">打开软件</button>'
+              : "") +
             '<button type="button" class="btn btn-ghost" data-drawer-action="open-dir">打开目录</button>' +
-            '<button type="button" class="btn btn-danger-ghost" data-drawer-action="uninstall">卸载</button>' +
+            (uninstalling.has(app.id)
+              ? '<button type="button" class="btn btn-danger-ghost" disabled>卸载中…</button>'
+              : '<button type="button" class="btn btn-danger-ghost" data-drawer-action="uninstall">卸载</button>') +
           "</div>"
         : "") +
     "</div>";
@@ -596,7 +626,7 @@ async function handleDrawerAction(action, el) {
   else if (action === "homepage") openExternal(app.homepage);
   else if (action === "open") launchApp(app);
   else if (action === "open-dir") openDirOf(app);
-  else if (action === "uninstall") armOrUninstall(el, app);
+  else if (action === "uninstall") openUninstallModal(app);
   else if (action === "pick-dir") {
     const picked = await pickDirectory();
     if (picked) $("#drawerDirInput").value = picked;
@@ -648,6 +678,7 @@ function renderSettings() {
   ).join("");
   select.disabled = settings.mirrorMode !== "manual";
   renderMirrorList();
+  renderSelfUpdate();
 }
 
 function renderMirrorList() {
@@ -723,6 +754,143 @@ async function runSpeedTest() {
   }
 }
 
+
+/* ---------------- 软件自更新（设置页） ---------------- */
+
+function renderSelfUpdate() {
+  const cur = $("#selfUpdateCurrent");
+  if (!cur) return;
+  cur.textContent = fmtVersion(appVersion);
+  $("#aboutVersion").textContent = fmtVersion(appVersion);
+  $("#selfUpdateMode").textContent =
+    appPortable === true ? " · 便携版" : appPortable === false ? " · 安装版" : "";
+  const statusEl = $("#selfUpdateStatus");
+  const notesEl = $("#selfUpdateNotes");
+  const checkBtn = $("#selfUpdateCheckBtn");
+  const nowBtn = $("#selfUpdateNowBtn");
+  const cancelBtn = $("#selfUpdateCancelBtn");
+  const openDirBtn = $("#selfUpdateOpenDirBtn");
+  checkBtn.disabled = selfUpdateBusy;
+  checkBtn.textContent = selfUpdateBusy && !selfUpdateDownloading ? "检查中…" : "检查更新";
+  cancelBtn.hidden = !selfUpdateDownloading;
+  openDirBtn.hidden = !selfUpdateDir;
+
+  if (!selfUpdate) {
+    statusEl.className = "update-status";
+    statusEl.textContent = isPreview
+      ? "预览模式无法联网检查更新，正式版中可在此一键更新。"
+      : "点击「检查更新」查看是否有新版本。";
+    notesEl.hidden = true;
+    nowBtn.hidden = true;
+    return;
+  }
+  const u = selfUpdate;
+  const kind =
+    u.status === "up-to-date" || u.status === "installing" || u.status === "portable-downloaded"
+      ? " ok"
+      : u.status === "update-available"
+        ? " has-update"
+        : u.status === "cancelled"
+          ? ""
+          : " bad";
+  statusEl.className = "update-status" + kind;
+  let text = u.message || "";
+  if (u.status === "update-available" && u.asset) {
+    text += " · 安装包 " + fmtSize(u.asset.size) +
+      (u.asset.hasDigest ? " · 将校验 SHA-256" : " · 未校验（Release 未提供校验值，仅核对大小）") +
+      (u.portable ? " · 便携版需手动替换" : " · 将静默覆盖安装并自动重启");
+  }
+  if ((u.status === "installing" || u.status === "portable-downloaded") && u.verified === false) {
+    text += "（未校验）";
+  }
+  statusEl.textContent = text;
+  if (u.notes) {
+    notesEl.hidden = false;
+    notesEl.textContent = u.notes;
+  } else {
+    notesEl.hidden = true;
+  }
+  nowBtn.hidden = !(u.status === "update-available" && !selfUpdateBusy);
+  nowBtn.textContent = u.portable ? "下载新版便携包" : "立即更新";
+}
+
+let selfUpdateDownloading = false;
+
+async function checkSelfUpdate() {
+  if (selfUpdateBusy) return;
+  if (!invoke) {
+    toast("预览模式无法联网检查更新");
+    renderSelfUpdate();
+    return;
+  }
+  selfUpdateBusy = true;
+  selfUpdateDir = "";
+  renderSelfUpdate();
+  try {
+    selfUpdate = await invoke("check_self_update");
+    if (selfUpdate && selfUpdate.currentVersion) appVersion = String(selfUpdate.currentVersion);
+    if (selfUpdate && typeof selfUpdate.portable === "boolean") appPortable = selfUpdate.portable;
+    if (selfUpdate && selfUpdate.status === "update-available") {
+      toast("发现新版本 " + fmtVersion(selfUpdate.latestVersion));
+    }
+  } catch (e) {
+    selfUpdate = { status: "network-error", message: "检查更新失败：" + errText(e) + "。无法确认是否为最新版本，请稍后重试。" };
+  } finally {
+    selfUpdateBusy = false;
+    renderSelfUpdate();
+  }
+}
+
+async function startSelfUpdate() {
+  if (selfUpdateBusy || !invoke) return;
+  selfUpdateBusy = true;
+  selfUpdateDownloading = true;
+  selfUpdateDir = "";
+  const prog = $("#selfUpdateProgress");
+  prog.hidden = false;
+  $("#selfUpdateProgressFill").style.width = "0%";
+  $("#selfUpdatePhase").textContent = "准备中";
+  $("#selfUpdateSpeed").textContent = "";
+  $("#selfUpdatePercent").textContent = "";
+  renderSelfUpdate();
+  try {
+    const res = await invoke("download_self_update");
+    selfUpdate = res || { status: "error", message: "更新失败：后端无返回" };
+    if (selfUpdate.dir) selfUpdateDir = selfUpdate.dir;
+    if (selfUpdate.status === "installing") {
+      toast("正在安装新版，应用即将退出并自动重启");
+    } else if (selfUpdate.status === "portable-downloaded") {
+      toast("新版便携包已下载，请按提示手动替换");
+    } else if (selfUpdate.status === "cancelled") {
+      toast("已取消更新");
+    }
+  } catch (e) {
+    selfUpdate = { status: "error", message: "更新失败：" + errText(e) };
+  } finally {
+    selfUpdateBusy = false;
+    selfUpdateDownloading = false;
+    if (!selfUpdate || selfUpdate.status !== "installing") prog.hidden = true;
+    renderSelfUpdate();
+  }
+}
+
+async function cancelSelfUpdate() {
+  if (!invoke) return;
+  try { await invoke("cancel_self_update"); } catch (e) { /* 后端可能已结束 */ }
+}
+
+function onSelfUpdateProgress(payload) {
+  if (!payload) return;
+  const prog = $("#selfUpdateProgress");
+  prog.hidden = false;
+  $("#selfUpdatePhase").textContent = phaseLabel(payload.phase);
+  $("#selfUpdateSpeed").textContent = fmtSpeed(payload.speed);
+  const pct = Math.max(0, Math.min(100, Number(payload.percent) || 0));
+  $("#selfUpdateProgressFill").style.width = pct + "%";
+  $("#selfUpdatePercent").textContent = payload.total > 0 ? Math.round(pct) + "%" : "";
+  if (payload.message) $("#selfUpdateStatus").textContent = payload.message;
+}
+
 /* ---------------- 通用操作 ---------------- */
 
 async function pickDirectory() {
@@ -759,38 +927,174 @@ async function launchApp(app) {
   catch (e) { toast("打开失败：" + errText(e)); }
 }
 
-function armOrUninstall(el, app) {
-  if (!el.classList.contains("armed")) {
-    el.classList.add("armed");
-    el.dataset.originalText = el.textContent;
-    el.textContent = "确认卸载？";
-    setTimeout(() => {
-      if (el.isConnected) {
-        el.classList.remove("armed");
-        el.textContent = el.dataset.originalText || "卸载";
-      }
-    }, 3200);
-    return;
-  }
-  doUninstall(app);
+/* ---------------- 卸载确认弹窗 ---------------- */
+
+function openUninstallModal(app) {
+  if (uninstalling.has(app.id)) return;
+  const rec = installed[app.id] || {};
+  const type = String(rec.installType || (app.install && app.install.type) || "");
+  const portable = type.startsWith("portable") || installType(app) === "portable";
+  uninstallTarget = { app: app, force: false, busy: false };
+  $("#uninstallTitle").textContent = "卸载 " + app.name;
+  $("#uninstallText").textContent = portable
+    ? "这是便携版，卸载将删除整个安装目录和桌面快捷方式。"
+    : "将运行该软件自带的卸载程序（静默卸载），完成后删除桌面快捷方式。";
+  $("#uninstallDir").textContent = "安装目录：" + (rec.dir || defaultDirFor(app)) +
+    (rec.version ? "　·　版本 " + fmtVersion(rec.version) : "");
+  $("#uninstallNote").textContent = portable
+    ? "注意：安装目录内的个人数据和配置也会一并删除；目录之外的文件不受影响。"
+    : "个人数据说明：软件在 AppData、文档等位置保存的个人数据通常会保留；若安装目录有残留文件，应用会在安全范围内清理或在结果中说明。";
+  $("#uninstallError").hidden = true;
+  $("#uninstallProgress").hidden = true;
+  $("#uninstallActions").hidden = false;
+  $("#uninstallFallbackActions").hidden = true;
+  $("#uninstallCancelBtn").textContent = "取消";
+  $("#uninstallCancelBtn").disabled = false;
+  $("#uninstallConfirmBtn").textContent = "确认卸载";
+  $("#uninstallConfirmBtn").disabled = false;
+  $("#uninstallScrim").hidden = false;
+  $("#uninstallConfirmBtn").focus();
 }
 
-async function doUninstall(app) {
+function closeUninstallModal() {
+  if (uninstallTarget && uninstallTarget.busy) return;
+  uninstallTarget = null;
+  $("#uninstallScrim").hidden = true;
+}
+
+function setUninstallBusy(busy, phaseText) {
+  if (uninstallTarget) uninstallTarget.busy = busy;
+  $("#uninstallProgress").hidden = !busy;
+  $("#uninstallCancelBtn").disabled = busy;
+  $("#uninstallConfirmBtn").disabled = busy;
+  if (busy) {
+    $("#uninstallPhase").textContent = phaseText || "正在卸载…";
+    $("#uninstallProgressFill").style.width = "15%";
+    $("#uninstallPercent").textContent = "";
+    $("#uninstallConfirmBtn").textContent = "卸载中…";
+  }
+}
+
+function showUninstallError(message, showFallback) {
+  const err = $("#uninstallError");
+  err.hidden = false;
+  err.textContent = message;
+  $("#uninstallProgress").hidden = true;
+  if (showFallback) {
+    $("#uninstallActions").hidden = true;
+    $("#uninstallFallbackActions").hidden = false;
+  } else {
+    $("#uninstallActions").hidden = false;
+    $("#uninstallFallbackActions").hidden = true;
+    $("#uninstallCancelBtn").textContent = "关闭";
+    $("#uninstallCancelBtn").disabled = false;
+    $("#uninstallConfirmBtn").textContent = "重试卸载";
+    $("#uninstallConfirmBtn").disabled = false;
+  }
+}
+
+async function doUninstall() {
+  if (!uninstallTarget || uninstallTarget.busy) return;
+  const app = uninstallTarget.app;
+  const force = uninstallTarget.force;
+  uninstalling.add(app.id);
+  setUninstallBusy(true, force ? "正在结束进程并卸载…" : "正在查找卸载程序…");
+  renderAll();
+  if (drawerAppId === app.id) renderDrawer();
+  try {
+    let res;
+    if (invoke) {
+      res = await invoke("uninstall_app", { id: app.id, force: force });
+    } else {
+      // 预览模拟：不冒充真实卸载
+      await new Promise((r) => setTimeout(r, 900));
+      delete installed[app.id];
+      res = { ok: true, status: "done", message: "已卸载 " + app.name + "（预览模拟）" };
+    }
+    if (res && res.ok) {
+      updates.delete(app.id);
+      if (invoke) await refreshState();
+      uninstalling.delete(app.id);
+      if (uninstallTarget) uninstallTarget.busy = false;
+      closeUninstallModal();
+      toast(res.message || ("已卸载 " + app.name));
+      renderAll();
+      if (drawerAppId === app.id) renderDrawer();
+      return;
+    }
+    const status = res && res.status;
+    const message = (res && res.message) || "卸载失败";
+    uninstalling.delete(app.id);
+    if (status === "running" && !force) {
+      // 程序运行中：弹窗内二次确认结束进程
+      if (uninstallTarget) { uninstallTarget.force = true; uninstallTarget.busy = false; }
+      setUninstallBusy(false);
+      $("#uninstallProgress").hidden = true;
+      $("#uninstallText").textContent = message + "。结束进程可能丢失未保存的数据。";
+      $("#uninstallCancelBtn").textContent = "取消";
+      $("#uninstallCancelBtn").disabled = false;
+      $("#uninstallConfirmBtn").textContent = "结束进程并卸载";
+      $("#uninstallConfirmBtn").disabled = false;
+      renderAll();
+      if (drawerAppId === app.id) renderDrawer();
+      return;
+    }
+    if (uninstallTarget) uninstallTarget.busy = false;
+    setUninstallBusy(false);
+    // 找不到卸载程序 / 路径校验拒绝：给 Windows 设置、控制面板与仅移除记录的出口
+    showUninstallError(message, status === "not-found" || status === "invalid-path");
+    toast("卸载未完成：" + app.name);
+    renderAll();
+    if (drawerAppId === app.id) renderDrawer();
+  } catch (e) {
+    uninstalling.delete(app.id);
+    if (uninstallTarget) uninstallTarget.busy = false;
+    setUninstallBusy(false);
+    showUninstallError("卸载失败：" + errText(e) + "。已保留已安装状态。", false);
+    renderAll();
+    if (drawerAppId === app.id) renderDrawer();
+  }
+}
+
+async function removeRecordOnly() {
+  if (!uninstallTarget) return;
+  const app = uninstallTarget.app;
   try {
     if (invoke) {
-      const res = await invoke("uninstall_app", { id: app.id });
-      if (res && res.ok === false) throw new Error(res.message || "卸载失败");
+      const res = await invoke("remove_installed_record_cmd", { id: app.id });
+      if (res && res.ok === false) throw new Error(res.message || "移除记录失败");
       await refreshState();
+      toast(res.message);
     } else {
       delete installed[app.id];
+      toast("已移除本应用的安装记录（软件本身未卸载，预览模拟）");
     }
     updates.delete(app.id);
-    toast("已卸载 " + app.name);
-    if (drawerAppId === app.id) renderDrawer();
+    closeUninstallModal();
     renderAll();
+    if (drawerAppId === app.id) renderDrawer();
   } catch (e) {
-    toast("卸载失败：" + errText(e));
+    toast("移除记录失败：" + errText(e));
   }
+}
+
+async function openSystemUninstall(target) {
+  if (!invoke) { toast("预览模式：将打开 Windows " + (target === "control" ? "控制面板" : "设置")); return; }
+  try {
+    const res = await invoke("open_system_uninstall", { target: target });
+    if (res && res.ok === false) throw new Error(res.message || "打开失败");
+  } catch (e) {
+    toast("打开失败：" + errText(e));
+  }
+}
+
+function onUninstallProgress(payload) {
+  if (!payload || !uninstallTarget || payload.id !== uninstallTarget.app.id) return;
+  $("#uninstallProgress").hidden = false;
+  $("#uninstallPhase").textContent = payload.message || phaseLabel(payload.phase);
+  const pct = Math.max(0, Math.min(100, Number(payload.percent) || 0));
+  $("#uninstallProgressFill").style.width = pct + "%";
+  $("#uninstallPercent").textContent = pct ? Math.round(pct) + "%" : "";
 }
 
 async function checkUpdates(manual) {
@@ -981,7 +1285,8 @@ function handleAction(action, id, el) {
   if (action === "install") startInstall(app, defaultDirFor(app));
   else if (action === "open") launchApp(app);
   else if (action === "open-dir") openDirOf(app);
-  else if (action === "uninstall") armOrUninstall(el, app);
+  else if (action === "uninstall") openUninstallModal(app);
+  else if (action === "check-update") checkUpdates(true);
   else if (action === "cancel") cancelInstall(activeTask && activeTask.id === id ? activeTask : tasks.find((t) => t.id === id && t.status === "running"));
 }
 
@@ -1013,7 +1318,21 @@ function bindEvents() {
   $("#scrim").addEventListener("click", () => { closeDrawer(); closeSettings(); });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") { closeDrawer(); closeSettings(); }
+    if (e.key === "Escape") {
+      if (!$("#uninstallScrim").hidden) closeUninstallModal();
+      else { closeDrawer(); closeSettings(); }
+    }
+  });
+
+  // 卸载弹窗
+  $("#uninstallCancelBtn").addEventListener("click", closeUninstallModal);
+  $("#uninstallCloseBtn").addEventListener("click", closeUninstallModal);
+  $("#uninstallConfirmBtn").addEventListener("click", doUninstall);
+  $("#uninstallRemoveRecordBtn").addEventListener("click", removeRecordOnly);
+  $("#uninstallOpenSettingsBtn").addEventListener("click", () => openSystemUninstall("settings"));
+  $("#uninstallOpenControlBtn").addEventListener("click", () => openSystemUninstall("control"));
+  $("#uninstallScrim").addEventListener("click", (e) => {
+    if (e.target === e.currentTarget) closeUninstallModal();
   });
   window.addEventListener("resize", moveLens);
 
@@ -1073,6 +1392,15 @@ function bindEvents() {
     renderToolbar();
   });
   $("#speedTestBtn").addEventListener("click", runSpeedTest);
+  $("#selfUpdateCheckBtn").addEventListener("click", checkSelfUpdate);
+  $("#selfUpdateNowBtn").addEventListener("click", startSelfUpdate);
+  $("#selfUpdateCancelBtn").addEventListener("click", cancelSelfUpdate);
+  $("#selfUpdateOpenDirBtn").addEventListener("click", async () => {
+    if (!selfUpdateDir) return;
+    if (!invoke) { toast("预览模式：将打开 " + selfUpdateDir); return; }
+    try { await invoke("open_path", { path: selfUpdateDir }); }
+    catch (e) { toast("打开文件夹失败：" + errText(e)); }
+  });
 }
 
 /* ---------------- 启动 ---------------- */
@@ -1091,6 +1419,8 @@ async function init() {
   if (listen) {
     try {
       await listen("install-progress", (e) => onInstallProgress(e && e.payload ? e.payload : e));
+      await listen("self-update-progress", (e) => onSelfUpdateProgress(e && e.payload ? e.payload : e));
+      await listen("uninstall-progress", (e) => onUninstallProgress(e && e.payload ? e.payload : e));
     } catch (e) { /* 事件监听失败不阻塞界面，安装结果仍由 invoke 返回 */ }
   }
   if (invoke && Object.keys(installed).length > 0) {
