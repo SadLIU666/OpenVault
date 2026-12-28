@@ -1,0 +1,7 @@
+{
+  "name": "open-source-store",
+  "version": "0.3.0",
+  "private": true,
+  "scripts": { "tauri": "tauri" },
+  "devDependencies": { "@tauri-apps/cli": "^2" }
+}

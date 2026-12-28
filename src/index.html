@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>开源宝库</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- 边缘折射近似：feTurbulence + feDisplacementMap，仅通过 @supports 渐进增强到小面积玻璃胶囊 -->
+<svg class="svg-defs" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="glass-refraction" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008 0.014" numOctaves="2" seed="7" result="noise"/>
+      <feGaussianBlur in="noise" stdDeviation="2" result="softNoise"/>
+      <feDisplacementMap in="SourceGraphic" in2="softNoise" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+</svg>
+
+<!-- 左侧浮动玻璃侧栏（功能层） -->
+<aside class="sidebar glass" aria-label="主导航">
+  <div class="brand">
+    <svg class="brand-cat" viewBox="0 0 48 48" aria-hidden="true">
+      <path d="M10 16 L8 6 L18 11 Z" fill="#241207"/>
+      <path d="M38 16 L40 6 L30 11 Z" fill="#241207"/>
+      <ellipse cx="24" cy="27" rx="15" ry="13" fill="#241207"/>
+      <ellipse cx="18.5" cy="26" rx="2.4" ry="3.2" fill="#FFC53D"/>
+      <ellipse cx="29.5" cy="26" rx="2.4" ry="3.2" fill="#FFC53D"/>
+      <path d="M21.5 33 Q24 35 26.5 33" stroke="#FFD9A8" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <path d="M30 12 Q33 8 36.5 10 Q33.5 13.5 30 12Z" fill="#FFC53D"/>
+    </svg>
+    <div class="brand-text">
+      <div class="brand-name">开源宝库</div>
+      <div class="brand-sub">精选开源软件</div>
+    </div>
+  </div>
+  <nav class="nav" id="nav">
+    <div class="nav-lens glass-refract" id="navLens" aria-hidden="true"></div>
+    <!-- 导航项由 app.js 渲染 -->
+  </nav>
+  <div class="sidebar-foot" id="sidebarFoot"></div>
+</aside>
+
+<!-- 顶部浮动玻璃工具栏（功能层） -->
+<header class="toolbar glass" aria-label="工具栏">
+  <label class="search-capsule glass-refract">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+    <input id="searchInput" type="text" placeholder="搜索软件名称、简介或仓库…" autocomplete="off" spellcheck="false">
+    <button class="search-clear" id="searchClear" type="button" aria-label="清空搜索" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </label>
+  <button class="toolbar-pill glass-refract" id="mirrorPill" type="button" title="镜像线路，点击打开设置">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a8 8 0 0 1 16 0"/><path d="M7.5 17a4.5 4.5 0 0 1 9 0"/><circle cx="12" cy="17.5" r="1.4" class="fill-dot"/></svg>
+    <span id="mirrorPillText">镜像线路</span>
+  </button>
+  <div class="toolbar-dir" id="toolbarDir" title="默认安装目录">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+    <span id="toolbarDirText">默认目录</span>
+  </div>
+  <span class="preview-badge" id="previewBadge" hidden>预览模式</span>
+</header>
+<div class="scroll-edge" aria-hidden="true"></div>
+
+<!-- 主内容区（内容层：实色卡片，滚动到浮层之下） -->
+<main class="main" id="main">
+  <div class="main-head">
+    <div>
+      <h1 class="main-title" id="mainTitle">热门发现</h1>
+      <p class="main-sub" id="mainSub">正在加载目录…</p>
+    </div>
+    <button class="head-action glass" id="checkUpdatesBtn" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 3v4h-4"/></svg>
+      检查更新
+    </button>
+  </div>
+
+  <div class="chips" id="chips" role="tablist" aria-label="分类筛选"><!-- 分类胶囊由 app.js 渲染 --></div>
+
+  <section id="gridSection">
+    <div class="grid" id="grid"></div>
+    <div class="empty-card" id="gridEmpty" hidden></div>
+  </section>
+
+  <section id="installedSection" hidden>
+    <div class="list-card" id="installedList"></div>
+  </section>
+
+  <section id="downloadsSection" hidden>
+    <div class="list-card" id="downloadsList"></div>
+  </section>
+
+  <footer class="main-foot" id="mainFoot"></footer>
+</main>
+
+<!-- 详情抽屉（玻璃功能层） -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer glass" id="drawer" aria-label="软件详情" aria-hidden="true">
+  <div class="drawer-body" id="drawerBody"></div>
+</aside>
+
+<!-- 设置浮层（玻璃功能层） -->
+<aside class="drawer drawer-settings glass" id="settingsDrawer" aria-label="设置" aria-hidden="true">
+  <div class="drawer-body">
+    <div class="drawer-top">
+      <h2 class="drawer-heading">设置</h2>
+      <button class="icon-btn" id="settingsClose" type="button" aria-label="关闭设置">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-label">默认安装目录</div>
+      <div class="dir-row">
+        <input class="text-input" id="settingsDirInput" type="text" spellcheck="false" placeholder="例如 D:\开源软件">
+        <button class="btn btn-ghost" id="settingsDirPick" type="button">选择…</button>
+      </div>
+      <p class="setting-hint">每个软件会安装到该目录下以软件名命名的子文件夹中，也可在详情页单独修改。</p>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-label">镜像模式</div>
+      <div class="segmented" id="mirrorModeSeg" role="radiogroup" aria-label="镜像模式">
+        <button type="button" data-mode="auto" role="radio">自动测速</button>
+        <button type="button" data-mode="manual" role="radio">手动选择</button>
+      </div>
+      <p class="setting-hint">自动测速会在安装前测试各条线路，选用最快的一条下载。</p>
+      <label class="setting-label" for="mirrorSelect">手动线路</label>
+      <select class="text-input select-input" id="mirrorSelect"></select>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-row-between">
+        <div class="setting-label">镜像线路</div>
+        <button class="btn btn-ghost btn-small" id="speedTestBtn" type="button">测速</button>
+      </div>
+      <div class="mirror-list" id="mirrorList"></div>
+    </div>
+
+    <div class="setting-group about-group">
+      <div class="setting-label">关于</div>
+      <p class="about-text">开源宝库 v0.1.0（MVP）</p>
+      <p class="about-text dim">精选 GitHub 开源软件，支持镜像加速下载、SHA-256 校验与一键安装。软件版权归各自作者所有，许可证见各软件详情。</p>
+    </div>
+  </div>
+</aside>
+
+<!-- 底部下载浮动条（玻璃胶囊功能层） -->
+<div class="download-bar glass glass-refract" id="downloadBar" hidden>
+  <div class="download-info">
+    <div class="download-name" id="downloadName">—</div>
+    <div class="download-meta"><span id="downloadPhase">准备中</span><span class="dot-sep">·</span><span id="downloadSpeed"></span><span class="download-message" id="downloadMessage"></span></div>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+  </div>
+  <div class="download-percent" id="downloadPercent">0%</div>
+  <button class="btn btn-ghost btn-small" id="downloadCancel" type="button">取消</button>
+</div>
+
+<!-- Toast（玻璃胶囊） -->
+<div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
