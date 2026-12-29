@@ -1,0 +1,81 @@
+name: Build and Release
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "版本号（不带 v，如 0.7.0）"
+        required: true
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Resolve version
+        id: ver
+        shell: pwsh
+        run: |
+          if ("${{ github.event_name }}" -eq "workflow_dispatch") { $v = "${{ inputs.version }}" }
+          else { $v = "${{ github.ref_name }}".TrimStart("v") }
+          "version=$v" >> $env:GITHUB_OUTPUT
+          "tag=v$v" >> $env:GITHUB_OUTPUT
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Fetch app icons from previous release source pack
+        shell: pwsh
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          # 软件图标为二进制文件不在源码 snapshot 内，从上一版 Release 源码包取回；
+          # 本版新增图标已随源码包更新时以包内为准，缺失则构建失败如实暴露。
+          gh release download --repo $env:GITHUB_REPOSITORY --pattern "open-source-store-repo-source.zip" --dir "$env:RUNNER_TEMP"
+          Expand-Archive "$env:RUNNER_TEMP/open-source-store-repo-source.zip" -DestinationPath "$env:RUNNER_TEMP/sourcepack" -Force
+          $icons = Get-ChildItem "$env:RUNNER_TEMP/sourcepack" -Recurse -Directory -Filter icons |
+            Where-Object { $_.FullName -match "src[\\/]icons$" } | Select-Object -First 1
+          if (-not $icons) { throw "source pack has no src/icons dir" }
+          New-Item -ItemType Directory -Force "src/icons" | Out-Null
+          Copy-Item "$($icons.FullName)/*" "src/icons/" -Force
+          $count = (Get-ChildItem "src/icons" -Filter *.png).Count
+          Write-Host "icons: $count"
+          if ($count -lt 800) { throw "icons incomplete: $count" }
+      - name: Install Tauri CLI
+        run: npm install
+      - name: Build NSIS installer
+        run: npx tauri build --bundles nsis
+      - name: Package assets
+        id: pack
+        shell: pwsh
+        run: |
+          $v = "${{ steps.ver.outputs.version }}"
+          New-Item -ItemType Directory -Force dist | Out-Null
+          $setup = Get-ChildItem "src-tauri/target/release/bundle/nsis/*setup.exe" | Select-Object -First 1
+          if (-not $setup) { throw "setup exe not found" }
+          Copy-Item $setup.FullName "dist/OpenVault_${v}_x64-setup.exe"
+          $exe = Get-ChildItem "src-tauri/target/release" -Filter "*.exe" |
+            Where-Object { $_.Name -notmatch "build|deps" } | Select-Object -First 1
+          $dll = Get-ChildItem "src-tauri/target/release" -Filter "WebView2Loader.dll" -Recurse | Select-Object -First 1
+          New-Item -ItemType Directory -Force portable | Out-Null
+          Copy-Item $exe.FullName "portable/OpenVault.exe"
+          if ($dll) { Copy-Item $dll.FullName "portable/" }
+          Compress-Archive "portable/*" "dist/OpenVault_${v}_portable.zip" -Force
+          # 完整源码包（含全部图标）供下一版流水线取图标
+          $stage = "$env:RUNNER_TEMP/srcstage"
+          New-Item -ItemType Directory -Force $stage | Out-Null
+          Copy-Item "src","src-tauri","tools",".github" $stage -Recurse -Force -ErrorAction SilentlyContinue
+          Copy-Item "package.json","package-lock.json","README.md","LICENSE","CATALOG.md","catalog.json","catalog.sha256" $stage -Force -ErrorAction SilentlyContinue
+          Remove-Item "$stage/src-tauri/target" -Recurse -Force -ErrorAction SilentlyContinue
+          Compress-Archive "$stage/*" "dist/open-source-store-repo-source.zip" -Force
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: "${{ steps.ver.outputs.tag }}"
+          name: "开源宝库 v${{ steps.ver.outputs.version }}"
+          body_path: "RELEASE_NOTES_v${{ steps.ver.outputs.version }}.md"
+          fail_on_unmatched_files: false
+          files: |
+            dist/OpenVault_${{ steps.ver.outputs.version }}_x64-setup.exe
+            dist/OpenVault_${{ steps.ver.outputs.version }}_portable.zip
+            dist/open-source-store-repo-source.zip
