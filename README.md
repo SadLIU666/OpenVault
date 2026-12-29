@@ -32,8 +32,8 @@ Windows 开源软件商店：700 款热门 GitHub 开源软件，中文分类、
 
 到 [Releases](https://github.com/SadLIU666/OpenVault/releases) 下载最新版：
 
-- `OpenVault_0.5.0_x64-setup.exe`：安装版，可选安装目录，当前用户安装。
-- `OpenVault_0.5.0_portable.zip`：免安装版，解压即用（exe 与 WebView2Loader.dll 不要分开）。
+- `OpenVault_0.5.1_x64-setup.exe`：安装版，可选安装目录，当前用户安装。
+- `OpenVault_0.5.1_portable.zip`：免安装版，解压即用（exe 与 WebView2Loader.dll 不要分开）。
 
 > 安装包未做代码签名，Windows SmartScreen 首次运行会提示「Windows 已保护你的电脑」，点「更多信息 → 仍要运行」即可。介意的话可以从源码自行构建。
 

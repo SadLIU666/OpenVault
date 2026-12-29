@@ -1,6 +1,6 @@
 [package]
 name = "open-source-store"
-version = "0.5.0"
+version = "0.5.1"
 description = "开源宝库 - GitHub 开源软件商店"
 edition = "2021"
 

@@ -13,7 +13,7 @@ const isPreview = !invoke;
 /* ---------------- 常量 ---------------- */
 
 const CATEGORIES = ["AI工具", "视频剪辑", "图片设计", "效率工具", "办公学习", "影音播放", "开发工具", "桌面美化", "开源游戏", "系统工具", "网络通讯"];
-const APP_VERSION = "0.5.0";
+const APP_VERSION = "0.5.1";
 // 目录里 category 写法未必与导航完全一致，用关键词兜底匹配
 const CATEGORY_KEYWORDS = {
   "AI工具": ["ai", "人工智能", "大模型"],

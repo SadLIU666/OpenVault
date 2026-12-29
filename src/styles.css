@@ -891,3 +891,73 @@ html[data-theme="dark"] .search-panel-label { color: #c9b8a3; }
 .similar-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
 .similar-item { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 14px; background: rgba(255,240,220,.1); color: var(--glass-text); font-size: 12px; }
 .similar-item:hover { background: rgba(255,240,220,.2); }
+
+/* ---------- v0.5.1 深色主题对比度修复 ----------
+   根源：深色模式只改了卡片底色，文字仍用浅色主题的深棕变量。
+   做法：深色下整体重定义文字/卡片变量，并逐处覆盖写死颜色的元素。 */
+html[data-theme="dark"] {
+  --ink: #f7efe0;
+  --ink-2: #e2d0b4;
+  --ink-3: #cdb696;
+  --cream: #2b2230;
+  --cream-2: #3d2f3d;
+  --tan: #453243;
+  --glass-bg: rgba(40, 29, 40, 0.62);
+  --glass-bg-strong: rgba(35, 26, 37, 0.8);
+  --glass-text-2: rgba(255, 240, 220, 0.84);
+}
+html[data-theme="dark"] .main-title { color: #f7efe0; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.45); }
+html[data-theme="dark"] .main-sub { color: rgba(243, 234, 217, 0.82); }
+html[data-theme="dark"] .main-foot { color: rgba(243, 234, 217, 0.72); }
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .bundle-card,
+html[data-theme="dark"] .empty-card,
+html[data-theme="dark"] .list-card {
+  background: linear-gradient(175deg, #322738, #2b2230 60%, #261d2b);
+  border-color: rgba(255, 226, 190, 0.14);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42), 0 2px 6px rgba(0, 0, 0, 0.3);
+  color: var(--ink);
+}
+html[data-theme="dark"] .card:hover { box-shadow: 0 20px 40px rgba(0, 0, 0, 0.52), 0 4px 10px rgba(0, 0, 0, 0.34); }
+html[data-theme="dark"] .app-icon {
+  background: linear-gradient(150deg, #4a3648, #382a38);
+  border-color: rgba(255, 226, 190, 0.16);
+}
+html[data-theme="dark"] .app-icon .icon-letter { color: #f0c98a; }
+html[data-theme="dark"] .card-stars .star { color: #ffb84d; }
+html[data-theme="dark"] .tag { background: var(--tan); color: #f0dcbc; }
+html[data-theme="dark"] .tag-wizard { background: rgba(255, 170, 80, 0.16); color: #ffcf99; border-color: rgba(255, 190, 110, 0.55); }
+html[data-theme="dark"] .tag-installed { background: rgba(140, 220, 130, 0.16); color: #cdeeb4; }
+html[data-theme="dark"] .tag-trending { background: rgba(255, 150, 80, 0.18); color: #ffc79a; }
+html[data-theme="dark"] .tag-big { background: rgba(255, 138, 61, 0.2); color: #ffb37a; }
+html[data-theme="dark"] .btn-neutral,
+html[data-theme="dark"] .btn-row-neutral { background: var(--cream-2); color: var(--ink); border-color: rgba(255, 226, 190, 0.24); }
+html[data-theme="dark"] .btn-neutral:hover,
+html[data-theme="dark"] .btn-row-neutral:hover { background: #4c3a4c; }
+html[data-theme="dark"] .btn-row-danger { color: #ffab91; }
+html[data-theme="dark"] .btn-row-danger.armed { background: #d93b25; color: #fff; }
+html[data-theme="dark"] .list-row + .list-row { border-top-color: rgba(255, 226, 190, 0.12); }
+html[data-theme="dark"] .list-row:hover { background: rgba(255, 240, 220, 0.07); }
+html[data-theme="dark"] .status-pill { background: var(--tan); color: #f0dcbc; }
+html[data-theme="dark"] .status-pill.ok { background: rgba(140, 220, 130, 0.16); color: #cdeeb4; }
+html[data-theme="dark"] .status-pill.fail { background: rgba(255, 130, 100, 0.18); color: #ffc4b2; }
+html[data-theme="dark"] .status-pill.running { background: rgba(90, 170, 255, 0.2); color: #bcdcff; }
+html[data-theme="dark"] .chip {
+  background: linear-gradient(160deg, rgba(58, 42, 58, 0.66), rgba(44, 32, 46, 0.62));
+  box-shadow: inset 0 1px 0 rgba(255, 240, 214, 0.28), 0 6px 16px rgba(0, 0, 0, 0.34);
+}
+html[data-theme="dark"] .chip.active { background: var(--blue); color: #fff; }
+html[data-theme="dark"] .chip-select { background: rgba(44, 32, 46, 0.72); color: var(--glass-text); }
+html[data-theme="dark"] .chip-select option { color: #f7efe0; background: #2b2230; }
+html[data-theme="dark"] .search-capsule input::placeholder,
+html[data-theme="dark"] .text-input::placeholder { color: rgba(255, 240, 220, 0.68); }
+html[data-theme="dark"] .fav-btn { color: #e8a94e; }
+html[data-theme="dark"] .fav-btn.on { color: #ffb84d; }
+html[data-theme="dark"] .main { scrollbar-color: rgba(255, 226, 190, 0.4) transparent; }
+html[data-theme="dark"] .main::-webkit-scrollbar-thumb { background: rgba(255, 226, 190, 0.34); background-clip: content-box; }
+html[data-theme="dark"] .bundle-queue { background: rgba(44, 32, 46, 0.72); }
+html[data-theme="dark"] .btn-danger-outline { background: rgba(255, 130, 100, 0.14); color: #ffc4b2; }
+html[data-theme="dark"] .btn-danger-outline:hover { background: rgba(255, 130, 100, 0.24); }
+/* 浅色卡片上的来源/中文角标原为玻璃面配色，压奶油卡太淡，一并修 */
+html:not([data-theme="dark"]) .tag-source { background: rgba(255, 150, 70, 0.2); color: #8f4c0c; border-color: rgba(220, 130, 50, 0.55); }
+html:not([data-theme="dark"]) .tag-zh { background: rgba(80, 200, 130, 0.2); color: #1c6336; border-color: rgba(60, 170, 105, 0.55); }
