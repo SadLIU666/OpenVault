@@ -27,9 +27,16 @@ const PROBE_URL: &str = "https://github.com/yt-dlp/yt-dlp/releases/latest/downlo
 #[serde(rename_all = "camelCase")]
 struct Settings {
     default_dir: String,
-    mirror_mode: String, // auto | manual
+    mirror_mode: String, // auto | manual（软件下载）
     mirror: String,      // 线路名，manual 时有效
+    /// 自更新镜像：auto（多线竞速）| official（官方源）| manual（手动选线）
+    #[serde(default = "default_update_mirror_mode")]
+    update_mirror_mode: String,
+    #[serde(default)]
+    update_mirror: String, // 自更新手动线路名
 }
+
+fn default_update_mirror_mode() -> String { "auto".into() }
 
 #[derive(Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
@@ -77,7 +84,7 @@ fn default_settings() -> Settings {
     };
     #[cfg(not(windows))]
     let dir = "~/OpenVaultApps".to_string();
-    Settings { default_dir: dir, mirror_mode: "auto".into(), mirror: String::new() }
+    Settings { default_dir: dir, mirror_mode: "auto".into(), mirror: String::new(), update_mirror_mode: "auto".into(), update_mirror: String::new() }
 }
 
 fn load_persist(data_dir: &Path) -> Persist {
@@ -190,11 +197,22 @@ async fn speed_test() -> serde_json::Value {
 
 /// 按设置生成候选下载地址顺序：手动选线优先，其余按测速排序，官方源兜底。
 async fn candidate_urls(client: &reqwest::Client, settings: &Settings, original: &str) -> Vec<(String, String)> {
+    candidate_urls_ex(client, settings, original, false).await
+}
+
+/// strict=true 时只用手动所选线路（自更新手动/官方模式），失败不自动换线，
+/// 由 UI 提示一键切自动重试；strict=false 为原有行为（手动优先、失败切换、官方兜底）。
+async fn candidate_urls_ex(client: &reqwest::Client, settings: &Settings, original: &str, strict: bool) -> Vec<(String, String)> {
     let mut order: Vec<(&str, &str)> = Vec::new();
     if settings.mirror_mode == "manual" {
         if let Some(m) = MIRRORS.iter().find(|(n, _)| *n == settings.mirror) {
             order.push(*m);
         }
+    }
+    if strict && !order.is_empty() {
+        return order.iter()
+            .filter_map(|(name, prefix)| mirror_url(prefix, original).map(|u| (name.to_string(), u)))
+            .collect();
     }
     // 测速其余线路
     let mut scored: Vec<(u64, &str, &str)> = Vec::new();
@@ -271,9 +289,25 @@ async fn download_with_fallback_event(
     dest: &Path,
     cancel: Arc<AtomicBool>,
 ) -> Result<String, String> {
+    download_with_fallback_event_ex(app, event, id, settings, original_url, total_expected, dest, cancel, false).await
+}
+
+#[allow(clippy::too_many_arguments)]
+async fn download_with_fallback_event_ex(
+    app: &AppHandle,
+    event: &str,
+    id: &str,
+    settings: &Settings,
+    original_url: &str,
+    total_expected: u64,
+    dest: &Path,
+    cancel: Arc<AtomicBool>,
+    strict: bool,
+) -> Result<String, String> {
     let client = http_client();
-    emit_progress_event(app, event, id, "测速选线", 0.0, 0, total_expected, 0, "正在测速选择镜像线路…");
-    let candidates = candidate_urls(&client, settings, original_url).await;
+    emit_progress_event(app, event, id, "测速选线", 0.0, 0, total_expected, 0,
+        if strict { "正在连接所选更新线路…" } else { "正在测速选择镜像线路…" });
+    let candidates = candidate_urls_ex(&client, settings, original_url, strict).await;
     let part = dest.with_extension("part");
     let mut last_err = String::new();
     for (line_name, url) in candidates {
@@ -1342,59 +1376,189 @@ fn registry_install_location() -> Option<String> {
     text.lines().map(|l| l.trim()).find(|l| !l.is_empty()).map(|l| l.to_string())
 }
 
-/// 拉取最新 Release：官方 API → 镜像前缀 API → 网页 /releases/latest 跳转 tag 构造。
-/// 全部失败返回 Err（如实报错，不假装已是最新）。
-async fn fetch_latest_release(client: &reqwest::Client) -> Result<core::SelfRelease, String> {
-    let api = format!("https://api.github.com/repos/{}/releases/latest", core::SELF_REPO);
-    let mut urls = vec![api.clone()];
-    for (_, prefix) in MIRRORS.iter().skip(1) {
-        urls.push(format!("{}{}", prefix, api));
+/// 一条线路的元数据请求结果（UI 显示线路与失败原因用）。
+#[derive(Clone)]
+struct MetaAttempt { name: String, ok: bool, ms: Option<u64>, detail: String }
+
+/// 最新 Release 元数据 + 来源线路/延迟/各线尝试/可信度。
+/// trust: official（官方源）| cross-checked（镜像元数据已与官方交叉核对一致）
+///        | mirror-unverified（镜像元数据未能与官方核对，校验值不可信）
+///        | web（网页跳转构造，无 digest）
+struct MetaFetch {
+    release: core::SelfRelease,
+    source: String,
+    ms: Option<u64>,
+    attempts: Vec<MetaAttempt>,
+    trust: String,
+}
+
+/// 按自更新镜像设置决定参与线路：auto=全部竞速，official=仅官方源，
+/// manual=仅所选线路（失败由 UI 提示一键切自动重试）。
+fn update_lines(settings: &Settings) -> Vec<(&'static str, &'static str)> {
+    match settings.update_mirror_mode.as_str() {
+        "official" => vec![MIRRORS[0]],
+        "manual" => MIRRORS.iter()
+            .find(|(n, _)| *n == settings.update_mirror)
+            .map(|m| vec![*m])
+            .unwrap_or_else(|| vec![MIRRORS[0]]),
+        _ => MIRRORS.to_vec(),
     }
-    let mut last_err = String::new();
-    for u in &urls {
-        match client
-            .get(u)
-            .header("Accept", "application/vnd.github+json")
-            .timeout(Duration::from_secs(12))
-            .send()
-            .await
-        {
-            Ok(resp) if resp.status().is_success() => {
-                if let Ok(t) = resp.text().await {
-                    if let Ok(v) = serde_json::from_str::<serde_json::Value>(&t) {
-                        if let Some(rel) = parse_self_release(&v) {
-                            return Ok(rel);
-                        }
-                        last_err = "Release 数据解析失败".into();
+}
+
+async fn fetch_meta_one(
+    client: reqwest::Client,
+    name: &'static str,
+    prefix: &'static str,
+) -> (MetaAttempt, Option<core::SelfRelease>) {
+    let api = format!("https://api.github.com/repos/{}/releases/latest", core::SELF_REPO);
+    let url = format!("{}{}", prefix, api);
+    let start = Instant::now();
+    let fail = |detail: String| (MetaAttempt {
+        name: name.into(), ok: false,
+        ms: Some(start.elapsed().as_millis() as u64), detail,
+    }, None);
+    match client.get(&url)
+        .header("Accept", "application/vnd.github+json")
+        .timeout(Duration::from_secs(12))
+        .send().await
+    {
+        Ok(resp) if resp.status().is_success() => {
+            match resp.text().await {
+                Ok(t) => match serde_json::from_str::<serde_json::Value>(&t) {
+                    Ok(v) => match parse_self_release(&v) {
+                        Some(rel) => (MetaAttempt {
+                            name: name.into(), ok: true,
+                            ms: Some(start.elapsed().as_millis() as u64),
+                            detail: "已连接".into(),
+                        }, Some(rel)),
+                        None => fail("Release 数据解析失败".into()),
+                    },
+                    Err(_) => fail("返回内容不是有效 JSON（镜像可能不支持 API）".into()),
+                },
+                Err(e) => fail(format!("读取响应失败：{}", e)),
+            }
+        }
+        Ok(resp) => fail(format!("HTTP {}", resp.status().as_u16())),
+        Err(e) => fail(if e.is_timeout() { "连接超时".into() } else { format!("连接失败：{}", e) }),
+    }
+}
+
+/// 拉取最新 Release 元数据：按设置选线，auto 多线竞速先到先得、失败逐条记录；
+/// 全部 API 失败再试网页 /releases/latest 跳转（同线路范围，无 digest）。
+/// 镜像元数据带 digest 时与官方源交叉核对一次：一致才可信，
+/// 不一致拒绝使用，核对不了标注 mirror-unverified（UI 显示未校验）。
+async fn fetch_latest_release(
+    client: &reqwest::Client,
+    settings: &Settings,
+) -> Result<MetaFetch, (String, Vec<MetaAttempt>)> {
+    let lines = update_lines(settings);
+    let mut attempts: Vec<MetaAttempt> = Vec::new();
+    let mut found: Option<(String, Option<u64>, core::SelfRelease)> = None;
+    if lines.len() == 1 {
+        let (att, rel) = fetch_meta_one(client.clone(), lines[0].0, lines[0].1).await;
+        if let Some(r) = rel { found = Some((att.name.clone(), att.ms, r)); }
+        attempts.push(att);
+    } else {
+        // 多线竞速：先成功者胜出，其余取消；失败逐条记录原因
+        let mut set = tokio::task::JoinSet::new();
+        for (name, prefix) in &lines {
+            set.spawn(fetch_meta_one(client.clone(), name, prefix));
+        }
+        while let Some(joined) = set.join_next().await {
+            if let Ok((att, rel)) = joined {
+                if let Some(r) = rel {
+                    found = Some((att.name.clone(), att.ms, r));
+                    attempts.push(att);
+                    set.abort_all();
+                    break;
+                }
+                attempts.push(att);
+            }
+        }
+        // 未跑完的线路如实标注
+        for (name, _) in &lines {
+            if !attempts.iter().any(|a| a.name == *name) {
+                attempts.push(MetaAttempt {
+                    name: name.to_string(), ok: false, ms: None,
+                    detail: if found.is_some() { "未完成（已有线路先返回）".into() } else { "未完成".into() },
+                });
+            }
+        }
+    }
+    if let Some((source, ms, release)) = found {
+        let trust = if source == "官方源" {
+            "official".to_string()
+        } else {
+            // 与官方源交叉核对版本与资产 digest
+            let (_, official) = fetch_meta_one(client.clone(), MIRRORS[0].0, MIRRORS[0].1).await;
+            match official {
+                Some(off) => {
+                    let same = off.version == release.version
+                        && off.assets.len() == release.assets.len()
+                        && off.assets.iter().zip(release.assets.iter())
+                            .all(|(a, b)| a.name == b.name && a.digest == b.digest && a.size == b.size);
+                    if same {
+                        "cross-checked".to_string()
+                    } else {
+                        return Err((
+                            format!("镜像线路 {} 返回的更新信息与官方源不一致，已拒绝使用，请切换官方源或自动模式重试", source),
+                            attempts,
+                        ));
                     }
                 }
+                None => "mirror-unverified".to_string(),
             }
-            Ok(resp) => last_err = format!("HTTP {}", resp.status().as_u16()),
-            Err(e) => last_err = e.to_string(),
-        }
+        };
+        return Ok(MetaFetch { release, source, ms, attempts, trust });
     }
-    // 备用路径：网页最新版跳转（官方 + 镜像），只取 tag 构造资产地址（无 digest，UI 标注未校验）
+    // 备用：网页最新版跳转（同线路范围），只取 tag 构造资产（无 digest）
     let web = format!("https://github.com/{}/releases/latest", core::SELF_REPO);
-    let mut web_urls = vec![web.clone()];
-    for (_, prefix) in MIRRORS.iter().skip(1) {
-        web_urls.push(format!("{}{}", prefix, web));
-    }
-    for u in &web_urls {
-        if let Ok(resp) = client.get(u).timeout(Duration::from_secs(12)).send().await {
+    for (name, prefix) in &lines {
+        let start = Instant::now();
+        let url = format!("{}{}", prefix, web);
+        if let Ok(resp) = client.get(&url).timeout(Duration::from_secs(12)).send().await {
             if let Some(tag) = tag_from_release_url(resp.url().as_str()) {
                 if let Some(rel) = synthesize_release_from_tag(&tag) {
-                    return Ok(rel);
+                    attempts.push(MetaAttempt {
+                        name: name.to_string(), ok: true,
+                        ms: Some(start.elapsed().as_millis() as u64),
+                        detail: "网页跳转获取版本（无校验值）".into(),
+                    });
+                    return Ok(MetaFetch {
+                        release: rel, source: name.to_string(),
+                        ms: Some(start.elapsed().as_millis() as u64),
+                        attempts, trust: "web".into(),
+                    });
                 }
             }
         }
     }
-    Err(if last_err.is_empty() { "网络不可用".into() } else { last_err })
+    let summary = attempts.iter()
+        .map(|a| format!("{}：{}", a.name, a.detail))
+        .collect::<Vec<_>>().join("；");
+    Err((format!("所有更新线路均失败（{}）", summary), attempts))
+}
+
+fn attempts_json(attempts: &[MetaAttempt]) -> serde_json::Value {
+    serde_json::Value::Array(attempts.iter().map(|a| serde_json::json!({
+        "name": a.name, "ok": a.ok, "ms": a.ms, "detail": a.detail,
+    })).collect())
 }
 
 fn self_update_json(
     decision: &core::UpdateDecision,
     release: Option<&core::SelfRelease>,
     portable: bool,
+) -> serde_json::Value {
+    self_update_json_meta(decision, release, portable, None, &[])
+}
+
+fn self_update_json_meta(
+    decision: &core::UpdateDecision,
+    release: Option<&core::SelfRelease>,
+    portable: bool,
+    meta: Option<&MetaFetch>,
+    attempts: &[MetaAttempt],
 ) -> serde_json::Value {
     serde_json::json!({
         "status": decision.status.as_str(),
@@ -1404,26 +1568,36 @@ fn self_update_json(
         "portable": portable,
         "notes": release.map(|r| notes_summary(&r.notes, 600)).unwrap_or_default(),
         "releaseUrl": release.map(|r| r.html_url.clone()).unwrap_or_default(),
+        "metaSource": meta.map(|m| m.source.clone()).unwrap_or_default(),
+        "metaMs": meta.and_then(|m| m.ms),
+        "metaTrust": meta.map(|m| m.trust.clone()).unwrap_or_default(),
+        "attempts": attempts_json(if attempts.is_empty() {
+            meta.map(|m| m.attempts.as_slice()).unwrap_or(&[])
+        } else { attempts }),
         "asset": decision.asset.as_ref().map(|a| serde_json::json!({
             "name": a.name,
             "size": a.size,
-            "hasDigest": a.digest.as_deref().map(|d| d.starts_with("sha256:")).unwrap_or(false),
+            "hasDigest": a.digest.as_deref().map(|d| d.starts_with("sha256:")).unwrap_or(false)
+                && meta.map(|m| m.trust == "official" || m.trust == "cross-checked").unwrap_or(true),
         })),
     })
 }
 
 #[tauri::command]
-async fn check_self_update() -> serde_json::Value {
+async fn check_self_update(state: State<'_, Shared>) -> Result<serde_json::Value, String> {
     let (portable, _) = detect_install_mode();
+    let settings = state.lock().unwrap().settings.clone();
     let client = http_client();
-    match fetch_latest_release(&client).await {
-        Ok(rel) => {
-            let d = decide_update(env!("CARGO_PKG_VERSION"), portable, Some(&rel), None);
-            self_update_json(&d, Some(&rel), portable)
+    match fetch_latest_release(&client, &settings).await {
+        Ok(meta) => {
+            let d = decide_update(env!("CARGO_PKG_VERSION"), portable, Some(&meta.release), None);
+            Ok(self_update_json_meta(&d, Some(&meta.release), portable, Some(&meta), &[]))
         }
-        Err(e) => {
+        Err((e, attempts)) => {
             let d = decide_update(env!("CARGO_PKG_VERSION"), portable, None, Some(&e));
-            self_update_json(&d, None, portable)
+            let mut v = self_update_json_meta(&d, None, portable, None, &attempts);
+            v["updateMirrorMode"] = serde_json::json!(settings.update_mirror_mode);
+            Ok(v)
         }
     }
 }
@@ -1464,16 +1638,21 @@ async fn download_self_update_inner(
     let (portable, install_dir) = detect_install_mode();
     let client = http_client();
     emit_progress_event(app, "self-update-progress", SELF_UPDATE_ID, "检查更新", 0.0, 0, 0, 0, "正在获取最新版本信息…");
-    let release = match fetch_latest_release(&client).await {
-        Ok(r) => r,
-        Err(e) => {
+    let meta = match fetch_latest_release(&client, settings).await {
+        Ok(m) => m,
+        Err((e, attempts)) => {
             let d = decide_update(env!("CARGO_PKG_VERSION"), portable, None, Some(&e));
-            return self_update_json(&d, None, portable);
+            let mut v = self_update_json_meta(&d, None, portable, None, &attempts);
+            v["updateMirrorMode"] = serde_json::json!(settings.update_mirror_mode);
+            return v;
         }
     };
+    let release = meta.release.clone();
+    // 校验值可信度：官方源或已交叉核对才用 digest 校验（见下方 digest_for_verify）；
+    // 镜像元数据未核对时 digest 不可信，按未校验处理（仅核对大小并如实标注）。
     let decision = decide_update(env!("CARGO_PKG_VERSION"), portable, Some(&release), None);
     if decision.status != UpdateStatus::UpdateAvailable {
-        return self_update_json(&decision, Some(&release), portable);
+        return self_update_json_meta(&decision, Some(&release), portable, Some(&meta), &[]);
     }
     let asset = decision.asset.clone().unwrap();
     let dl_dir = data_dir.join("updates");
@@ -1482,7 +1661,7 @@ async fn download_self_update_inner(
     }
     let pkg = dl_dir.join(&asset.name);
     // 已下载且校验通过则复用，避免重复下载
-    let reuse = pkg.exists()
+    let reuse = (meta.trust == "official" || meta.trust == "cross-checked") && pkg.exists()
         && matches!(
             verify_download(
                 asset.digest.as_deref(),
@@ -1492,9 +1671,19 @@ async fn download_self_update_inner(
             ),
             VerifyOutcome::Verified
         );
+    // 更新包下载走自更新镜像设置：auto 多线测速切换+官方兜底；
+    // official/manual 严格只走所选线路，失败由 UI 提示一键切自动重试。
+    let (eff_settings, strict) = {
+        let mut eff = settings.clone();
+        match settings.update_mirror_mode.as_str() {
+            "official" => { eff.mirror_mode = "manual".into(); eff.mirror = "官方源".into(); (eff, true) }
+            "manual" => { eff.mirror_mode = "manual".into(); eff.mirror = settings.update_mirror.clone(); (eff, true) }
+            _ => { eff.mirror_mode = "auto".into(); (eff, false) }
+        }
+    };
     if !reuse {
-        if let Err(e) = download_with_fallback_event(
-            app, "self-update-progress", SELF_UPDATE_ID, settings, &asset.url, asset.size, &pkg, cancel,
+        if let Err(e) = download_with_fallback_event_ex(
+            app, "self-update-progress", SELF_UPDATE_ID, &eff_settings, &asset.url, asset.size, &pkg, cancel, strict,
         )
         .await
         {
@@ -1505,13 +1694,19 @@ async fn download_self_update_inner(
                 "latestVersion": release.version,
                 "portable": portable,
                 "message": if e == "已取消" { "已取消更新".to_string() } else { format!("下载更新失败：{}", e) },
+                "metaSource": meta.source,
+                "metaTrust": meta.trust,
+                "updateMirrorMode": settings.update_mirror_mode,
             });
         }
     }
     emit_progress_event(app, "self-update-progress", SELF_UPDATE_ID, "校验中", 100.0, asset.size, asset.size, 0, "正在校验更新包…");
     let actual_size = std::fs::metadata(&pkg).map(|m| m.len()).unwrap_or(0);
     let actual_sha = sha256_file(&pkg).unwrap_or_default();
-    let verified = match verify_download(asset.digest.as_deref(), &actual_sha, asset.size, actual_size) {
+    let digest_for_verify = if meta.trust == "official" || meta.trust == "cross-checked" {
+        asset.digest.as_deref()
+    } else { None };
+    let verified = match verify_download(digest_for_verify, &actual_sha, asset.size, actual_size) {
         VerifyOutcome::Verified => true,
         VerifyOutcome::UnverifiedSizeOk => false,
         VerifyOutcome::Failed(msg) => {
@@ -1526,7 +1721,13 @@ async fn download_self_update_inner(
             });
         }
     };
-    let verify_note = if verified { "SHA256 校验通过" } else { "未校验（Release 未提供校验值，仅核对了文件大小）" };
+    let verify_note = if verified {
+        "SHA256 校验通过".to_string()
+    } else if meta.trust == "mirror-unverified" {
+        format!("未校验（更新信息来自镜像线路 {}，未能与官方源交叉核对校验值，仅核对了文件大小）", meta.source)
+    } else {
+        "未校验（Release 未提供校验值，仅核对了文件大小）".to_string()
+    };
 
     if portable {
         emit_progress_event(app, "self-update-progress", SELF_UPDATE_ID, "完成", 100.0, actual_size, actual_size, 0, "便携版更新包已下载");

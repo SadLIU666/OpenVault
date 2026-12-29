@@ -1,0 +1,3512 @@
+[
+  {
+    "name": "ComfyUI",
+    "repo": "comfyanonymous/ComfyUI",
+    "platform": "双平台",
+    "mentions": 6,
+    "category": "AI工具",
+    "desc": "节点式AI绘图工作流工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "LibreOffice",
+    "repo": "LibreOffice/core",
+    "platform": "双平台",
+    "mentions": 6,
+    "category": "办公学习",
+    "desc": "开源办公套件",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Obsidian",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 6,
+    "category": "办公学习",
+    "desc": "本地双链笔记(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "VS Code",
+    "repo": "microsoft/vscode",
+    "platform": "双平台",
+    "mentions": 6,
+    "category": "开发工具",
+    "desc": "代码编辑器(源码开源,发行版闭源组件)",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "PotPlayer",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 6,
+    "category": "影音播放",
+    "desc": "全能播放器(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "VLC",
+    "repo": "videolan/vlc",
+    "platform": "双平台",
+    "mentions": 6,
+    "category": "影音播放",
+    "desc": "万能媒体播放器",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Snipaste",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 6,
+    "category": "效率工具",
+    "desc": "截图贴图工具(闭源)",
+    "open_source_guess": false,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "Firefox",
+    "repo": "mozilla-firefox/firefox",
+    "platform": "双平台",
+    "mentions": 6,
+    "category": "网络通讯",
+    "desc": "开源浏览器(源码仓库镜像待核)",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "剪映专业版",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 6,
+    "category": "视频剪辑",
+    "desc": "短视频剪辑(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "AUTOMATIC1111 WebUI",
+    "repo": "AUTOMATIC1111/stable-diffusion-webui",
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "AI工具",
+    "desc": "Stable Diffusion网页界面",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Microsoft Office",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "办公学习",
+    "desc": "办公套件(收费)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Notion",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "办公学习",
+    "desc": "云端协作笔记(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "SumatraPDF",
+    "repo": "sumatrapdfreader/sumatrapdf",
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "办公学习",
+    "desc": "轻量PDF阅读器",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Typora",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "办公学习",
+    "desc": "Markdown编辑器(收费闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "WPS Office",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "办公学习",
+    "desc": "办公套件(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Blender",
+    "repo": "blender/blender",
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "图片设计",
+    "desc": "三维创作套件",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "GIMP",
+    "repo": "GNOME/gimp",
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "图片设计",
+    "desc": "图像编辑软件",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Dolphin Emulator",
+    "repo": "dolphin-emu/dolphin",
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "开源游戏",
+    "desc": "GameCube/Wii模拟器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Mindustry",
+    "repo": "Anuken/Mindustry",
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "开源游戏",
+    "desc": "工厂建造+塔防即时战略游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "OpenTTD",
+    "repo": "OpenTTD/OpenTTD",
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "开源游戏",
+    "desc": "运输大亨式经营模拟游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "RetroArch",
+    "repo": "libretro/RetroArch",
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "开源游戏",
+    "desc": "多核心复古游戏模拟前端",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Geek Uninstaller",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "效率工具",
+    "desc": "轻量卸载工具(闭源免费)",
+    "open_source_guess": false,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "Listary",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "效率工具",
+    "desc": "文件搜索快速跳转(闭源)",
+    "open_source_guess": false,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "PixPin",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "效率工具",
+    "desc": "截图长图OCR贴图(闭源)",
+    "open_source_guess": false,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "Quicker",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "效率工具",
+    "desc": "指尖工具箱自动化(收费)",
+    "open_source_guess": false,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "uTools",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "效率工具",
+    "desc": "插件化效率启动器(闭源)",
+    "open_source_guess": false,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "CPU-Z",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "系统工具",
+    "desc": "CPU/主板/内存检测(闭源免费)",
+    "open_source_guess": false,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "CrystalDiskInfo",
+    "repo": "CrystalDewWorld/CrystalDiskInfo",
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "系统工具",
+    "desc": "硬盘健康SMART监测",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "GPU-Z",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "系统工具",
+    "desc": "显卡检测工具(闭源免费)",
+    "open_source_guess": false,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "HWiNFO",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "系统工具",
+    "desc": "硬件传感器监控(闭源)",
+    "open_source_guess": false,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "DaVinci Resolve",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 5,
+    "category": "视频剪辑",
+    "desc": "专业调色剪辑(闭源免费版)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "GPT-SoVITS",
+    "repo": "RVC-Boss/GPT-SoVITS",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "AI工具",
+    "desc": "少样本语音克隆与合成",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "llama.cpp",
+    "repo": "ggml-org/llama.cpp",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "AI工具",
+    "desc": "本地大模型推理引擎",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Open WebUI",
+    "repo": "open-webui/open-webui",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "AI工具",
+    "desc": "本地/云端大模型聊天界面",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Whisper (OpenAI)",
+    "repo": "openai/whisper",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "AI工具",
+    "desc": "语音识别模型与工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Inkscape",
+    "repo": "inkscape/inkscape",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "图片设计",
+    "desc": "矢量图形编辑器",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Krita",
+    "repo": "KDE/krita",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "图片设计",
+    "desc": "数字绘画软件",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Cursor",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "开发工具",
+    "desc": "AI代码编辑器(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Docker Desktop",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "开发工具",
+    "desc": "容器桌面(闭源免费版)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Node.js",
+    "repo": "nodejs/node",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "开发工具",
+    "desc": "JavaScript运行时",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Postman",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "开发工具",
+    "desc": "API调试工具(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Python",
+    "repo": "python/cpython",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "开发工具",
+    "desc": "编程语言运行时",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Sublime Text",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "开发工具",
+    "desc": "文本编辑器(收费)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "0 A.D.",
+    "repo": "0ad/0ad",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "开源游戏",
+    "desc": "古代文明即时战略游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "RPCS3",
+    "repo": "RPCS3/rpcs3",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "开源游戏",
+    "desc": "PS3模拟器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "The Battle for Wesnoth",
+    "repo": "wesnoth/wesnoth",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "开源游戏",
+    "desc": "奇幻回合制战棋游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Watt Toolkit",
+    "repo": "BeyondDimension/SteamTools",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "开源游戏",
+    "desc": "Steam账号/库存/令牌/加速工具箱",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "mpv",
+    "repo": "mpv-player/mpv",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "影音播放",
+    "desc": "极简高性能播放器",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Bandizip",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "效率工具",
+    "desc": "压缩解压工具(闭源)",
+    "open_source_guess": false,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "Files",
+    "repo": "files-community/Files",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "效率工具",
+    "desc": "现代文件管理器",
+    "open_source_guess": true,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "Total Commander",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "效率工具",
+    "desc": "双栏文件管理器(收费)",
+    "open_source_guess": false,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "搜狗输入法",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "效率工具",
+    "desc": "输入法(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Winstep Nexus",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "桌面美化",
+    "desc": "经典Dock启动器,主题与小部件",
+    "open_source_guess": false,
+    "note": "抖音美化教程+B站/汇总多次出现,闭源"
+  },
+  {
+    "name": "AIDA64",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "系统工具",
+    "desc": "硬件检测烤机(收费)",
+    "open_source_guess": false,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "DiskGenius",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "系统工具",
+    "desc": "分区数据恢复工具(闭源)",
+    "open_source_guess": false,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "MSI Afterburner",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "系统工具",
+    "desc": "显卡超频监控(闭源免费)",
+    "open_source_guess": false,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "图吧工具箱",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "系统工具",
+    "desc": "硬件检测维护合集(闭源合集)",
+    "open_source_guess": false,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "微PE工具箱",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "系统工具",
+    "desc": "WinPE维护系统(闭源)",
+    "open_source_guess": false,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "Discord",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "网络通讯",
+    "desc": "游戏社区通讯(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Thunderbird",
+    "repo": "mozilla-thunderbird/thunderbird-desktop",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "网络通讯",
+    "desc": "邮件日历客户端",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "ToDesk",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "网络通讯",
+    "desc": "远程桌面(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "向日葵远程控制",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "网络通讯",
+    "desc": "远程控制(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "腾讯会议",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "网络通讯",
+    "desc": "视频会议(闭源)",
+    "open_source_guess": false,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Kdenlive",
+    "repo": "KDE/kdenlive",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "视频剪辑",
+    "desc": "多轨道视频剪辑",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "LosslessCut",
+    "repo": "mifi/lossless-cut",
+    "platform": "双平台",
+    "mentions": 4,
+    "category": "视频剪辑",
+    "desc": "无损视频切割",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "ControlNet",
+    "repo": "lllyasviel/ControlNet",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "SD条件控制插件",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Dify",
+    "repo": "langgenius/dify",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "AI应用开发平台(自托管)",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Fooocus",
+    "repo": "lllyasviel/Fooocus",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "简化版AI绘图工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "InvokeAI",
+    "repo": "invoke-ai/InvokeAI",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "画布式AI绘图工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "n8n",
+    "repo": "n8n-io/n8n",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "工作流自动化平台",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "NextChat",
+    "repo": "ChatGPTNextWeb/NextChat",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "多模型AI聊天客户端",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "OpenCV",
+    "repo": "opencv/opencv",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "计算机视觉库(非独立软件可能淘汰)",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "PaddleOCR",
+    "repo": "PaddlePaddle/PaddleOCR",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "OCR文字识别工具包",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Real-ESRGAN",
+    "repo": "xinntao/Real-ESRGAN",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "AI图片超分辨率放大",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "rembg",
+    "repo": "danielgatis/rembg",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "AI抠图去背景工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "RVC WebUI",
+    "repo": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "AI变声/翻唱工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Stable Diffusion Forge",
+    "repo": "lllyasviel/stable-diffusion-webui-forge",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "SD WebUI性能优化分支",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Tesseract OCR",
+    "repo": "tesseract-ocr/tesseract",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "老牌OCR引擎",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "text-generation-webui",
+    "repo": "oobabooga/text-generation-webui",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "本地大模型网页界面",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Wan2.1 / Wan2.2",
+    "repo": "Wan-Video/Wan2.1",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "AI工具",
+    "desc": "阿里开源视频生成模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Zotero",
+    "repo": "zotero/zotero",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "办公学习",
+    "desc": "文献管理工具",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "IntelliJ IDEA Community",
+    "repo": "JetBrains/intellij-community",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "开发工具",
+    "desc": "Java IDE社区版",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Azahar",
+    "repo": "azahar-emu/azahar",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "开源游戏",
+    "desc": "任天堂3DS模拟器(Citra继任)",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "DS4Windows",
+    "repo": "Ryochan7/DS4Windows",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "开源游戏",
+    "desc": "PS手柄映射工具",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "mGBA",
+    "repo": "mgba-emu/mgba",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "开源游戏",
+    "desc": "GB/GBC/GBA模拟器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "ScummVM",
+    "repo": "scummvm/scummvm",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "开源游戏",
+    "desc": "经典冒险游戏引擎运行器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Shattered Pixel Dungeon",
+    "repo": "00-Evan/shattered-pixel-dungeon",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "开源游戏",
+    "desc": "像素风Roguelike地牢探险",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "VirtualBox",
+    "repo": "VirtualBox/virtualbox",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "开源游戏",
+    "desc": "虚拟机软件(开源基础版)",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Xonotic",
+    "repo": "xonotic/xonotic",
+    "platform": "其他",
+    "mentions": 3,
+    "category": "开源游戏",
+    "desc": "快节奏竞技场FPS",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "7-Zip 美化版 NanaZip",
+    "repo": "M2Team/NanaZip",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "效率工具",
+    "desc": "Win11风格压缩工具",
+    "open_source_guess": true,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "KeePass 2",
+    "repo": "dreichl/KeePass2.x",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "效率工具",
+    "desc": "本地密码管理器",
+    "open_source_guess": true,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "Rime 输入法",
+    "repo": "rime/weasel",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "效率工具",
+    "desc": "开源输入法小狼毫",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "DeskBox",
+    "repo": "Tianyu199509/DeskBox",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "桌面美化",
+    "desc": "文件格子桌面整理,Fences开源替代",
+    "open_source_guess": true,
+    "note": "公开汇总页出现,B站相关推荐线索"
+  },
+  {
+    "name": "EarTrumpet",
+    "repo": "File-New-Project/EarTrumpet",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "桌面美化",
+    "desc": "任务栏音量混音器增强",
+    "open_source_guess": true,
+    "note": "上轮审计候选,多为Store/msix资产需核实"
+  },
+  {
+    "name": "Folia",
+    "repo": null,
+    "platform": "抖音",
+    "mentions": 3,
+    "category": "桌面美化",
+    "desc": "桌面歌词PV/音乐播放器,透明壁纸模式",
+    "open_source_guess": "unknown",
+    "note": "抖音多条美化教程出现,repo待核实"
+  },
+  {
+    "name": "HaloDesk",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "桌面美化",
+    "desc": "灵动岛/Dock式桌面美化工具",
+    "open_source_guess": "unknown",
+    "note": "上轮审计候选,GitHub有setup.exe与SHA256线索,repo待核实"
+  },
+  {
+    "name": "Clash Verge Rev",
+    "repo": "clash-verge-rev/clash-verge-rev",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "系统工具",
+    "desc": "代理客户端(翻墙用途风险,需淘汰评估)",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "CrystalDiskMark",
+    "repo": "CrystalDewWorld/CrystalDiskMark",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "系统工具",
+    "desc": "硬盘测速工具",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "v2rayN",
+    "repo": "2dust/v2rayN",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "系统工具",
+    "desc": "代理客户端(翻墙用途风险)",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "WinUtil (Chris Titus Tech)",
+    "repo": "ChrisTitusTech/winutil",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "系统工具",
+    "desc": "Windows优化装机脚本工具",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "Wireshark",
+    "repo": "wireshark/wireshark",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "系统工具",
+    "desc": "网络抓包分析",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "FileZilla",
+    "repo": "filezilla/filezilla",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "网络通讯",
+    "desc": "FTP客户端(仓库待核)",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "PuTTY",
+    "repo": "PuTTY/PuTTY",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "网络通讯",
+    "desc": "SSH终端客户端",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Tailscale",
+    "repo": "tailscale/tailscale",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "网络通讯",
+    "desc": "组网工具(客户端开源)",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "WinSCP",
+    "repo": "winscp/winscp",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "网络通讯",
+    "desc": "SFTP客户端",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "WireGuard",
+    "repo": "WireGuard/wireguard-windows",
+    "platform": "双平台",
+    "mentions": 3,
+    "category": "网络通讯",
+    "desc": "VPN协议客户端(用途待核)",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Aider",
+    "repo": "Aider-AI/aider",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "终端AI编程助手",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "AnimateDiff",
+    "repo": "guoyww/AnimateDiff",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "SD动画生成插件",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Anime4K",
+    "repo": "bloc97/Anime4K",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "实时动漫超分着色器",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Bark",
+    "repo": "suno-ai/bark",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "文本转语音模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "ChatTTS",
+    "repo": "2noise/ChatTTS",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "对话式语音合成",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Cline",
+    "repo": "cline/cline",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "VS Code AI编程代理",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "CogVideoX",
+    "repo": "THUDM/CogVideo",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "清华文生视频模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "ComfyUI Manager",
+    "repo": "ltdrdata/ComfyUI-Manager",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "ComfyUI插件管理器",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Continue",
+    "repo": "continuedev/continue",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "IDE内AI编程助手",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "CosyVoice",
+    "repo": "FunAudioLLM/CosyVoice",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "多语言语音合成模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "DownKyi",
+    "repo": null,
+    "platform": "B站",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "B站视频下载工具",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "EasyOCR",
+    "repo": "JaidedAI/EasyOCR",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "多语言OCR工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "faster-whisper",
+    "repo": "SYSTRAN/faster-whisper",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "Whisper高速推理实现",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "FastGPT",
+    "repo": "labring/FastGPT",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "知识库问答平台",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Fish Speech",
+    "repo": "fishaudio/fish-speech",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "语音合成模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "FramePack",
+    "repo": "lllyasviel/FramePack",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "低显存视频生成工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "FunASR",
+    "repo": "modelscope/FunASR",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "语音识别工具包",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "HunyuanVideo",
+    "repo": "Tencent/HunyuanVideo",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "腾讯开源视频生成模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "IndexTTS",
+    "repo": "index-tts/index-tts",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "情感可控语音合成",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "LibreChat",
+    "repo": "danny-avila/LibreChat",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "多模型AI聊天客户端(自托管)",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "LibreTranslate",
+    "repo": "LibreTranslate/LibreTranslate",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "开源机器翻译服务",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "LocalAI",
+    "repo": "mudler/LocalAI",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "本地AI推理服务",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "LoRA 训练工具 kohya_ss",
+    "repo": "bmaltais/kohya_ss",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "LoRA模型训练图形界面",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "MaxKB",
+    "repo": "1Panel-dev/MaxKB",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "企业知识库问答系统",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "MediaCrawler",
+    "repo": "NanmiCoder/MediaCrawler",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "社媒公开数据采集工具(合规待核)",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "MinerU",
+    "repo": "opendatalab/MinerU",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "PDF/文档解析转Markdown",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Node-RED",
+    "repo": "node-red/node-red",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "流程式自动化工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "OpenCut",
+    "repo": "opencut-app/opencut",
+    "platform": "抖音",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "开源视频剪辑工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "OpenHands",
+    "repo": "All-Hands-AI/OpenHands",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "AI软件开发代理",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "OpenSora",
+    "repo": "hpcaitech/Open-Sora",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "开源文生视频模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "pyVideoTrans",
+    "repo": "jianchang512/pyvideotrans",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "视频翻译配音工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "RAGFlow",
+    "repo": "infiniflow/ragflow",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "RAG文档理解引擎",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "RIFE 补帧工具",
+    "repo": "hzwer/ECCV2022-RIFE",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "视频帧插值模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Segment Anything",
+    "repo": "facebookresearch/segment-anything",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "通用图像分割模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "SenseVoice",
+    "repo": "FunAudioLLM/SenseVoice",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "语音理解模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "SillyTavern",
+    "repo": "SillyTavern/SillyTavern",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "角色扮演AI聊天前端",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "social-auto-upload",
+    "repo": "dreammis/social-auto-upload",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "短视频多平台自动分发",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Stability Matrix",
+    "repo": "LykosAI/StabilityMatrix",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "AI绘图工具包管理器",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "VideoLingo",
+    "repo": "Huanshere/VideoLingo",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "视频字幕翻译配音工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "VoiceStudio",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "本地语音合成/多角色配音",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "XTTS / Coqui TTS",
+    "repo": "coqui-ai/TTS",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "多语言语音合成工具包",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "YOLO 工具 Ultralytics",
+    "repo": "ultralytics/ultralytics",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "AI工具",
+    "desc": "目标检测工具包",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "GoldenDict",
+    "repo": "goldendict/goldendict",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "办公学习",
+    "desc": "词典工具",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Okular",
+    "repo": "KDE/okular",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "办公学习",
+    "desc": "文档阅读器",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "digiKam",
+    "repo": "KDE/digikam",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "图片设计",
+    "desc": "照片管理软件",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Penpot",
+    "repo": "penpot/penpot",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "图片设计",
+    "desc": "开源UI设计平台(自托管)",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Scribus",
+    "repo": "scribusproject/scribus",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "图片设计",
+    "desc": "桌面排版软件",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Eclipse IDE",
+    "repo": "eclipse-ide/eclipseide",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开发工具",
+    "desc": "Java IDE",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Go",
+    "repo": "golang/go",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开发工具",
+    "desc": "编程语言工具链",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Rust",
+    "repo": "rust-lang/rust",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开发工具",
+    "desc": "编程语言工具链",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "TortoiseGit",
+    "repo": "tortoisegit/tortoisegit",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "开发工具",
+    "desc": "Git资源管理器集成",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "ares",
+    "repo": "ares-emulator/ares",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "多系统高精度模拟器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Beyond All Reason",
+    "repo": "beyond-all-reason/Beyond-All-Reason",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "横扫千军式RTS游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Dungeon Crawl Stone Soup",
+    "repo": "crawl/crawl",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "经典Roguelike地牢游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Dwarf Fortress 免费版",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "矮人要塞模拟游戏(免费版)",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "EasyRPG Player",
+    "repo": "EasyRPG/Player",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "RPG Maker 2000/2003游戏运行器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "FCEUX",
+    "repo": "TASEmulators/fceux",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "NES模拟器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "FlightGear",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "专业级开源飞行模拟器",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Freeciv",
+    "repo": "freeciv/freeciv",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "文明式回合策略游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Hedgewars",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "回合制炮兵对战游戏",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "itch.io 客户端",
+    "repo": "itchio/itch",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "独立游戏平台客户端",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "OpenMW",
+    "repo": "OpenMW/openmw",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "上古卷轴3引擎开源重实现",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "QEMU",
+    "repo": "qemu/qemu",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "通用机器模拟/虚拟化",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Ruffle",
+    "repo": "ruffle-rs/ruffle",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "Flash播放器模拟器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Snes9x",
+    "repo": "snes9xgit/snes9x",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "SNES模拟器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "SuperTux",
+    "repo": "SuperTux/supertux",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "横版平台跳跃游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Teeworlds / DDNet",
+    "repo": "ddnet/ddnet",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "2D多人平台竞技游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Warzone 2100",
+    "repo": "Warzone2100/warzone2100",
+    "platform": "其他",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "科幻即时战略游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "x360ce",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "手柄模拟Xbox360控制器",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "xemu",
+    "repo": "xemu-project/xemu",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "初代Xbox模拟器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Xenia",
+    "repo": "xenia-project/xenia",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "开源游戏",
+    "desc": "Xbox 360模拟器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Listen1",
+    "repo": "listen1/listen1_desktop",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "影音播放",
+    "desc": "聚合音乐播放器",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "MediaInfo",
+    "repo": "MediaArea/MediaInfo",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "影音播放",
+    "desc": "媒体信息查看",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "YesPlayMusic",
+    "repo": "qier222/YesPlayMusic",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "影音播放",
+    "desc": "网易云第三方客户端",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Rubick",
+    "repo": "rubickCenter/rubick",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "效率工具",
+    "desc": "开源插件化工具箱(uTools替代)",
+    "open_source_guess": true,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "BongoCat",
+    "repo": "ayangweb/BongoCat",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "桌面美化",
+    "desc": "根据键鼠/手柄同步动作的跨平台桌宠",
+    "open_source_guess": true,
+    "note": "开源游戏/桌宠榜单出现,repo待核实"
+  },
+  {
+    "name": "BrimDeck",
+    "repo": "MoFeng2223/BrimDeck",
+    "platform": "B站",
+    "mentions": 2,
+    "category": "桌面美化",
+    "desc": "顶部灵动岛浮动面板,系统监控与主题",
+    "open_source_guess": true,
+    "note": "B站公开视频出现,简介自述Apache-2.0"
+  },
+  {
+    "name": "clackclack 小猫桌宠",
+    "repo": null,
+    "platform": "抖音",
+    "mentions": 2,
+    "category": "桌面美化",
+    "desc": "跟随键鼠动作的桌面宠物猫",
+    "open_source_guess": "unknown",
+    "note": "抖音公开视频出现,自述已开源,repo待核实"
+  },
+  {
+    "name": "ContextMenuManager",
+    "repo": "BluePointLilac/ContextMenuManager",
+    "platform": "B站",
+    "mentions": 2,
+    "category": "桌面美化",
+    "desc": "右键菜单管理工具",
+    "open_source_guess": true,
+    "note": "B站必装清单简介出现"
+  },
+  {
+    "name": "eIsland",
+    "repo": "JNTMTMTM/eIsland",
+    "platform": "B站",
+    "mentions": 2,
+    "category": "桌面美化",
+    "desc": "Windows灵动岛,活动热力图/翻译/收藏夹",
+    "open_source_guess": true,
+    "note": "B站公开视频出现,简介给出GitHub"
+  },
+  {
+    "name": "GlassDesk",
+    "repo": null,
+    "platform": "抖音",
+    "mentions": 2,
+    "category": "桌面美化",
+    "desc": "桌面美化/Dock组件,常与Folia搭配",
+    "open_source_guess": "unknown",
+    "note": "抖音桌面美化教程出现,repo待核实"
+  },
+  {
+    "name": "MicaForEveryone",
+    "repo": "MicaForEveryone/MicaForEveryone",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "桌面美化",
+    "desc": "为窗口应用Mica/Acrylic材质",
+    "open_source_guess": true,
+    "note": "上轮审计:仅msixbundle线索,需复核"
+  },
+  {
+    "name": "Snow Shot",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "桌面美化",
+    "desc": "截图工具",
+    "open_source_guess": "unknown",
+    "note": "上轮审计候选,repo待核实"
+  },
+  {
+    "name": "WinOrbit",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "桌面美化",
+    "desc": "液态玻璃灵动岛",
+    "open_source_guess": "unknown",
+    "note": "上轮审计候选,repo待核实"
+  },
+  {
+    "name": "Wisland",
+    "repo": "AsamiAkito/wisland",
+    "platform": "B站",
+    "mentions": 2,
+    "category": "桌面美化",
+    "desc": "Windows液态灵动岛,毛玻璃+音乐+实时字幕",
+    "open_source_guess": true,
+    "note": "B站公开视频标题/简介出现,简介自述MIT"
+  },
+  {
+    "name": "星叙 XingXu",
+    "repo": "Xueluoa1/xingxu",
+    "platform": "B站",
+    "mentions": 2,
+    "category": "桌面美化",
+    "desc": "灵动岛+任务栏美化+桌面插件+实时歌词",
+    "open_source_guess": true,
+    "note": "搜索结果README出现,作者标注B站账号;CC BY-NC需核实是否算开源"
+  },
+  {
+    "name": "FreeFileSync",
+    "repo": "FreeFileSync/FreeFileSync",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "系统工具",
+    "desc": "文件夹同步工具",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "HotPE",
+    "repo": "VirtualHotBar/HotPE",
+    "platform": "B站",
+    "mentions": 2,
+    "category": "系统工具",
+    "desc": "开源Win11 PE工具箱",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "Open Hardware Monitor",
+    "repo": "openhardwaremonitor/openhardwaremonitor",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "系统工具",
+    "desc": "开源硬件监控",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "Snappy Driver Installer Origin",
+    "repo": "snappy-driver-installer-origin/snappy-driver-installer-origin",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "系统工具",
+    "desc": "开源驱动安装工具",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "Win11Debloat",
+    "repo": "Raphire/Win11Debloat",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "系统工具",
+    "desc": "移除Win11预装应用脚本",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "Element",
+    "repo": "element-hq/element-desktop",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "网络通讯",
+    "desc": "Matrix通讯客户端",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Signal Desktop",
+    "repo": "signalapp/Signal-Desktop",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "网络通讯",
+    "desc": "端到端加密通讯",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Sunshine",
+    "repo": "LizardByte/Sunshine",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "网络通讯",
+    "desc": "游戏串流服务端",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "ZeroTier",
+    "repo": "zerotier/ZeroTierOne",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "网络通讯",
+    "desc": "虚拟组网工具",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Avidemux",
+    "repo": "mean00/avidemux2",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "视频剪辑",
+    "desc": "视频切割转码",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "MKVToolNix",
+    "repo": "mbunkus/mkvtoolnix",
+    "platform": "双平台",
+    "mentions": 2,
+    "category": "视频剪辑",
+    "desc": "MKV封装工具",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Activepieces",
+    "repo": "activepieces/activepieces",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "工作流自动化平台",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "AI Toolkit (ostris)",
+    "repo": "ostris/ai-toolkit",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "扩散模型训练工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Argos Translate",
+    "repo": "argosopentech/argos-translate",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "离线机器翻译",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "ArtroomAI",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "SD图形界面线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "AutoGen",
+    "repo": "microsoft/autogen",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "多智能体框架",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "AutoSub",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "自动字幕工具线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Background Remover GUI",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "抠图图形界面线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "BiliLive-tools",
+    "repo": null,
+    "platform": "B站",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "直播录制/压制上传工具",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Bringing-Old-Photos-Back-to-Life",
+    "repo": "microsoft/Bringing-Old-Photos-Back-to-Life",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "老照片修复项目",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "CodeFormer",
+    "repo": "sczhou/CodeFormer",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "人脸修复模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "CrewAI",
+    "repo": "crewAIInc/crewAI",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "多智能体编排框架",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "DAIN 补帧",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "视频补帧模型线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "DeepLX",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "DeepL翻译接口工具(合规待核)",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "DeOldify",
+    "repo": "jantic/DeOldify",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "黑白照片上色",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Draw Things",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "AI绘图工具(以苹果平台为主)",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "ExLlamaV2",
+    "repo": "turboderp-org/exllamav2",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "大模型推理库",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Faster-Whisper GUI",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "语音转文字图形界面线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "FlowFrames",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "AI视频补帧工具(闭源倾向)",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "GFPGAN",
+    "repo": "TencentARC/GFPGAN",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "人脸修复模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "GMFSS 补帧",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "视频补帧模型线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "GroundingDINO",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "开放词汇检测模型线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Haystack",
+    "repo": "deepset-ai/haystack",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "AI应用框架",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Huginn",
+    "repo": "huginn/huginn",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "自动化代理系统",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "IP-Adapter",
+    "repo": "tencent-ailab/IP-Adapter",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "图像提示适配器",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "KrillinAI",
+    "repo": "krillinai/KrillinAI",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "视频翻译本地化工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "LangChain",
+    "repo": "langchain-ai/langchain",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "LLM应用框架(非独立软件)",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Langflow",
+    "repo": "langflow-ai/langflow",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "可视化AI流程搭建",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "LlamaIndex",
+    "repo": "run-llama/llama_index",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "RAG数据框架",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "LTX-Video",
+    "repo": "Lightricks/LTX-Video",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "文生视频模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "MediaPipe",
+    "repo": "google-ai-edge/mediapipe",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "跨平台ML感知框架",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "MetaGPT",
+    "repo": "FoundationAgents/MetaGPT",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "多智能体框架",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "MLC LLM",
+    "repo": "mlc-ai/mlc-llm",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "本地大模型部署引擎",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Mochi 1",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "文生视频模型线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "MODNet",
+    "repo": "ZHKKKe/MODNet",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "人像抠图模型",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Musubi Tuner",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "视频模型训练线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "NMKD Stable Diffusion GUI",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "SD离线图形界面",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Old Photo Restoration",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "老照片修复线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "OneTrainer",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "AI模型训练工具线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "ONNX Runtime",
+    "repo": "microsoft/onnxruntime",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "模型推理运行时",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "OpenAI Translator",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "划词翻译桌面工具线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "OpenVINO",
+    "repo": "openvinotoolkit/openvino",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "英特尔推理工具包",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Paraformer 工具",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "语音识别模型线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Real-CUGAN GUI",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "动漫超分工具线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Recordly",
+    "repo": null,
+    "platform": "抖音",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "带自动缩放的录屏工具",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "RestoreFormer",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "人脸修复线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Robust Video Matting",
+    "repo": "PeterL1n/RobustVideoMatting",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "视频抠像工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Roo Code",
+    "repo": "RooCodeInc/Roo-Code",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "VS Code AI编程代理",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Semantic Kernel",
+    "repo": "microsoft/semantic-kernel",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "AI编排SDK",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "SGLang",
+    "repo": "sgl-project/sglang",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "大模型推理框架",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "SimpleTuner",
+    "repo": "bghira/SimpleTuner",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "扩散模型微调工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "SWE-agent",
+    "repo": "SWE-agent/SWE-agent",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "AI修代码代理",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "TensorRT-LLM",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "大模型推理线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "vLLM",
+    "repo": "vllm-project/vllm",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "大模型推理服务(以Linux为主)",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "Whisper 字幕生成器",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "自动字幕生成线索",
+    "open_source_guess": "unknown",
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "WhisperX",
+    "repo": "m-bain/whisperX",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "AI工具",
+    "desc": "带说话人分离的转录工具",
+    "open_source_guess": true,
+    "note": "AI工具抖音/B站推荐与公开汇总线索"
+  },
+  {
+    "name": "BookStack",
+    "repo": "BookStackApp/BookStack",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "办公学习",
+    "desc": "自托管文档Wiki",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Docmost",
+    "repo": "docmost/docmost",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "办公学习",
+    "desc": "协作文档平台",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Mnemosyne",
+    "repo": "mnemosyne-proj/mnemosyne",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "办公学习",
+    "desc": "记忆卡片工具",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Outline",
+    "repo": "outline/outline",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "办公学习",
+    "desc": "团队知识库(自托管)",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Quarkdown",
+    "repo": "iamgio/quarkdown",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "办公学习",
+    "desc": "Markdown排版工具",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "TiddlyWiki",
+    "repo": "TiddlyWiki/TiddlyWiki5",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "办公学习",
+    "desc": "单文件知识库",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "VNote",
+    "repo": "vnotex/vnote",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "办公学习",
+    "desc": "Markdown笔记工具",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Wiki.js",
+    "repo": "requarks/wiki",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "办公学习",
+    "desc": "自托管Wiki",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "ArmorPaint",
+    "repo": "armory3d/armorpaint",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "图片设计",
+    "desc": "3D纹理绘制",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Hoppscotch",
+    "repo": "hoppscotch/hoppscotch",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "开发工具",
+    "desc": "API调试工具",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Java JDK Temurin",
+    "repo": "adoptium/temurin-build",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开发工具",
+    "desc": "OpenJDK发行版",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "NetBeans",
+    "repo": "apache/netbeans",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开发工具",
+    "desc": "Java IDE",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Qt Creator",
+    "repo": "qt-creator/qt-creator",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开发工具",
+    "desc": "Qt开发IDE",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "Armagetron Advanced",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "光轮摩托竞技游戏",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "AssaultCube",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "轻量FPS游戏",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "BoilR",
+    "repo": "PhilipK/BoilR",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "把其他平台游戏同步到Steam",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Bottles",
+    "repo": "bottlesdevs/Bottles",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "Wine前缀管理(以Linux为主,Windows版待核)",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "BZFlag",
+    "repo": "BZFlag-Dev/bzflag",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "坦克对战游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Cartridges",
+    "repo": "kra-mo/cartridges",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "游戏启动器(以Linux为主)",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Cataclysm: Bright Nights",
+    "repo": "cataclysmbnteam/Cataclysm-BN",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "末日生存Roguelike分支",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "EmuDeck",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "模拟器一键配置工具(以Linux/掌机为主)",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Endless Sky 插件 Endless Sky HD",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "太空游戏高清插件线索",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "FreeOrion",
+    "repo": "freeorion/freeorion",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "太空4X策略游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "gogdl",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "GOG下载工具线索",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Kirikiri / krkrz",
+    "repo": "krkrz/krkrz",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "吉里吉里视觉小说引擎",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "LinCity-NG",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "城市模拟游戏",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "MegaGlest",
+    "repo": "MegaGlest/megaglest-source",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "奇幻即时战略游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Minetest 游戏 MineClone2",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "Luanti游戏包线索",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Minigalaxy",
+    "repo": "sharkwouter/minigalaxy",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "GOG客户端(以Linux为主)",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Naev",
+    "repo": "naev/naev",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "太空贸易战斗游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "ONScripter",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "视觉小说引擎运行器",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Oolite",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "精英式太空游戏",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Open Surge",
+    "repo": "alemart/opensurge",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "横版平台游戏引擎",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "OpenArena",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "雷神之锤式竞技场FPS",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "OpenCity",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "城市建造模拟",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "OpenGamepadUI",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "掌机游戏界面线索",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "OpenRA 模组 Combined Arms",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "红警引擎模组线索",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "PCem",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "老式PC模拟器",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Pingus",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "旅鼠式益智游戏",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Pioneer",
+    "repo": "pioneerspacesim/pioneer",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "太空模拟游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Playnite 插件 PlayState",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "游戏库状态插件线索",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Rare",
+    "repo": "Dummerle/Rare",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "Epic游戏图形启动器",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Red Eclipse",
+    "repo": "redeclipse/base",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "竞技场FPS",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "RMG",
+    "repo": "Rosalie241/RMG",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "N64模拟器前端",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "RomM",
+    "repo": "rommapp/romm",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "自托管ROM游戏库管理",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Sauerbraten",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "Cube2引擎FPS",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "SGDBoop",
+    "repo": "SteamGridDB/SGDBoop",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "Steam游戏封面一键应用",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Simutrans",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "运输模拟游戏",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Solarus",
+    "repo": "solarus-games/solarus",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "2D动作RPG引擎",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Speed Dreams",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "赛车模拟游戏",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Steam Achievement Manager",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "Steam成就管理工具(灰区,需核实合规)",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Steam ROM Manager",
+    "repo": "SteamGridDB/steam-rom-manager",
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "把ROM加入Steam库",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Stunt Rally",
+    "repo": "stuntrally/stuntrally",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "特技拉力赛车游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "TORCS",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "开源赛车模拟",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Tyranor Next",
+    "repo": null,
+    "platform": "B站",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "安卓Galgame启动器(Windows版待核,可能淘汰)",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Unknown Horizons",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "殖民经营模拟",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Widelands",
+    "repo": "widelands/widelands",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "定居者式策略游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "World of Padman",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "卡通FPS游戏",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "YukiHub",
+    "repo": null,
+    "platform": "B站",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "Galgame管理启动器(平台待核)",
+    "open_source_guess": "unknown",
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "Zero-K",
+    "repo": "ZeroK-RTS/Zero-K",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "开源游戏",
+    "desc": "即时战略游戏",
+    "open_source_guess": true,
+    "note": "模拟器/开源游戏公开汇总与B站推荐线索"
+  },
+  {
+    "name": "DocFetcher",
+    "repo": "docfetcher/docfetcher",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "效率工具",
+    "desc": "文档全文搜索",
+    "open_source_guess": true,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "dupeGuru",
+    "repo": "arsenetar/dupeguru",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "效率工具",
+    "desc": "重复文件查找",
+    "open_source_guess": true,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "Password Safe",
+    "repo": "pwsafe/pwsafe",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "效率工具",
+    "desc": "本地密码库",
+    "open_source_guess": true,
+    "note": "效率神器抖音/B站与公开汇总线索;闭源项待淘汰核实"
+  },
+  {
+    "name": "7tsp GUI",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "系统图标包应用工具(改DLL,风险高)",
+    "open_source_guess": "unknown",
+    "note": "图标包汇总出现,闭源/改系统文件需谨慎"
+  },
+  {
+    "name": "Aero Dock",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "带实时预览与搜索的Windows Dock",
+    "open_source_guess": "unknown",
+    "note": "Dock替代汇总出现,repo待核实"
+  },
+  {
+    "name": "AnchorDock",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "支持x64/ARM64的Windows Dock",
+    "open_source_guess": "unknown",
+    "note": "Dock替代汇总出现,repo待核实"
+  },
+  {
+    "name": "Appetizer",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "便携式Dock启动器",
+    "open_source_guess": "unknown",
+    "note": "Dock汇总出现"
+  },
+  {
+    "name": "AutoWall",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "自动壁纸切换工具",
+    "open_source_guess": "unknown",
+    "note": "美化汇总线索,repo待核实"
+  },
+  {
+    "name": "Cedro Modern Dock",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "带窗口预览的现代Dock",
+    "open_source_guess": "unknown",
+    "note": "Dock替代汇总出现,repo待核实"
+  },
+  {
+    "name": "Circle Dock",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "环形启动器(老牌停更)",
+    "open_source_guess": "unknown",
+    "note": "Dock汇总出现"
+  },
+  {
+    "name": "DeskMakeover",
+    "repo": "nicepkg/deskmakeover",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "桌面图标风格一键换装与还原",
+    "open_source_guess": true,
+    "note": "图标美化搜索出现,自述MIT"
+  },
+  {
+    "name": "Desktop Dock",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "RocketDock替代Dock,可导入旧配置",
+    "open_source_guess": "unknown",
+    "note": "Dock替代汇总出现,repo待核实"
+  },
+  {
+    "name": "Dynamic Theme",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "Windows动态主题/壁纸轮换",
+    "open_source_guess": "unknown",
+    "note": "商店美化线索,repo待核实"
+  },
+  {
+    "name": "Jackal Client",
+    "repo": null,
+    "platform": "B站",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "Windows美化工具箱,灵动岛/歌词",
+    "open_source_guess": "unknown",
+    "note": "B站视频出现,有Free/Pro,许可证待核"
+  },
+  {
+    "name": "Pexelicons",
+    "repo": "vinodjangid07/Pexelicons",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "Windows文件夹图标集(ICO)",
+    "open_source_guess": true,
+    "note": "图标搜索出现,非独立软件可能淘汰"
+  },
+  {
+    "name": "SliderDock",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "滑块式Dock启动器",
+    "open_source_guess": "unknown",
+    "note": "Dock汇总出现"
+  },
+  {
+    "name": "SmartTaskbar",
+    "repo": "Oliviaophia/SmartTaskbar",
+    "platform": "B站",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "任务栏自动隐藏增强",
+    "open_source_guess": true,
+    "note": "B站必装清单简介出现"
+  },
+  {
+    "name": "WacOS",
+    "repo": null,
+    "platform": "双平台",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "macOS风格桌面美化套件",
+    "open_source_guess": "unknown",
+    "note": "上轮审计候选,许可证待核"
+  },
+  {
+    "name": "Windows Folder Icon Tool",
+    "repo": "Rk85783/windows-folder-icon-tool",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "右键给文件夹换图标的脚本工具",
+    "open_source_guess": true,
+    "note": "图标搜索出现,MIT"
+  },
+  {
+    "name": "Windows Notch Overlay",
+    "repo": null,
+    "platform": "B站",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "仿Mac刘海/灵动岛覆盖层",
+    "open_source_guess": "unknown",
+    "note": "B站汉化分享帖出现,原作者与repo待核实"
+  },
+  {
+    "name": "WinLaunch",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "Launchpad风格启动台",
+    "open_source_guess": "unknown",
+    "note": "Dock汇总出现"
+  },
+  {
+    "name": "WitchDrawer",
+    "repo": null,
+    "platform": "B站",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "桌面美化抽屉工具,高刷动画多主题",
+    "open_source_guess": "unknown",
+    "note": "B站推荐标题线索出现,repo待核实"
+  },
+  {
+    "name": "XWindows Dock",
+    "repo": null,
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "mac风格Dock(老牌)",
+    "open_source_guess": "unknown",
+    "note": "Dock汇总出现"
+  },
+  {
+    "name": "奶娃工作台 Naiwa",
+    "repo": "SXQT-KING/Naiwa-Windows-Toolkit",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "桌面美化",
+    "desc": "桌面小组件/Dock/灵动岛/动态壁纸工具箱",
+    "open_source_guess": true,
+    "note": "桌面美化搜索出现"
+  },
+  {
+    "name": "Clonezilla",
+    "repo": "stevenshiau/clonezilla",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "系统工具",
+    "desc": "磁盘克隆系统",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "Debloat Windows 10",
+    "repo": "W4RH4WK/Debloat-Windows-10",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "系统工具",
+    "desc": "Win10精简脚本集",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "DriverStore Explorer",
+    "repo": "lostindark/DriverStoreExplorer",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "系统工具",
+    "desc": "驱动存储管理",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "GParted",
+    "repo": "gparted/gparted",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "系统工具",
+    "desc": "分区编辑器(以Linux为主)",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "mitmproxy",
+    "repo": "mitmproxy/mitmproxy",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "系统工具",
+    "desc": "中间人代理抓包",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "Rescuezilla",
+    "repo": "rescuezilla/rescuezilla",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "系统工具",
+    "desc": "图形化磁盘克隆",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "Sing-box",
+    "repo": "SagerNet/sing-box",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "系统工具",
+    "desc": "代理核心(翻墙用途风险)",
+    "open_source_guess": true,
+    "note": "系统/硬件工具公开推荐线索;闭源与代理类待淘汰"
+  },
+  {
+    "name": "Headscale",
+    "repo": "juanfont/headscale",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "网络通讯",
+    "desc": "自托管组网控制面",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  },
+  {
+    "name": "vokoscreenNG",
+    "repo": "vkohaupt/vokoscreenNG",
+    "platform": "其他",
+    "mentions": 1,
+    "category": "视频剪辑",
+    "desc": "开源录屏工具",
+    "open_source_guess": true,
+    "note": "装机/办公/影音/开发公开汇总与平台推荐线索"
+  }
+]

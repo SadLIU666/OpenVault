@@ -13,7 +13,7 @@ const isPreview = !invoke;
 /* ---------------- 常量 ---------------- */
 
 const CATEGORIES = ["AI工具", "视频剪辑", "图片设计", "效率工具", "办公学习", "影音播放", "开发工具", "桌面美化", "开源游戏", "系统工具", "网络通讯"];
-const APP_VERSION = "0.4.0";
+const APP_VERSION = "0.5.0";
 // 目录里 category 写法未必与导航完全一致，用关键词兜底匹配
 const CATEGORY_KEYWORDS = {
   "AI工具": ["ai", "人工智能", "大模型"],
@@ -30,7 +30,10 @@ const CATEGORY_KEYWORDS = {
 };
 
 const NAV_ITEMS = [
+  { group: "发现" },
   { page: "discover", label: "热门发现", icon: "compass" },
+  { page: "bundles", label: "装机套装", icon: "download" },
+  { group: "分类" },
   { page: "AI工具", label: "AI工具", icon: "sparkles" },
   { page: "视频剪辑", label: "视频剪辑", icon: "clapper" },
   { page: "图片设计", label: "图片设计", icon: "image" },
@@ -42,7 +45,8 @@ const NAV_ITEMS = [
   { page: "开源游戏", label: "开源游戏", icon: "gamepad" },
   { page: "系统工具", label: "系统工具", icon: "wrench" },
   { page: "网络通讯", label: "网络通讯", icon: "chat" },
-  { sep: true },
+  { group: "我的" },
+  { page: "favorites", label: "我的收藏", icon: "sparkles" },
   { page: "installed", label: "已安装", icon: "checkBox" },
   { page: "downloads", label: "下载管理", icon: "download" },
   { page: "settings", label: "设置", icon: "gear" },
@@ -87,11 +91,73 @@ let catalog = { version: "", generated: "", apps: [] };
 let apps = [];
 let appById = new Map();
 let catalogLoadError = "";
-let settings = { defaultDir: "", mirrorMode: "auto", mirror: "" };
+let settings = { defaultDir: "", mirrorMode: "auto", mirror: "", updateMirrorMode: "auto", updateMirror: "" };
 let installed = {};
 let mirrors = [];
 let page = "discover";
 let query = "";
+let zhOnly = false;        // 只看中文软件筛选
+let sortMode = "stars";    // stars|trending|size|updated|name
+let filterPortable = false, filterInstalled = false, filterNoWizard = false;
+let density = localStorage.getItem("ov-density") || "card";
+let themeMode = localStorage.getItem("ov-theme") || "warm";
+let glassLevel = Number(localStorage.getItem("ov-glass") || 100);
+let favorites = new Set(JSON.parse(localStorage.getItem("ov-favorites") || "[]"));
+let searchHistory = JSON.parse(localStorage.getItem("ov-search-history") || "[]");
+let bundleQueue = null;    // {bundle, ids, idx, results, cancelled}
+function saveFavorites() { localStorage.setItem("ov-favorites", JSON.stringify([...favorites])); }
+function toggleFavorite(id) {
+  if (favorites.has(id)) favorites.delete(id); else favorites.add(id);
+  saveFavorites(); renderAll();
+  if (drawerAppId === id) renderDrawer();
+}
+const BUNDLES = [
+  { id: "newbie", name: "新手必备套装", desc: "装机第一天就用得上的基础工具",
+    ids: ["7-zip", "notepad-plus-plus", "sharex", "ditto", "quicklook", "powertoys", "localsend", "peazip"] },
+  { id: "desktop", name: "桌面美化套装", desc: "任务栏、壁纸、窗口与启动器一次配齐",
+    ids: ["translucenttb", "rainmeter", "lively-wallpaper", "windhawk", "roundedtb", "glazewm", "seelen-ui"] },
+  { id: "gamer", name: "游戏玩家套装", desc: "启动器、Mod 管理、存档备份与超分",
+    ids: ["playnite", "heroic", "prism-launcher", "mod-organizer-2", "magpie", "ludusavi"] },
+  { id: "ai", name: "AI 工具套装", desc: "本地大模型、AI 客户端与 OCR",
+    ids: ["ollama", "cherry-studio", "umi-ocr", "anythingllm", "upscayl"] },
+];
+const ALIAS_KEYWORDS = [
+  ["灵动岛", ["灵动岛", "dynamic island", "atoll", "刘海"]],
+  ["任务栏", ["任务栏", "taskbar", "translucenttb", "roundedtb"]],
+  ["截图", ["截图", "sharex", "snip", "screenshot", "greenshot"]],
+  ["录屏", ["录屏", "obs", "screen recorder", "录制"]],
+  ["壁纸", ["壁纸", "wallpaper", "lively"]],
+  ["剪贴板", ["剪贴板", "ditto", "clipboard", "copyq"]],
+  ["启动器", ["启动器", "launcher", "flow launcher", "ueli"]],
+  ["模拟器", ["模拟器", "emulator", "pcsx2", "ppsspp", "dolphin"]],
+  ["大模型", ["大模型", "ollama", "llm", "本地模型"]],
+  ["笔记", ["笔记", "note", "思源", "joplin", "logseq"]],
+  ["解压", ["解压", "7-zip", "peazip", "压缩"]],
+  ["下载", ["下载", "motrix", "qbittorrent", "aria2"]],
+];
+const PINYIN = {"灵":"ling","动":"dong","岛":"dao","任":"ren","务":"wu","栏":"lan","截":"jie","图":"tu","录":"lu","屏":"ping","壁":"bi","纸":"zhi","剪":"jian","贴":"tie","板":"ban","启":"qi","模":"mo","拟":"ni","器":"qi","大":"da","型":"xing","笔":"bi","记":"ji","解":"jie","压":"ya","下":"xia","载":"zai","桌":"zhuo","面":"mian","美":"mei","化":"hua","游":"you","戏":"xi","开":"kai","源":"yuan","软":"ruan","件":"jian","工":"gong","具":"ju","效":"xiao","率":"lv","办":"ban","公":"gong","学":"xue","习":"xi","影":"ying","音":"yin","播":"bo","放":"fang","视":"shi","频":"pin","辑":"ji","图":"tu","片":"pian","设":"she","计":"ji","系":"xi","统":"tong","网":"wang","络":"luo","通":"tong","讯":"xun","发":"fa","现":"xian","热":"re","门":"men","中":"zhong","文":"wen","思":"si","源":"yuan","输":"shu","入":"ru","法":"fa","浏":"liu","览":"lan","邮":"you","箱":"xiang","聊":"liao","天":"tian","会":"hui","议":"yi","远":"yuan","程":"cheng","文":"wen","档":"dang","阅":"yue","读":"du","翻":"fan","译":"yi","词":"ci","典":"dian","音":"yin","乐":"le","电":"dian","影":"ying","照":"zhao","相":"xiang","机":"ji","绘":"hui","画":"hua","编":"bian","程":"cheng","代":"dai","码":"ma","终":"zhong","端":"duan","数":"shu","据":"ju","库":"ku","清":"qing","理":"li","驱":"qu","动":"dong","硬":"ying","件":"jian","监":"jian","控":"kong","备":"bei","份":"fen","同":"tong","步":"bu","云":"yun","盘":"pan","密":"mi","码":"ma","安":"an","全":"quan","杀":"sha","毒":"du","防":"fang","火":"huo","墙":"qiang"};
+function pinyinOf(text) {
+  let full = "", initials = "";
+  for (const ch of String(text || "")) {
+    const py = PINYIN[ch];
+    if (py) { full += py; initials += py[0]; }
+    else if (/[a-z0-9]/i.test(ch)) { full += ch.toLowerCase(); initials += ch.toLowerCase(); }
+  }
+  return { full, initials };
+}
+function appKeywords(app) {
+  const parts = [app.name, app.desc, app.repo, app.category, app.keywords || ""];
+  for (const [alias, words] of ALIAS_KEYWORDS) {
+    if (words.some((w) => parts.join(" ").toLowerCase().includes(w.toLowerCase()))) parts.push(alias);
+  }
+  return parts.join(" ");
+}
+function applyTheme() {
+  document.documentElement.dataset.theme = themeMode;
+  document.documentElement.style.setProperty("--glass-strength", String(glassLevel / 100));
+  localStorage.setItem("ov-theme", themeMode);
+  localStorage.setItem("ov-glass", String(glassLevel));
+}
 let updates = new Map();       // id -> {latestVersion, hasUpdate, error}
 let tasks = [];                // 下载历史（前端内存）
 let activeTask = null;
@@ -229,7 +295,7 @@ async function loadData() {
       catalogLoadError = "预览模式未找到 catalog.json（" + errText(e) + "）。目录文件就绪后刷新即可看到真实软件列表；正式版由应用内置目录加载。";
     }
     applyState({
-      settings: { defaultDir: "D:\\开源软件", mirrorMode: "auto", mirror: "" },
+      settings: { defaultDir: "D:\\开源软件", mirrorMode: "auto", mirror: "", updateMirrorMode: "auto", updateMirror: "" },
       installed: {},
       mirrors: [
         { name: "直连 GitHub", prefix: "" },
@@ -249,6 +315,9 @@ function applyState(state) {
       defaultDir: state.settings.defaultDir || "",
       mirrorMode: state.settings.mirrorMode === "manual" ? "manual" : "auto",
       mirror: state.settings.mirror || "",
+      updateMirrorMode: ["official", "manual"].includes(state.settings.updateMirrorMode)
+        ? state.settings.updateMirrorMode : "auto",
+      updateMirror: state.settings.updateMirror || "",
     };
   }
   installed = state.installed || {};
@@ -268,6 +337,8 @@ async function refreshState() {
 
 function navCount(p) {
   if (p === "discover") return apps.length;
+  if (p === "favorites") return favorites.size;
+  if (p === "bundles") return BUNDLES.length;
   if (p === "installed") return Object.keys(installed).length;
   if (p === "downloads") return tasks.length;
   if (p === "settings") return null;
@@ -276,8 +347,15 @@ function navCount(p) {
 
 function renderNav() {
   const nav = $("#nav");
-  nav.querySelectorAll(".nav-item,.nav-sep").forEach((el) => el.remove());
+  nav.querySelectorAll(".nav-item,.nav-sep,.nav-group").forEach((el) => el.remove());
   for (const item of NAV_ITEMS) {
+    if (item.group) {
+      const g = document.createElement("div");
+      g.className = "nav-group";
+      g.textContent = item.group;
+      nav.appendChild(g);
+      continue;
+    }
     if (item.sep) {
       const sep = document.createElement("div");
       sep.className = "nav-sep";
@@ -327,12 +405,77 @@ function renderChips() {
     '<button type="button" class="chip' + (page === it.page ? " active" : "") +
     '" data-chip="' + esc(it.page) + '" role="tab" aria-selected="' + (page === it.page) + '">' +
     esc(it.label) + "</button>"
-  ).join("");
+  ).join("") +
+    '<button type="button" class="chip chip-zh' + (zhOnly ? " active" : "") +
+    '" id="zhOnlyChip" aria-pressed="' + zhOnly + '">只看中文软件</button>';
   wrap.querySelectorAll("[data-chip]").forEach((el) => {
     el.addEventListener("click", () => { page = el.dataset.chip; renderAll(); });
   });
+  const zhChip = wrap.querySelector("#zhOnlyChip");
+  if (zhChip) zhChip.addEventListener("click", () => { zhOnly = !zhOnly; renderAll(); });
+  wrap.insertAdjacentHTML("beforeend",
+    '<span class="chip-sep"></span>' +
+    [["filterPortable", "只看便携版", filterPortable],
+     ["filterInstalled", "只看已安装", filterInstalled],
+     ["filterNoWizard", "隐藏需向导", filterNoWizard]].map(([k, label, on]) =>
+      '<button type="button" class="chip' + (on ? " active" : "") +
+      '" data-filter="' + k + '" aria-pressed="' + on + '">' + label + "</button>").join("") +
+    '<select class="chip-select" id="sortSelect" aria-label="排序方式">' +
+    [["stars", "星标最高"], ["trending", "增星最快"], ["size", "体积最小"],
+     ["updated", "最近更新"], ["name", "名称排序"]].map(([v, label]) =>
+      '<option value="' + v + '"' + (sortMode === v ? " selected" : "") + ">" + label + "</option>").join("") +
+    "</select>" +
+    '<button type="button" class="chip" id="densityBtn">' +
+    (density === "card" ? "小列表视图" : "大卡片视图") + "</button>");
+  wrap.querySelectorAll("[data-filter]").forEach((el) => {
+    el.addEventListener("click", () => {
+      if (el.dataset.filter === "filterPortable") filterPortable = !filterPortable;
+      if (el.dataset.filter === "filterInstalled") filterInstalled = !filterInstalled;
+      if (el.dataset.filter === "filterNoWizard") filterNoWizard = !filterNoWizard;
+      renderAll();
+    });
+  });
+  const sortSel = wrap.querySelector("#sortSelect");
+  if (sortSel) sortSel.addEventListener("change", () => { sortMode = sortSel.value; renderAll(); });
+  const densBtn = wrap.querySelector("#densityBtn");
+  if (densBtn) densBtn.addEventListener("click", () => {
+    density = density === "card" ? "list" : "card";
+    localStorage.setItem("ov-density", density);
+    renderAll();
+  });
 }
 
+function renderSearchPanel() {
+  const panel = $("#searchPanel");
+  if (!panel) return;
+  const hot = ["灵动岛", "任务栏", "截图", "录屏", "壁纸", "大模型", "模拟器", "笔记"];
+  const show = document.activeElement === $("#searchInput") || !!query;
+  panel.hidden = !show;
+  if (!show) return;
+  panel.innerHTML =
+    '<span class="search-panel-label">热门搜索</span>' +
+    hot.map((w) => '<button type="button" class="chip" data-search-word="' + esc(w) + '">' + esc(w) + "</button>").join("") +
+    (searchHistory.length
+      ? '<span class="search-panel-label">历史</span>' +
+        searchHistory.slice(0, 8).map((w) =>
+          '<button type="button" class="chip" data-search-word="' + esc(w) + '">' + esc(w) + "</button>").join("") +
+        '<button type="button" class="chip" id="clearHistoryBtn">清除历史</button>'
+      : "");
+  panel.querySelectorAll("[data-search-word]").forEach((el) => {
+    el.addEventListener("click", () => {
+      const input = $("#searchInput");
+      input.value = el.dataset.searchWord;
+      input.dispatchEvent(new Event("input"));
+      input.focus();
+    });
+  });
+  const clearBtn = panel.querySelector("#clearHistoryBtn");
+  if (clearBtn) clearBtn.addEventListener("click", () => {
+    searchHistory = [];
+    localStorage.removeItem("ov-search-history");
+    renderSearchPanel();
+  });
+}
 function renderToolbar() {
   const modeText = settings.mirrorMode === "manual"
     ? (settings.mirror || "手动选择")
@@ -347,16 +490,32 @@ function renderToolbar() {
 
 function visibleApps() {
   let list = apps.slice();
-  if (page !== "discover" && page !== "installed" && page !== "downloads") {
+  if (page === "favorites") list = list.filter((a) => favorites.has(a.id));
+  else if (page !== "discover" && page !== "installed" && page !== "downloads" && page !== "bundles") {
     list = list.filter((a) => appCategory(a) === page);
   }
+  if (zhOnly) list = list.filter((a) => ["原生中文", "官方中文", "社区汉化"].includes(a.zh));
+  if (filterPortable) list = list.filter((a) => String((a.install || {}).type || "").startsWith("portable"));
+  if (filterInstalled) list = list.filter((a) => isInstalled(a.id));
+  if (filterNoWizard) list = list.filter((a) => (a.install || {}).type !== "wizard");
   if (query) {
-    const q = query.toLowerCase();
-    list = list.filter((a) =>
-      [a.name, a.desc, a.repo, a.category].some((f) => String(f || "").toLowerCase().includes(q))
-    );
+    const q = query.toLowerCase().replace(/\s+/g, "");
+    list = list.filter((a) => {
+      const kw = appKeywords(a).toLowerCase();
+      if (kw.replace(/\s+/g, "").includes(q)) return true;
+      const py = pinyinOf(a.name + " " + (a.desc || ""));
+      return py.full.includes(q) || py.initials.includes(q);
+    });
   }
-  list.sort((a, b) => (Number(b.stars) || 0) - (Number(a.stars) || 0));
+  const trendVal = (a) => {
+    const m = String(a.trending || "").match(/[\d,]+/);
+    return m ? Number(m[0].replace(/,/g, "")) : 0;
+  };
+  if (sortMode === "size") list.sort((a, b) => ((a.asset || {}).size || 0) - ((b.asset || {}).size || 0));
+  else if (sortMode === "name") list.sort((a, b) => String(a.name).localeCompare(String(b.name), "zh"));
+  else if (sortMode === "trending") list.sort((a, b) => trendVal(b) - trendVal(a) || (b.stars || 0) - (a.stars || 0));
+  else if (sortMode === "updated") list.sort((a, b) => String(b.starsDate || "").localeCompare(String(a.starsDate || "")) || (b.stars || 0) - (a.stars || 0));
+  else list.sort((a, b) => (Number(b.stars) || 0) - (Number(a.stars) || 0));
   return list;
 }
 
@@ -377,10 +536,24 @@ function cardActionHTML(app) {
   return '<button type="button" class="btn btn-primary" data-action="install" data-id="' + esc(app.id) + '">一键安装</button>';
 }
 
+function typeInfoLabel(app) {
+  const t = (app.install || {}).type || "";
+  if (t.startsWith("portable")) return "便携版";
+  if (t === "wizard") return "需向导";
+  return "静默安装";
+}
 function cardHTML(app, idx) {
   const type = installType(app);
   const tags = ['<span class="tag">' + esc(appCategory(app)) + "</span>"];
   if (app.trending) tags.push('<span class="tag tag-trending">近期热门 ' + esc(app.trending) + "</span>");
+  if (app.source) tags.push('<span class="tag tag-source">' + esc(app.source) + "</span>");
+  if (["原生中文", "官方中文", "社区汉化"].includes(app.zh)) {
+    tags.push('<span class="tag tag-zh">中文</span>');
+  }
+  tags.push('<span class="tag">' + esc(typeInfoLabel(app)) + "</span>");
+  if (((app.asset || {}).size || 0) > 500 * 1024 * 1024) {
+    tags.push('<span class="tag tag-big">大体积 ' + esc(fmtSize(app.asset.size)) + "</span>");
+  }
   if (type === "wizard" && !isInstalled(app.id)) tags.push('<span class="tag tag-wizard">需向导安装</span>');
   if (isInstalled(app.id)) {
     tags.push('<span class="tag tag-installed">' + (hasUpdate(app.id) ? "有更新" : "已安装") + "</span>");
@@ -389,7 +562,11 @@ function cardHTML(app, idx) {
     '<article class="card" data-card="' + esc(app.id) + '" style="animation-delay:' + Math.min(idx * 35, 420) + 'ms" tabindex="0" role="button" aria-label="' + esc(app.name) + ' 详情">' +
       '<div class="card-top">' + iconHTML(app) +
         "<div><div class=\"card-name\">" + esc(app.name) + "</div>" +
-        '<div class="card-stars"><span class="star">★</span> ' + fmtStars(app.stars) + "</div></div>" +
+        '<div class="card-stars"><span class="star">★</span> ' + fmtStars(app.stars) +
+        (hasUpdate(app.id) ? '<span class="update-dot" title="有新版本"></span>' : "") + "</div></div>" +
+      '<button type="button" class="fav-btn' + (favorites.has(app.id) ? " on" : "") +
+      '" data-action="favorite" data-id="' + esc(app.id) + '" aria-label="收藏">' +
+      (favorites.has(app.id) ? "★" : "☆") + "</button>" +
       "</div>" +
       '<p class="card-desc">' + esc(app.desc || "") + "</p>" +
       '<div class="card-meta">' + tags.join("") + "</div>" +
@@ -399,10 +576,66 @@ function cardHTML(app, idx) {
   );
 }
 
+function sectionHTML(title, items, targetPage) {
+  if (!items.length) return "";
+  return '<section class="discover-section"><div class="section-head"><h2>' + esc(title) +
+    '</h2><button type="button" class="btn btn-ghost btn-small" data-goto="' +
+    esc(targetPage) + '">查看全部</button></div>' +
+    '<div class="section-row">' + items.slice(0, 15).map(cardHTML).join("") + "</div></section>";
+}
+function bundleHTML() {
+  return '<div class="bundle-grid">' + BUNDLES.map((b) => {
+    const members = b.ids.map((id) => appById.get(id)).filter(Boolean);
+    const total = members.reduce((sum, a) => sum + ((a.asset || {}).size || 0), 0);
+    const done = members.filter((a) => isInstalled(a.id)).length;
+    return '<article class="bundle-card"><h3>' + esc(b.name) + "</h3><p>" + esc(b.desc) +
+      '</p><p class="bundle-meta">' + members.length + " 款 · 共 " + esc(fmtSize(total)) +
+      " · 已装 " + done + "/" + members.length + '</p><div class="bundle-members">' +
+      members.map((a) =>
+        '<label class="bundle-member"><input type="checkbox" data-bundle-member="' +
+        esc(b.id) + '" value="' + esc(a.id) + '"' +
+        (isInstalled(a.id) ? " disabled" : " checked") + "> " + esc(a.name) +
+        (isInstalled(a.id) ? "（已装）" : "") + "</label>").join("") +
+      '</div><button type="button" class="btn btn-primary" data-bundle-install="' +
+      esc(b.id) + '">一键安装所选</button></article>';
+  }).join("") + "</div>" +
+  (bundleQueue
+    ? '<div class="bundle-queue">套装队列：' + esc(bundleQueue.name) + " " +
+      bundleQueue.idx + "/" + bundleQueue.ids.length +
+      ' <button type="button" class="btn btn-ghost btn-small" id="bundleCancelBtn">取消队列</button></div>'
+    : "");
+}
 function renderGrid() {
-  const list = visibleApps();
   const grid = $("#grid");
   const empty = $("#gridEmpty");
+  grid.className = "grid" + (density === "list" ? " grid-list" : "");
+  if (page === "bundles") {
+    grid.innerHTML = bundleHTML();
+    empty.hidden = true;
+    bindGridActions(grid);
+    return;
+  }
+  if (page === "discover" && !query && !zhOnly && !filterPortable &&
+      !filterInstalled && !filterNoWizard && sortMode === "stars") {
+    const byStars = apps.slice().sort((a, b) => (b.stars || 0) - (a.stars || 0));
+    const trending = apps.filter((a) => a.trending)
+      .sort((a, b) => String(b.trending).localeCompare(String(a.trending)));
+    const zhApps = byStars.filter((a) =>
+      ["原生中文", "官方中文", "社区汉化"].includes(a.zh));
+    grid.innerHTML =
+      sectionHTML("近期热门", trending.length ? trending : byStars, "discover") +
+      sectionHTML("中文软件精选", zhApps, "discover") +
+      sectionHTML("桌面美化", byStars.filter((a) => appCategory(a) === "桌面美化"), "桌面美化") +
+      sectionHTML("开源游戏", byStars.filter((a) => appCategory(a) === "开源游戏"), "开源游戏") +
+      sectionHTML("AI工具", byStars.filter((a) => appCategory(a) === "AI工具"), "AI工具") +
+      '<section class="discover-section"><div class="section-head"><h2>装机套装</h2>' +
+      '<button type="button" class="btn btn-ghost btn-small" data-goto="bundles">查看全部</button></div>' +
+      bundleHTML() + "</section>";
+    empty.hidden = true;
+    bindGridActions(grid);
+    return;
+  }
+  const list = visibleApps();
   grid.innerHTML = list.map(cardHTML).join("");
   if (list.length === 0) {
     empty.hidden = false;
@@ -413,9 +646,39 @@ function renderGrid() {
     } else {
       empty.innerHTML = '<div class="empty-title">这个分类暂时没有软件</div><p class="empty-text">目录更新后这里会自动出现新收录的软件。</p>';
     }
+    if (query) {
+      const recs = apps.slice().sort((a, b) => (b.stars || 0) - (a.stars || 0)).slice(0, 6);
+      empty.innerHTML += '<p class="empty-text">热门推荐：' +
+        recs.map((a) => esc(a.name)).join("、") + "</p>";
+    }
   } else {
     empty.hidden = true;
   }
+  bindGridActions(grid);
+}
+function bindGridActions(grid) {
+  grid.querySelectorAll("[data-goto]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.stopPropagation();
+      page = el.dataset.goto;
+      if (page === "discover") zhOnly = true;
+      renderAll();
+    });
+  });
+  grid.querySelectorAll("[data-bundle-install]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const bid = el.dataset.bundleInstall;
+      const ids = [...grid.querySelectorAll(
+        '[data-bundle-member="' + bid + '"]:checked')].map((c) => c.value);
+      startBundle(bid, ids);
+    });
+  });
+  const cancelBtn = grid.querySelector("#bundleCancelBtn");
+  if (cancelBtn) cancelBtn.addEventListener("click", () => {
+    if (bundleQueue) bundleQueue.cancelled = true;
+    toast("套装队列将在当前软件完成后停止");
+  });
 }
 
 function renderInstalled() {
@@ -457,6 +720,7 @@ function renderInstalled() {
 
 function taskStatusPill(task) {
   if (task.status === "running") return '<span class="status-pill running">' + esc(task.phase) + " " + Math.round(task.percent) + "%</span>";
+  if (task.status === "paused") return '<span class="status-pill">已暂停 ' + Math.round(task.percent) + "%</span>";
   if (task.status === "done") return '<span class="status-pill ok">已完成</span>';
   if (task.status === "cancelled") return '<span class="status-pill">已取消</span>';
   return '<span class="status-pill fail">失败</span>';
@@ -472,22 +736,29 @@ function renderDownloads() {
   }
   wrap.innerHTML = tasks.slice().reverse().map((task) => {
     const app = appById.get(task.id) || { id: task.id, name: task.name };
-    const sub = [fmtDate(task.startedAt), task.dir, task.message].filter(Boolean).join(" · ");
+    const eta = task.status === "running" && task.speed > 0 && task.percent > 0 && task.percent < 100
+      ? "剩余约 " + Math.max(1, Math.round((100 - task.percent) / task.percent *
+          (Date.now() - task.startedAt) / 1000)) + " 秒" : "";
+    const sub = [fmtDate(task.startedAt), task.dir, task.message,
+      task.status === "running" ? fmtSpeed(task.speed) : "", eta].filter(Boolean).join(" · ");
     return (
       '<div class="list-row">' + iconHTML(app) +
         '<div class="list-main"><div class="list-name">' + esc(task.name) + "</div>" +
         '<div class="list-sub">' + esc(sub) + "</div></div>" +
         taskStatusPill(task) +
         (task.status === "running"
-          ? '<div class="list-actions"><button type="button" class="btn-row-neutral btn-row-danger" data-action="cancel" data-id="' + esc(task.id) + '">取消</button></div>'
-          : "") +
+          ? '<div class="list-actions"><button type="button" class="btn-row-neutral" data-action="pause" data-id="' + esc(task.id) + '">暂停</button>' +
+            '<button type="button" class="btn-row-neutral btn-row-danger" data-action="cancel" data-id="' + esc(task.id) + '">取消</button></div>'
+          : task.status === "paused"
+            ? '<div class="list-actions"><button type="button" class="btn-row-neutral" data-action="resume" data-id="' + esc(task.id) + '">继续</button></div>'
+            : "") +
       "</div>"
     );
   }).join("");
 }
 
 function renderMain() {
-  const titles = { discover: "热门发现", installed: "已安装", downloads: "下载管理" };
+  const titles = { discover: "热门发现", installed: "已安装", downloads: "下载管理", favorites: "我的收藏", bundles: "装机套装" };
   let title = titles[page] || page;
   let sub = "";
   if (query && page !== "installed" && page !== "downloads") {
@@ -496,6 +767,10 @@ function renderMain() {
   } else if (page === "discover") {
     sub = "共 " + apps.length + " 款精选开源软件，按星标热度排序" +
       (catalog.generated ? " · 目录更新于 " + fmtDate(catalog.generated) : "");
+  } else if (page === "favorites") {
+    sub = "已收藏 " + favorites.size + " 款软件";
+  } else if (page === "bundles") {
+    sub = "勾选成员后排队顺序安装，失败自动跳过并汇总";
   } else if (page === "installed") {
     sub = "已安装 " + Object.keys(installed).length + " 款软件";
   } else if (page === "downloads") {
@@ -515,6 +790,7 @@ function renderMain() {
   if (page === "installed") renderInstalled();
   else if (page === "downloads") renderDownloads();
   else renderGrid();
+  renderSearchPanel();
 }
 
 function renderAll() {
@@ -571,7 +847,9 @@ function renderDrawer() {
       "<div><div class=\"detail-name\">" + esc(app.name) + "</div>" +
       '<div class="detail-stars"><span class="star">★</span> ' + fmtStars(app.stars) +
       (app.starsDate ? " · 星标数据 " + esc(fmtDate(app.starsDate)) : "") +
-      (app.trending ? " · 近期热门 " + esc(app.trending) : "") + "</div></div></div>" +
+      (app.trending ? " · 近期热门 " + esc(app.trending) : "") +
+      (app.source ? " · " + esc(app.source) : "") +
+      (app.zh ? " · 界面语言 " + esc(app.zh) : "") + "</div></div></div>" +
       '<button class="icon-btn" type="button" data-drawer-action="close" aria-label="关闭详情">' +
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>' +
     '<p class="detail-desc" style="margin-top:16px">' + esc(app.desc || "") + "</p>" +
@@ -595,7 +873,33 @@ function renderDrawer() {
       '<button class="btn btn-ghost" type="button" data-drawer-action="pick-dir">选择…</button></div>' +
       (rec ? '<p class="setting-hint">已安装版本 ' + esc(fmtVersion(rec.version || app.version)) + (rec.installedAt ? " · 安装于 " + esc(fmtDate(rec.installedAt)) : "") + "</p>" : "") +
     "</div>" +
+    (app.repo
+      ? '<div class="drawer-section"><div class="drawer-section-title">预览</div>' +
+        '<img class="detail-shot" alt="' + esc(app.name) + ' 预览图" loading="lazy" src="https://opengraph.githubassets.com/1/' +
+        esc(app.repo) + '"></div>'
+      : "") +
+    (app.zh
+      ? '<div class="drawer-section"><div class="drawer-section-title">中文界面</div>' +
+        '<p class="setting-hint">' + esc(
+          app.zh === "原生中文" ? "原生中文界面，打开即中文。"
+          : app.zh === "官方中文" ? "官方带简体中文，在软件设置里切换语言为简体中文即可。"
+          : app.zh === "社区汉化" ? "社区汉化：需按项目说明安装汉化包后显示中文。"
+          : "未确认中文界面，可能为英文界面。") + "</p></div>"
+      : "") +
+    (() => {
+      const similar = apps.filter((a) => a.id !== app.id && appCategory(a) === appCategory(app))
+        .sort((a, b) => (b.stars || 0) - (a.stars || 0)).slice(0, 4);
+      return similar.length
+        ? '<div class="drawer-section"><div class="drawer-section-title">同类推荐</div>' +
+          '<div class="similar-row">' + similar.map((a) =>
+            '<button type="button" class="similar-item" data-similar="' + esc(a.id) + '">' +
+            iconHTML(a) + "<span>" + esc(a.name) + "</span></button>").join("") +
+          "</div></div>"
+        : "";
+    })() +
     '<div class="drawer-actions">' + mainBtn +
+      '<button type="button" class="btn btn-ghost" data-drawer-action="favorite">' +
+      (favorites.has(app.id) ? "★ 已收藏" : "☆ 收藏") + "</button>" +
       (rec
         ? '<div class="drawer-actions-row">' +
             (upd && upd.hasUpdate
@@ -612,6 +916,11 @@ function renderDrawer() {
   $("#drawerBody").querySelectorAll("[data-drawer-action]").forEach((el) => {
     el.addEventListener("click", () => handleDrawerAction(el.dataset.drawerAction, el));
   });
+  $("#drawerBody").querySelectorAll("[data-similar]").forEach((el) => {
+    el.addEventListener("click", () => openDrawer(el.dataset.similar));
+  });
+  const shot = $("#drawerBody").querySelector(".detail-shot");
+  if (shot) shot.addEventListener("error", () => { shot.style.display = "none"; });
 }
 
 function infoCell(key, val) {
@@ -622,7 +931,8 @@ async function handleDrawerAction(action, el) {
   const app = appById.get(drawerAppId);
   if (action === "close") { closeDrawer(); return; }
   if (!app) return;
-  if (action === "repo") openExternal(app.repo);
+  if (action === "favorite") toggleFavorite(app.id);
+  else if (action === "repo") openExternal(app.repo);
   else if (action === "homepage") openExternal(app.homepage);
   else if (action === "open") launchApp(app);
   else if (action === "open-dir") openDirOf(app);
@@ -677,6 +987,26 @@ function renderSettings() {
     '<option value="' + esc(m.name) + '"' + (m.name === settings.mirror ? " selected" : "") + ">" + esc(m.name) + "</option>"
   ).join("");
   select.disabled = settings.mirrorMode !== "manual";
+  const updSel = $("#updateMirrorSelect");
+  if (updSel) {
+    const cur = settings.updateMirrorMode === "manual" ? "manual:" + settings.updateMirror
+      : settings.updateMirrorMode;
+    updSel.innerHTML =
+      '<option value="auto"' + (cur === "auto" ? " selected" : "") + ">自动测速（推荐，多线竞速）</option>" +
+      '<option value="official"' + (cur === "official" ? " selected" : "") + ">官方源（GitHub 直连）</option>" +
+      mirrors.filter((m) => m.prefix).map((m) =>
+        '<option value="manual:' + esc(m.name) + '"' +
+        (cur === "manual:" + m.name ? " selected" : "") + ">手动 · " + esc(m.name) +
+        "（" + esc(m.prefix.replace(/^https:\/\//, "").replace(/\/$/, "")) + "）</option>"
+      ).join("");
+  }
+  document.querySelectorAll("#themeSeg button").forEach((btn) => {
+    const selected = btn.dataset.theme === themeMode;
+    btn.classList.toggle("selected", selected);
+    btn.setAttribute("aria-checked", String(selected));
+  });
+  const range = $("#glassRange");
+  if (range) range.value = glassLevel;
   renderMirrorList();
   renderSelfUpdate();
 }
@@ -774,6 +1104,10 @@ function renderSelfUpdate() {
   checkBtn.textContent = selfUpdateBusy && !selfUpdateDownloading ? "检查中…" : "检查更新";
   cancelBtn.hidden = !selfUpdateDownloading;
   openDirBtn.hidden = !selfUpdateDir;
+  const lineEl = $("#selfUpdateLine");
+  const retryBtn = $("#selfUpdateAutoRetryBtn");
+  if (lineEl) { lineEl.hidden = true; lineEl.textContent = ""; }
+  if (retryBtn) retryBtn.hidden = true;
 
   if (!selfUpdate) {
     statusEl.className = "update-status";
@@ -804,6 +1138,27 @@ function renderSelfUpdate() {
     text += "（未校验）";
   }
   statusEl.textContent = text;
+  // 当前线路与各线结果
+  if (lineEl) {
+    const parts = [];
+    if (u.metaSource) {
+      parts.push("更新线路：" + u.metaSource +
+        (u.metaMs != null ? "，延迟 " + Math.round(u.metaMs) + "ms" : "") +
+        (u.metaTrust === "cross-checked" ? "（已与官方源交叉核对）"
+          : u.metaTrust === "mirror-unverified" ? "（校验值未能与官方核对）"
+          : u.metaTrust === "web" ? "（网页获取版本，无校验值）" : ""));
+    }
+    if (Array.isArray(u.attempts) && u.attempts.length &&
+        (u.status === "network-error" || u.status === "error")) {
+      parts.push(u.attempts.map((a) =>
+        a.name + "：" + (a.ok ? "可用" : a.detail || "失败")).join("；"));
+    }
+    if (parts.length) { lineEl.hidden = false; lineEl.textContent = parts.join("。"); }
+  }
+  if (retryBtn) {
+    retryBtn.hidden = !((u.status === "network-error" || u.status === "error") &&
+      settings.updateMirrorMode !== "auto" && !selfUpdateBusy);
+  }
   if (u.notes) {
     notesEl.hidden = false;
     notesEl.textContent = u.notes;
@@ -1133,7 +1488,7 @@ function phaseLabel(phase) {
 async function startInstall(app, dir) {
   if (activeTask && activeTask.status === "running") {
     toast("已有安装任务进行中，请等它完成");
-    return;
+    return false;
   }
   const task = {
     id: app.id, name: app.name, dir: dir,
@@ -1146,18 +1501,34 @@ async function startInstall(app, dir) {
   renderAll();
 
   if (!invoke) {
-    simulatePreviewInstall(app, dir, task);
-    return;
+    return new Promise((resolve) => {
+      task._resolve = resolve;
+      simulatePreviewInstall(app, dir, task);
+    });
   }
   try {
     const res = await invoke("install_app", { id: app.id, dir: dir });
-    if (task.status === "cancelled") return;
+    if (task.status === "cancelled" || task.status === "paused") return false;
     if (res && res.ok === false) throw new Error(res.message || "安装失败");
     await finishTask(task, true, (res && res.message) || "安装完成");
+    return true;
   } catch (e) {
-    if (task.status === "cancelled") return;
+    if (task.status === "cancelled" || task.status === "paused") return false;
     await finishTask(task, false, errText(e));
+    return false;
   }
+}
+async function pauseInstall(id) {
+  const task = tasks.find((t) => t.id === id && t.status === "running");
+  if (!task) return;
+  task.status = "paused";
+  task.phase = "已暂停";
+  task.message = "已暂停，继续时将断点续传";
+  clearInterval(previewInstallTimer);
+  if (task._resolve) { task._resolve(false); task._resolve = null; }
+  if (invoke) { try { await invoke("cancel_install", { id }); } catch (e) {} }
+  toast("已暂停 " + task.name + "，点继续可断点续传");
+  renderAll();
 }
 
 function simulatePreviewInstall(app, dir, task) {
@@ -1197,6 +1568,7 @@ async function finishTask(task, ok, message) {
   updateDownloadBar(task);
   if (invoke) await refreshState();
   if (ok) updates.delete(task.id);
+  if (task._resolve) { task._resolve(ok); task._resolve = null; }
   toast(ok ? task.name + " 安装完成" : task.name + " 安装失败：" + message);
   renderAll();
   if (drawerAppId === task.id) renderDrawer();
@@ -1280,9 +1652,35 @@ function onInstallProgress(payload) {
 
 /* ---------------- 事件绑定 ---------------- */
 
+async function startBundle(bundleId, ids) {
+  const bundle = BUNDLES.find((b) => b.id === bundleId);
+  if (!bundle || !ids.length) { toast("请先勾选要安装的软件"); return; }
+  if (bundleQueue) { toast("已有套装队列进行中"); return; }
+  bundleQueue = { name: bundle.name, ids: ids.slice(), idx: 0,
+                  results: [], cancelled: false };
+  renderAll();
+  for (const id of bundleQueue.ids) {
+    if (bundleQueue.cancelled) break;
+    const app = appById.get(id);
+    if (!app || isInstalled(id)) { bundleQueue.idx++; continue; }
+    const ok = await startInstall(app, defaultDirFor(app));
+    bundleQueue.results.push({ id, name: app.name, ok: !!ok });
+    bundleQueue.idx++;
+    renderAll();
+  }
+  const done = bundleQueue.results.filter((r) => r.ok).length;
+  const failed = bundleQueue.results.filter((r) => !r.ok);
+  toast(bundle.name + " 完成：成功 " + done + " 款" +
+    (failed.length ? "，失败 " + failed.map((r) => r.name).join("、") : ""));
+  bundleQueue = null;
+  renderAll();
+}
 function handleAction(action, id, el) {
   const app = appById.get(id) || { id: id, name: id };
-  if (action === "install") startInstall(app, defaultDirFor(app));
+  if (action === "favorite") toggleFavorite(id);
+  else if (action === "install") startInstall(app, defaultDirFor(app));
+  else if (action === "pause") pauseInstall(id);
+  else if (action === "resume") startInstall(app, defaultDirFor(app));
   else if (action === "open") launchApp(app);
   else if (action === "open-dir") openDirOf(app);
   else if (action === "uninstall") openUninstallModal(app);
@@ -1298,6 +1696,21 @@ function bindEvents() {
   }, true);
 
   const search = $("#searchInput");
+  search.addEventListener("focus", renderSearchPanel);
+  search.addEventListener("change", () => {
+    const w = search.value.trim();
+    if (w && !searchHistory.includes(w)) {
+      searchHistory = [w, ...searchHistory].slice(0, 12);
+      localStorage.setItem("ov-search-history", JSON.stringify(searchHistory));
+    }
+  });
+  document.addEventListener("keydown", (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+      e.preventDefault();
+      search.focus();
+      search.select();
+    }
+  });
   search.addEventListener("input", () => {
     query = search.value.trim();
     $("#searchClear").hidden = !query;
@@ -1392,6 +1805,38 @@ function bindEvents() {
     renderToolbar();
   });
   $("#speedTestBtn").addEventListener("click", runSpeedTest);
+  document.querySelectorAll("#themeSeg button").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      themeMode = btn.dataset.theme;
+      applyTheme();
+      renderSettings();
+    });
+  });
+  const glassRange = $("#glassRange");
+  if (glassRange) glassRange.addEventListener("input", () => {
+    glassLevel = Number(glassRange.value);
+    applyTheme();
+  });
+  const updSel = $("#updateMirrorSelect");
+  if (updSel) updSel.addEventListener("change", (e) => {
+    const v = e.target.value;
+    if (v.startsWith("manual:")) {
+      settings.updateMirrorMode = "manual";
+      settings.updateMirror = v.slice("manual:".length);
+    } else {
+      settings.updateMirrorMode = v;
+    }
+    saveSettings();
+    renderSettings();
+  });
+  const retryBtn = $("#selfUpdateAutoRetryBtn");
+  if (retryBtn) retryBtn.addEventListener("click", async () => {
+    settings.updateMirrorMode = "auto";
+    saveSettings();
+    renderSettings();
+    toast("已切到自动测速，重新检查更新");
+    await checkSelfUpdate();
+  });
   $("#selfUpdateCheckBtn").addEventListener("click", checkSelfUpdate);
   $("#selfUpdateNowBtn").addEventListener("click", startSelfUpdate);
   $("#selfUpdateCancelBtn").addEventListener("click", cancelSelfUpdate);
@@ -1406,6 +1851,7 @@ function bindEvents() {
 /* ---------------- 启动 ---------------- */
 
 async function init() {
+  applyTheme();
   bindEvents();
   try {
     await loadData();

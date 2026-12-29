@@ -1,0 +1,7072 @@
+{
+ "target": 700,
+ "existing": 500,
+ "need": 200,
+ "candidates": 1245,
+ "verified_ok": 313,
+ "selected": 200,
+ "selected_social": 38,
+ "selected_github": 162,
+ "selected_categories": {
+  "桌面美化": 14,
+  "AI工具": 18,
+  "影音播放": 24,
+  "效率工具": 39,
+  "办公学习": 24,
+  "系统工具": 16,
+  "开源游戏": 30,
+  "网络通讯": 16,
+  "图片设计": 8,
+  "开发工具": 3,
+  "视频剪辑": 8
+ },
+ "selected_zh": {
+  "官方中文": 96,
+  "原生中文": 36,
+  "未确认中文": 67,
+  "社区汉化": 1
+ },
+ "selected_zh_ratio": 0.665,
+ "fail_kinds": {
+  "无匹配 Windows 资产": 160,
+  "无 latest release": 218,
+  "release 无资产": 272,
+  "许可证未确认/非开源": 65,
+  "zip 内无 exe": 82,
+  "未定位开源仓库": 75,
+  "无digest且文件过大": 3,
+  "其他/网络": 55,
+  "资产过大": 2
+ },
+ "failures": [
+  {
+   "id": "comfyui",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: ComfyUI_windows_portable_amd.7z, ComfyUI_windows_portable_intel.7z, ComfyUI_windows_portable_nvidia.7z, ComfyUI_windows_portable_nvidia_arm64.7z, ComfyUI_windows_portable_nvidia_cu126.7z"
+  },
+  {
+   "id": "core",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "vscode",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "vlc",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "firefox",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "stable-diffusion-webui",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "sumatrapdf",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "blender",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "gimp",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "dolphin",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "mindustry",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: assets.jar, dependencies.jar, Mindustry.jar, server-release.jar"
+  },
+  {
+   "id": "openttd",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "retroarch",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: retroarch-sourceonly-1.22.2.tar.xz"
+  },
+  {
+   "id": "crystaldiskinfo",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "gpt-sovits",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "llama-cpp",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: nightly-tag.txt"
+  },
+  {
+   "id": "open-webui",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "whisper",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "inkscape",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "krita",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "node",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "cpython",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "0ad",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "rpcs3",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "wesnoth",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "mpv",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "files",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "thunderbird-desktop",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "kdenlive",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "lossless-cut",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: latest-linux.yml, latest-mac.yml, licenses.txt, LosslessCut-linux-arm64.tar.bz2, LosslessCut-linux-armv7l.tar.bz2, LosslessCut-linux-x64.tar.bz2, LosslessCut-linux-x86_64.AppImage, LosslessCut-mac-arm64.dmg, LosslessCut-mac-arm64.dmg.blockmap, LosslessCut-mac-universal-DONT-USE-THIS-FILE.pkg, LosslessCut-mac-x64.dmg, LosslessCut-mac-x64.dmg.blockmap, LosslessCut-win-arm64-DONT-USE-THIS-FILE.appx, LosslessCut-win-arm64.7z, LosslessCut-win-x64-DONT-USE-THIS-FILE.appx, LosslessCut-win-x64.7z"
+  },
+  {
+   "id": "controlnet",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "dify",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "fooocus",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "invokeai",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "n8n",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: n8n-assistant-3.7.6-linux-arm64.tar.gz, n8n-assistant-3.7.6-linux-arm64.tar.gz.sigstore.json, n8n-assistant-3.7.6.tar.gz, n8n-assistant-3.7.6.tar.gz.sigstore.json, n8n-code-runtime-js-3.7.6-amd64.tar.gz, n8n-code-runtime-js-3.7.6-amd64.tar.gz.sigstore.json, n8n-code-runtime-js-3.7.6-arm64.tar.gz, n8n-code-runtime-js-3.7.6-arm64.tar.gz.sigstore.json, sbom-source.cdx.json, THIRD_PARTY_LICENSES.md, vex.openvex.json"
+  },
+  {
+   "id": "nextchat",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "paddleocr",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "real-esrgan",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "retrieval-based-voice-conversion-webui",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "stable-diffusion-webui-forge",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: webui_forge_cu121_torch21.7z, webui_forge_cu121_torch231.7z, webui_forge_cu124_torch24.7z"
+  },
+  {
+   "id": "wan2-1",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "zotero",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "intellij-community",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "azahar",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "ds4windows",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "scummvm",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "virtualbox",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "xonotic",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "nanazip",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "keepass2-x",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "eartrumpet",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "folia",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "halodesk",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "crystaldiskmark",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "winutil",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: winutil.ps1"
+  },
+  {
+   "id": "wireshark",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "filezilla",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "putty",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "tailscale",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "winscp",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "wireguard-windows",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "aider",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "animatediff",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "anime4k",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "bark",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "chattts",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "cline",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: cline-4.1.30.vsix"
+  },
+  {
+   "id": "cogvideo",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "comfyui-manager",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "continue",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "cosyvoice",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "downkyi",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "easyocr",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "faster-whisper",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "fastgpt",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "fish-speech",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "framepack",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: framepack_cu126_torch26.7z"
+  },
+  {
+   "id": "hunyuanvideo",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "index-tts",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "librechat",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "libretranslate",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "kohya-ss",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "maxkb",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "mediacrawler",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "mineru",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: mineru-4.5.6-py3-none-any.whl, mineru_webui-4.5.6-py3-none-any.whl, release.json"
+  },
+  {
+   "id": "node-red",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "opencut",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "open-sora",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "pyvideotrans",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "eccv2022-rife",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "segment-anything",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "sensevoice",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "sillytavern",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "social-auto-upload",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "videolingo",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "voicestudio",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "tts",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "ultralytics",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: sbom.spdx.json"
+  },
+  {
+   "id": "goldendict",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "okular",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "digikam",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "penpot",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "scribus",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "eclipseide",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "go",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "rust",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "tortoisegit",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "ares",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "beyond-all-reason",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "crawl",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "dwarf-fortress",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "player",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "flightgear",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "freeciv",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "hedgewars",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "itch",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: itch-v26.22.0-darwin-amd64.tar.gz, itch-v26.22.0-darwin-arm64.tar.gz, itch-v26.22.0-linux-amd64.tar.gz, itch-v26.22.0-windows-amd64.tar.gz"
+  },
+  {
+   "id": "qemu",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "ruffle",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "snes9x",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "ddnet",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "x360ce",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "xemu",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "xenia",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "mediainfo",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "clackclack",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "eisland",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "glassdesk",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "micaforeveryone",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: bundle.msixbundle, MicaForEveryone.appinstaller, Microsoft.WindowsAppRuntime.2.arm64.msix, Microsoft.WindowsAppRuntime.2.x64.msix, Microsoft.WindowsAppRuntime.2.x86.msix"
+  },
+  {
+   "id": "snow-shot",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "winorbit",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "xingxu",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "freefilesync",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "hotpe",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "openhardwaremonitor",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "snappy-driver-installer-origin",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "win11debloat",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "element-desktop",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: v1.12.13.tar.gz.asc"
+  },
+  {
+   "id": "signal-desktop",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "zerotierone",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "avidemux2",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "mkvtoolnix",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "activepieces",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "ai-toolkit",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "argos-translate",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "artroomai",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "autogen",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "autosub",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "background-remover-gui",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "bililive-tools",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "bringing-old-photos-back-to-life",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "codeformer",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: codeformer.pth, codeformer_colorization.pth, codeformer_inpainting.pth, codeformer_stage2.pth, detection_mobilenet0.25_Final.pth, detection_Resnet50_Final.pth, latent_gt_code1024.pth, latent_gt_code512.pth, mmod_human_face_detector-4cb19393.dat, motion-blur-kernels-32.pth, parsing_bisenet.pth, parsing_parsenet.pth, RealESRGAN_x2plus.pth, shape_predictor_5_face_landmarks-c4b1e980.dat, shape_predictor_68_face_landmarks-fbdc2cb8.dat, vqgan_code1024.pth, vqgan_code512.pth, vqgan_discriminator.pth, yolov5l-face.pth, yolov5n-face.pth"
+  },
+  {
+   "id": "crewai",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "dain",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "deeplx",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "deoldify",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "draw-things",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "exllamav2",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: exllamav2-0.3.2+cu118.torch2.3.1-cp310-cp310-linux_x86_64.whl, exllamav2-0.3.2+cu118.torch2.3.1-cp310-cp310-win_amd64.whl, exllamav2-0.3.2+cu118.torch2.3.1-cp311-cp311-linux_x86_64.whl, exllamav2-0.3.2+cu118.torch2.3.1-cp311-cp311-win_amd64.whl, exllamav2-0.3.2+cu118.torch2.3.1-cp312-cp312-linux_x86_64.whl, exllamav2-0.3.2+cu118.torch2.3.1-cp312-cp312-win_amd64.whl, exllamav2-0.3.2+cu118.torch2.4.0-cp310-cp310-linux_x86_64.whl, exllamav2-0.3.2+cu118.torch2.4.0-cp310-cp310-win_amd64.whl, exllamav2-0.3.2+cu118.torch2.4.0-cp311-cp311-linux_x86_64.whl, exllamav2-0.3.2+cu118.torch2.4.0-cp311-cp311-win_amd64.whl, exllamav2-0.3.2+cu118.torch2.4.0-cp312-cp312-linux_x86_64.whl, exllamav2-0.3.2+cu118.torch2.4.0-cp312-cp312-win_amd64.whl, exllamav2-0.3.2+cu118.torch2.5.0-cp310-cp310-linux_x86_64.whl, exllamav2-0.3.2+cu118.torch2.5.0-cp310-cp310-win_amd64.whl, exllamav2-0.3.2+cu118.torch2.5.0-cp311-cp311-linux_x86_64.whl, exllamav2-0.3.2+cu118.torch2.5.0-cp311-cp311-win_amd64.whl, exllamav2-0.3.2+cu118.torch2.5.0-cp312-cp312-linux_x86_64.whl, exllamav2-0.3.2+cu118.torch2.5.0-cp312-cp312-win_amd64.whl, exllamav2-0.3.2+cu118.torch2.5.0-cp313-cp313-linux_x86_64.whl, exllamav2-0.3.2+cu118.torch2.6.0-cp310-cp310-linux_x86_64.whl"
+  },
+  {
+   "id": "faster-whisper-gui",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "flowframes",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "gfpgan",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "gmfss",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "groundingdino",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "haystack",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "huginn",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "ip-adapter",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "krillinai",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "langchain",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: langchain_core-1.9.7-py3-none-any.whl, langchain_core-1.9.7.tar.gz"
+  },
+  {
+   "id": "langflow",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: langflow-1.14.1-py3-none-any.whl, langflow_base-1.14.1-py3-none-any.whl"
+  },
+  {
+   "id": "llama-index",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: llama_index-0.14.26.tar.gz"
+  },
+  {
+   "id": "ltx-video",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "mediapipe",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "metagpt",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "mlc-llm",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "mochi-1",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "modnet",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "musubi-tuner",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "nmkd-stable-diffusion-gui",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "old-photo-restoration",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "onetrainer",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "onnxruntime",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "openai-translator",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "openvino",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "paraformer",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "real-cugan-gui",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "recordly",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "restoreformer",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "robustvideomatting",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "roo-code",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: roo-cline-3.54.0.vsix"
+  },
+  {
+   "id": "semantic-kernel",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: semantic_kernel-1.48.0-py3-none-any.whl, semantic_kernel-1.48.0.tar.gz"
+  },
+  {
+   "id": "sglang",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "simpletuner",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "swe-agent",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "tensorrt-llm",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "vllm",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: vllm-0.36.0+cpu-cp311-abi3-macosx_11_0_arm64.whl, vllm-0.36.0+cpu-cp311-abi3-manylinux_2_39_aarch64.whl, vllm-0.36.0+cpu-cp311-abi3-manylinux_2_39_x86_64.whl, vllm-0.36.0+xpu-cp311-abi3-manylinux_2_34_x86_64.whl, vllm-0.36.0-cp311-abi3-manylinux_2_28_aarch64.whl, vllm-0.36.0-cp311-abi3-manylinux_2_28_x86_64.whl, vllm-0.36.0.tar.gz"
+  },
+  {
+   "id": "whisperx",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: whisperx-3.8.6-py3-none-any.whl"
+  },
+  {
+   "id": "bookstack",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "docmost",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: docmost-amd64.docker.tar.gz, docmost-arm64.docker.tar.gz"
+  },
+  {
+   "id": "mnemosyne",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "outline",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "tiddlywiki5",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "wiki",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: wiki-js.tar.gz"
+  },
+  {
+   "id": "armorpaint",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "hoppscotch",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "temurin-build",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "netbeans",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "qt-creator",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "armagetron-advanced",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "assaultcube",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "bottles",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "bzflag",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "cataclysm-bn",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "emudeck",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "endless-sky-endless-sky-hd",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "freeorion",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: FreeOrion-v0.5.1.2_Source.tar.gz, FreeOrion_v0.5.1.2_MacOSX_10.15_arm64.dmg, FreeOrion_v0.5.1.2_MacOSX_10.15_x86_64.dmg, FreeOrion_v0.5.1.2_Win32_Setup.exe"
+  },
+  {
+   "id": "gogdl",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "krkrz",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: krkrz_20171225r2.7z"
+  },
+  {
+   "id": "lincity-ng",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "megaglest-source",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "minetest-mineclone2",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "minigalaxy",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: Minigalaxy-1.4.2-x86_64.AppImage, minigalaxy-debian_1.4.2_all.deb, minigalaxy_1.4.2_all.deb"
+  },
+  {
+   "id": "naev",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "onscripter",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "oolite",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "openarena",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "opencity",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "opengamepadui",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "openra-combined-arms",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "pcem",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "pingus",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "pioneer",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "playnite-playstate",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "base",
+   "origin": "social",
+   "error": "无 digest 且文件 968MB >300MB"
+  },
+  {
+   "id": "romm",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "sauerbraten",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "simutrans",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "solarus",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "speed-dreams",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "steam-achievement-manager",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "stuntrally",
+   "origin": "social",
+   "error": "无 digest 且文件 1176MB >300MB"
+  },
+  {
+   "id": "torcs",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "tyranor-next",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "unknown-horizons",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "world-of-padman",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "yukihub",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "zero-k",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "docfetcher",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "pwsafe",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: 1.27.0.tar.gz.sig, 1.27.0.zip.sig, passwordsafe-debian12-1.27-amd64.deb, passwordsafe-debian12-1.27-amd64.deb.sig, passwordsafe-debian13-1.27-amd64.deb, passwordsafe-debian13-1.27-amd64.deb.sig, passwordsafe-fedora44-1.27-x86_64.rpm, passwordsafe-fedora44-1.27-x86_64.rpm.sig, passwordsafe-fedora45-1.27-x86_64.rpm, passwordsafe-fedora45-1.27-x86_64.rpm.sig, passwordsafe-linuxmint22-1.27-amd64.deb, passwordsafe-linuxmint22-1.27-amd64.deb.sig, PasswordSafe-macOS-1.27.0-universal.dmg, PasswordSafe-macOS-1.27.0-universal.dmg.sig, passwordsafe-ubuntu22-1.27-arm64.deb, passwordsafe-ubuntu22-1.27-arm64.deb.sig, passwordsafe-ubuntu24-1.27-amd64.deb, passwordsafe-ubuntu24-1.27-amd64.deb.sig, passwordsafe-ubuntu26-1.27-amd64.deb, passwordsafe-ubuntu26-1.27-amd64.deb.sig"
+  },
+  {
+   "id": "7tsp-gui",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "aero-dock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "anchordock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "appetizer",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "autowall",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "cedro-modern-dock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "circle-dock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "desktop-dock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "dynamic-theme",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "jackal-client",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "pexelicons",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "sliderdock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "wacos",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "windows-folder-icon-tool",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "windows-notch-overlay",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "winlaunch",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "witchdrawer",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "xwindows-dock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "clonezilla",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "debloat-windows-10",
+   "origin": "social",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "gparted",
+   "origin": "social",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "mitmproxy",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "rescuezilla",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: MD5SUM, rescuezilla-2.6.2-64bit.noble.iso, rescuezilla-2.6.2-64bit.oracular.iso, rescuezilla-2.6.2-64bit.questing.iso, rescuezilla-2.6.2-64bit.resolute.iso, rescuezilla_2.6.2-1_all.deb, SHA1SUM, SHA256SUM"
+  },
+  {
+   "id": "headscale",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: checksums.txt, headscale_0.29.9.tar.gz, headscale_0.29.9_darwin_amd64, headscale_0.29.9_darwin_arm64, headscale_0.29.9_freebsd_amd64, headscale_0.29.9_linux_amd64, headscale_0.29.9_linux_amd64.deb, headscale_0.29.9_linux_arm64, headscale_0.29.9_linux_arm64.deb"
+  },
+  {
+   "id": "vokoscreenng",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "paperclip",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: feature-catalog.json"
+  },
+  {
+   "id": "electron",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "browser-use",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "awesome-mac",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "hyperframes",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "playwright",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "dsh-our-free-model",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "excalidraw",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "imgui",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "immich",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-arm64-v8a-release.apk, app-armeabi-v7a-release.apk, app-release.apk, app-x86_64-release.apk, docker-compose.rootless.yml, docker-compose.yml, example.env, hwaccel.ml.yml, hwaccel.transcoding.yml, prometheus.yml"
+  },
+  {
+   "id": "private-gpt",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: private_gpt-1.0.1-py3-none-any.whl, private_gpt-1.0.1.tar.gz"
+  },
+  {
+   "id": "you-get",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: you_get-0.4.1743-py3-none-any.whl, you_get-0.4.1743-py3-none-any.whl.asc, you_get-0.4.1743.tar.gz, you_get-0.4.1743.tar.gz.asc"
+  },
+  {
+   "id": "bevy",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "pixijs",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: advanced-blend-modes.js, advanced-blend-modes.js.map, advanced-blend-modes.min.js, advanced-blend-modes.min.js.map, gif.js, gif.js.map, gif.min.js, gif.min.js.map, html-source.js, html-source.js.map, html-source.min.js, html-source.min.js.map, math-extras.js, math-extras.js.map, math-extras.min.js, math-extras.min.js.map, pixi.js, pixi.js.d.ts, pixi.js.map, pixi.min.js"
+  },
+  {
+   "id": "rocket-chat-2",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "prompt-optimizer",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "agents",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "open-notebook",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "ai-website-cloner-template",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "jellyfin",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "khoj",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: main.js, manifest.json, styles.css"
+  },
+  {
+   "id": "medusa",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "next-ai-draw-io",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "raylib",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "nativefier",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "aionui",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "openclaude",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "opencli",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "openmausbot",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "devtoys",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: 64360VelerSoftware.DevToys_1.0.13.0_neutral_._j80j2txgjg9dj.msixbundle"
+  },
+  {
+   "id": "musicfree",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: MusicFree-v1.0.2-arm64-v8a.apk, MusicFree-v1.0.2-armeabi-v7a.apk, MusicFree-v1.0.2-universal.apk, MusicFree-v1.0.2-x86.apk, MusicFree-v1.0.2-x86_64.apk, SHA256SUMS.txt"
+  },
+  {
+   "id": "photoprism",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: photoprism_261223-0b3d1d45a-linux-amd64.tar.gz, photoprism_261223-0b3d1d45a-linux-arm64.tar.gz"
+  },
+  {
+   "id": "aseprite",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Aseprite-v1.3.18.7-Source.zip"
+  },
+  {
+   "id": "awesome-electron",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "cap",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "quasar",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "babylon-js",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "zulip-2",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: zulip-server-13.5.tar.gz"
+  },
+  {
+   "id": "libgdx",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "responsively-app",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "nocobase",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "games",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "warp",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "openwork",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "nylas-mail",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "electron-react-boilerplate",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "v86",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "notable",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "ai-goofish-monitor",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "awesome-ai-engineering",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "lowdb",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "opcode",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "gitbutler",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "awesome-free-chatgpt",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "ish",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "lx-music-mobile",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: lx-music-mobile-v1.9.4-arm64-v8a.apk, lx-music-mobile-v1.9.4-armeabi-v7a.apk, lx-music-mobile-v1.9.4-universal.apk, lx-music-mobile-v1.9.4-x86.apk, lx-music-mobile-v1.9.4-x86_64.apk"
+  },
+  {
+   "id": "freetube",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "xbmc",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "focalboard",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: mattermost-plugin-focalboard-v8.0.0-darwin-amd64.tar.gz, mattermost-plugin-focalboard-v8.0.0-darwin-amd64.tar.gz.asc, mattermost-plugin-focalboard-v8.0.0-darwin-amd64.tar.gz.sig, mattermost-plugin-focalboard-v8.0.0-darwin-arm64.tar.gz, mattermost-plugin-focalboard-v8.0.0-darwin-arm64.tar.gz.asc, mattermost-plugin-focalboard-v8.0.0-darwin-arm64.tar.gz.sig, mattermost-plugin-focalboard-v8.0.0-linux-amd64.tar.gz, mattermost-plugin-focalboard-v8.0.0-linux-amd64.tar.gz.asc, mattermost-plugin-focalboard-v8.0.0-linux-amd64.tar.gz.sig, mattermost-plugin-focalboard-v8.0.0-linux-arm64.tar.gz, mattermost-plugin-focalboard-v8.0.0-linux-arm64.tar.gz.asc, mattermost-plugin-focalboard-v8.0.0-linux-arm64.tar.gz.sig, mattermost-plugin-focalboard-v8.0.0-windows-amd64.tar.gz, mattermost-plugin-focalboard-v8.0.0-windows-amd64.tar.gz.asc, mattermost-plugin-focalboard-v8.0.0-windows-amd64.tar.gz.sig, mattermost-plugin-focalboard.tar.gz, mattermost-plugin-focalboard.tar.gz.asc, mattermost-plugin-focalboard.tar.gz.sig"
+  },
+  {
+   "id": "karakeep",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "spotify-downloader",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: spotDL, spotdl-4.6.0-darwin, spotdl-4.6.0-linux, spotdl-4.6.0-win32.exe"
+  },
+  {
+   "id": "openbot",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "awesome-zhuiju-free",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "kap",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "cocos2d-x",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "upterm",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: upterm-0.4.4-macOS.dmg"
+  },
+  {
+   "id": "pyxel",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: pyxel-3.0.8-cp311-abi3-macosx_10_13_x86_64.whl, pyxel-3.0.8-cp311-abi3-macosx_11_0_arm64.whl, pyxel-3.0.8-cp311-abi3-manylinux_2_28_aarch64.whl, pyxel-3.0.8-cp311-abi3-manylinux_2_28_armv7l.whl, pyxel-3.0.8-cp311-abi3-manylinux_2_28_x86_64.whl, pyxel-3.0.8-cp311-abi3-win32.whl, pyxel-3.0.8-cp311-abi3-win_amd64.whl"
+  },
+  {
+   "id": "magictools",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "openemu",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "aframe",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "engine",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "foam",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "claude-obsidian",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "carrot",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "boostnote-legacy",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "open-im-server",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "hubot",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "chatall",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "docker-android",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "plandex",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: plandex_2.2.1_darwin_amd64.tar.gz, plandex_2.2.1_darwin_arm64.tar.gz, plandex_2.2.1_freebsd_amd64.tar.gz, plandex_2.2.1_freebsd_arm64.tar.gz, plandex_2.2.1_linux_amd64.tar.gz, plandex_2.2.1_linux_arm64.tar.gz"
+  },
+  {
+   "id": "cc-haha",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "skill-seekers",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "electron-vue",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "everythingtoolbar-2",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "freebuff",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "folia-major",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "ente",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: ente-photos-v1.3.73.apk, SHA256SUMS"
+  },
+  {
+   "id": "linkwarden",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: docker-compose.yml, env.sample"
+  },
+  {
+   "id": "snapdrop",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "palmier-pro",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: PalmierPro.dmg"
+  },
+  {
+   "id": "monogame",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "electron-builder",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "lemmy",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "openage",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "nanobrowser",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "react-native-gifted-chat",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "editor-md",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "ccstatusline",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "electronic-wechat",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: linux-ia32.tar.gz, linux-x64.tar.gz, mac-osx.tar.gz"
+  },
+  {
+   "id": "joltphysics",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "ebiten",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "md",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "entt",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "rakazo",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "boardgame-io",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "milkdown",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "listen1-chrome-extension",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "docker-kitematic",
+   "origin": "github",
+   "error": "('Connection broken: IncompleteRead(71409024 bytes read, 10735871 more expected)', IncompleteRead(71409024 bytes read, 10735871 more expected))"
+  },
+  {
+   "id": "mochy-music",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-arm64-foss-release.apk, app-universal-foss-release.apk, mochy-applemusic.mochypck, mochy-navidrome.mochypck, mochy-spotify.mochypck, universal-foss-release.apk"
+  },
+  {
+   "id": "pakeplus-android",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: PakePlus-v0.0.1.apk"
+  },
+  {
+   "id": "medis",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "mobile-mcp",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: mobile-mcp-darwin.mcpb, mobile-mcp-win32.mcpb"
+  },
+  {
+   "id": "holaos",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "magnetw",
+   "origin": "github",
+   "error": "('Connection broken: IncompleteRead(66979163 bytes read, 566283 more expected)', IncompleteRead(66979163 bytes read, 566283 more expected))"
+  },
+  {
+   "id": "opendiablo2",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "bytebot",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "pakeplus-ios",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: PakePlus-0.0.1.ipa"
+  },
+  {
+   "id": "wallabag",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: wallabag-2.6.19.tar.gz"
+  },
+  {
+   "id": "ytdownloader",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "flame",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "reactide",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Reactide-3.0.0.dmg, Reactide.3.0.0.AppImage"
+  },
+  {
+   "id": "react-native-debugger",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: react-native-debugger-0.14.0-1.amd64.rpm, react-native-debugger_0.14.0_amd64.deb, react-native-debugger_0.14.0_universal.dmg, react_native_debugger-0.14.0-setup.exe, rn-debugger-linux-x64.zip, rn-debugger-macos-arm64.zip, rn-debugger-macos-universal.zip, rn-debugger-macos-x64.zip, rn-debugger-windows-x64.zip"
+  },
+  {
+   "id": "soduwork",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "everydaywechat",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "lepton",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "devhub",
+   "origin": "github",
+   "error": "('Connection broken: IncompleteRead(56933120 bytes read, 29022068 more expected)', IncompleteRead(56933120 bytes read, 29022068 more expected))"
+  },
+  {
+   "id": "photon",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "apple-design-skill",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "o3de",
+   "origin": "github",
+   "error": "资产过大 2.0GB"
+  },
+  {
+   "id": "billd-desk",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "cocos-engine",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "qgis",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "leanote",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "ariang",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "freshrss",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "owncast",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: owncast-0.3.0-linux-32bit.zip, owncast-0.3.0-linux-64bit.zip, owncast-0.3.0-linux-arm64.zip, owncast-0.3.0-linux-arm7.zip, owncast-0.3.0-macOS-64bit.zip, owncast-0.3.0-macOS-arm64.zip"
+  },
+  {
+   "id": "audiobookshelf",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "moviepilot",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "et",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "pencil",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "fluent-reader",
+   "origin": "github",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "macdown",
+   "origin": "github",
+   "error": "('Connection broken: IncompleteRead(9652672 bytes read, 11181385 more expected)', IncompleteRead(9652672 bytes read, 11181385 more expected))"
+  },
+  {
+   "id": "streama",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: streama-1.11.4.jar"
+  },
+  {
+   "id": "fyrox",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "archivetune",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-foss-mobile-universal-release.apk, app-gms-mobile-arm64-release.apk, app-gms-mobile-armeabi-release.apk, app-gms-mobile-universal-release.apk, app-gms-mobile-x86-release.apk, app-gms-mobile-x86_64-release.apk, app-gms-tv-universal-release.apk"
+  },
+  {
+   "id": "unicorn",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: alpine-cmake-aarch64.7z, alpine-cmake-ppc64le.7z, alpine-cmake-shared-x86.7z, alpine-cmake-shared-x86_64.7z, alpine-cmake-static-x86.7z, alpine-cmake-static-x86_64.7z, Android-x86_64.7z, macos-arm64-cmake-shared-x64.7z, macos-arm64-cmake-static-x64.7z, macos-x64-cmake-shared-x64.7z, macos-x64-cmake-static-x64.7z, ubuntu-cmake-aarch64.7z, ubuntu-cmake-ppc64le.7z, ubuntu-cmake-shared-x64.7z, ubuntu-cmake-shared-x86.7z, ubuntu-cmake-static-x64.7z, ubuntu-cmake-static-x86.7z, windows-mingw32-shared.7z, windows-mingw32-static.7z, windows-mingw64-shared.7z"
+  },
+  {
+   "id": "vimusic",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-release.apk"
+  },
+  {
+   "id": "coai",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "client",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: keybase-v6.6.3.tar.xz, keybase-v6.6.3.tar.xz.sig"
+  },
+  {
+   "id": "azerothcore-wotlk",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "chatlog",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "laverna",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /Laverna/laverna/releases/download/0.7.51/laverna-0.7.51-win32-x64.zip (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "id": "chatgpt-shortcut",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /rockbenben/ChatGPT-Shortcut/releases/download/v4.5.3/ChatGPT_Shortcut-crx-4.5.3.zip (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "id": "winds",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /GetStream/Winds/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c547c80>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "streamlink",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: streamlink-8.7.0.tar.gz, streamlink-8.7.0.tar.gz.asc"
+  },
+  {
+   "id": "miaoyan",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /tw93/MiaoYan/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c5ddcd0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "flecs",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /SanderMertens/flecs/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c4ba8a0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "binggpt",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /dice2o/BingGPT/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c4ba3c0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "pi-desktop",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /vastsa/PI-Desktop/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c5459a0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "wechatexporter",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /BlueMatthew/WechatExporter/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c48e0f0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "android-debug-database",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /amitshekhariitbhu/Android-Debug-Database/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c48c410>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "ieasemusic",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /trazyn/ieaseMusic/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237e346540>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "picacomic",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /wgh136/PicaComic/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c5dd3d0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "thinkrail",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /JetBrains/thinkrail/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c546030>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "api-mega-list",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /cporter202/API-mega-list/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c545af0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "fex",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /FEX-Emu/FEX/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c547770>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "macintosh-js",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /felixrieseberg/macintosh.js/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c544a70>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "reor",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /reorproject/reor/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c48c6e0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "nb",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /xwmx/nb/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c482b40>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "go-stock",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /ArvinLovegood/go-stock/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c600530>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "open-codesign",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /OpenCoworkAI/open-codesign/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c5445c0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "skills-manager",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /xingkongliang/skills-manager/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c5457c0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "libreget",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /OpenSelena/libreget/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c545700>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "awesome-tauri",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /tauri-apps/awesome-tauri/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c48f200>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "netcatty",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /binaricat/Netcatty/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c544500>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "iptvnator",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /4gray/iptvnator/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c48cb90>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "copilotforxcode",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /intitni/CopilotForXcode/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c48ff80>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "google-play-music-desktop-player-unofficial",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c601520>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "steel-browser",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /steel-dev/steel-browser/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c48f3b0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "nod",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /n8n-io/nod/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c545d30>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "amethyst",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /amethyst/amethyst/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c545fa0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "stride",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /stride3d/stride/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c547170>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "revery",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /revery-ui/revery/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c544e30>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "vue-fabric-editor",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /ikuaitu/vue-fabric-editor/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c600ad0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "retrobios",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /Abdess/retrobios/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c482540>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "waifu2x-extension-gui",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Update-W2xEX-v3.144.01-FROM-v3.143.01.7z, Waifu2x-Extension-GUI-v3.144.01-Win64.7z"
+  },
+  {
+   "id": "tutanota",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: calendar-tutao-release-377.261222.0.apk"
+  },
+  {
+   "id": "portmaster",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "sophia-script-for-windows",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "fluentterminal",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "pairdrop",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "speedtest",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "tiddlywiki",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: empty-TiddlyWiki-2.10.2.html"
+  },
+  {
+   "id": "openmtp",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /ganeshrvel/openmtp/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c571f10>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "jspaint",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /1j01/jspaint/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c544aa0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "opengame",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /nexu-io/opengame/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c571880>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "hula",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /HuLaSpark/HuLa/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c48c470>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "mangodisk",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /harry0703/MangoDisk/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c5de6f0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "browser-laptop",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /brave/browser-laptop/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c4821e0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "arcreel",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /ArcReel/ArcReel/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c572540>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "miniblink49",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /weolar/miniblink49/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c480260>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "ecopaste",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /ayangweb/EcoPaste/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c5703e0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "fiddle",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /electron/fiddle/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c570620>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "entitas",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /sschmid/Entitas/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c5de870>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "hongguo-player",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /yangbin1322/hongguo-player/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c5463f0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "esearch",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /xushengfeng/eSearch/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c571a90>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "tui-image-editor",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /nhn/tui.image-editor/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c547350>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "fsnotes",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /glushchenko/fsnotes/releases/latest (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x75237c5464e0>: Failed to establish a new connection: [Errno 111] Connection refused')))"
+  },
+  {
+   "id": "flyingmouse-format",
+   "origin": "github",
+   "error": "资产过大 1.6GB"
+  },
+  {
+   "id": "plain-app",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: mapping-github-release.txt, PlainApp-4.0.17-64bit-Recommended.apk, PlainApp-4.0.17-Old-32bit.apk, release-manifest.sig, release-manifest.txt, release-provenance.jsonl"
+  },
+  {
+   "id": "dendron",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "jrnl",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "linger",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "gamedev-resources",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "namida",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "sigma-file-manager",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "digup",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: DigUp-0.6.2.dmg"
+  },
+  {
+   "id": "litemonitor",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "flaxengine",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "fiora",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "takenote",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "reqable-app",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "timber",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-release.apk"
+  },
+  {
+   "id": "v2",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: miniflux-2.3.7-1.0.x86_64.rpm, miniflux-darwin-amd64, miniflux-darwin-amd64.sha256, miniflux-darwin-arm64, miniflux-darwin-arm64.sha256, miniflux-freebsd-amd64, miniflux-freebsd-amd64.sha256, miniflux-freebsd-arm64, miniflux-freebsd-arm64.sha256, miniflux-linux-amd64, miniflux-linux-amd64.sha256, miniflux-linux-arm64, miniflux-linux-arm64.sha256, miniflux-linux-armv5, miniflux-linux-armv5.sha256, miniflux-linux-armv6, miniflux-linux-armv6.sha256, miniflux-linux-armv7, miniflux-linux-armv7.sha256, miniflux-linux-riscv64"
+  },
+  {
+   "id": "oh-my-hermes",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "raea",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "yn",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "piccolo",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "awesome-ai-tools",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "ejabberd",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: ejabberd-26.12-1-linux-arm64.run, ejabberd-26.12-1-linux-x64.run, ejabberd-26.12-1.aarch64.rpm, ejabberd-26.12-1.x86_64.rpm, ejabberd-26.12-checksums.txt, ejabberd-26.12-signatures.tgz, ejabberd_26.12-1_amd64.deb, ejabberd_26.12-1_arm64.deb"
+  },
+  {
+   "id": "funclip",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "markor",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: net.gsantner.markor-v164-2026.10.0-flavorDefault-release.apk"
+  },
+  {
+   "id": "venom",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "melonjs",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "codepilot",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "react-virtuoso",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "awesome-aitools",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "winbox",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "jsnes",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "provenance",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Provenance-3.3.0-iOS.ipa, Provenance-3.3.0-tvOS.ipa"
+  },
+  {
+   "id": "plexo",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "kodexplorer",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "kun",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "thelounge",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: thelounge_4.5.2_all.deb"
+  },
+  {
+   "id": "clipy",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "messagekit",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "jantt",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-release-bundle.aab, app-release-signed.apk"
+  },
+  {
+   "id": "qiling",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "awesome-hermes-agent",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "innertune",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: InnerTune_v0.5.10_foss.apk, InnerTune_v0.5.10_full_arm64-v8a.apk, InnerTune_v0.5.10_full_armeabi-v7a.apk, InnerTune_v0.5.10_full_x86.apk, InnerTune_v0.5.10_full_x86_64.apk"
+  },
+  {
+   "id": "markedit",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "godot-docs",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "olive",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "dust3d",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "stellarium",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "yasb",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "discordo",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "ssh-chat",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: ssh-chat-darwin_amd64.tgz, ssh-chat-freebsd_amd64.tgz, ssh-chat-linux_386.tgz, ssh-chat-linux_amd64.tgz, ssh-chat-linux_arm.tgz, ssh-chat-windows_386.tgz"
+  },
+  {
+   "id": "mininet",
+   "origin": "github",
+   "error": "无 digest 且文件 893MB >300MB"
+  },
+  {
+   "id": "organizr",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "pakeplus-win7",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "box64",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: box64-bundle-x86-libs-v0.4.4.sha256, box64-bundle-x86-libs-v0.4.4.tar.gz, box64-bundle-x86-pkgs-v0.4.4.tar.gz"
+  },
+  {
+   "id": "xplorer",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "angular-electron",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "editly",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "any-listen",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "outertune",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: OuterTune-0.10.1-core-release-71.apk, OuterTune-0.10.1-full-release-71.apk"
+  },
+  {
+   "id": "retromusicplayer",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-fdroid-release.apk, app-normal-release.apk"
+  },
+  {
+   "id": "heynote",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "unidbg",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "planck-js",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "mpc-hc-2",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "soundnode-app",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "cloudbeaver",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "ministack",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "react-email-editor",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "pyboy",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "magnum",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "fluentflyout",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "poster-design",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "token-monitor",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "wukongim",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: wukongim_3.4.4_checksums.txt, wukongim_3.4.4_darwin_amd64.tar.gz, wukongim_3.4.4_darwin_arm64.tar.gz, wukongim_3.4.4_linux_amd64.deb, wukongim_3.4.4_linux_amd64.rpm, wukongim_3.4.4_linux_amd64.tar.gz, wukongim_3.4.4_linux_arm64.tar.gz"
+  },
+  {
+   "id": "mixxx",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "rstudio",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "next-terminal",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "jellyfin-web",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "vdo-ninja",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "mangohud",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: MangoHud-0.8.4.r0.g992103e.tar.gz, MangoHud-v0.8.4-Source-DFSG.tar.xz, MangoHud-v0.8.4-Source.tar.xz"
+  },
+  {
+   "id": "quotio",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "llplayer",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: LLPlayer-v0.3.0-x64.7z"
+  },
+  {
+   "id": "screenbox",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "sprite-gen",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: SHA256SUMS, sprite_gen-4.8.0-py3-none-any.whl, sprite_gen-4.8.0.tar.gz"
+  },
+  {
+   "id": "fxgl",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "mach",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "go-astilectron",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "awesome-osint-list",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "macroquad",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "urho3d",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "kaiju",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "atomic-chat",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "edgeever",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "ggez",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "memex-legacy",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "simplify",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: sdbg-2.0.0.jar, simplify-2.0.0.jar, smalivm-2.0.0.jar"
+  },
+  {
+   "id": "lemuroid",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: lemuroid-app-free-dynamic-release.apk"
+  },
+  {
+   "id": "auxio",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Auxio_v4.1.5.apk"
+  },
+  {
+   "id": "logfire",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "awesome-openclaw-tutorial",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "judge0",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "leafer-ui",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "pixel",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "open-apps",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "chatui",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "blackcandy",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "markdown-preview-enhanced",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "awesome-openclaw-usecases-zh",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "littlejs",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "emulatorjs",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: 4.2.3.7z"
+  },
+  {
+   "id": "triton",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: triton-win32-vs2019-py36.release.7z, triton-win32-vs2019-py37.release.7z, triton-x64-vs2019-py36.release.7z, triton-x64-vs2019-py37.release.7z"
+  },
+  {
+   "id": "jitsi",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "flow",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: checksums.txt, flow-arm64-v8a.apk, flow-armeabi-v7a.apk, flow-foss-arm64-v8a.apk, flow-foss-armeabi-v7a.apk, flow-foss.apk, flow.apk"
+  },
+  {
+   "id": "anything-about-game",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "echomusic",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "thinking-orbs",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "gitjournal",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: GitJournal-android.apk, GitJournal-linux-x86_64.AppImage, GitJournal-osx.dmg"
+  },
+  {
+   "id": "personal-management-system",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "awesome-design-skills",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "open-science",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "noahgameframe",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "vulnclaw",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: vulnclaw-0.4.1-py3-none-any.whl, vulnclaw-0.4.1.tar.gz"
+  },
+  {
+   "id": "nofwl",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "claude-devtools",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "moeditor",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "kernarium",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Andarium-1.4-27.ipa, android-6.18-arm64-4k-20261223-kcrc3-android-arm64.tar.gz, lineage24-mainline6.18-4k-20261224-los24-r44-aot.tar.gz, lineage24-mainline6.18-4k-20261224-los24-r44.tar.gz"
+  },
+  {
+   "id": "spring",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "picview",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "miasm",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "alexandrie",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "egret-core",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "anything-analyzer",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "tutti",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "silverbullet",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "codex-desktop-linux",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "sogen",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "lumixengine",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "terasology",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "husk",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Husk.ipa, Husk.tipa"
+  },
+  {
+   "id": "golutra",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "chatgpt-android",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "openchatcut",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "open-terminal",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "designer-skills",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "streamer-sales",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "llm-wiki-agent",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "react-native-keyboard-controller",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "deep-chat",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "pinme",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "godot-minimal-theme",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: minimal_theme.tres"
+  },
+  {
+   "id": "editor",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "100projectsofcode",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "chatkit",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "react-native-track-player",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "qqbot",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "xray-16",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: OpenXRay.Dx64.7z, OpenXRay.Dx86.7z, OpenXRay.Mx64.7z, OpenXRay.Mx86.7z, OpenXRay.Rx64.7z, OpenXRay.Rx86.7z, Symbols.Dx64.7z, Symbols.Dx86.7z, Symbols.Mx64.7z, Symbols.Mx86.7z, Symbols.Rx64.7z, Symbols.Rx86.7z, Utils.Dx64.7z, Utils.Dx86.7z, Utils.Mx64.7z, Utils.Mx86.7z, Utils.Rx64.7z, Utils.Rx86.7z"
+  },
+  {
+   "id": "google-assistant-unofficial-desktop-client",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "rmpc",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: rmpc-v0.12.0-aarch64-apple-darwin.tar.gz, rmpc-v0.12.0-aarch64-unknown-linux-gnu.tar.gz, rmpc-v0.12.0-aarch64-unknown-linux-musl.tar.gz, rmpc-v0.12.0-arm-unknown-linux-gnueabihf.tar.gz, rmpc-v0.12.0-x86_64-apple-darwin.tar.gz, rmpc-v0.12.0-x86_64-unknown-linux-gnu.tar.gz, rmpc-v0.12.0-x86_64-unknown-linux-musl.tar.gz"
+  },
+  {
+   "id": "natively-cluely-ai-assistant",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "chaskiq",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "im-server",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "opentk",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "minipaint",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "atomicgameengine",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "music-player",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "echo-music",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Echo.Music.apk"
+  },
+  {
+   "id": "pine",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "stealth-browser-mcp",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "weechat",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "flutter-netease-music",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "claude-tap",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "kodbox",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "murder",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "markdownediting",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: MarkdownEditing-3.6.6-st4107.sublime-package, MarkdownEditing-3.6.6-st4200.sublime-package"
+  },
+  {
+   "id": "ask-anything",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "spartanengine",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "errbot",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "converse-js",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: converse-headless-14.0.1.tgz, converse.js-14.0.1.tgz"
+  },
+  {
+   "id": "nicotine-plus",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "humanize-text",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "archivy",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: archivy-1.7.4-py3-none-any.whl, archivy-1.7.4.tar.gz"
+  },
+  {
+   "id": "ply2d",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "achat",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "agent-chat-ui",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "andengine",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "songloft",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "ffcreator",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "chatsecure-ios",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "kettu",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "pile",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "readany",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "dnote",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: dnote_0.19.0_checksums.txt, dnote_0.19.0_darwin_amd64.tar.gz, dnote_0.19.0_darwin_arm64.tar.gz, dnote_0.19.0_freebsd_amd64.tar.gz, dnote_0.19.0_linux_amd64.tar.gz, dnote_0.19.0_linux_arm.tar.gz, dnote_0.19.0_linux_arm64.tar.gz, dnote_0.19.0_windows_amd64.tar.gz"
+  },
+  {
+   "id": "openvid",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "awesome-pico-8",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "react-native-game-engine",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "easy-markdown-editor",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "korge",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: korge-6.0.0.tar.zstd"
+  },
+  {
+   "id": "listen1-mobile",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "daily-arxiv-ai-enhanced",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "xash3d-fwgs",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "jarvis",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "onetimesecret",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "papertodo",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "algermusicplayer",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "harmonoid",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "aegisub",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "whisper-standalone-win",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "obs-streamfx",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "input-leap",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: input-leap-debian-12-latest-libei-v3.0.3.tar.gz, input-leap-debian-12-v3.0.3.tar.gz, input-leap-rpms-fedora-v3.0.3.tar.gz, input-leap-rpms-suse_version-v3.0.3.tar.gz, input-leap-ubuntu-20-04-v3.0.3.tar.gz, input-leap-ubuntu-22-04-clang-v3.0.3.tar.gz, input-leap-ubuntu-22-04-v3.0.3.tar.gz, input-leap-ubuntu-24-04-v3.0.3.tar.gz, input-leap-ubuntu-24-10-v3.0.3.tar.gz, macOS-Apple_Silicon-debug-v3.0.3.tar.gz, macOS-Universal-debug-v3.0.3.tar.gz, macOS-x86_64-debug-v3.0.3.tar.gz, windows-2019-Debug-v3.0.3.tar.gz, windows-2022-Debug-v3.0.3.tar.gz"
+  },
+  {
+   "id": "desktop",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "thunderbird",
+   "origin": "github",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "sdlpal",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "installer",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "deadbeef",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "dokuwiki",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "zk",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: zk-v0.15.7-alpine-amd64.tar.gz, zk-v0.15.7-alpine-arm64.tar.gz, zk-v0.15.7-alpine-i386.tar.gz, zk-v0.15.7-linux-amd64.tar.gz, zk-v0.15.7-linux-arm64.tar.gz, zk-v0.15.7-linux-i386.tar.gz, zk-v0.15.7-macos-arm64.tar.gz, zk-v0.15.7-macos-x86_64.tar.gz, zk-v0.15.7-windows-x86_64.tar.gz"
+  },
+  {
+   "id": "swift-radio-pro",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: swift-radio-duo-ipad-transparent.png, swift-radio-v4.1.0-unsigned.ipa"
+  },
+  {
+   "id": "padloc",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "react-md-editor",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "tuwunel",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: SHA256SUMS, SHA256SUMS.asc, v2.1.1-release-debuginfo-default-x86_64-v1-linux-gnu-tuwunel-docker.tar.gz, v2.1.1-release-debuginfo-default-x86_64-v1-linux-gnu-tuwunel.zst, v2.1.1-release-default-aarch64-v8-linux-gnu-tuwunel-docker.tar.gz, v2.1.1-release-default-aarch64-v8-linux-gnu-tuwunel-oci.tar.zst, v2.1.1-release-default-aarch64-v8-linux-gnu-tuwunel.deb, v2.1.1-release-default-aarch64-v8-linux-gnu-tuwunel.rpm, v2.1.1-release-default-aarch64-v8-linux-gnu-tuwunel.zst, v2.1.1-release-default-x86_64-v1-linux-gnu-tuwunel-docker.tar.gz, v2.1.1-release-default-x86_64-v1-linux-gnu-tuwunel-oci.tar.zst, v2.1.1-release-default-x86_64-v1-linux-gnu-tuwunel.deb, v2.1.1-release-default-x86_64-v1-linux-gnu-tuwunel.nix.tar.zst, v2.1.1-release-default-x86_64-v1-linux-gnu-tuwunel.rpm, v2.1.1-release-default-x86_64-v1-linux-gnu-tuwunel.zst, v2.1.1-release-default-x86_64-v2-linux-gnu-tuwunel-docker.tar.gz, v2.1.1-release-default-x86_64-v2-linux-gnu-tuwunel-oci.tar.zst, v2.1.1-release-default-x86_64-v2-linux-gnu-tuwunel.deb, v2.1.1-release-default-x86_64-v2-linux-gnu-tuwunel.rpm, v2.1.1-release-default-x86_64-v2-linux-gnu-tuwunel.zst"
+  },
+  {
+   "id": "gochat",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "clawpanel",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "notediscovery",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "trystero",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "muse4ai",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "nethersx2-patch",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: NetherSX2-v2.2n-4248.apk"
+  },
+  {
+   "id": "botui",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "vectras-vm-android",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: vectras-vm-github-arm64-v8a-157.apk, vectras-vm-github-armeabi-v7a-157.apk, vectras-vm-github-universal-157.apk, vectras-vm-github-x86-157.apk, vectras-vm-github-x86_64-157.apk"
+  },
+  {
+   "id": "tensorfold",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: tensorfold-1.5.0-linux-aarch64-myelin.tar.gz, tensorfold-1.5.0-linux-aarch64-myelin.tar.gz.sha256, tensorfold-1.5.0-linux-aarch64-myelin.tar.gz.sha256.sig, tensorfold-1.5.0-linux-aarch64.tar.gz, tensorfold-1.5.0-linux-aarch64.tar.gz.sha256, tensorfold-1.5.0-linux-aarch64.tar.gz.sha256.sig, tensorfold-1.5.0-linux-x86_64-myelin.tar.gz, tensorfold-1.5.0-linux-x86_64-myelin.tar.gz.sha256, tensorfold-1.5.0-linux-x86_64-myelin.tar.gz.sha256.sig, tensorfold-1.5.0-linux-x86_64.tar.gz, tensorfold-1.5.0-linux-x86_64.tar.gz.sha256, tensorfold-1.5.0-linux-x86_64.tar.gz.sha256.sig, tensorfold-1.5.0-macos-arm64-myelin.tar.gz, tensorfold-1.5.0-macos-arm64-myelin.tar.gz.sha256, tensorfold-1.5.0-macos-arm64-myelin.tar.gz.sha256.sig, tensorfold-1.5.0-macos-arm64.tar.gz, tensorfold-1.5.0-macos-arm64.tar.gz.sha256, tensorfold-1.5.0-macos-arm64.tar.gz.sha256.sig, tensorfold-engine-1.5.0-darwin-arm64-metal.tar.gz"
+  },
+  {
+   "id": "biu",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "beav",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "ponymusic",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: ponymusic-2.4.0-beta01.apk"
+  },
+  {
+   "id": "flutter-hrlweibo",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "trilium-translation",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "musicdna",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: MusicDNA.v1.2.0.apk"
+  },
+  {
+   "id": "j2me-loader",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: J2ME_Loader-1.9.1-open-release.apk"
+  },
+  {
+   "id": "omni-notes",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: OmniNotes-playRelease-6.5.1.apk"
+  },
+  {
+   "id": "raven-reader",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "nodezator",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "yayi2",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "kaset",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "permafrost-engine",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "linen-dev",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "brutal",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "play",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "android-chat",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: chat-release-latest.apk"
+  },
+  {
+   "id": "speechgpt",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "phonograph",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "vphone-windows",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "call-md",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "voicemem",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "tavernai-v1",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "conduit",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-arm64-v8a-foss-release.apk, app-arm64-v8a-release.apk, app-armeabi-v7a-foss-release.apk, app-armeabi-v7a-release.apk, app-release.aab, conduit.ipa"
+  },
+  {
+   "id": "lanhu-mcp",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: lanhu_mcp_server-1.10.2-py3-none-any.whl, lanhu_mcp_server-1.10.2.tar.gz"
+  },
+  {
+   "id": "vue-mmplayer",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "quiet",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-standard-debug.apk, app-standard-release.apk, app-standard-release.apks"
+  },
+  {
+   "id": "metastream",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "translate-subtitle-file",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "goboy",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "awesome-autoresearch",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "md-editor-v3",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "ursina",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "agentic-context-engine",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "abricotine",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "orpheon",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Orpheon-1.0.0-ARMv7.apk, Orpheon-1.0.0-ARMv8.apk, Orpheon-1.0.0-TV.apk, Orpheon-1.0.0-universal.apk"
+  },
+  {
+   "id": "goflylivechat",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "claude-guardian",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "raylib-go",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "webchat",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "arpchat",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "claw3d",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "selfie",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: bachelor_thesis_thiele.pdf"
+  },
+  {
+   "id": "yayi",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "dino",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: dino-0.5.1.tar.gz, dino-0.5.1.tar.gz.asc"
+  },
+  {
+   "id": "epmedia",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "better-shot",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: BetterShot-0.5.9_arm64.dmg, BetterShot-0.5.9_x86_64.dmg"
+  },
+  {
+   "id": "cloudtunes",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "agentes-chat",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: agentes-native-0.1.42-darwin-arm64.tar.gz, agentes-native-0.1.42-darwin-x64.tar.gz, agentes-native-0.1.42-linux-arm64.tar.gz, agentes-native-0.1.42-linux-x64.tar.gz, install.sh, native.json, native.json.sig"
+  },
+  {
+   "id": "vuvuzela",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "simulator",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "chatify",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "gramophone",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Gramophone-1.1.2-release.apk"
+  },
+  {
+   "id": "arcade-learning-environment",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: ale_py-0.12.1-cp310-cp310-macosx_13_0_arm64.whl, ale_py-0.12.1-cp310-cp310-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl, ale_py-0.12.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl, ale_py-0.12.1-cp310-cp310-win_amd64.whl, ale_py-0.12.1-cp311-cp311-macosx_13_0_arm64.whl, ale_py-0.12.1-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl, ale_py-0.12.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl, ale_py-0.12.1-cp311-cp311-win_amd64.whl, ale_py-0.12.1-cp312-cp312-macosx_13_0_arm64.whl, ale_py-0.12.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl, ale_py-0.12.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl, ale_py-0.12.1-cp312-cp312-win_amd64.whl, ale_py-0.12.1-cp313-cp313-macosx_13_0_arm64.whl, ale_py-0.12.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl, ale_py-0.12.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl, ale_py-0.12.1-cp313-cp313-win_amd64.whl, ale_py-0.12.1-cp314-cp314-macosx_13_0_arm64.whl, ale_py-0.12.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl, ale_py-0.12.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl, ale_py-0.12.1-cp314-cp314-win_amd64.whl"
+  },
+  {
+   "id": "mage",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "rocket-chat-reactnative",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "freecut",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "awesome-startup",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "batnoter",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "mesen2",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='release-assets.githubusercontent.com', port=443): Max retries exceeded with url: /github-production-release-asset/348129167/f6776fc9-4295-4ec9-8ce2-46ea7696c814?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-28T17%3A53%3A27Z&rscd=attachment%3B+filename%3DMesen_2.1.1_Windows.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-28T16%3A53%3A20Z&ske=2026-12-28T17%3A53%3A27Z&sks=b&skv=2018-11-09&sig=EvvoW%2B6BTZcqUL2cbP4SOtxiE1wtkkv5%2BSCmp0lL7bk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODQ3OTQzNSwibmJmIjoxNzk4NDc3NjM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kSQjzom8pJ2U4q7EoeVO148UZ0CQnAGNWRg5VwEEn4o&response-content-disposition=attachment%3B%20filename%3DMesen_2.1.1_Windows.zip&response-content-type=application%2Foctet-stream (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "id": "excalibur",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "tiktok-live-connector",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "awesome-ai-coding-tools",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "cxbx-reloaded-legacy",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "flutter-chat-ui",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "abcjs",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "listenermusicplayer",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "chitchatter",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "source-engine",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "awesome-mpv",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "strato",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "react-resume-site",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "chat-with-gpt",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "videoeditor",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "typeui",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "nettychat",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "teamgram-server",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "flutter-unity-view-widget",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "openrw",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "netpad",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "easyprotector",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "xmpp-js",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "vocechat-web",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "tempo",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-tempo-debug.apk, app-tempo-release.apk"
+  },
+  {
+   "id": "bap",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "applemusic-like-lyrics",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: latest.json"
+  },
+  {
+   "id": "livehelperchat",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "flixel",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "nunustudio",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "nicevieoplayer",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "eac-design-world",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "nsmusics",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "qemu-t8030",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "py-kms",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "estmusicplayer",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "visomaster",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "shuttle",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-free-release.apk"
+  },
+  {
+   "id": "openvidu",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "musicxx",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "vue-netease-music",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "arkos",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "ps5upload",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='release-assets.githubusercontent.com', port=443): Max retries exceeded with url: /github-production-release-asset/1131512003/b2f170a0-7b3d-4c34-8a12-78fb5c6070ab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-28T17%3A48%3A27Z&rscd=attachment%3B+filename%3DPS5Upload-14.0.14-win-x64.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-28T16%3A47%3A59Z&ske=2026-12-28T17%3A48%3A27Z&sks=b&skv=2018-11-09&sig=1AP%2B83V5VV4L7tu30IDkusEnOpDl5IA086TUx%2FtSxOM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODQ3OTQ4NywibmJmIjoxNzk4NDc3Njg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j9uEPdM-vsa5HDvDWP3zjzXAV9PiUmholu-5Py79kX4&response-content-disposition=attachment%3B%20filename%3DPS5Upload-14.0.14-win-x64.zip&response-content-type=application%2Foctet-stream (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "id": "notea",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "anchor",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: anchor-0.18.1-arm64-v8a.apk, anchor-0.18.1-armeabi-v7a.apk, anchor-0.18.1-x86_64.apk, anchor-0.18.1.apk"
+  },
+  {
+   "id": "electron-vue-music",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "react-markplus",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "avideo",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "lc3-vm",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "whaticket-community",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "movim",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "advanced-chat-components",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: CHANGELOG.md, LICENSE, vue-advanced-chat.es.js, vue-advanced-chat.umd.js"
+  },
+  {
+   "id": "app-rhyme",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "sleek",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "retext",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "exllamav3",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: exllamav3-1.7.6+cu128.torch2.10.0-cp310-cp310-linux_x86_64.whl, exllamav3-1.7.6+cu128.torch2.10.0-cp310-cp310-win_amd64.whl, exllamav3-1.7.6+cu128.torch2.10.0-cp311-cp311-linux_x86_64.whl, exllamav3-1.7.6+cu128.torch2.10.0-cp311-cp311-win_amd64.whl, exllamav3-1.7.6+cu128.torch2.10.0-cp312-cp312-linux_x86_64.whl, exllamav3-1.7.6+cu128.torch2.10.0-cp312-cp312-win_amd64.whl, exllamav3-1.7.6+cu128.torch2.10.0-cp313-cp313-linux_x86_64.whl, exllamav3-1.7.6+cu128.torch2.10.0-cp313-cp313-win_amd64.whl, exllamav3-1.7.6+cu128.torch2.10.0-cp314-cp314-linux_x86_64.whl, exllamav3-1.7.6+cu128.torch2.10.0-cp314-cp314-win_amd64.whl, exllamav3-1.7.6+cu128.torch2.11.0-cp312-cp312-linux_x86_64.whl, exllamav3-1.7.6+cu128.torch2.11.0-cp312-cp312-win_amd64.whl, exllamav3-1.7.6+cu128.torch2.11.0-cp313-cp313-linux_x86_64.whl, exllamav3-1.7.6+cu128.torch2.11.0-cp313-cp313-win_amd64.whl, exllamav3-1.7.6+cu128.torch2.11.0-cp314-cp314-linux_x86_64.whl, exllamav3-1.7.6+cu128.torch2.11.0-cp314-cp314-win_amd64.whl, exllamav3-1.7.6+cu128.torch2.8.0-cp310-cp310-linux_x86_64.whl, exllamav3-1.7.6+cu128.torch2.8.0-cp310-cp310-win_amd64.whl, exllamav3-1.7.6+cu128.torch2.8.0-cp311-cp311-linux_x86_64.whl, exllamav3-1.7.6+cu128.torch2.8.0-cp311-cp311-win_amd64.whl"
+  },
+  {
+   "id": "mezon",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "stash",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: mapping-v0.9.129.txt.gz, Stash.apk"
+  },
+  {
+   "id": "remarkable",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "bsnes",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "gpcs4",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "mpv-net-dw",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "web-to-desktop-framework-comparison",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "pandatv",
+   "origin": "github",
+   "error": "HTTPSConnectionPool(host='release-assets.githubusercontent.com', port=443): Max retries exceeded with url: /github-production-release-asset/1464625623/fcf094aa-0b4d-45ba-947a-524296e5f36c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-28T17%3A49%3A28Z&rscd=attachment%3B+filename%3DPanda-1.2.21-Setup.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-28T16%3A48%3A30Z&ske=2026-12-28T17%3A49%3A28Z&sks=b&skv=2018-11-09&sig=4B2vyVJ70WYgRgQMZCYNWWZRgrU62PeWSwK0Y9OBPRc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODQ4MTI5OSwibmJmIjoxNzk4NDc3Njk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kcZvI__AY3a1NwGsFgcjLn6aK9nwHALfDP_YF79x15U&response-content-disposition=attachment%3B%20filename%3DPanda-1.2.21-Setup.exe&response-content-type=application%2Foctet-stream (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "id": "taro-music",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "strawberry",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: strawberry-1.2.31-1.fc43.src.rpm, strawberry-1.2.31-1.fc43.x86_64.rpm, strawberry-1.2.31-1.fc44.src.rpm, strawberry-1.2.31-1.fc44.x86_64.rpm, strawberry-1.2.31-1.fc45.src.rpm, strawberry-1.2.31-1.fc45.x86_64.rpm, strawberry-1.2.31-1.lp160.src.rpm, strawberry-1.2.31-1.lp160.x86_64.rpm, strawberry-1.2.31-1.mga10.src.rpm, strawberry-1.2.31-1.mga10.x86_64.rpm, strawberry-1.2.31-1.mga9.src.rpm, strawberry-1.2.31-1.mga9.x86_64.rpm, strawberry-1.2.31.tar.xz, strawberry-dbgsym_1.2.31-bookworm_amd64.deb, strawberry-dbgsym_1.2.31-forky_amd64.deb, strawberry-dbgsym_1.2.31-noble_amd64.ddeb, strawberry-dbgsym_1.2.31-resolute_amd64.ddeb, strawberry-dbgsym_1.2.31-stonking_amd64.ddeb, strawberry-dbgsym_1.2.31-trixie_amd64.deb, strawberry-debuginfo-1.2.31-1.fc43.x86_64.rpm"
+  },
+  {
+   "id": "tenacity",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "staxrip",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: StaxRip-v2.52.6-x64.7z"
+  },
+  {
+   "id": "enve",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "wick-editor",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "ardour",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "exiftool",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "makehuman",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "kdeconnect-kde",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "deluge",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "waterfox",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "termora",
+   "origin": "github",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "explorerblurmica",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "fancywm",
+   "origin": "github",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "variety",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "showmethekey",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "ioq3",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "nethack",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "cudatext",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "openspeedtest",
+   "origin": "github",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "flatnotes",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "browser",
+   "origin": "github",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "boxedwine",
+   "origin": "github",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "wivrn",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: server-build-deps.tar.xz, WiVRn-release.apk, wivrn-server.flatpak"
+  },
+  {
+   "id": "openovr",
+   "origin": "github",
+   "error": "无 latest release（HTTP 404 -> 无重定向）"
+  },
+  {
+   "id": "pegasus-frontend",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "amperfy",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "app",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Jellify-2.0.0-app-arm64-v8a-release.apk, Jellify-2.0.0-app-universal-release.apk, Jellify-2.0.0-app-x86_64-release.apk, Jellify-2.0.0-foss-app-arm64-v8a-release.apk, Jellify-2.0.0-foss-app-universal-release.apk, Jellify-2.0.0-foss-app-x86_64-release.apk, Jellify-2.0.0.ipa"
+  },
+  {
+   "id": "sonixd",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "chameleonmini",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "music-player-go",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-release.apk"
+  },
+  {
+   "id": "media-kit",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: media_kit_test_android-arm64-v8a.apk, media_kit_test_android-armeabi-v7a.apk, media_kit_test_android-x86_64.apk, media_kit_test_ios_arm64.7z, media_kit_test_linux_x64.7z, media_kit_test_macos_universal.7z, media_kit_test_win32_x64.7z"
+  },
+  {
+   "id": "melonds-android",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: app-gitHub-prod-release.apk"
+  },
+  {
+   "id": "react-video-editor",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "jsemu",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "neurapress",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "petrichor",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Petrichor-1.7.3-Universal.dmg"
+  },
+  {
+   "id": "jor1k",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "aieditor",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "librefox",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "lifeforge",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "mini-media-player",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: mini-media-player-bundle.js"
+  },
+  {
+   "id": "fabgl",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "markdownmonster",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "bot",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "gitnote",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "opennote",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "pireel",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "fbneo",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "woofmark",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "blizzless-diiis",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "omnibox",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "hypermd",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "notekit",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: notekit-0.2.0+git1.73c1a86-Build6.1.glibc2.14-x86_64.AppImage"
+  },
+  {
+   "id": "neuron",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: neuron"
+  },
+  {
+   "id": "androidnativeemu",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "road-to-yuzu-without-switch",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "obsidian-execute-code",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: main.js, manifest.json, styles.css"
+  },
+  {
+   "id": "cutemarked",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "laines",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "wasmboy",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "celluloid",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: celluloid-0.30.tar.xz, celluloid-0.30.tar.xz.asc"
+  },
+  {
+   "id": "daily-you",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: daily-you-arm64-v8a-v3.13.0.apk, daily-you-armeabi-v7a-v3.13.0.apk, daily-you-x86_64-v3.13.0.apk"
+  },
+  {
+   "id": "ffmpeg-webcli",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "cemu-graphic-packs",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "growi",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "retro-go",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: retro-go_1.46_byteboi-rev1.img, retro-go_1.46_crokpocket.img, retro-go_1.46_esp32-s3-devkit.img, retro-go_1.46_esplay-micro.fw, retro-go_1.46_esplay-micro.img, retro-go_1.46_fri3d-2024.img, retro-go_1.46_mrgc-g32.fw, retro-go_1.46_mrgc-g32.img, retro-go_1.46_mrgc-gbm.fw, retro-go_1.46_mrgc-gbm.img, retro-go_1.46_nullnano.img, retro-go_1.46_odroid-go.fw, retro-go_1.46_odroid-go.img, retro-go_1.46_rachel-esp32.img, retro-go_1.46_retro-esp32.fw, retro-go_1.46_retro-esp32.img, retro-go_1.46_retro-ruler-v1.img, retro-go_1.46_t-deck-plus.img, retro-go_1.46_vmu.img"
+  },
+  {
+   "id": "darkroomjs",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "98",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "potato",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "gameboy",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: gameboy_linux_amd64"
+  },
+  {
+   "id": "enriched-markdown",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "oboromi",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "midarr-server",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "pokegb",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "androidsdk",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "plyn",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: build-ffmpeg.sh, com.beb.plxnative.manifest.json, com.beb.plxnative_0.11.0_arm.ipk, ffmpeg-9.1.tar.xz, ipk.sha256, plxnative-hud-simulator-linux-x86_64.tar.gz, plxnative-hud-simulator-linux-x86_64.tar.pin.json, plxnative-hud-simulator-linux-x86_64.tar.text-metrics.json, plxnative-source-0.11.0.tar.gz, plxnative-source-0.11.0.tar.gz.release.json, source-rebuild.json"
+  },
+  {
+   "id": "7-taskbar-tweaker",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "higan",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "emupedia-github-io",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "cemu-2",
+   "origin": "github",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "taskbar",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Taskbar-6.2.2.apk"
+  },
+  {
+   "id": "mpvkt",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: mpvKt-arm64-v8a-v0.1.6.apk, mpvKt-armeabi-v7a-v0.1.6.apk, mpvKt-universal-v0.1.6.apk, mpvKt-x86-v0.1.6.apk, mpvKt-x86_64-v0.1.6.apk"
+  },
+  {
+   "id": "rvvm",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "android-video-editor",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "panwriter",
+   "origin": "github",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "journiv-app",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: plus_features.cpython-312-aarch64-linux-gnu.so, plus_features.cpython-312-x86_64-linux-gnu.so, plus_features.sha256"
+  },
+  {
+   "id": "maidong-ktv",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: maidong-ktv-release.apk"
+  },
+  {
+   "id": "moememosandroid",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: moememos-v2.2.1.apk"
+  },
+  {
+   "id": "contentskills",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "windhawk-mods",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "dsh-drawai",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: dsh-drawai-0.6.0.tgz"
+  },
+  {
+   "id": "aether-app",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "btw",
+   "origin": "github",
+   "error": "无 latest release（HTTP 406 -> 无重定向）"
+  },
+  {
+   "id": "inkstone",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "rise-player-windows",
+   "origin": "github",
+   "error": "无匹配 Windows 资产，资产列表: Rise.Player.App_0.2.4.0_arm64.cer, Rise.Player.App_0.2.4.0_x86_x64_arm64.msixbundle"
+  },
+  {
+   "id": "cozy",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "mantis",
+   "origin": "github",
+   "error": "release 无资产"
+  },
+  {
+   "id": "notecalc3",
+   "origin": "github",
+   "error": "release 无资产"
+  }
+ ],
+ "unselected_ok": [
+  {
+   "id": "pake",
+   "origin": "github",
+   "stars": 64839
+  },
+  {
+   "id": "edex-ui",
+   "origin": "github",
+   "stars": 45013
+  },
+  {
+   "id": "pear-desktop-2",
+   "origin": "github",
+   "stars": 34314
+  },
+  {
+   "id": "theia",
+   "origin": "github",
+   "stars": 21858
+  },
+  {
+   "id": "ab-download-manager",
+   "origin": "github",
+   "stars": 20112
+  },
+  {
+   "id": "yaak-2",
+   "origin": "github",
+   "stars": 19706
+  },
+  {
+   "id": "arnis",
+   "origin": "github",
+   "stars": 19233
+  },
+  {
+   "id": "koel",
+   "origin": "github",
+   "stars": 17400
+  },
+  {
+   "id": "activitywatch",
+   "origin": "github",
+   "stars": 20262
+  },
+  {
+   "id": "open-pencil",
+   "origin": "github",
+   "stars": 11654
+  },
+  {
+   "id": "rustdesk-server",
+   "origin": "github",
+   "stars": 11078
+  },
+  {
+   "id": "munder-difflin",
+   "origin": "github",
+   "stars": 10779
+  },
+  {
+   "id": "locally-uncensored",
+   "origin": "github",
+   "stars": 10596
+  },
+  {
+   "id": "modly",
+   "origin": "github",
+   "stars": 9255
+  },
+  {
+   "id": "spotify-player",
+   "origin": "github",
+   "stars": 7376
+  },
+  {
+   "id": "ytmdesktop",
+   "origin": "github",
+   "stars": 6899
+  },
+  {
+   "id": "zapfast",
+   "origin": "github",
+   "stars": 6765
+  },
+  {
+   "id": "tagspaces",
+   "origin": "github",
+   "stars": 5444
+  },
+  {
+   "id": "flyingcarpet",
+   "origin": "github",
+   "stars": 5424
+  },
+  {
+   "id": "compresso",
+   "origin": "github",
+   "stars": 5220
+  },
+  {
+   "id": "openknowledge",
+   "origin": "github",
+   "stars": 5069
+  },
+  {
+   "id": "ncspot",
+   "origin": "github",
+   "stars": 6834
+  },
+  {
+   "id": "snapcast",
+   "origin": "github",
+   "stars": 8163
+  },
+  {
+   "id": "musikcube",
+   "origin": "github",
+   "stars": 4878
+  },
+  {
+   "id": "cliamp",
+   "origin": "github",
+   "stars": 4868
+  },
+  {
+   "id": "lastwave-desktop",
+   "origin": "github",
+   "stars": 4682
+  },
+  {
+   "id": "musify",
+   "origin": "github",
+   "stars": 4627
+  },
+  {
+   "id": "openless",
+   "origin": "github",
+   "stars": 4369
+  },
+  {
+   "id": "notes",
+   "origin": "github",
+   "stars": 4276
+  },
+  {
+   "id": "levyra-deepsound",
+   "origin": "github",
+   "stars": 4217
+  },
+  {
+   "id": "museeks",
+   "origin": "github",
+   "stars": 2141
+  },
+  {
+   "id": "kanata",
+   "origin": "github",
+   "stars": 8255
+  },
+  {
+   "id": "skillshare",
+   "origin": "github",
+   "stars": 3883
+  },
+  {
+   "id": "kurocat",
+   "origin": "github",
+   "stars": 3867
+  },
+  {
+   "id": "pagekin",
+   "origin": "github",
+   "stars": 3806
+  },
+  {
+   "id": "deepseek-harness-desktop",
+   "origin": "github",
+   "stars": 3752
+  },
+  {
+   "id": "tickets",
+   "origin": "github",
+   "stars": 3746
+  },
+  {
+   "id": "lrcget",
+   "origin": "github",
+   "stars": 3513
+  },
+  {
+   "id": "agentero",
+   "origin": "github",
+   "stars": 3467
+  },
+  {
+   "id": "marksman",
+   "origin": "github",
+   "stars": 3442
+  },
+  {
+   "id": "yue2-studio",
+   "origin": "github",
+   "stars": 3440
+  },
+  {
+   "id": "sidex",
+   "origin": "github",
+   "stars": 3275
+  },
+  {
+   "id": "stream-tube-desktop",
+   "origin": "github",
+   "stars": 3269
+  },
+  {
+   "id": "treesheets",
+   "origin": "github",
+   "stars": 3249
+  },
+  {
+   "id": "tiez-clipboard",
+   "origin": "github",
+   "stars": 3241
+  },
+  {
+   "id": "pixeval",
+   "origin": "github",
+   "stars": 3218
+  },
+  {
+   "id": "tsukimi",
+   "origin": "github",
+   "stars": 3121
+  },
+  {
+   "id": "dev-manager-desktop",
+   "origin": "github",
+   "stars": 3117
+  },
+  {
+   "id": "devdocs-desktop",
+   "origin": "github",
+   "stars": 3095
+  },
+  {
+   "id": "girru",
+   "origin": "github",
+   "stars": 3080
+  },
+  {
+   "id": "chatto",
+   "origin": "github",
+   "stars": 3047
+  },
+  {
+   "id": "airconnect",
+   "origin": "github",
+   "stars": 4267
+  },
+  {
+   "id": "pinvou-agent",
+   "origin": "github",
+   "stars": 2945
+  },
+  {
+   "id": "oh-my-ppt",
+   "origin": "github",
+   "stars": 2924
+  },
+  {
+   "id": "corona",
+   "origin": "github",
+   "stars": 2908
+  },
+  {
+   "id": "pluely",
+   "origin": "github",
+   "stars": 2848
+  },
+  {
+   "id": "stump",
+   "origin": "github",
+   "stars": 2839
+  },
+  {
+   "id": "dorion",
+   "origin": "github",
+   "stars": 2839
+  },
+  {
+   "id": "geekdesk",
+   "origin": "github",
+   "stars": 2835
+  },
+  {
+   "id": "sanandreasunity",
+   "origin": "github",
+   "stars": 2755
+  },
+  {
+   "id": "tauritavern",
+   "origin": "github",
+   "stars": 2752
+  },
+  {
+   "id": "codenomad",
+   "origin": "github",
+   "stars": 2743
+  },
+  {
+   "id": "papersgpt-for-zotero",
+   "origin": "github",
+   "stars": 2743
+  },
+  {
+   "id": "mindforger",
+   "origin": "github",
+   "stars": 2739
+  },
+  {
+   "id": "captae",
+   "origin": "github",
+   "stars": 2674
+  },
+  {
+   "id": "revezone",
+   "origin": "github",
+   "stars": 2664
+  },
+  {
+   "id": "yovoice",
+   "origin": "github",
+   "stars": 2663
+  },
+  {
+   "id": "lovr",
+   "origin": "github",
+   "stars": 2646
+  },
+  {
+   "id": "limusic",
+   "origin": "github",
+   "stars": 2640
+  },
+  {
+   "id": "rclone-ui",
+   "origin": "github",
+   "stars": 2639
+  },
+  {
+   "id": "deva",
+   "origin": "github",
+   "stars": 2546
+  },
+  {
+   "id": "overload",
+   "origin": "github",
+   "stars": 2522
+  },
+  {
+   "id": "bilibili-video-downloader",
+   "origin": "github",
+   "stars": 2521
+  },
+  {
+   "id": "dopamine",
+   "origin": "github",
+   "stars": 2505
+  },
+  {
+   "id": "ferrumc",
+   "origin": "github",
+   "stars": 2479
+  },
+  {
+   "id": "omnilogue",
+   "origin": "github",
+   "stars": 2390
+  },
+  {
+   "id": "bloomeetunes",
+   "origin": "github",
+   "stars": 2378
+  },
+  {
+   "id": "wasmi",
+   "origin": "github",
+   "stars": 2375
+  },
+  {
+   "id": "tauri-ui",
+   "origin": "github",
+   "stars": 2372
+  },
+  {
+   "id": "openjk",
+   "origin": "github",
+   "stars": 2365
+  },
+  {
+   "id": "mini3d",
+   "origin": "github",
+   "stars": 2342
+  },
+  {
+   "id": "liveagent",
+   "origin": "github",
+   "stars": 2293
+  },
+  {
+   "id": "kensaku",
+   "origin": "github",
+   "stars": 2282
+  },
+  {
+   "id": "nimbalyst",
+   "origin": "github",
+   "stars": 2261
+  },
+  {
+   "id": "piano-trainer",
+   "origin": "github",
+   "stars": 2232
+  },
+  {
+   "id": "en-croissant",
+   "origin": "github",
+   "stars": 2197
+  },
+  {
+   "id": "neurite",
+   "origin": "github",
+   "stars": 2182
+  },
+  {
+   "id": "agent-hud-open",
+   "origin": "github",
+   "stars": 2185
+  },
+  {
+   "id": "butterfly",
+   "origin": "github",
+   "stars": 2177
+  },
+  {
+   "id": "starnet",
+   "origin": "github",
+   "stars": 2143
+  },
+  {
+   "id": "kanri",
+   "origin": "github",
+   "stars": 2128
+  },
+  {
+   "id": "eka2l1",
+   "origin": "github",
+   "stars": 2119
+  },
+  {
+   "id": "shardbrowser",
+   "origin": "github",
+   "stars": 2099
+  },
+  {
+   "id": "solomd",
+   "origin": "github",
+   "stars": 2047
+  },
+  {
+   "id": "jupyterlab-desktop",
+   "origin": "github",
+   "stars": 4362
+  },
+  {
+   "id": "pastebarapp",
+   "origin": "github",
+   "stars": 2242
+  },
+  {
+   "id": "carnac",
+   "origin": "github",
+   "stars": 4553
+  },
+  {
+   "id": "chocolate-doom",
+   "origin": "github",
+   "stars": 2479
+  },
+  {
+   "id": "termusic",
+   "origin": "github",
+   "stars": 2283
+  },
+  {
+   "id": "presentmon",
+   "origin": "github",
+   "stars": 2780
+  },
+  {
+   "id": "chat-ai-desktop",
+   "origin": "github",
+   "stars": 1996
+  },
+  {
+   "id": "spotatui",
+   "origin": "github",
+   "stars": 1954
+  },
+  {
+   "id": "yarle",
+   "origin": "github",
+   "stars": 1818
+  },
+  {
+   "id": "xsemu",
+   "origin": "github",
+   "stars": 1698
+  },
+  {
+   "id": "reflect-open",
+   "origin": "github",
+   "stars": 1664
+  },
+  {
+   "id": "hubble-md",
+   "origin": "github",
+   "stars": 1558
+  },
+  {
+   "id": "moonfin-core",
+   "origin": "github",
+   "stars": 1484
+  },
+  {
+   "id": "gopher64",
+   "origin": "github",
+   "stars": 1445
+  },
+  {
+   "id": "panda3ds",
+   "origin": "github",
+   "stars": 1425
+  },
+  {
+   "id": "colamd",
+   "origin": "github",
+   "stars": 1345
+  },
+  {
+   "id": "skyemu",
+   "origin": "github",
+   "stars": 1329
+  },
+  {
+   "id": "alphabiz",
+   "origin": "github",
+   "stars": 1217
+  },
+  {
+   "id": "mpc-qt",
+   "origin": "github",
+   "stars": 1198
+  }
+ ],
+ "added": [
+  {
+   "id": "deskbox",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 3,
+   "stars": 12122,
+   "category": "桌面美化",
+   "zh": "官方中文"
+  },
+  {
+   "id": "ragflow",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 2,
+   "stars": 96195,
+   "category": "AI工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "yesplaymusic",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 34254,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "bongocat",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 25396,
+   "category": "桌面美化",
+   "zh": "官方中文"
+  },
+  {
+   "id": "funasr",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 21499,
+   "category": "AI工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "contextmenumanager",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 20635,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "rubick",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 10053,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "brimdeck",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 1608,
+   "category": "桌面美化",
+   "zh": "官方中文"
+  },
+  {
+   "id": "wisland",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 344,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "vnote",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 1,
+   "stars": 13124,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "driverstoreexplorer",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 12472,
+   "category": "系统工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "deskmakeover",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 194,
+   "category": "桌面美化",
+   "zh": "官方中文"
+  },
+  {
+   "id": "naiwa-windows-toolkit",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 2,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "text-generation-webui",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 3,
+   "stars": 47772,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "rembg",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 3,
+   "stars": 26450,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "weasel",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 3,
+   "stars": 8713,
+   "category": "效率工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "mgba",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 3,
+   "stars": 7750,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "shattered-pixel-dungeon",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 3,
+   "stars": 7027,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "openhands",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 96588,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "localai",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 2,
+   "stars": 51197,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "sunshine",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 45591,
+   "category": "网络通讯",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "listen1-desktop",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 11466,
+   "category": "影音播放",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "stabilitymatrix",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 9197,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "openmw",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 6893,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "warzone2100",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 2,
+   "stars": 4108,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "supertux",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 2,
+   "stars": 3257,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "fceux",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 2,
+   "stars": 1598,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "quarkdown",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 16448,
+   "category": "办公学习",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "dupeguru",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 8045,
+   "category": "效率工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "widelands",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 3160,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "steam-rom-manager",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 1,
+   "stars": 2655,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "boilr",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 1954,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "smarttaskbar",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 1,
+   "stars": 1455,
+   "category": "桌面美化",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "rmg",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 1186,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "rare",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 943,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "cartridges",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 820,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "sgdboop",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 536,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "opensurge",
+   "origin": "social",
+   "platform": "其他",
+   "mentions": 1,
+   "stars": 492,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "open-design",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 113829,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "daily-stock-analysis",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 78909,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "memos",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 65338,
+   "category": "办公学习",
+   "zh": "原生中文"
+  },
+  {
+   "id": "lx-music-desktop",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 56891,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "openhuman",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 43358,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "openscreen",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 40029,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "freecad",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 37094,
+   "category": "图片设计",
+   "zh": "官方中文"
+  },
+  {
+   "id": "czkawka",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 36771,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "switchhosts",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 27624,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "picgo",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 27611,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "moli",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 25645,
+   "category": "AI工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "navidrome",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 25620,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "rustyfiles",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 25184,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "deskreen",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 22017,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "openspeedy",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 21779,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "nuclear",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 19232,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "surfsense",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 17589,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "pakeplus",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 16807,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "xournalpp",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 15892,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "omniget",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 15126,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "zy-player",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 14501,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "note-gen",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 13177,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "apollo",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 12231,
+   "category": "网络通讯",
+   "zh": "原生中文"
+  },
+  {
+   "id": "mactype",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 12080,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "rnote",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 12038,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "rapidraw",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 11758,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "cindy",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 11723,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "vidbee",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 11374,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "blinko",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 11320,
+   "category": "办公学习",
+   "zh": "原生中文"
+  },
+  {
+   "id": "gridea",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 10196,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "devilutionx",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 10141,
+   "category": "开源游戏",
+   "zh": "官方中文"
+  },
+  {
+   "id": "musicfreedesktop",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 9652,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "terax-ai",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 9539,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "mediago",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 9492,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "conemu",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 9319,
+   "category": "开发工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "zyfun",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 9265,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "alvr",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 8216,
+   "category": "网络通讯",
+   "zh": "官方中文"
+  },
+  {
+   "id": "waifu2x-caffe",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 8206,
+   "category": "图片设计",
+   "zh": "原生中文"
+  },
+  {
+   "id": "go-music-dl",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 7861,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "splayer",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 7331,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "capswriter-offline",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 7310,
+   "category": "视频剪辑",
+   "zh": "原生中文"
+  },
+  {
+   "id": "maibot",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 7280,
+   "category": "网络通讯",
+   "zh": "原生中文"
+  },
+  {
+   "id": "chainner",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 6266,
+   "category": "图片设计",
+   "zh": "官方中文"
+  },
+  {
+   "id": "picard",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5480,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "bilibilidown",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5424,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "thisiswin11",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5158,
+   "category": "系统工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "86box",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5122,
+   "category": "开源游戏",
+   "zh": "官方中文"
+  },
+  {
+   "id": "qtox",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4973,
+   "category": "网络通讯",
+   "zh": "官方中文"
+  },
+  {
+   "id": "lap",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4939,
+   "category": "系统工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "corsixth",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4790,
+   "category": "开源游戏",
+   "zh": "官方中文"
+  },
+  {
+   "id": "mtranserver",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4782,
+   "category": "AI工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "solvespace",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4311,
+   "category": "图片设计",
+   "zh": "官方中文"
+  },
+  {
+   "id": "sonora",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4264,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "thonny",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4066,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "boostnote-app",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4034,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "echobird",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3646,
+   "category": "AI工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "daggerfall-unity",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3621,
+   "category": "开源游戏",
+   "zh": "社区汉化"
+  },
+  {
+   "id": "arduino-ide",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3545,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "any-auto-register",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3509,
+   "category": "AI工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "fluffychat",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3391,
+   "category": "网络通讯",
+   "zh": "官方中文"
+  },
+  {
+   "id": "openspot-music-app",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3365,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "goldendict-ng",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3286,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "kew",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3260,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "hexchat",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3222,
+   "category": "网络通讯",
+   "zh": "官方中文"
+  },
+  {
+   "id": "exifcleaner",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2987,
+   "category": "图片设计",
+   "zh": "官方中文"
+  },
+  {
+   "id": "rssguard",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2882,
+   "category": "网络通讯",
+   "zh": "官方中文"
+  },
+  {
+   "id": "infernux",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2793,
+   "category": "开源游戏",
+   "zh": "官方中文"
+  },
+  {
+   "id": "syncplay",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2749,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "data-analysis-agent",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2694,
+   "category": "AI工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "git-cola",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2600,
+   "category": "开发工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "manuskript",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2516,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "markflowy",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2493,
+   "category": "系统工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "ttkmusicplayer",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2458,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "celestia",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2442,
+   "category": "图片设计",
+   "zh": "官方中文"
+  },
+  {
+   "id": "tokentracker",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2412,
+   "category": "系统工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "paperlib",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2355,
+   "category": "办公学习",
+   "zh": "原生中文"
+  },
+  {
+   "id": "arcmd",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2242,
+   "category": "办公学习",
+   "zh": "原生中文"
+  },
+  {
+   "id": "chatmcp",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2221,
+   "category": "网络通讯",
+   "zh": "官方中文"
+  },
+  {
+   "id": "soundux",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2096,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "kopuz",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2092,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "tidgi-desktop",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2016,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "ferrite",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1997,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "haka-comic",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1962,
+   "category": "系统工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "crow-translate",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1956,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "md3music",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1910,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "iwe",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1909,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "splayer-next",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1897,
+   "category": "影音播放",
+   "zh": "官方中文"
+  },
+  {
+   "id": "atrium-desktop",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1834,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "amical",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1758,
+   "category": "系统工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "snowair",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1726,
+   "category": "图片设计",
+   "zh": "原生中文"
+  },
+  {
+   "id": "sucrose",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1685,
+   "category": "系统工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "markpad",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1607,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "mdx-notes",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1593,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "mu",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1506,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "mpv-easy-player",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1474,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "teledrive",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1428,
+   "category": "系统工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "fly-island",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1426,
+   "category": "系统工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "hydrogen",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1393,
+   "category": "视频剪辑",
+   "zh": "官方中文"
+  },
+  {
+   "id": "drawpile",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1379,
+   "category": "图片设计",
+   "zh": "官方中文"
+  },
+  {
+   "id": "rigs-of-rods",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1324,
+   "category": "开源游戏",
+   "zh": "官方中文"
+  },
+  {
+   "id": "wandao",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1288,
+   "category": "办公学习",
+   "zh": "原生中文"
+  },
+  {
+   "id": "beutl",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1268,
+   "category": "视频剪辑",
+   "zh": "官方中文"
+  },
+  {
+   "id": "af-media-bar",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1247,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "hexoeditor",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1225,
+   "category": "办公学习",
+   "zh": "原生中文"
+  },
+  {
+   "id": "stashdock",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1209,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "spotube-2",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 51617,
+   "category": "影音播放",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "annie",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 31927,
+   "category": "影音播放",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "composio",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 31791,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "atlas",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 22920,
+   "category": "系统工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "auto-claude-code-research-in-sleep",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 21411,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "metrolist",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 16812,
+   "category": "系统工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "chat",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 13616,
+   "category": "网络通讯",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "discordchatexporter",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 12603,
+   "category": "网络通讯",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "venera",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 11742,
+   "category": "系统工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "weylus",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 9918,
+   "category": "视频剪辑",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "keyviz",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 9872,
+   "category": "桌面美化",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "wickedengine",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 7562,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "eglantine",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 6979,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "lorien",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 6932,
+   "category": "办公学习",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "sharpemu",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 6786,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "1remote",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 6277,
+   "category": "系统工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "redot-engine",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 6220,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "wewechat",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5687,
+   "category": "网络通讯",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "colanode",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5272,
+   "category": "网络通讯",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "simplenes",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5109,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "gameboy-live",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4905,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "p2p",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4108,
+   "category": "网络通讯",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "devzat",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4078,
+   "category": "网络通讯",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "ambient",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3907,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "tuicr",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3844,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "fheroes2",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3783,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "yakyak",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3739,
+   "category": "网络通讯",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "clypra",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3420,
+   "category": "视频剪辑",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "armory-legacy",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3383,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "zebar",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3183,
+   "category": "桌面美化",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "gortex",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3080,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "descent3",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3031,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "extraterm",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2838,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "fluidsynth",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2608,
+   "category": "视频剪辑",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "wireless-device-battery-monitor-2",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2589,
+   "category": "桌面美化",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "open-cowork",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2327,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "interception",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2072,
+   "category": "系统工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "vidcutter",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 2009,
+   "category": "视频剪辑",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "taskbarxi",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1574,
+   "category": "桌面美化",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "editkin",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1494,
+   "category": "视频剪辑",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "beaver-notes",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1400,
+   "category": "系统工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "realsr-ncnn-vulkan",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 1221,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "mydouyin",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 6929,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "stretchly",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 6720,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "vikunja",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 6499,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "telegram-drive",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 6352,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "tabularis",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5856,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "floral-notepaper",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5810,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "pomotroid",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5677,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "desktopnaotu",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5093,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "nanomuse",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 5056,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "oink",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4915,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "desktop-cc-gui",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4681,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "opentabletdriver",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4382,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "eac-desktop",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4131,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "githubstarsmanager",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 4114,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "ai-novel-writing-assistant",
+   "origin": "github",
+   "platform": "",
+   "mentions": 0,
+   "stars": 3928,
+   "category": "效率工具",
+   "zh": "原生中文"
+  }
+ ]
+}
