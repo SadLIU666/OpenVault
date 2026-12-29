@@ -1,0 +1,587 @@
+[
+  {
+    "name": "OpenCode AI编程",
+    "repo": "anomalyco/opencode",
+    "category": "AI工具",
+    "desc": "终端+桌面AI编程Agent",
+    "platform": "B站/抖音",
+    "mentions": 5,
+    "note": "AI编程热门;原sst/opencode迁移anomalyco;已核实releases v2.6.7资产 opencode-desktop-win-x64.exe;许可证 MIT"
+  },
+  {
+    "name": "Ultimate Vocal Remover",
+    "repo": "Anjok07/ultimatevocalremovergui",
+    "category": "AI工具",
+    "desc": "AI人声伴奏分离UVR",
+    "platform": "B站",
+    "mentions": 5,
+    "note": "B站AI翻唱常客;已核实releases v6.0.3资产 UVR_v6.0.3_setup.exe;许可证 MIT"
+  },
+  {
+    "name": "Oh My Posh 终端美化",
+    "repo": "JanDeDobbeleer/oh-my-posh",
+    "category": "桌面美化",
+    "desc": "终端提示符美化主题引擎",
+    "platform": "B站/抖音",
+    "mentions": 5,
+    "note": "终端美化教程爆火;已核实releases v33.6.1资产 posh-windows-amd64.exe;许可证 MIT"
+  },
+  {
+    "name": "Claude Code Router",
+    "repo": "musistudio/claude-code-router",
+    "category": "AI工具",
+    "desc": "Claude Code模型路由转发",
+    "platform": "B站/抖音",
+    "mentions": 4,
+    "note": "国产AI工具热门;已核实releases v3.1.6资产 Claude-Code-Router_3.1.6.exe;许可证 MIT"
+  },
+  {
+    "name": "Goose AI Agent",
+    "repo": "aaif-goose/goose",
+    "category": "AI工具",
+    "desc": "开源AI编程/任务Agent桌面与CLI",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "AI Agent热门;原block/goose迁移aaif-goose;已核实releases v1.64.0资产 Goose-win32-x64-setup.exe;许可证 Apache-2.0"
+  },
+  {
+    "name": "Kimi CLI",
+    "repo": "MoonshotAI/kimi-cli",
+    "category": "AI工具",
+    "desc": "Kimi编程Agent CLI",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "国产AI编程;已核实releases 1.52.0资产 kimi-1.52.0-x86_64-pc-windows-msvc-onedir.zip;许可证 Apache-2.0"
+  },
+  {
+    "name": "Pixelle-Video AI短视频",
+    "repo": "AIDC-AI/Pixelle-Video",
+    "category": "AI工具",
+    "desc": "AI全自动短视频生成,Windows一键整合包",
+    "platform": "抖音/B站",
+    "mentions": 4,
+    "note": "国产AI视频热门,release标题Windows一键整合包;已核实releases v0.1.15资产 Pixelle-Video-v0.1.15-win64.zip;许可证 Apache-2.0"
+  },
+  {
+    "name": "Bili23 Downloader",
+    "repo": "ScottSloan/Bili23-Downloader",
+    "category": "影音播放",
+    "desc": "B站视频下载工具",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "B站下载工具常客;已核实releases v2.22.1资产 Bili23-Downloader_2.22.1_windows_x64.exe;许可证 GPL-3.0"
+  },
+  {
+    "name": "录播姬 BililiveRecorder",
+    "repo": "genteure/BililiveRecorder",
+    "category": "影音播放",
+    "desc": "B站直播录制工具",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "B站录播姬热门;已核实releases v1.3.5资产 BililiveRecorder-CLI-win-x64.zip;许可证 GPL-3.0;CLI版资产"
+  },
+  {
+    "name": "Deskflow 键鼠共享",
+    "repo": "deskflow/deskflow",
+    "category": "效率工具",
+    "desc": "一套键鼠控制多台电脑,剪贴板同步",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "B站GitHub开源神器摘要提及Desk Flow;已核实releases v1.27.0资产 deskflow-1.27.0-win-x64.msi;许可证 GPL-3.0"
+  },
+  {
+    "name": "Ripgrep 搜索",
+    "repo": "BurntSushi/ripgrep",
+    "category": "效率工具",
+    "desc": "极速文本搜索rg",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "开发效率常客;已核实releases 16.0.0资产 ripgrep-16.0.0-x86_64-pc-windows-msvc.zip;许可证 MIT"
+  },
+  {
+    "name": "frp 内网穿透",
+    "repo": "fatedier/frp",
+    "category": "效率工具",
+    "desc": "内网穿透代理国产",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "国产效率/网络热门;已核实releases v0.72.1资产 frp_0.72.1_windows_amd64.zip;许可证 Apache-2.0"
+  },
+  {
+    "name": "fzf 模糊查找",
+    "repo": "junegunn/fzf",
+    "category": "效率工具",
+    "desc": "命令行模糊查找器",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "终端效率常客;已核实releases v0.77.0资产 fzf-0.77.0-windows_amd64.msi;许可证 MIT"
+  },
+  {
+    "name": "SnowDesktop 飘雪桌面",
+    "repo": "FreeFallingSnow/SnowDesktop",
+    "category": "桌面美化",
+    "desc": "桌面整理组件+Dock+状态栏,Steam创意工坊",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "B站SnowDesktop推荐视频+Steam上架;已核实releases v1.0.21.0资产 SnowDesktop-portable-x64-1.0.21.0.zip;许可证 GPL-3.0"
+  },
+  {
+    "name": "Starship 终端美化",
+    "repo": "starship/starship",
+    "category": "桌面美化",
+    "desc": "跨Shell终端提示符美化",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "终端美化教程常客;已核实releases v1.28.1资产 starship-x86_64-pc-windows-msvc.msi;许可证 ISC"
+  },
+  {
+    "name": "AiNiee AI翻译",
+    "repo": "NEKOparapa/AiNiee",
+    "category": "AI工具",
+    "desc": "AI一键翻译小说/游戏文本",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "国产AI翻译;已核实releases AiNiee7.3.1资产 AiNiee7.3.1-Windows-Portable.zip;许可证 AGPL-3.0"
+  },
+  {
+    "name": "BallonsTranslator",
+    "repo": "dmMaze/BallonsTranslator",
+    "category": "AI工具",
+    "desc": "漫画翻译嵌字工具",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "漫画翻译圈;已核实releases v1.5.28资产 Ballonstranslator_win_minium.zip;许可证 GPL-3.0"
+  },
+  {
+    "name": "CLIProxyAPI",
+    "repo": "router-for-me/CLIProxyAPI",
+    "category": "AI工具",
+    "desc": "订阅转API代理服务",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "国产AI工具圈热门;已核实releases v8.1.40资产 CLIProxyAPI_8.1.40_windows_amd64.zip;许可证 MIT"
+  },
+  {
+    "name": "Eigent 多智能体桌面",
+    "repo": "eigent-ai/eigent",
+    "category": "AI工具",
+    "desc": "开源Cowork多智能体协作桌面",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "CSDN AI桌面助手盘点;已核实releases v1.0.12资产 Eigent.Setup.1.0.12.exe;许可证 Apache-2.0"
+  },
+  {
+    "name": "Faster Whisper GUI",
+    "repo": "CheshireCC/faster-whisper-GUI",
+    "category": "AI工具",
+    "desc": "本地语音转字幕GUI国产",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "国产AI字幕工具;已核实releases 0.8.5资产 fasterwhisperGUI-0.8.5.sfx.part1.exe;许可证 AGPL-3.0;sfx分卷命名part1,入库前确认是否需part2"
+  },
+  {
+    "name": "BiliKino 哔哩映社",
+    "repo": "LexianLix/BiliKino",
+    "category": "影音播放",
+    "desc": "Windows B站第三方客户端,液态玻璃/多屏直播",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "阮一峰周刊开源自荐,B站向;已核实releases v1.1.0资产 BiliKino_1.1.0_x64-setup.exe;许可证 MIT"
+  },
+  {
+    "name": "Bililive-go 录播",
+    "repo": "hr3lxphr6j/bililive-go",
+    "category": "影音播放",
+    "desc": "B站等直播自动录制",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "B站录播圈;latest为rc预发布;已核实releases v0.9.0-rc.6资产 bililive-windows-amd64.zip;许可证 GPL-3.0"
+  },
+  {
+    "name": "DDTV 录播",
+    "repo": "CHKZL/DDTV",
+    "category": "影音播放",
+    "desc": "B站直播录制/弹幕",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "B站录播圈;已核实releases release5.7.12资产 DDTV-Client-windows-latest-win-x64-release5.7.12.zip;许可证 GPL-3.0"
+  },
+  {
+    "name": "Dopamine 音乐播放器",
+    "repo": "digimezzo/dopamine",
+    "category": "影音播放",
+    "desc": "颜值向本地音乐播放器",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "B站播放器美化常客;已核实releases v3.0.14资产 Dopamine-3.0.14.exe;许可证 GPL-3.0"
+  },
+  {
+    "name": "Input Overlay 按键覆盖",
+    "repo": "univrsal/input-overlay",
+    "category": "影音播放",
+    "desc": "OBS键鼠输入覆盖插件",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "B站直播教程常客;已核实releases 5.1.3资产 input-overlay-5.1.3-windows-x64-Installer.exe;许可证 GPL-3.0"
+  },
+  {
+    "name": "Bat 文件查看",
+    "repo": "sharkdp/bat",
+    "category": "效率工具",
+    "desc": "带高亮的cat替代",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "终端美化;已核实releases v0.27.0资产 bat-v0.27.0-x86_64-pc-windows-msvc.zip;许可证 MIT"
+  },
+  {
+    "name": "Bottom 系统监控",
+    "repo": "ClementTsang/bottom",
+    "category": "效率工具",
+    "desc": "终端系统资源监控btm",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "终端美化/效率;已核实releases 0.16.1资产 bottom_x86_64_installer.msi;许可证 MIT"
+  },
+  {
+    "name": "Carnac 按键显示",
+    "repo": "Code52/carnac",
+    "category": "效率工具",
+    "desc": "屏幕显示按键组合,录教程神器",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "B站教程录制常客;已核实releases 2.3.13资产 carnac.2.3.13.zip;许可证 MS-PL"
+  },
+  {
+    "name": "Cloudflared 隧道",
+    "repo": "cloudflare/cloudflared",
+    "category": "效率工具",
+    "desc": "Cloudflare隧道客户端",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "效率工具榜;已核实releases 2026.12.2资产 cloudflared-windows-amd64.exe;许可证 Apache-2.0"
+  },
+  {
+    "name": "Croc 文件传输",
+    "repo": "schollz/croc",
+    "category": "效率工具",
+    "desc": "端到端加密文件传输CLI",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "效率工具榜;已核实releases v11.7.5资产 croc_v11.7.5_Windows-64bit.zip;许可证 MIT"
+  },
+  {
+    "name": "Delta Git差异",
+    "repo": "dandavison/delta",
+    "category": "效率工具",
+    "desc": "Git diff美化分页器",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "终端美化;已核实releases 0.25.0资产 delta-0.25.0-x86_64-pc-windows-msvc.zip;许可证 MIT"
+  },
+  {
+    "name": "Eza 文件列表",
+    "repo": "eza-community/eza",
+    "category": "效率工具",
+    "desc": "现代版ls文件列表",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "终端美化;已核实releases v0.23.5资产 eza.exe_x86_64-pc-windows-gnu.zip;许可证 EUPL-1.2"
+  },
+  {
+    "name": "LSD 文件列表",
+    "repo": "lsd-rs/lsd",
+    "category": "效率工具",
+    "desc": "彩色图标版ls",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "终端美化;已核实releases v1.2.0资产 lsd-v1.2.0-x86_64-pc-windows-msvc.zip;许可证 Apache-2.0"
+  },
+  {
+    "name": "Monitorian 亮度调节",
+    "repo": "emoacht/Monitorian",
+    "category": "效率工具",
+    "desc": "多显示器亮度滑杆调节",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "效率小工具榜;已核实releases 4.16.17-Installer资产 MonitorianInstaller41617.zip;许可证 MIT"
+  },
+  {
+    "name": "NohBoard 按键可视化",
+    "repo": "ThoNohT/NohBoard",
+    "category": "效率工具",
+    "desc": "键鼠输入可视化覆盖层",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "直播/教程常客;已核实releases v1.3.0资产 NohBoard-ReWrite-v1.3.0.zip;许可证 GPL-3.0"
+  },
+  {
+    "name": "PicList 图床",
+    "repo": "Kuingsmile/PicList",
+    "category": "效率工具",
+    "desc": "PicGo增强图床上传管理",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "国产效率工具;已核实releases v3.7.1资产 PicList-Setup-3.7.1-x64.exe;许可证 MIT"
+  },
+  {
+    "name": "Zoxide 目录跳转",
+    "repo": "ajeetdsouza/zoxide",
+    "category": "效率工具",
+    "desc": "智能目录跳转cd替代",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "终端效率;已核实releases v0.11.0资产 zoxide-0.11.0-x86_64-pc-windows-msvc.zip;许可证 MIT"
+  },
+  {
+    "name": "fd 文件查找",
+    "repo": "sharkdp/fd",
+    "category": "效率工具",
+    "desc": "极速文件查找",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "终端效率;已核实releases v10.5.2资产 fd-v10.5.2-x86_64-pc-windows-msvc.zip;许可证 MIT"
+  },
+  {
+    "name": "7paws 3D桌面小猫",
+    "repo": "7wdn/7paws",
+    "category": "桌面美化",
+    "desc": "3D桌面小猫桌宠,键鼠响应/摸猫呼噜/AI定制毛色",
+    "platform": "抖音/B站",
+    "mentions": 3,
+    "note": "公开搜索桌宠推荐命中,README中文;已核实releases v0.6.0资产 7paws_0.6.0_x64-setup.exe;许可证 MIT"
+  },
+  {
+    "name": "Catime 猫咪时钟",
+    "repo": "vladelaina/Catime",
+    "category": "桌面美化",
+    "desc": "桌面猫咪时钟/番茄钟",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "桌面美化圈;已核实releases v1.6.2资产 catime_1.6.2.exe;许可证 Apache-2.0"
+  },
+  {
+    "name": "NotchPeninsula 灵动岛",
+    "repo": "GEORGEWWWU/NotchPeninsula",
+    "category": "桌面美化",
+    "desc": "原生灵动岛,媒体歌词频谱/通知/外设电量",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "公开搜索灵动岛命中;已核实releases NPS-v2.3.6资产 NotchPeninsula.v.2.3.6.exe;许可证 Apache-2.0"
+  },
+  {
+    "name": "WinIslands 灵动岛",
+    "repo": "JudeKwong/WinIslands",
+    "category": "桌面美化",
+    "desc": "Windows灵动岛,歌词/通知/系统状态胶囊",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "公开搜索灵动岛命中,中文README;已核实releases v3.4.0资产 WinIslands-3.4.0-for-Windows.exe;许可证 MIT"
+  },
+  {
+    "name": "小唐桌宠",
+    "repo": "tang785-785/XiaoTang-Desktop-Pet",
+    "category": "桌面美化",
+    "desc": "小狗桌宠,打字敲键盘/键鼠联动免安装",
+    "platform": "抖音/B站",
+    "mentions": 3,
+    "note": "公开搜索桌宠命中,中文README;已核实releases v1.2.7资产 XiaoTangDesktopPet-Windows-v1.2.7.zip;许可证 MIT"
+  },
+  {
+    "name": "Comic Translate",
+    "repo": "ogkalu2/comic-translate",
+    "category": "AI工具",
+    "desc": "AI漫画翻译工具",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "漫画翻译圈;已核实releases v3.1.0资产 ct-3.1.0-win-setup.exe;许可证 Apache-2.0"
+  },
+  {
+    "name": "Museeks",
+    "repo": "martpie/museeks",
+    "category": "影音播放",
+    "desc": "简洁本地音乐播放器",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "播放器推荐;已核实releases 0.23.4资产 Museeks_0.23.4_x64-setup.exe;许可证 MIT"
+  },
+  {
+    "name": "Quod Libet",
+    "repo": "quodlibet/quodlibet",
+    "category": "影音播放",
+    "desc": "音乐库管理播放器",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "播放器推荐;已核实releases release-4.7.1资产 quodlibet-4.7.1-installer.exe;许可证 GPL-3.0"
+  },
+  {
+    "name": "Broot 文件浏览",
+    "repo": "Canop/broot",
+    "category": "效率工具",
+    "desc": "终端文件浏览导航",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "效率工具榜;已核实releases v1.63.0资产 broot_1.63.0.zip;许可证 MIT;zip内含Windows exe"
+  },
+  {
+    "name": "DeskSill 沉浸工作台",
+    "repo": "mmmmiss/DeskSill",
+    "category": "效率工具",
+    "desc": "4K沉浸自习室+番茄钟待办笔记导图工作台",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "掘金/B站向开源自荐,中文;已核实releases v1.3.0资产 DeskSill-1.3.0-Setup.exe;许可证 MIT"
+  },
+  {
+    "name": "Far Manager",
+    "repo": "FarGroup/FarManager",
+    "category": "效率工具",
+    "desc": "双栏文件管理器",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "效率工具榜;已核实releases ci/v3.0.6773.5102资产 Far_3.0.6773.5102_x64_20261228_7273d85.msi;许可证 BSD-3-Clause;ci构建tag"
+  },
+  {
+    "name": "Galaxy Buds Client",
+    "repo": "timschneeb/GalaxyBudsClient",
+    "category": "效率工具",
+    "desc": "三星耳机桌面控制客户端",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "外设工具圈;已核实releases 6.0.0资产 GalaxyBudsClient_Windows_64bit_Setup.exe;许可证 GPL-3.0"
+  },
+  {
+    "name": "Gdu 磁盘分析",
+    "repo": "dundee/gdu",
+    "category": "效率工具",
+    "desc": "终端磁盘占用分析",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "终端效率;已核实releases v6.0.0资产 gdu_windows_amd64.exe.zip;许可证 MIT"
+  },
+  {
+    "name": "Hourglass 计时器",
+    "repo": "dziemborowicz/hourglass",
+    "category": "效率工具",
+    "desc": "简洁倒计时计时器",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "效率小工具;已核实releases v1.15.0资产 HourglassInstaller.exe;许可证 MIT"
+  },
+  {
+    "name": "Landrop 传文件",
+    "repo": "Landrop/Landrop",
+    "category": "效率工具",
+    "desc": "局域网文件传输",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "效率工具榜;已核实releases v0.4.0资产 LANDrop-0.4.0-win.zip;许可证 BSD-3-Clause-3-Clause"
+  },
+  {
+    "name": "LaunchyQt",
+    "repo": "samsonwang/LaunchyQt",
+    "category": "效率工具",
+    "desc": "Launchy继任快捷启动器",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "启动器推荐;已核实releases v3.1.11资产 Launchy-v3.1.11-win-x64.7z;许可证 GPL-3.0;7z资产"
+  },
+  {
+    "name": "Procs 进程查看",
+    "repo": "dalance/procs",
+    "category": "效率工具",
+    "desc": "现代版ps进程查看",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "终端效率;已核实releases v0.14.12资产 procs-v0.14.12-x86_64-windows.zip;许可证 MIT"
+  },
+  {
+    "name": "Rambox 工作台",
+    "repo": "ramboxapp/community-edition",
+    "category": "效率工具",
+    "desc": "多应用聚合工作台",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "效率工作台;已核实releases 0.8.0资产 Rambox-0.8.0-win-x64.exe;许可证 GPL-3.0"
+  },
+  {
+    "name": "Sony Headphones Client",
+    "repo": "Plutoberth/SonyHeadphonesClient",
+    "category": "效率工具",
+    "desc": "索尼耳机桌面控制",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "外设工具圈;已核实releases v1.3.2资产 SonyHeadphonesClient-win-x64.exe.zip;许可证 MIT"
+  },
+  {
+    "name": "TagUI RPA",
+    "repo": "aisingapore/TagUI",
+    "category": "效率工具",
+    "desc": "开源RPA自动化工具",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "RPA圈;已核实releases v7.0.0资产 TagUI_Windows.zip;许可证 Apache-2.0"
+  },
+  {
+    "name": "Workrave",
+    "repo": "rcaelers/workrave",
+    "category": "效率工具",
+    "desc": "RSI预防休息提醒",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "效率工具榜;已核实releases v1_11_6资产 workrave-windows-1.11.6.exe;许可证 GPL-3.0"
+  },
+  {
+    "name": "Desktop Widgets",
+    "repo": "a-miras/desktop-widgets",
+    "category": "桌面美化",
+    "desc": "Mac风桌面小组件,天气日历待办系统监控",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "公开搜索桌面小组件命中;已核实releases v2.0.2资产 Desktop.Widgets_2.0.2_x64-setup.exe;许可证 MIT"
+  },
+  {
+    "name": "MiMi 桌面宠物",
+    "repo": "Long-Zhi-Xin/MiMi",
+    "category": "桌面美化",
+    "desc": "PySide6小猫桌宠,头眼平滑跟随鼠标",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "公开搜索桌宠命中;已核实releases v1.0.0资产 MiMi-.-win64.zip;许可证 MIT"
+  },
+  {
+    "name": "Wacisland 灵动岛",
+    "repo": "GEORGEWWWU/Wacisland",
+    "category": "桌面美化",
+    "desc": "Rust+D3D11第三代灵动岛",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "NotchPeninsula作者新作;已核实releases v1.0.3资产 Wacisland-Windows-amd64.exe;许可证 MIT"
+  },
+  {
+    "name": "WinWidgets",
+    "repo": "beyluta/WinWidgets",
+    "category": "桌面美化",
+    "desc": "HTML/CSS/JS自制Win11桌面小组件",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "公开搜索WinWidget命中;已核实releases v2.2.2-stable资产 WinWidgets_x64_v2.2.2_Installer.exe;许可证 GPL-3.0"
+  },
+  {
+    "name": "Winlestia",
+    "repo": "lilidoxdev/winlestia",
+    "category": "桌面美化",
+    "desc": "Caelestia风桌面外壳,Dock+玻璃小组件",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "公开搜索桌面小组件命中;已核实releases v2.1.1资产 WinlestiaSetup.exe;许可证 GPL-3.0"
+  },
+  {
+    "name": "StaxRip",
+    "repo": "staxrip/staxrip",
+    "category": "视频剪辑",
+    "desc": "视频压制编码前端",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "压制圈;已核实releases v2.52.6资产 StaxRip-v2.52.6-x64.7z;许可证 MIT;7z资产"
+  }
+]

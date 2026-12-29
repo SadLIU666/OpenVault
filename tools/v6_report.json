@@ -1,0 +1,1955 @@
+{
+ "target": 800,
+ "existing": 700,
+ "need": 100,
+ "candidates": 302,
+ "verified_ok": 130,
+ "selected": 100,
+ "selected_social": 100,
+ "selected_github": 0,
+ "selected_categories": {
+  "桌面美化": 20,
+  "AI工具": 14,
+  "办公学习": 4,
+  "网络通讯": 6,
+  "开源游戏": 9,
+  "视频剪辑": 6,
+  "效率工具": 16,
+  "系统工具": 6,
+  "影音播放": 6,
+  "开发工具": 12,
+  "图片设计": 1
+ },
+ "selected_zh": {
+  "原生中文": 41,
+  "官方中文": 21,
+  "未确认中文": 38
+ },
+ "selected_zh_ratio": 0.62,
+ "fail_kinds": {
+  "无匹配 Windows 资产": 21,
+  "无 latest release": 52,
+  "release 无资产": 44,
+  "许可证未确认/非开源": 16,
+  "zip 内无 exe": 8,
+  "未定位开源仓库": 27,
+  "无digest且文件过大": 3,
+  "图标获取失败": 1
+ },
+ "failures": [
+  {
+   "id": "comfyui",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: ComfyUI_windows_portable_amd.7z, ComfyUI_windows_portable_intel.7z, ComfyUI_windows_portable_nvidia.7z, ComfyUI_windows_portable_nvidia_arm64.7z, ComfyUI_windows_portable_nvidia_cu126.7z"
+  },
+  {
+   "id": "core",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "vscode",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "vlc",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "firefox",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "stable-diffusion-webui",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "clack-clack",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "folia-major",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "sumatrapdf",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "blender",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "gimp",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "dolphin",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "mindustry",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: assets.jar, dependencies.jar, Mindustry.jar, server-release.jar"
+  },
+  {
+   "id": "openttd",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "retroarch",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: retroarch-sourceonly-1.22.2.tar.xz"
+  },
+  {
+   "id": "crystaldiskinfo",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "gpt-sovits",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "llama-cpp",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: nightly-tag.txt"
+  },
+  {
+   "id": "open-webui",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "whisper",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "files",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "glassdesk-open-source",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: GlassDesk-1.8.8-public-source.zip, SHA256SUMS.txt"
+  },
+  {
+   "id": "vpet",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "inkscape",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "krita",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "kdenlive",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "lossless-cut",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: latest-linux.yml, latest-mac.yml, licenses.txt, LosslessCut-linux-arm64.tar.bz2, LosslessCut-linux-armv7l.tar.bz2, LosslessCut-linux-x64.tar.bz2, LosslessCut-linux-x86_64.AppImage, LosslessCut-mac-arm64.dmg, LosslessCut-mac-arm64.dmg.blockmap, LosslessCut-mac-universal-DONT-USE-THIS-FILE.pkg, LosslessCut-mac-x64.dmg, LosslessCut-mac-x64.dmg.blockmap, LosslessCut-win-arm64-DONT-USE-THIS-FILE.appx, LosslessCut-win-arm64.7z, LosslessCut-win-x64-DONT-USE-THIS-FILE.appx, LosslessCut-win-x64.7z"
+  },
+  {
+   "id": "rpcs3",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "0ad",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "wesnoth",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "mpv",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "thunderbird-desktop",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "node",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "cpython",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "stellarium",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "blockbench",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "katago",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "voicevox",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "fastgpt",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "fooocus",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "index-tts",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "invokeai",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "langflow",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: langflow-1.14.1-py3-none-any.whl, langflow_base-1.14.1-py3-none-any.whl"
+  },
+  {
+   "id": "maxkb",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "moneyprinterplus",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: MoneyPrinterPlus-windows.7z"
+  },
+  {
+   "id": "n8n",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: n8n-assistant-3.7.6-linux-arm64.tar.gz, n8n-assistant-3.7.6-linux-arm64.tar.gz.sigstore.json, n8n-assistant-3.7.6.tar.gz, n8n-assistant-3.7.6.tar.gz.sigstore.json, n8n-code-runtime-js-3.7.6-amd64.tar.gz, n8n-code-runtime-js-3.7.6-amd64.tar.gz.sigstore.json, n8n-code-runtime-js-3.7.6-arm64.tar.gz, n8n-code-runtime-js-3.7.6-arm64.tar.gz.sigstore.json, sbom-source.cdx.json, THIRD_PARTY_LICENSES.md, vex.openvex.json"
+  },
+  {
+   "id": "nextchat",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "paddleocr",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "real-esrgan",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "retrieval-based-voice-conversion-webui",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "stable-diffusion-webui-forge",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: webui_forge_cu121_torch21.7z, webui_forge_cu121_torch231.7z, webui_forge_cu124_torch24.7z"
+  },
+  {
+   "id": "wan2-1",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "keepass2-x",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "nanazip",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "ztools",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: ZTools-1.3.3.4-darwin-universal.dmg, ZTools-1.3.3.4-darwin-universal.dmg.sha256"
+  },
+  {
+   "id": "eartrumpet",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "halodesk",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "minidock",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "witchdrawer",
+   "origin": "social",
+   "error": "许可证未确认或非开源（NOASSERTION）"
+  },
+  {
+   "id": "crystaldiskmark",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "winutil",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: winutil.ps1"
+  },
+  {
+   "id": "wireshark",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "virtualbox",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "zotero",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "azahar",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "ds4windows",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "scummvm",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "xonotic",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "filezilla",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "putty",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "winscp",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "tailscale",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "intellij-community",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "faster-whisper-gui",
+   "origin": "social",
+   "error": "无 digest 且文件 1611MB >300MB"
+  },
+  {
+   "id": "monitorian",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "aipy",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "chattts",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "cosyvoice",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "coze-studio",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "fish-speech",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "krillinai",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "librechat",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "mineru",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: mineru-4.5.6-py3-none-any.whl, mineru_webui-4.5.6-py3-none-any.whl, release.json"
+  },
+  {
+   "id": "pyvideotrans",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "sillytavern",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "videolingo",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "downkyi",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "optimizer-duck",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "bitdock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "centertaskbar",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "eisland",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "glassboard",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "macdock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "micaforeveryone",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: bundle.msixbundle, MicaForEveryone.appinstaller, Microsoft.WindowsAppRuntime.2.arm64.msix, Microsoft.WindowsAppRuntime.2.x64.msix, Microsoft.WindowsAppRuntime.2.x86.msix"
+  },
+  {
+   "id": "sao-utils-2",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "shimeji-desktop",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "winland",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "winorbit",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "xingxu",
+   "origin": "social",
+   "error": "许可证未确认或非开源（NOASSERTION）"
+  },
+  {
+   "id": "optimizerduck",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "win11debloat",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "sophia-script-for-windows",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "freefilesync",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "hotpe",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "openhardwaremonitor",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "snappy-driver-installer-origin",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "testdisk",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "scskiller",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "qemu",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "okular",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "xbmc",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "mediainfo",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "mkvtoolnix",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "olive",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "shutter-encoder",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "aegisub",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "scribus",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "digikam",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "penpot",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "qgis",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "snes9x",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "ddnet",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "xenia",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "itch",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: itch-v26.22.0-darwin-amd64.tar.gz, itch-v26.22.0-darwin-arm64.tar.gz, itch-v26.22.0-linux-amd64.tar.gz, itch-v26.22.0-windows-amd64.tar.gz"
+  },
+  {
+   "id": "beyond-all-reason",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "crawl",
+   "origin": "social",
+   "error": "zip 内无 exe！"
+  },
+  {
+   "id": "player",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "freeciv",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "hedgewars",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "flightgear",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "dwarf-fortress",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "mesen",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "x360ce",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "zerotierone",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "element-desktop",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: v1.12.13.tar.gz.asc"
+  },
+  {
+   "id": "signal-desktop",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "librewolf",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "waterfox",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "portmaster",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "eclipseide",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "tortoisegit",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "go",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "rust",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "launchyqt",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: Launchy-v3.1.11-win-x64-pdb.7z, Launchy-v3.1.11-win-x64.7z"
+  },
+  {
+   "id": "staxrip",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: StaxRip-v2.52.6-x64.7z"
+  },
+  {
+   "id": "bililive-tools",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "docfetcher",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "aero-dock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "anchordock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "cedro-modern-dock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "harmonydock",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "jackal-client",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "wacos",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "windows-notch-overlay",
+   "origin": "social",
+   "error": "无 GitHub 仓库（平台推荐但未定位开源仓库）"
+  },
+  {
+   "id": "mnemosyne",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "tiddlywiki5",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "vokoscreenng",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "armorpaint",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "zero-k",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "cataclysm-bn",
+   "origin": "social",
+   "error": "图标获取失败"
+  },
+  {
+   "id": "freeorion",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: FreeOrion-v0.5.1.2_Source.tar.gz, FreeOrion_v0.5.1.2_MacOSX_10.15_arm64.dmg, FreeOrion_v0.5.1.2_MacOSX_10.15_x86_64.dmg, FreeOrion_v0.5.1.2_Win32_Setup.exe"
+  },
+  {
+   "id": "megaglest-source",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "pioneer",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  },
+  {
+   "id": "base",
+   "origin": "social",
+   "error": "无 digest 且文件 968MB >300MB"
+  },
+  {
+   "id": "solarus",
+   "origin": "social",
+   "error": "无 latest release"
+  },
+  {
+   "id": "stuntrally",
+   "origin": "social",
+   "error": "无 digest 且文件 1176MB >300MB"
+  },
+  {
+   "id": "bzflag",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "krkrz",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: krkrz_20171225r2.7z"
+  },
+  {
+   "id": "headscale",
+   "origin": "social",
+   "error": "无匹配 Windows 资产，资产列表: checksums.txt, headscale_0.29.9.tar.gz, headscale_0.29.9_darwin_amd64, headscale_0.29.9_darwin_arm64, headscale_0.29.9_freebsd_amd64, headscale_0.29.9_linux_amd64, headscale_0.29.9_linux_amd64.deb, headscale_0.29.9_linux_arm64, headscale_0.29.9_linux_arm64.deb"
+  },
+  {
+   "id": "hoppscotch",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "netbeans",
+   "origin": "social",
+   "error": "release 无资产"
+  },
+  {
+   "id": "qt-creator",
+   "origin": "social",
+   "error": "许可证未确认或非开源（无）"
+  }
+ ],
+ "unselected_ok": [
+  {
+   "id": "rug",
+   "origin": "social",
+   "stars": 39
+  },
+  {
+   "id": "net-merge",
+   "origin": "social",
+   "stars": 5353
+  },
+  {
+   "id": "openote",
+   "origin": "social",
+   "stars": 10
+  },
+  {
+   "id": "avidemux2",
+   "origin": "social",
+   "stars": 1021
+  },
+  {
+   "id": "ares",
+   "origin": "social",
+   "stars": 1897
+  },
+  {
+   "id": "xemu",
+   "origin": "social",
+   "stars": 4381
+  },
+  {
+   "id": "museeks",
+   "origin": "social",
+   "stars": 2141
+  },
+  {
+   "id": "quodlibet",
+   "origin": "social",
+   "stars": 1780
+  },
+  {
+   "id": "farmanager",
+   "origin": "social",
+   "stars": 2288
+  },
+  {
+   "id": "galaxybudsclient",
+   "origin": "social",
+   "stars": 5461
+  },
+  {
+   "id": "gdu",
+   "origin": "social",
+   "stars": 6308
+  },
+  {
+   "id": "hourglass",
+   "origin": "social",
+   "stars": 776
+  },
+  {
+   "id": "procs",
+   "origin": "social",
+   "stars": 6335
+  },
+  {
+   "id": "sonyheadphonesclient",
+   "origin": "social",
+   "stars": 1363
+  },
+  {
+   "id": "workrave",
+   "origin": "social",
+   "stars": 1869
+  },
+  {
+   "id": "desktop-widgets",
+   "origin": "social",
+   "stars": 8
+  },
+  {
+   "id": "winwidgets",
+   "origin": "social",
+   "stars": 181
+  },
+  {
+   "id": "winlestia",
+   "origin": "social",
+   "stars": 116
+  },
+  {
+   "id": "goxel",
+   "origin": "social",
+   "stars": 3296
+  },
+  {
+   "id": "photodemon",
+   "origin": "social",
+   "stars": 2470
+  },
+  {
+   "id": "milkytracker",
+   "origin": "social",
+   "stars": 2160
+  },
+  {
+   "id": "biglybt",
+   "origin": "social",
+   "stars": 2005
+  },
+  {
+   "id": "wincdemu",
+   "origin": "social",
+   "stars": 1477
+  },
+  {
+   "id": "bochs",
+   "origin": "social",
+   "stars": 1419
+  },
+  {
+   "id": "arxlibertatis",
+   "origin": "social",
+   "stars": 1135
+  },
+  {
+   "id": "nestopia",
+   "origin": "social",
+   "stars": 963
+  },
+  {
+   "id": "pulseview",
+   "origin": "social",
+   "stars": 845
+  },
+  {
+   "id": "bambootracker",
+   "origin": "social",
+   "stars": 602
+  },
+  {
+   "id": "wxmaxima",
+   "origin": "social",
+   "stars": 562
+  },
+  {
+   "id": "naev",
+   "origin": "social",
+   "stars": 949
+  }
+ ],
+ "added": [
+  {
+   "id": "daozai",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 99,
+   "stars": 2881,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "opencode",
+   "origin": "social",
+   "platform": "B站/抖音",
+   "mentions": 5,
+   "stars": 237148,
+   "category": "AI工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "folo",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 5,
+   "stars": 39582,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "qtscrcpy",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 5,
+   "stars": 33441,
+   "category": "网络通讯",
+   "zh": "原生中文"
+  },
+  {
+   "id": "ultimatevocalremovergui",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 5,
+   "stars": 28376,
+   "category": "AI工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "openlist",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 5,
+   "stars": 26448,
+   "category": "网络通讯",
+   "zh": "原生中文"
+  },
+  {
+   "id": "pcl2-ce",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 5,
+   "stars": 5358,
+   "category": "开源游戏",
+   "zh": "官方中文"
+  },
+  {
+   "id": "bililiverecorder",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 5,
+   "stars": 4948,
+   "category": "视频剪辑",
+   "zh": "官方中文"
+  },
+  {
+   "id": "airi",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 4,
+   "stars": 52665,
+   "category": "桌面美化",
+   "zh": "官方中文"
+  },
+  {
+   "id": "claude-code-router",
+   "origin": "social",
+   "platform": "B站/抖音",
+   "mentions": 4,
+   "stars": 38745,
+   "category": "AI工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "deskflow",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 33028,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "pixelle-video",
+   "origin": "social",
+   "platform": "抖音/B站",
+   "mentions": 4,
+   "stars": 31155,
+   "category": "AI工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "cloudreve",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 29124,
+   "category": "网络通讯",
+   "zh": "官方中文"
+  },
+  {
+   "id": "escrcpy",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 4,
+   "stars": 12823,
+   "category": "网络通讯",
+   "zh": "原生中文"
+  },
+  {
+   "id": "memreduct",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 11971,
+   "category": "系统工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "kimi-cli",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 11367,
+   "category": "AI工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "bili23-downloader",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 10407,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "fluent-reader",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 9850,
+   "category": "办公学习",
+   "zh": "原生中文"
+  },
+  {
+   "id": "starward",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 4674,
+   "category": "开源游戏",
+   "zh": "官方中文"
+  },
+  {
+   "id": "streamcap",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 4,
+   "stars": 4594,
+   "category": "视频剪辑",
+   "zh": "原生中文"
+  },
+  {
+   "id": "kicad-source-mirror",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 3379,
+   "category": "开发工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "ddtv",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 1504,
+   "category": "视频剪辑",
+   "zh": "原生中文"
+  },
+  {
+   "id": "zendesktop",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 4,
+   "stars": 1041,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "blrec",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 677,
+   "category": "视频剪辑",
+   "zh": "原生中文"
+  },
+  {
+   "id": "sunnycapturer",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 4,
+   "stars": 620,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "snowdesktop",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 284,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "nodelane-island",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 243,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "cliproxyapi",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 61462,
+   "category": "AI工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "eigent",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 16086,
+   "category": "AI工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "ainiee",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 6679,
+   "category": "AI工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "landrop",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 6010,
+   "category": "网络通讯",
+   "zh": "官方中文"
+  },
+  {
+   "id": "bililive-go",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 5926,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "ballonstranslator",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 5422,
+   "category": "AI工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "catime",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 5074,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "picview",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 4052,
+   "category": "图片设计",
+   "zh": "官方中文"
+  },
+  {
+   "id": "piclist",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 3819,
+   "category": "效率工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "ark-pets",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 3,
+   "stars": 1200,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "danmakufactory",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 888,
+   "category": "视频剪辑",
+   "zh": "原生中文"
+  },
+  {
+   "id": "fuyu",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 3,
+   "stars": 621,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "notchpeninsula",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 313,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "7paws",
+   "origin": "social",
+   "platform": "抖音/B站",
+   "mentions": 3,
+   "stars": 312,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "winislands",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 88,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "xiaotang-desktop-pet",
+   "origin": "social",
+   "platform": "抖音/B站",
+   "mentions": 3,
+   "stars": 6,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "bilikino",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 5,
+   "category": "影音播放",
+   "zh": "原生中文"
+  },
+  {
+   "id": "twitchdownloader",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 4216,
+   "category": "视频剪辑",
+   "zh": "官方中文"
+  },
+  {
+   "id": "openbiliclaw",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 3979,
+   "category": "AI工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "comic-translate",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 3056,
+   "category": "AI工具",
+   "zh": "官方中文"
+  },
+  {
+   "id": "freefall-windows",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 312,
+   "category": "AI工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "alife",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 246,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "video-to-note",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 240,
+   "category": "AI工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "desksill",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 106,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "wacisland",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 54,
+   "category": "桌面美化",
+   "zh": "官方中文"
+  },
+  {
+   "id": "codepet",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 35,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "snipglyph",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 26,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "danmufree",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 23,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "virtualpaper",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 19,
+   "category": "桌面美化",
+   "zh": "官方中文"
+  },
+  {
+   "id": "wisland-rs",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 14,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "open-notes",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 11,
+   "category": "办公学习",
+   "zh": "官方中文"
+  },
+  {
+   "id": "wallpaper-studio",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 8,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "shiying",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 7,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "bili",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 5,
+   "category": "效率工具",
+   "zh": "原生中文"
+  },
+  {
+   "id": "mimi",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 2,
+   "category": "桌面美化",
+   "zh": "原生中文"
+  },
+  {
+   "id": "oh-my-posh",
+   "origin": "social",
+   "platform": "B站/抖音",
+   "mentions": 5,
+   "stars": 23928,
+   "category": "桌面美化",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "fzf",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 85105,
+   "category": "效率工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "goose",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 58333,
+   "category": "AI工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "nushell",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 41472,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "processing4",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 4,
+   "stars": 567,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "croc",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 41294,
+   "category": "效率工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "cli",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 26049,
+   "category": "影音播放",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "gitui",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 22771,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "bloatynosy",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 3,
+   "stars": 6398,
+   "category": "系统工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "vcmi",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 6136,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "freelens",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 5966,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "openhashtab",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 3,
+   "stars": 4851,
+   "category": "系统工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "carnac",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 4553,
+   "category": "效率工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "shaderglass",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 4466,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "jupyterlab-desktop",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 4362,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "visualboyadvance-m",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 3976,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "greenlight",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 3051,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "sabaki",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 2813,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "presentmon",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 2780,
+   "category": "系统工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "dopamine",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 2505,
+   "category": "影音播放",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "livesplit",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 1868,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "qucs-s",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 1553,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "nohboard",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 1303,
+   "category": "效率工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "tablacusexplorer",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 1295,
+   "category": "效率工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "rubyinstaller2",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 730,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "octave",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 3,
+   "stars": 706,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "scrcpy",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 159492,
+   "category": "系统工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "typst",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 58140,
+   "category": "办公学习",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "atuin",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 33143,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "superfile",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 24296,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "ab-download-manager",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 20112,
+   "category": "网络通讯",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "ruffle",
+   "origin": "social",
+   "platform": "双平台",
+   "mentions": 2,
+   "stars": 19266,
+   "category": "开源游戏",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "optimizer",
+   "origin": "social",
+   "platform": "公开汇总",
+   "mentions": 2,
+   "stars": 19138,
+   "category": "系统工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "broot",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 13307,
+   "category": "效率工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "robomongo",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 9341,
+   "category": "开发工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "supercollider",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 6909,
+   "category": "影音播放",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "community-edition",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 6370,
+   "category": "效率工具",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "tagui",
+   "origin": "social",
+   "platform": "B站",
+   "mentions": 2,
+   "stars": 6355,
+   "category": "效率工具",
+   "zh": "未确认中文"
+  }
+ ]
+}

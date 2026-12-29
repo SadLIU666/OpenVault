@@ -1,0 +1,1002 @@
+[
+  {
+    "name": "ComfyUI",
+    "repo": "comfyanonymous/ComfyUI",
+    "category": "AI工具",
+    "desc": "节点式AI绘图工作流工具",
+    "platform": "双平台",
+    "mentions": 6,
+    "note": "v5头部本轮AI短剧/本地部署搜索复现;中文界面可设置",
+    "open_source_guess": true
+  },
+  {
+    "name": "Snipaste",
+    "repo": null,
+    "category": "效率工具",
+    "desc": "截图贴图(闭源)",
+    "platform": "双平台",
+    "mentions": 6,
+    "note": "效率头部闭源淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "AUTOMATIC1111 WebUI",
+    "repo": "AUTOMATIC1111/stable-diffusion-webui",
+    "category": "AI工具",
+    "desc": "Stable Diffusion网页界面",
+    "platform": "双平台",
+    "mentions": 5,
+    "note": "v5头部仍未收录;抖音/B站SD教程高频",
+    "open_source_guess": true
+  },
+  {
+    "name": "Everything",
+    "repo": null,
+    "category": "效率工具",
+    "desc": "文件秒搜(闭源免费)",
+    "platform": "双平台",
+    "mentions": 5,
+    "note": "装机高频闭源淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "Listary",
+    "repo": null,
+    "category": "效率工具",
+    "desc": "文件搜索快速跳转(闭源)",
+    "platform": "双平台",
+    "mentions": 5,
+    "note": "效率头部闭源淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "PixPin",
+    "repo": null,
+    "category": "效率工具",
+    "desc": "截图长图OCR贴图(闭源)",
+    "platform": "双平台",
+    "mentions": 5,
+    "note": "效率头部闭源淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "Quicker",
+    "repo": null,
+    "category": "效率工具",
+    "desc": "指尖工具箱自动化(收费)",
+    "platform": "双平台",
+    "mentions": 5,
+    "note": "效率头部收费淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "uTools",
+    "repo": null,
+    "category": "效率工具",
+    "desc": "插件化效率启动器(闭源会员)",
+    "platform": "双平台",
+    "mentions": 5,
+    "note": "效率头部闭源淘汰,ZTools为开源平替候选",
+    "open_source_guess": false
+  },
+  {
+    "name": "Clack Clack 小猫桌宠",
+    "repo": "Chingyim/Clack-Clack",
+    "category": "桌面美化",
+    "desc": "键鼠同步猫桌宠,二十只猫轮换对峙,音乐/手柄模式",
+    "platform": "抖音",
+    "mentions": 5,
+    "note": "抖音标题称近70万点赞(标题口径);1467星中文,Gitee镜像;许可证未在搜索结果明示待核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "Folia",
+    "repo": "chthollyphile/folia-major",
+    "category": "桌面美化",
+    "desc": "全屏沉浸歌词播放器,桌面歌词/透明壁纸模式",
+    "platform": "抖音",
+    "mentions": 5,
+    "note": "抖音多条美化教程(39.7K等计数口径不明如实记);AGPL-3.0约7.4k星中文;在线音源版权声明需核",
+    "open_source_guess": true
+  },
+  {
+    "name": "MyDockFinder",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "Mac风格Dock/Finder美化(付费闭源)",
+    "platform": "双平台",
+    "mentions": 5,
+    "note": "B站/抖音美化高频,Steam付费闭源淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "Wallpaper Engine",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "动态壁纸(Steam付费闭源)",
+    "platform": "双平台",
+    "mentions": 5,
+    "note": "抖音/B站壁纸高频付费闭源淘汰,破解包不收",
+    "open_source_guess": false
+  },
+  {
+    "name": "岛仔 Daozai",
+    "repo": "Renly1994/xiaotang-daozai",
+    "category": "桌面美化",
+    "desc": "Windows桌面灵动岛:歌词/消息/验证码/文件暂存/工作台/插件集市",
+    "platform": "抖音",
+    "mentions": 5,
+    "note": "LIU指出抖音热门漏收;公开搜索仓库2856星MIT中文界面,任务栏停靠;播放量未查到不编造",
+    "open_source_guess": true
+  },
+  {
+    "name": "Dify",
+    "repo": "langgenius/dify",
+    "category": "AI工具",
+    "desc": "AI应用开发平台,知识库/工作流自托管",
+    "platform": "双平台",
+    "mentions": 4,
+    "note": "本轮横评:约16.3万星修改版Apache,B站教程播放数十万为汇总说法;中文文档完善",
+    "open_source_guess": true
+  },
+  {
+    "name": "GPT-SoVITS",
+    "repo": "RVC-Boss/GPT-SoVITS",
+    "category": "AI工具",
+    "desc": "少样本语音克隆与合成",
+    "platform": "双平台",
+    "mentions": 4,
+    "note": "本轮本地TTS搜索复现;中文项目",
+    "open_source_guess": true
+  },
+  {
+    "name": "llama.cpp",
+    "repo": "ggml-org/llama.cpp",
+    "category": "AI工具",
+    "desc": "本地大模型推理引擎",
+    "platform": "双平台",
+    "mentions": 4,
+    "note": "v5头部仍未收录;非GUI资产形态需核",
+    "open_source_guess": true
+  },
+  {
+    "name": "Open WebUI",
+    "repo": "open-webui/open-webui",
+    "category": "AI工具",
+    "desc": "本地/云端大模型聊天界面",
+    "platform": "双平台",
+    "mentions": 4,
+    "note": "本轮AI桌面助手横评复现;自托管",
+    "open_source_guess": true
+  },
+  {
+    "name": "Whisper (OpenAI)",
+    "repo": "openai/whisper",
+    "category": "AI工具",
+    "desc": "语音识别模型与工具",
+    "platform": "双平台",
+    "mentions": 4,
+    "note": "v5头部仍未收录;与已收WhisperDesktop区分",
+    "open_source_guess": true
+  },
+  {
+    "name": "Files",
+    "repo": "files-community/Files",
+    "category": "效率工具",
+    "desc": "现代文件管理器",
+    "platform": "双平台",
+    "mentions": 4,
+    "note": "v5效率头部仍未收录;中文界面可设置",
+    "open_source_guess": true
+  },
+  {
+    "name": "Desktop Mate",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "官方角色3D桌宠,角色DLC付费",
+    "platform": "公开汇总",
+    "mentions": 4,
+    "note": "桌宠大全:下载破200万本体免费DLC$14.99/角色闭源淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "Fences",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "桌面分区整理(收费闭源)",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "B站美化整理收录收费淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "GlassDesk",
+    "repo": "everlosttime/glassdesk-open-source",
+    "category": "桌面美化",
+    "desc": "玻璃Dock+启动台+信息栏+农历+控制中心",
+    "platform": "抖音",
+    "mentions": 4,
+    "note": "抖音常与Folia搭配教程;此仓PolyForm Noncommercial非OSI开源,另有Stapc-svg/GlassDesk MIT同名仓需分辨哪款为抖音款",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "NodeLane Island",
+    "repo": "Wy2926/nodelane-island",
+    "category": "桌面美化",
+    "desc": "插件化Windows灵动岛:微信消息/歌词/天气/网速上岛",
+    "platform": "B站",
+    "mentions": 4,
+    "note": "公开汇总引B站7条视频合计约3.7万播放(截至12-26),单条微信上岛18154播放;中文README",
+    "open_source_guess": true
+  },
+  {
+    "name": "Project AIRI",
+    "repo": "moeru-ai/airi",
+    "category": "桌面美化",
+    "desc": "开源AI虚拟伴侣桌宠,VRM/Live2D,语音陪玩",
+    "platform": "双平台",
+    "mentions": 4,
+    "note": "桌宠大全:约4.8万星MIT;需自配模型/API",
+    "open_source_guess": true
+  },
+  {
+    "name": "VPet 虚拟桌宠模拟器",
+    "repo": "LorisYounger/VPet",
+    "category": "桌面美化",
+    "desc": "中文开源养成桌宠,Steam创意工坊mod",
+    "platform": "双平台",
+    "mentions": 4,
+    "note": "桌宠大全:6678星Apache-2.0,官方B站问答合集;Steam免费版",
+    "open_source_guess": true
+  },
+  {
+    "name": "Winstep Nexus",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "经典Dock启动器(闭源)",
+    "platform": "抖音",
+    "mentions": 4,
+    "note": "抖音美化教程高频闭源淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "ZenDesktop",
+    "repo": "Liset999/ZenDesktop",
+    "category": "桌面美化",
+    "desc": "Windhawk桌面美化套件:任务栏/开始菜单/文件管理器玻璃化+歌词",
+    "platform": "双平台",
+    "mentions": 4,
+    "note": "作者README挂B站+抖音主页;1016星GPL-3.0中文设置;依赖Windhawk需核打包方式",
+    "open_source_guess": true
+  },
+  {
+    "name": "FastGPT",
+    "repo": "labring/FastGPT",
+    "category": "AI工具",
+    "desc": "知识库问答与Flow工作流",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "国产中文资料多;Apache附加条件需核",
+    "open_source_guess": true
+  },
+  {
+    "name": "Fooocus",
+    "repo": "lllyasviel/Fooocus",
+    "category": "AI工具",
+    "desc": "简化版AI绘图工具",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "v5候选仍未收录",
+    "open_source_guess": true
+  },
+  {
+    "name": "IndexTTS",
+    "repo": "index-tts/index-tts",
+    "category": "AI工具",
+    "desc": "情感可控语音合成,声音克隆",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "公开汇总标注B站开源语音合成;中文",
+    "open_source_guess": true
+  },
+  {
+    "name": "InvokeAI",
+    "repo": "invoke-ai/InvokeAI",
+    "category": "AI工具",
+    "desc": "画布式AI绘图工具",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "v5候选仍未收录",
+    "open_source_guess": true
+  },
+  {
+    "name": "Langflow",
+    "repo": "langflow-ai/langflow",
+    "category": "AI工具",
+    "desc": "可视化AI流程搭建,有桌面版",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "本轮横评:MIT约15.7万星桌面版线索",
+    "open_source_guess": true
+  },
+  {
+    "name": "MaxKB",
+    "repo": "1Panel-dev/MaxKB",
+    "category": "AI工具",
+    "desc": "企业知识库问答/智能体平台",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "B站本地部署教程标题线索;GPLv3中文原生",
+    "open_source_guess": true
+  },
+  {
+    "name": "MoneyPrinterPlus",
+    "repo": "ddean2009/MoneyPrinterPlus",
+    "category": "AI工具",
+    "desc": "AI批量生成/混剪短视频并多平台发布",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "中文项目GPL-3.0;自动发布/搬运合规需核,优先评估",
+    "open_source_guess": true
+  },
+  {
+    "name": "n8n",
+    "repo": "n8n-io/n8n",
+    "category": "AI工具",
+    "desc": "工作流自动化平台含AI节点",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "本轮横评复现;Sustainable Use License非标准开源需核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "NextChat",
+    "repo": "ChatGPTNextWeb/NextChat",
+    "category": "AI工具",
+    "desc": "多模型AI聊天客户端",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "v5候选仍未收录;中文项目",
+    "open_source_guess": true
+  },
+  {
+    "name": "PaddleOCR",
+    "repo": "PaddlePaddle/PaddleOCR",
+    "category": "AI工具",
+    "desc": "OCR文字识别工具包",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "国产开源;非独立GUI可能淘汰",
+    "open_source_guess": true
+  },
+  {
+    "name": "Real-ESRGAN",
+    "repo": "xinntao/Real-ESRGAN",
+    "category": "AI工具",
+    "desc": "AI图片超分辨率放大",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "v5候选仍未收录",
+    "open_source_guess": true
+  },
+  {
+    "name": "RVC WebUI",
+    "repo": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+    "category": "AI工具",
+    "desc": "AI变声/翻唱工具",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "B站AI翻唱教程高频(v5口径)",
+    "open_source_guess": true
+  },
+  {
+    "name": "Stable Diffusion Forge",
+    "repo": "lllyasviel/stable-diffusion-webui-forge",
+    "category": "AI工具",
+    "desc": "SD WebUI性能优化分支",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "v5候选仍未收录",
+    "open_source_guess": true
+  },
+  {
+    "name": "Wan2.1 / Wan2.2",
+    "repo": "Wan-Video/Wan2.1",
+    "category": "AI工具",
+    "desc": "阿里开源视频生成模型",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "国产模型;独立Windows软件形态需核",
+    "open_source_guess": true
+  },
+  {
+    "name": "KeePass 2",
+    "repo": "dreichl/KeePass2.x",
+    "category": "效率工具",
+    "desc": "本地密码管理器",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "与已收KeePassXC区分",
+    "open_source_guess": true
+  },
+  {
+    "name": "NanaZip",
+    "repo": "M2Team/NanaZip",
+    "category": "效率工具",
+    "desc": "Win11风格压缩工具,7-Zip分支",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "v5候选仍未收录;中文作者线索",
+    "open_source_guess": true
+  },
+  {
+    "name": "ZTools",
+    "repo": "ZToolsTeam/ZTools",
+    "category": "效率工具",
+    "desc": "uTools开源平替启动器,97款工具插件生态",
+    "platform": "公开汇总",
+    "mentions": 3,
+    "note": "公开汇总称GPL-3.0+插件MIT中文;平台原文未核到",
+    "open_source_guess": true
+  },
+  {
+    "name": "ArkPets",
+    "repo": "isHarryh/Ark-Pets",
+    "category": "桌面美化",
+    "desc": "明日方舟干员桌宠,重力场物理/窗口边缘站立",
+    "platform": "公开汇总",
+    "mentions": 3,
+    "note": "桌宠大全收录GPL-3.0中文官网;IP素材授权需核",
+    "open_source_guess": true
+  },
+  {
+    "name": "EarTrumpet",
+    "repo": "File-New-Project/EarTrumpet",
+    "category": "桌面美化",
+    "desc": "任务栏分应用音量混音器",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "效率/美化汇总高频;多为Store/msix资产需核Release形态",
+    "open_source_guess": true
+  },
+  {
+    "name": "HaloDesk",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "灵动岛/Dock式桌面美化工具",
+    "platform": "双平台",
+    "mentions": 3,
+    "note": "v5候选仍未收录,repo定位不到写null待核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "MiniDock",
+    "repo": "wang01116/MiniDock",
+    "category": "桌面美化",
+    "desc": "极轻量原生Dock+顶部状态栏,单文件约1MB",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "B站相关标题多次出现(195KB/306KB Dock);397星README称MIT中文",
+    "open_source_guess": true
+  },
+  {
+    "name": "WitchDrawer",
+    "repo": "witchscottishfoldcat/WitchDrawer",
+    "category": "桌面美化",
+    "desc": "桌面文件收纳盒/抽屉+快捷搜索,高刷动画多主题",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "B站推荐标题线索;PolyForm Noncommercial非OSI,中文界面,Win11 x64安装/便携包",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "浮屿 Fuyu",
+    "repo": "TixXin/Fuyu",
+    "category": "桌面美化",
+    "desc": "轻量悬浮灵动岛:消息/待办/剪贴板/翻译/歌词/AI状态",
+    "platform": "公开汇总",
+    "mentions": 3,
+    "note": "灵动岛横评617星(12-26);AGPL-3.0,中文,Win/mac",
+    "open_source_guess": true
+  },
+  {
+    "name": "腾讯桌面整理",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "桌面图标分区整理(闭源)",
+    "platform": "B站",
+    "mentions": 3,
+    "note": "B站美化整理收录闭源淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "萌灵桌宠 AniMate",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "VRM角色AI桌宠,完整版买断",
+    "platform": "公开汇总",
+    "mentions": 3,
+    "note": "桌宠大全首推但$9.90买断闭源淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "AiPy 爱派",
+    "repo": null,
+    "category": "AI工具",
+    "desc": "Python-Use AI桌面助手/任务执行智能体",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "国产AI桌面助手横评;GPL3.0附额外限制,repo定位不到写null",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "ChatTTS",
+    "repo": "2noise/ChatTTS",
+    "category": "AI工具",
+    "desc": "对话式语音合成",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "本轮MoneyPrinterPlus对接清单复现;中文",
+    "open_source_guess": true
+  },
+  {
+    "name": "CosyVoice",
+    "repo": "FunAudioLLM/CosyVoice",
+    "category": "AI工具",
+    "desc": "多语言语音合成模型",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "国产开源语音模型",
+    "open_source_guess": true
+  },
+  {
+    "name": "Coze Studio",
+    "repo": null,
+    "category": "AI工具",
+    "desc": "扣子开发平台开源引擎",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "本轮横评称Apache但2026-07后无新提交;repo定位不到写null待核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "Fish Speech",
+    "repo": "fishaudio/fish-speech",
+    "category": "AI工具",
+    "desc": "语音合成模型",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "v5候选仍未收录",
+    "open_source_guess": true
+  },
+  {
+    "name": "Freefall Windows版",
+    "repo": "lingdujieshuo/freefall-windows",
+    "category": "AI工具",
+    "desc": "语音+屏幕AI操作助手Windows版,中文面板",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "上游freefall已收录,此为Win完整版独立仓;接管模式安全闸需核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "KrillinAI",
+    "repo": "krillinai/KrillinAI",
+    "category": "AI工具",
+    "desc": "视频翻译本地化工具",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "v5候选仍未收录",
+    "open_source_guess": true
+  },
+  {
+    "name": "LibreChat",
+    "repo": "danny-avila/LibreChat",
+    "category": "AI工具",
+    "desc": "多模型AI聊天客户端自托管",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "v5候选仍未收录",
+    "open_source_guess": true
+  },
+  {
+    "name": "MinerU",
+    "repo": "opendatalab/MinerU",
+    "category": "AI工具",
+    "desc": "PDF/文档解析转Markdown",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "国产文档解析;中文",
+    "open_source_guess": true
+  },
+  {
+    "name": "OpenBiliClaw",
+    "repo": "whiteguo233/OpenBiliClaw",
+    "category": "AI工具",
+    "desc": "跨平台内容推荐Personal Agent,本地运行",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "MIT中文,Win Setup.exe;平台抓取合规需核",
+    "open_source_guess": true
+  },
+  {
+    "name": "pyVideoTrans",
+    "repo": "jianchang512/pyvideotrans",
+    "category": "AI工具",
+    "desc": "视频翻译配音工具",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "中文项目v5候选仍未收录",
+    "open_source_guess": true
+  },
+  {
+    "name": "SillyTavern",
+    "repo": "SillyTavern/SillyTavern",
+    "category": "AI工具",
+    "desc": "角色扮演AI聊天前端",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "v5候选仍未收录;中文社区活跃",
+    "open_source_guess": true
+  },
+  {
+    "name": "VideoLingo",
+    "repo": "Huanshere/VideoLingo",
+    "category": "AI工具",
+    "desc": "视频字幕翻译配音工具",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "v5候选仍未收录",
+    "open_source_guess": true
+  },
+  {
+    "name": "VideoToNo",
+    "repo": "like-attract/video-to-note",
+    "category": "AI工具",
+    "desc": "视频转结构化Markdown笔记,本地转写+大模型整理",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "README挂B站宣传视频;简体中文Win便携版",
+    "open_source_guess": true
+  },
+  {
+    "name": "BiliFetch",
+    "repo": "yunhuaix/bili-",
+    "category": "效率工具",
+    "desc": "B站/抖音/YouTube视频下载与本地增强,弹幕烧录",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "MIT中文7语言;下载类合规提示在README,核实时评估",
+    "open_source_guess": true
+  },
+  {
+    "name": "DanmuFree",
+    "repo": "SoraYjy/DanmuFree",
+    "category": "效率工具",
+    "desc": "B站/抖音直播弹幕桌面悬浮客户端,弹幕朗读",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "作者B站ID同名;MIT中文,Win x64 zip;直播工具合规自查",
+    "open_source_guess": true
+  },
+  {
+    "name": "DownKyi",
+    "repo": null,
+    "category": "效率工具",
+    "desc": "B站视频下载工具",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "v5 B站线索repo未定位写null;下载合规需核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "Optimizer Duck",
+    "repo": null,
+    "category": "效率工具",
+    "desc": "Windows系统优化:广告/遥测/启动项/显卡调优",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "B站GitHub神器合集摘要称1.3万星简体中文;repo定位不到写null",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "SnipGlyph",
+    "repo": "Aliothmoon/SnipGlyph",
+    "category": "效率工具",
+    "desc": "原生单文件效率套件:截图贴图/OCR/翻译/搜索/剪贴板",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "MIT简体中文,Win amd64 exe;国产效率新项目流量待核",
+    "open_source_guess": true
+  },
+  {
+    "name": "拾影 ShiYing",
+    "repo": "Jaqennn/ShiYing",
+    "category": "效率工具",
+    "desc": "抖音/B站/YouTube视频下载+AI中文字幕",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "MIT中文Win x64;无水印下载合规需核",
+    "open_source_guess": true
+  },
+  {
+    "name": "Alife",
+    "repo": "BDFFZI/Alife",
+    "category": "桌面美化",
+    "desc": "插件化AI Agent桌宠,一键安装",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "桌宠大全:156星AGPL-3.0 C#/.NET中文线索",
+    "open_source_guess": true
+  },
+  {
+    "name": "BitDock",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "任务栏停靠栏Dock,图标皮肤/GIF图标",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "B站桌面美化整理实测收录;闭源倾向repo定位不到",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "CenterTaskbar",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "Windows任务栏图标居中",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "B站美化整理称免费开源;repo定位不到写null待核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "CodePet 码宠",
+    "repo": "jnMetaCode/codepet",
+    "category": "桌面美化",
+    "desc": "写代码涨经验的程序员养成桌宠",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "桌宠大全收录Apache-2.0中文社区;早期项目",
+    "open_source_guess": true
+  },
+  {
+    "name": "eIsland",
+    "repo": "JNTMTMTM/eIsland",
+    "category": "桌面美化",
+    "desc": "Windows灵动岛,活动热力图/翻译/收藏夹",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "B站公开视频简介给GitHub(v5已记,仍未收录)",
+    "open_source_guess": true
+  },
+  {
+    "name": "GlassBoard",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "玻璃收纳格+Dock桌面美化",
+    "platform": "抖音",
+    "mentions": 2,
+    "note": "公开横评称同一波抖音桌面美化靠粉丝群分发,源码库277星;repo定位不到写null",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "Live2DViewerEX",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "Live2D模型查看器(付费)",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "付费闭源淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "MacDock",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "玻璃Dock+灵动岛桌面美化套件",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "公开横评与Azr/GlassDesk/ZenDesktop并列260-990星区间;repo定位不到写null",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "MicaForEveryone",
+    "repo": "MicaForEveryone/MicaForEveryone",
+    "category": "桌面美化",
+    "desc": "为窗口应用Mica/Acrylic材质",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "美化汇总出现;msixbundle线索需复核",
+    "open_source_guess": true
+  },
+  {
+    "name": "Rug",
+    "repo": "thecodeblanks/Rug",
+    "category": "桌面美化",
+    "desc": "桌面整理工具",
+    "platform": "抖音",
+    "mentions": 2,
+    "note": "抖音豆包工作安装教程标题出现;功能/许可证待核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "SAO Utils 2",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "刀剑神域风格桌面启动器/美化",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "B站教程标题出现;闭源倾向待核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "Shimeji-Desktop",
+    "repo": "DalekCraft2/Shimeji-Desktop",
+    "category": "桌面美化",
+    "desc": "2D精灵桌宠现代分支,满屏爬行",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "桌宠大全:Shimeji社区分支Win/Mac/Linux;Java门槛",
+    "open_source_guess": true
+  },
+  {
+    "name": "VirtualPaper",
+    "repo": "PaperHammer/VirtualPaper",
+    "category": "桌面美化",
+    "desc": "动态壁纸:图片/视频/GIF/网页壁纸+3D视差",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "GPL-3.0 Win10+ x64;中文界面线索待核",
+    "open_source_guess": true
+  },
+  {
+    "name": "WinLand",
+    "repo": "luolangaga/WinLand",
+    "category": "桌面美化",
+    "desc": "WinUI3灵动岛,插件与插件市场,媒体/硬件看板",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "灵动岛横评98星;中文README,早期阶段",
+    "open_source_guess": true
+  },
+  {
+    "name": "WinOrbit",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "液态玻璃灵动岛",
+    "platform": "双平台",
+    "mentions": 2,
+    "note": "v5候选仍未收录,repo定位不到写null待核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "Wisland RS",
+    "repo": "qianlangzi/wisland-rs",
+    "category": "桌面美化",
+    "desc": "Rust原生液态玻璃灵动岛,歌词/B站字幕/系统监控",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "原Wisland已收录,此为Rust重写独立仓库MIT;B站原版配套视频近万播放为原版数据勿混",
+    "open_source_guess": true
+  },
+  {
+    "name": "壁纸工坊 Wallpaper Studio",
+    "repo": "Alinyu330/wallpaper-studio",
+    "category": "桌面美化",
+    "desc": "动态壁纸引擎:视频/网页/EXE壁纸+组件+文件收纳",
+    "platform": "公开汇总",
+    "mentions": 2,
+    "note": "中文GPL-3.0,Wallpaper Engine免费替代定位;星数低流量待核",
+    "open_source_guess": true
+  },
+  {
+    "name": "星叙 XingXu",
+    "repo": "Xueluoa1/xingxu",
+    "category": "桌面美化",
+    "desc": "灵动岛+任务栏美化+桌面插件+实时歌词",
+    "platform": "B站",
+    "mentions": 2,
+    "note": "作者标注B站账号;CC BY-NC需核是否可收",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "BiliLive-tools",
+    "repo": null,
+    "category": "效率工具",
+    "desc": "直播录制/压制上传工具",
+    "platform": "B站",
+    "mentions": 1,
+    "note": "v5 B站线索repo未定位写null",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "DocFetcher",
+    "repo": "docfetcher/docfetcher",
+    "category": "效率工具",
+    "desc": "文档全文搜索",
+    "platform": "公开汇总",
+    "mentions": 1,
+    "note": "v5长尾仍未收录",
+    "open_source_guess": true
+  },
+  {
+    "name": "青蛙截图OCR",
+    "repo": "yh622515-hui/qingwaOCR",
+    "category": "效率工具",
+    "desc": "截图OCR翻译单文件工具(闭源专有)",
+    "platform": "公开汇总",
+    "mentions": 1,
+    "note": "README明示闭源专有免费使用淘汰",
+    "open_source_guess": false
+  },
+  {
+    "name": "Aero Dock",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "带实时预览与搜索的Windows Dock",
+    "platform": "公开汇总",
+    "mentions": 1,
+    "note": "v5 Dock汇总仍未收录,repo待核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "AnchorDock",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "支持x64/ARM64的Windows Dock",
+    "platform": "公开汇总",
+    "mentions": 1,
+    "note": "v5 Dock汇总仍未收录,repo待核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "Cedro Modern Dock",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "带窗口预览的现代Dock",
+    "platform": "公开汇总",
+    "mentions": 1,
+    "note": "v5 Dock汇总仍未收录,repo待核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "HarmonyDock",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "Windows Dock栏工具",
+    "platform": "B站",
+    "mentions": 1,
+    "note": "B站相关推荐标题出现;repo定位不到写null",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "Jackal Client",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "Windows美化工具箱,灵动岛/歌词",
+    "platform": "B站",
+    "mentions": 1,
+    "note": "B站视频出现有Free/Pro;v5注自述含作弊端视觉,核实时优先淘汰评估",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "WacOS",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "macOS风格桌面美化套件",
+    "platform": "双平台",
+    "mentions": 1,
+    "note": "v5候选仍未收录,许可证/repo待核",
+    "open_source_guess": "unknown"
+  },
+  {
+    "name": "Windows Notch Overlay",
+    "repo": null,
+    "category": "桌面美化",
+    "desc": "仿Mac刘海/灵动岛覆盖层",
+    "platform": "B站",
+    "mentions": 1,
+    "note": "B站汉化分享帖,v5已记repo待核",
+    "open_source_guess": "unknown"
+  }
+]

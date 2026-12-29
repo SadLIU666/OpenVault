@@ -1,7 +1,34 @@
 {
- "version": 5,
+ "version": 6,
  "generated": "2026-12-29",
  "apps": [
+  {
+   "id": "opencode",
+   "name": "OpenCode AI编程",
+   "desc": "终端+桌面AI编程Agent",
+   "category": "AI工具",
+   "repo": "anomalyco/opencode",
+   "license": "MIT",
+   "stars": 237148,
+   "starsDate": "2026-12-29",
+   "version": "v2.6.7",
+   "asset": {
+    "name": "opencode-windows-x64-baseline.zip",
+    "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-x64-baseline.zip",
+    "size": 131273531,
+    "sha256": "3c983d26dba540fd984ba5c49af219ac5dc59067ee45ed3b293e500b6dbd3ea6"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "opencode.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/opencode.png",
+   "homepage": "https://github.com/anomalyco/opencode",
+   "source": "平台推荐",
+   "zh": "官方中文"
+  },
   {
    "id": "orca",
    "name": "orca",
@@ -11,12 +38,12 @@
    "license": "MIT",
    "stars": 219458,
    "starsDate": "2026-12-28",
-   "version": "v1.4.325",
+   "version": "v1.4.326",
    "asset": {
     "name": "orca-windows-setup.exe",
-    "url": "https://github.com/stablyai/orca/releases/download/v1.4.325/orca-windows-setup.exe",
-    "size": 278081280,
-    "sha256": "c7e2eda7e872f98674b30a7dbad6d443d958a1cde0f1f711670dfab130735805"
+    "url": "https://github.com/stablyai/orca/releases/download/v1.4.326/orca-windows-setup.exe",
+    "size": 278050888,
+    "sha256": "cf6863de9fe14456745c42846596471e520a793fbbca100b0198857674f18508"
    },
    "install": {
     "type": "wizard",
@@ -103,6 +130,33 @@
    "icon": "icons/cc-switch.png",
    "homepage": "https://github.com/farion1231/cc-switch",
    "trending": "近30天 +7,627 星"
+  },
+  {
+   "id": "scrcpy",
+   "name": "scrcpy",
+   "desc": "电脑投屏控制安卓手机",
+   "category": "系统工具",
+   "repo": "Genymobile/scrcpy",
+   "license": "Apache-2.0",
+   "stars": 159492,
+   "starsDate": "2026-12-29",
+   "version": "v5.2",
+   "asset": {
+    "name": "scrcpy-win64-v5.2.zip",
+    "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-win64-v5.2.zip",
+    "size": 11573683,
+    "sha256": "f5f70ed1f7fa09577f1b6d79743623bfd52f325c5e4d3c37eec6771d8234e0fa"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "scrcpy.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/scrcpy.png",
+   "homepage": "https://github.com/Genymobile/scrcpy",
+   "source": "抖音/B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "moneyprinterturbo",
@@ -719,6 +773,33 @@
    "trending": "近30天 +4,916 星"
   },
   {
+   "id": "fzf",
+   "name": "fzf 模糊查找",
+   "desc": "命令行模糊查找器",
+   "category": "效率工具",
+   "repo": "junegunn/fzf",
+   "license": "MIT",
+   "stars": 85105,
+   "starsDate": "2026-12-29",
+   "version": "v0.77.0",
+   "asset": {
+    "name": "fzf-0.77.0-windows_amd64.zip",
+    "url": "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-windows_amd64.zip",
+    "size": 2664830,
+    "sha256": "1b2336e0bc52dad38772a1139f6fdd902cf8bd660f2fd0a955e4c504029b4dfc"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "fzf.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/fzf.png",
+   "homepage": "https://github.com/junegunn/fzf",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "lazygit",
    "name": "lazygit",
    "desc": "Git 终端图形界面，键盘流神器",
@@ -1228,6 +1309,33 @@
    "homepage": "https://github.com/rclone/rclone"
   },
   {
+   "id": "cliproxyapi",
+   "name": "CLIProxyAPI",
+   "desc": "订阅转API代理服务",
+   "category": "AI工具",
+   "repo": "router-for-me/CLIProxyAPI",
+   "license": "MIT",
+   "stars": 61462,
+   "starsDate": "2026-12-29",
+   "version": "v8.1.40",
+   "asset": {
+    "name": "CLIProxyAPI_8.1.40_windows_amd64.zip",
+    "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.40/CLIProxyAPI_8.1.40_windows_amd64.zip",
+    "size": 30992538,
+    "sha256": "88d46668449446a3a4271fdb1e86cdde2d93805ed6bfe1d33b97bc072b23d914"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "cli-proxy-api.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/cliproxyapi.png",
+   "homepage": "https://github.com/router-for-me/CLIProxyAPI",
+   "source": "B站推荐",
+   "zh": "原生中文"
+  },
+  {
    "id": "motrix",
    "name": "Motrix",
    "desc": "全能下载管理器（HTTP/BT/磁力）",
@@ -1251,6 +1359,60 @@
    },
    "icon": "icons/motrix.png",
    "homepage": "https://motrix.app"
+  },
+  {
+   "id": "goose",
+   "name": "Goose AI Agent",
+   "desc": "开源AI编程/任务Agent桌面与CLI",
+   "category": "AI工具",
+   "repo": "aaif-goose/goose",
+   "license": "Apache-2.0",
+   "stars": 58333,
+   "starsDate": "2026-12-29",
+   "version": "v1.64.0",
+   "asset": {
+    "name": "goose-acp-x86_64-pc-windows-msvc.zip",
+    "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/goose-acp-x86_64-pc-windows-msvc.zip",
+    "size": 9753982,
+    "sha256": "733fa0d409c484d3cf74f16f2a565a93076a586e54587310b98396650f4488d1"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "goose.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/goose.png",
+   "homepage": "https://github.com/aaif-goose/goose",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "typst",
+   "name": "Typst",
+   "desc": "现代排版系统（LaTeX平替，论文党）",
+   "category": "办公学习",
+   "repo": "typst/typst",
+   "license": "Apache-2.0",
+   "stars": 58140,
+   "starsDate": "2026-12-29",
+   "version": "v0.15.1",
+   "asset": {
+    "name": "typst-x86_64-pc-windows-msvc.zip",
+    "url": "https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-pc-windows-msvc.zip",
+    "size": 22463684,
+    "sha256": "19ce3551153c2fe7ee9fa2f95208310c8f4d3209fedb699e0333faf8913f6736"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "typst.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/typst.png",
+   "homepage": "https://github.com/typst/typst",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "colibri",
@@ -1607,6 +1769,33 @@
    },
    "icon": "icons/dbeaver.png",
    "homepage": "https://dbeaver.io"
+  },
+  {
+   "id": "airi",
+   "name": "Project AIRI",
+   "desc": "开源AI虚拟伴侣桌宠,VRM/Live2D,语音陪玩",
+   "category": "桌面美化",
+   "repo": "moeru-ai/airi",
+   "license": "MIT",
+   "stars": 52665,
+   "starsDate": "2026-12-29",
+   "version": "v0.16.2",
+   "asset": {
+    "name": "AIRI-0.16.2-windows-x64-setup.exe",
+    "url": "https://github.com/moeru-ai/airi/releases/download/v0.16.2/AIRI-0.16.2-windows-x64-setup.exe",
+    "size": 492513451,
+    "sha256": "48c6ed4a9100a5c5a1e3ee06ceb2c7d74f56271178114872cd6819cea3e98eb0"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "AIRI.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/airi.png",
+   "homepage": "https://github.com/moeru-ai/airi",
+   "source": "抖音/B站推荐",
+   "zh": "官方中文"
   },
   {
    "id": "jadx",
@@ -2298,6 +2487,33 @@
    "homepage": "https://getsharex.com"
   },
   {
+   "id": "nushell",
+   "name": "Nushell",
+   "desc": "结构化数据现代终端 Shell",
+   "category": "开发工具",
+   "repo": "nushell/nushell",
+   "license": "MIT",
+   "stars": 41472,
+   "starsDate": "2026-12-29",
+   "version": "0.118.0",
+   "asset": {
+    "name": "nu-0.118.0-x86_64-pc-windows-msvc.zip",
+    "url": "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-pc-windows-msvc.zip",
+    "size": 89934703,
+    "sha256": "6ba22579b3c2c9a4a7754b195f83469b2dc2106642f5cc9d880d26300a8978b0"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "nu.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/nushell.png",
+   "homepage": "https://github.com/nushell/nushell",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "argus",
    "name": "Argus",
    "desc": "现代 Windows 任务管理器，进程/性能/服务/启动项一窗看清",
@@ -2322,6 +2538,33 @@
    "icon": "icons/argus.png",
    "homepage": "https://github.com/Ray-lea/Argus",
    "trending": "近30天 +38,153 星"
+  },
+  {
+   "id": "croc",
+   "name": "Croc 文件传输",
+   "desc": "端到端加密文件传输CLI",
+   "category": "效率工具",
+   "repo": "schollz/croc",
+   "license": "MIT",
+   "stars": 41294,
+   "starsDate": "2026-12-29",
+   "version": "v11.7.5",
+   "asset": {
+    "name": "croc_v11.7.5_Windows-64bit.zip",
+    "url": "https://github.com/schollz/croc/releases/download/v11.7.5/croc_v11.7.5_Windows-64bit.zip",
+    "size": 13421647,
+    "sha256": "5cf2b6903f8eff22d4f75d565a012380c6af6d7e91ea1c441bcf34d213cd0372"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "croc.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/croc.png",
+   "homepage": "https://github.com/schollz/croc",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "sculta",
@@ -2478,6 +2721,33 @@
    "homepage": "https://github.com/TriliumNext/Trilium"
   },
   {
+   "id": "folo",
+   "name": "Folo",
+   "desc": "AI RSS 阅读器，聚合订阅时间线",
+   "category": "办公学习",
+   "repo": "RSSNext/Folo",
+   "license": "AGPL-3.0",
+   "stars": 39582,
+   "starsDate": "2026-12-29",
+   "version": "desktop/v1.20.0",
+   "asset": {
+    "name": "Folo-1.20.0-windows-x64.exe",
+    "url": "https://github.com/RSSNext/Folo/releases/download/desktop%2Fv1.20.0/Folo-1.20.0-windows-x64.exe",
+    "size": 155999536,
+    "sha256": "7f690e48fba03a00c23673b0c896168f33352e0bbf7b928cd0d2dcdd72458385"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "Folo.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/folo.png",
+   "homepage": "https://github.com/RSSNext/Folo",
+   "source": "抖音/B站推荐",
+   "zh": "官方中文"
+  },
+  {
    "id": "lapce",
    "name": "Lapce",
    "desc": "Rust 写的高速代码编辑器",
@@ -2526,6 +2796,33 @@
    },
    "icon": "icons/rufus.png",
    "homepage": "https://rufus.ie"
+  },
+  {
+   "id": "claude-code-router",
+   "name": "Claude Code Router",
+   "desc": "Claude Code模型路由转发",
+   "category": "AI工具",
+   "repo": "musistudio/claude-code-router",
+   "license": "MIT",
+   "stars": 38745,
+   "starsDate": "2026-12-29",
+   "version": "v3.1.6",
+   "asset": {
+    "name": "Claude-Code-Router_3.1.6.exe",
+    "url": "https://github.com/musistudio/claude-code-router/releases/download/v3.1.6/Claude-Code-Router_3.1.6.exe",
+    "size": 112502467,
+    "sha256": "cecccf5aed03b56d864f8a6222f1043aeb9a288dcfaa1ce4d564ee9c69a9d33a"
+   },
+   "install": {
+    "type": "portable-exe",
+    "args": "",
+    "exe": "Claude-Code-Router_3.1.6.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/claude-code-router.png",
+   "homepage": "https://github.com/musistudio/claude-code-router",
+   "source": "平台推荐",
+   "zh": "原生中文"
   },
   {
    "id": "restic",
@@ -2960,6 +3257,87 @@
    "homepage": "https://apps.ankiweb.net"
   },
   {
+   "id": "qtscrcpy",
+   "name": "QtScrcpy",
+   "desc": "安卓手机投屏到电脑并用键鼠控制",
+   "category": "网络通讯",
+   "repo": "barry-ran/QtScrcpy",
+   "license": "Apache-2.0",
+   "stars": 33441,
+   "starsDate": "2026-12-29",
+   "version": "v4.2.1",
+   "asset": {
+    "name": "QtScrcpy-win-x64-v4.2.1.zip",
+    "url": "https://github.com/barry-ran/QtScrcpy/releases/download/v4.2.1/QtScrcpy-win-x64-v4.2.1.zip",
+    "size": 32450642,
+    "sha256": "130f5c6f5d2dde1afb58775daf65060e9be007e7825f70c26c7121414f175c82"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "QtScrcpy.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/qtscrcpy.png",
+   "homepage": "https://github.com/barry-ran/QtScrcpy",
+   "source": "抖音/B站推荐",
+   "zh": "原生中文"
+  },
+  {
+   "id": "atuin",
+   "name": "Atuin",
+   "desc": "命令历史数据库/同步",
+   "category": "开发工具",
+   "repo": "atuinsh/atuin",
+   "license": "MIT",
+   "stars": 33143,
+   "starsDate": "2026-12-29",
+   "version": "v18.29.0",
+   "asset": {
+    "name": "atuin-x86_64-pc-windows-msvc.zip",
+    "url": "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-pc-windows-msvc.zip",
+    "size": 27096627,
+    "sha256": "6a3e95c13e06f3c9e9fbffe5c8c1c505af202943b88dbcc7be4e1d97f661b343"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "atuin.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/atuin.png",
+   "homepage": "https://github.com/atuinsh/atuin",
+   "source": "平台推荐汇总",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "deskflow",
+   "name": "Deskflow 键鼠共享",
+   "desc": "一套键鼠控制多台电脑,剪贴板同步",
+   "category": "效率工具",
+   "repo": "deskflow/deskflow",
+   "license": "GPL-2.0",
+   "stars": 33028,
+   "starsDate": "2026-12-29",
+   "version": "v1.27.0",
+   "asset": {
+    "name": "deskflow-1.27.0-win-x64-portable.zip",
+    "url": "https://github.com/deskflow/deskflow/releases/download/v1.27.0/deskflow-1.27.0-win-x64-portable.zip",
+    "size": 18670420,
+    "sha256": "8d19004cc3625623489d96580c1b58fd13ee78185689907fd4478595f93fab9a"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "deskflow.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/deskflow.png",
+   "homepage": "https://github.com/deskflow/deskflow",
+   "source": "B站推荐",
+   "zh": "官方中文"
+  },
+  {
    "id": "windterm",
    "name": "WindTerm",
    "desc": "高速 SSH 终端，国产精品",
@@ -3135,6 +3513,33 @@
    "icon": "icons/composio.png",
    "homepage": "https://github.com/ComposioHQ/composio",
    "zh": "未确认中文"
+  },
+  {
+   "id": "pixelle-video",
+   "name": "Pixelle-Video AI短视频",
+   "desc": "AI全自动短视频生成,Windows一键整合包",
+   "category": "AI工具",
+   "repo": "AIDC-AI/Pixelle-Video",
+   "license": "Apache-2.0",
+   "stars": 31155,
+   "starsDate": "2026-12-29",
+   "version": "v0.1.15",
+   "asset": {
+    "name": "Pixelle-Video-v0.1.15-win64.zip",
+    "url": "https://github.com/ATH-MaaS/Pixelle-Video/releases/download/v0.1.15/Pixelle-Video-v0.1.15-win64.zip",
+    "size": 398621192,
+    "sha256": "12f110ad26df1cda2cf3fdc5009c458c4a1b1e3091af23209f79ae3168ab00f3"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "pixelle-video.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/pixelle-video.png",
+   "homepage": "https://github.com/AIDC-AI/Pixelle-Video",
+   "source": "抖音/B站推荐",
+   "zh": "原生中文"
   },
   {
    "id": "barrier",
@@ -3391,6 +3796,33 @@
    "homepage": "https://koodo.960960.xyz"
   },
   {
+   "id": "cloudreve",
+   "name": "Cloudreve",
+   "desc": "自建网盘系统，支持多存储后端",
+   "category": "网络通讯",
+   "repo": "cloudreve/Cloudreve",
+   "license": "GPL-3.0",
+   "stars": 29124,
+   "starsDate": "2026-12-29",
+   "version": "4.20.0",
+   "asset": {
+    "name": "cloudreve_4.20.0_windows_amd64.zip",
+    "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_windows_amd64.zip",
+    "size": 40357967,
+    "sha256": "18626c57d72e3f073db84d1a4db3f2dc3087a170ca5639cb163dd989be9b0fe8"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "cloudreve.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/cloudreve.png",
+   "homepage": "https://github.com/cloudreve/Cloudreve",
+   "source": "B站推荐",
+   "zh": "官方中文"
+  },
+  {
    "id": "void-editor",
    "name": "Void",
    "desc": "开源 AI 代码编辑器，VS Code 分叉、模型自选",
@@ -3414,6 +3846,33 @@
    },
    "icon": "icons/void-editor.png",
    "homepage": "https://github.com/voideditor/void"
+  },
+  {
+   "id": "ultimatevocalremovergui",
+   "name": "Ultimate Vocal Remover",
+   "desc": "AI人声伴奏分离UVR",
+   "category": "AI工具",
+   "repo": "Anjok07/ultimatevocalremovergui",
+   "license": "MIT",
+   "stars": 28376,
+   "starsDate": "2026-12-29",
+   "version": "v6.0.3",
+   "asset": {
+    "name": "UVR_v6.0.3_AMD_setup.exe",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_AMD_setup.exe",
+    "size": 2568864,
+    "sha256": "21c0d8e3c8b50a16129bfcf3ffba7b5485fb1021f44a93058faa11edb67dd0d6"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "Ultimate Vocal Remover.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/ultimatevocalremovergui.png",
+   "homepage": "https://github.com/Anjok07/ultimatevocalremovergui",
+   "source": "B站推荐",
+   "zh": "官方中文"
   },
   {
    "id": "unigetui",
@@ -3773,6 +4232,33 @@
    "zh": "未确认中文"
   },
   {
+   "id": "openlist",
+   "name": "OpenList",
+   "desc": "多网盘聚合挂载，AList 社区延续版",
+   "category": "网络通讯",
+   "repo": "OpenListTeam/OpenList",
+   "license": "AGPL-3.0",
+   "stars": 26448,
+   "starsDate": "2026-12-29",
+   "version": "v4.2.10",
+   "asset": {
+    "name": "openlist-windows-amd64.zip",
+    "url": "https://github.com/OpenListTeam/OpenList/releases/download/v4.2.10/openlist-windows-amd64.zip",
+    "size": 59999218,
+    "sha256": "e5317fb186a541558421ffebd4b0b9579d0292f9e884025f0b85994bbf6c7c81"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "openlist.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/openlist.png",
+   "homepage": "https://github.com/OpenListTeam/OpenList",
+   "source": "抖音/B站推荐",
+   "zh": "原生中文"
+  },
+  {
    "id": "pulumi",
    "name": "Pulumi",
    "desc": "用通用编程语言写基础设施即代码",
@@ -3796,6 +4282,33 @@
    },
    "icon": "icons/pulumi.png",
    "homepage": "https://github.com/pulumi/pulumi"
+  },
+  {
+   "id": "cli",
+   "name": "Spicetify",
+   "desc": "Spotify 界面美化与插件工具",
+   "category": "影音播放",
+   "repo": "spicetify/cli",
+   "license": "LGPL-2.1",
+   "stars": 26049,
+   "starsDate": "2026-12-29",
+   "version": "v2.46.7",
+   "asset": {
+    "name": "spicetify-2.46.7-windows-x64.zip",
+    "url": "https://github.com/spicetify/cli/releases/download/v2.46.7/spicetify-2.46.7-windows-x64.zip",
+    "size": 7812363,
+    "sha256": "c5a723d31eae529ba13f6922a7a027124238c7f3da7edd182a73eab03c447e9e"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "spicetify.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/cli.png",
+   "homepage": "https://github.com/spicetify/cli",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "magnitude",
@@ -4107,6 +4620,33 @@
    "homepage": "https://brave.com"
   },
   {
+   "id": "superfile",
+   "name": "Superfile",
+   "desc": "终端文件管理器",
+   "category": "开发工具",
+   "repo": "yorukot/superfile",
+   "license": "MIT",
+   "stars": 24296,
+   "starsDate": "2026-12-29",
+   "version": "v1.6.1",
+   "asset": {
+    "name": "superfile-windows-v1.6.1-amd64.zip",
+    "url": "https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-windows-v1.6.1-amd64.zip",
+    "size": 14683054,
+    "sha256": "dd7156c51bbbba7a0a0d1fcb10ebf60560762c4917729c40450641e27e2cb7c5"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "spf.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/superfile.png",
+   "homepage": "https://github.com/yorukot/superfile",
+   "source": "平台推荐汇总",
+   "zh": "未确认中文"
+  },
+  {
    "id": "jcode",
    "name": "jcode",
    "desc": "Rust AI 编程 Agent CLI，低内存快启动",
@@ -4156,6 +4696,33 @@
    },
    "icon": "icons/beekeepers-studio.png",
    "homepage": "https://www.beekeeperstudio.io"
+  },
+  {
+   "id": "oh-my-posh",
+   "name": "Oh My Posh 终端美化",
+   "desc": "终端提示符美化主题引擎",
+   "category": "桌面美化",
+   "repo": "JanDeDobbeleer/oh-my-posh",
+   "license": "MIT",
+   "stars": 23928,
+   "starsDate": "2026-12-29",
+   "version": "v33.6.1",
+   "asset": {
+    "name": "posh-windows-amd64.exe",
+    "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-windows-amd64.exe",
+    "size": 15110416,
+    "sha256": "5d464e9f6eecfa1ef8ffc30d3d1673fdb7b5bacacfdf801354e0510dd4c3536f"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "oh-my-posh.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/oh-my-posh.png",
+   "homepage": "https://github.com/JanDeDobbeleer/oh-my-posh",
+   "source": "平台推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "bulk-crap-uninstaller",
@@ -4308,6 +4875,33 @@
    },
    "icon": "icons/wave-terminal.png",
    "homepage": "https://www.waveterm.dev"
+  },
+  {
+   "id": "gitui",
+   "name": "GitUI",
+   "desc": "终端 Git 图形界面，操作飞快",
+   "category": "开发工具",
+   "repo": "gitui-org/gitui",
+   "license": "MIT",
+   "stars": 22771,
+   "starsDate": "2026-12-29",
+   "version": "v0.28.1",
+   "asset": {
+    "name": "gitui-win.msi",
+    "url": "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-win.msi",
+    "size": 6213632,
+    "sha256": "6b720d82c4afaeb5ed07eb5b99c4e89868b5df59530528cb873cf1a8d2d598e3"
+   },
+   "install": {
+    "type": "msi-silent",
+    "args": "/qn INSTALLDIR=\"{dir}\"",
+    "exe": "GitUI.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/gitui.png",
+   "homepage": "https://github.com/gitui-org/gitui",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "github-desktop",
@@ -4694,6 +5288,33 @@
    "trending": "近90天 +20,299 星"
   },
   {
+   "id": "ab-download-manager",
+   "name": "AB Download Manager",
+   "desc": "多线程下载管理器（IDM平替）",
+   "category": "网络通讯",
+   "repo": "amir1376/ab-download-manager",
+   "license": "Apache-2.0",
+   "stars": 20112,
+   "starsDate": "2026-12-29",
+   "version": "v1.12.0",
+   "asset": {
+    "name": "ABDownloadManager_1.12.0_windows_x64.zip",
+    "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_x64.zip",
+    "size": 91093721,
+    "sha256": "af84f28988f1d0b76a3064ab205de7317f8cc7ec5fc329aa49abd48d1e3e445c"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "ABDownloadManager.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/ab-download-manager.png",
+   "homepage": "https://github.com/amir1376/ab-download-manager",
+   "source": "平台推荐汇总",
+   "zh": "未确认中文"
+  },
+  {
    "id": "simplex",
    "name": "SimpleX Chat",
    "desc": "无标识符加密聊天",
@@ -4848,6 +5469,33 @@
    "zh": "官方中文"
   },
   {
+   "id": "ruffle",
+   "name": "Ruffle",
+   "desc": "Flash播放器模拟器",
+   "category": "开源游戏",
+   "repo": "ruffle-rs/ruffle",
+   "license": "MIT",
+   "stars": 19266,
+   "starsDate": "2026-12-29",
+   "version": "v0.8.0",
+   "asset": {
+    "name": "ruffle-0.8.0-windows-x86_64.zip",
+    "url": "https://github.com/ruffle-rs/ruffle/releases/download/v0.8.0/ruffle-0.8.0-windows-x86_64.zip",
+    "size": 21818922,
+    "sha256": "7833834077b76700dd69e01c0dbd8e7fce735235da555a59f9e83f27793bcf82"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "ruffle.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/ruffle.png",
+   "homepage": "https://github.com/ruffle-rs/ruffle",
+   "source": "抖音/B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "seelen-ui",
    "name": "Seelen UI",
    "desc": "桌面环境替代：顶栏、Dock、平铺窗口管理与启动器全家桶",
@@ -4974,6 +5622,33 @@
    "icon": "icons/tailremote.png",
    "homepage": "https://github.com/LewisOrton/tailremote",
    "trending": "近30天 +19,201 星"
+  },
+  {
+   "id": "optimizer",
+   "name": "Optimizer",
+   "desc": "Windows系统优化/隐私设置工具",
+   "category": "系统工具",
+   "repo": "hellzerg/optimizer",
+   "license": "GPL-3.0",
+   "stars": 19138,
+   "starsDate": "2026-12-29",
+   "version": "18.1",
+   "asset": {
+    "name": "Optimizer.exe",
+    "url": "https://github.com/hellzerg/optimizer/releases/download/18.1/Optimizer.exe",
+    "size": 3825152,
+    "sha256": "710d0fef0c41c5cf0c44d444b43ce39b04c3c5061d6ba95283021ea7be3a9ddc"
+   },
+   "install": {
+    "type": "portable-exe",
+    "args": "",
+    "exe": "Optimizer.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/optimizer.png",
+   "homepage": "https://github.com/hellzerg/optimizer",
+   "source": "平台推荐汇总",
+   "zh": "未确认中文"
   },
   {
    "id": "blood",
@@ -5562,6 +6237,33 @@
    "icon": "icons/genoffice.png",
    "homepage": "https://github.com/genspark-ai/genoffice",
    "trending": "近30天 +3,070 星"
+  },
+  {
+   "id": "eigent",
+   "name": "Eigent 多智能体桌面",
+   "desc": "开源Cowork多智能体协作桌面",
+   "category": "AI工具",
+   "repo": "eigent-ai/eigent",
+   "license": "Apache-2.0",
+   "stars": 16086,
+   "starsDate": "2026-12-29",
+   "version": "v1.0.12",
+   "asset": {
+    "name": "Eigent.Setup.1.0.12.exe",
+    "url": "https://github.com/eigent-ai/eigent/releases/download/v1.0.12/Eigent.Setup.1.0.12.exe",
+    "size": 501915088,
+    "sha256": "e38cf1a219a752d6132c8f106d7467b187b7b779d8a5ad2465a9090d08848dcf"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "Eigent.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/eigent.png",
+   "homepage": "https://github.com/eigent-ai/eigent",
+   "source": "B站推荐",
+   "zh": "官方中文"
   },
   {
    "id": "shotcut",
@@ -6353,6 +7055,33 @@
    "homepage": "https://colmap.github.io"
   },
   {
+   "id": "broot",
+   "name": "Broot 文件浏览",
+   "desc": "终端文件浏览导航",
+   "category": "效率工具",
+   "repo": "Canop/broot",
+   "license": "MIT",
+   "stars": 13307,
+   "starsDate": "2026-12-29",
+   "version": "v1.63.0",
+   "asset": {
+    "name": "broot_1.63.0.zip",
+    "url": "https://github.com/Canop/broot/releases/download/v1.63.0/broot_1.63.0.zip",
+    "size": 69202354,
+    "sha256": "f13dfbfbeb4069afda24ca336b8869b87266bc3ff439361d02da45d3c5be5d2e"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "broot.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/broot.png",
+   "homepage": "https://github.com/Canop/broot",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "meshroom",
    "name": "Meshroom",
    "desc": "照片三维重建，AliceVision 驱动",
@@ -6604,6 +7333,33 @@
    },
    "icon": "icons/dust.png",
    "homepage": "https://github.com/bootandy/dust"
+  },
+  {
+   "id": "escrcpy",
+   "name": "Escrcpy",
+   "desc": "图形化 scrcpy 安卓投屏控制工具",
+   "category": "网络通讯",
+   "repo": "viarotel-org/escrcpy",
+   "license": "Apache-2.0",
+   "stars": 12823,
+   "starsDate": "2026-12-29",
+   "version": "v3.3.1",
+   "asset": {
+    "name": "Escrcpy-3.3.1-win-portable-x64.exe",
+    "url": "https://github.com/viarotel-org/escrcpy/releases/download/v3.3.1/Escrcpy-3.3.1-win-portable-x64.exe",
+    "size": 121760243,
+    "sha256": "68a9fd2c455401d6b686e766775623aed2b3b88a470f985c43d2207ce7c19bc4"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "Escrcpy.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/escrcpy.png",
+   "homepage": "https://github.com/viarotel-org/escrcpy",
+   "source": "抖音/B站推荐",
+   "zh": "原生中文"
   },
   {
    "id": "spotifast",
@@ -6914,6 +7670,33 @@
    },
    "icon": "icons/rnote.png",
    "homepage": "https://github.com/flxzt/rnote",
+   "zh": "官方中文"
+  },
+  {
+   "id": "memreduct",
+   "name": "Mem Reduct",
+   "desc": "轻量内存清理工具，一键释放系统内存",
+   "category": "系统工具",
+   "repo": "henrypp/memreduct",
+   "license": "GPL-3.0",
+   "stars": 11971,
+   "starsDate": "2026-12-29",
+   "version": "v.3.5.2",
+   "asset": {
+    "name": "memreduct-3.5.2-setup.exe",
+    "url": "https://github.com/henrypp/memreduct/releases/download/v.3.5.2/memreduct-3.5.2-setup.exe",
+    "size": 381582,
+    "sha256": "025e5c06f7beccf5c85cbe931bc058f53a4642ca83a00855a475026a5e6334c4"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "MemReduct.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/memreduct.png",
+   "homepage": "https://github.com/henrypp/memreduct",
+   "source": "B站推荐",
    "zh": "官方中文"
   },
   {
@@ -7246,6 +8029,33 @@
    },
    "icon": "icons/vidbee.png",
    "homepage": "https://github.com/nexmoe/VidBee",
+   "zh": "原生中文"
+  },
+  {
+   "id": "kimi-cli",
+   "name": "Kimi CLI",
+   "desc": "Kimi编程Agent CLI",
+   "category": "AI工具",
+   "repo": "MoonshotAI/kimi-cli",
+   "license": "Apache-2.0",
+   "stars": 11367,
+   "starsDate": "2026-12-29",
+   "version": "1.52.0",
+   "asset": {
+    "name": "kimi-1.52.0-x86_64-pc-windows-msvc-onedir.zip",
+    "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-x86_64-pc-windows-msvc-onedir.zip",
+    "size": 73776124,
+    "sha256": "7c424b7ce9a2918091c1d37738c90b410d766107de7e46039922e7ffd5c3d09a"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "kimi.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/kimi-cli.png",
+   "homepage": "https://github.com/MoonshotAI/kimi-cli",
+   "source": "B站推荐",
    "zh": "原生中文"
   },
   {
@@ -7654,6 +8464,33 @@
    "homepage": "https://easydiffusion.github.io"
   },
   {
+   "id": "bili23-downloader",
+   "name": "Bili23 Downloader",
+   "desc": "B站视频下载工具",
+   "category": "影音播放",
+   "repo": "ScottSloan/Bili23-Downloader",
+   "license": "GPL-3.0",
+   "stars": 10407,
+   "starsDate": "2026-12-29",
+   "version": "v2.22.1",
+   "asset": {
+    "name": "Bili23-Downloader_2.22.1_windows_x64_portable.zip",
+    "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_windows_x64_portable.zip",
+    "size": 40333413,
+    "sha256": "8713981f824f5703c6715d3d23e92fcc86ab58c8df138f7163a42812d463b49e"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "Bili23.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/bili23-downloader.png",
+   "homepage": "https://github.com/ScottSloan/Bili23-Downloader",
+   "source": "B站推荐",
+   "zh": "原生中文"
+  },
+  {
    "id": "cemu",
    "name": "Cemu",
    "desc": "Wii U 模拟器，塞尔达荒野之息 PC 运行",
@@ -7984,6 +8821,33 @@
    "icon": "icons/keyviz.png",
    "homepage": "https://github.com/mulaRahul/keyviz",
    "zh": "未确认中文"
+  },
+  {
+   "id": "fluent-reader",
+   "name": "Fluent Reader",
+   "desc": "Fluent 设计风格 RSS 阅读器",
+   "category": "办公学习",
+   "repo": "yang991178/fluent-reader",
+   "license": "BSD-3-Clause",
+   "stars": 9850,
+   "starsDate": "2026-12-29",
+   "version": "v1.3.2",
+   "asset": {
+    "name": "Fluent.Reader.Unpacked.1.3.2.x64.zip",
+    "url": "https://github.com/yang991178/fluent-reader/releases/download/v1.3.2/Fluent.Reader.Unpacked.1.3.2.x64.zip",
+    "size": 165100443,
+    "sha256": "2db9c743903b4a8028495373b39f1cf01999add38a352bc394aaa0400d1f231e"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "Fluent Reader.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/fluent-reader.png",
+   "homepage": "https://github.com/yang991178/fluent-reader",
+   "source": "B站推荐",
+   "zh": "原生中文"
   },
   {
    "id": "librehardwaremonitor",
@@ -8390,6 +9254,33 @@
    "icon": "icons/cadcraft.png",
    "homepage": "https://github.com/storytold/cadcraft",
    "trending": "近90天 +9,173 星"
+  },
+  {
+   "id": "robomongo",
+   "name": "Robo 3T",
+   "desc": "MongoDB 图形管理工具",
+   "category": "开发工具",
+   "repo": "Studio3T/robomongo",
+   "license": "GPL-3.0",
+   "stars": 9341,
+   "starsDate": "2026-12-29",
+   "version": "v1.4.4",
+   "asset": {
+    "name": "robo3t-1.4.4-windows-x86_64-e6ac9ec5.zip",
+    "url": "https://github.com/Studio3T/robomongo/releases/download/v1.4.4/robo3t-1.4.4-windows-x86_64-e6ac9ec5.zip",
+    "size": 82880125,
+    "sha256": "b3731451d76cd499674f56cce2968a7e11a15ce74622e755f03dd9462c3f013d"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "robo3t.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/robomongo.png",
+   "homepage": "https://github.com/Studio3T/robomongo",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "conemu",
@@ -10027,6 +10918,33 @@
    "zh": "原生中文"
   },
   {
+   "id": "supercollider",
+   "name": "SuperCollider",
+   "desc": "音频合成与算法作曲平台",
+   "category": "影音播放",
+   "repo": "supercollider/supercollider",
+   "license": "GPL-3.0",
+   "stars": 6909,
+   "starsDate": "2026-12-29",
+   "version": "Version-3.14.1",
+   "asset": {
+    "name": "SuperCollider-3.14.1-win64.zip",
+    "url": "https://github.com/supercollider/supercollider/releases/download/Version-3.14.1/SuperCollider-3.14.1-win64.zip",
+    "size": 138627563,
+    "sha256": "a5f95416307d35c039ca53a9f9c6151c26585064d3229521093a60dddb9458cd"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "scide.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/supercollider.png",
+   "homepage": "https://github.com/supercollider/supercollider",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "aeri",
    "name": "aeri",
    "desc": "原生 YouTube Music 桌面客户端，Rust 编写",
@@ -10333,6 +11251,33 @@
    "zh": "官方中文"
   },
   {
+   "id": "ainiee",
+   "name": "AiNiee AI翻译",
+   "desc": "AI一键翻译小说/游戏文本",
+   "category": "AI工具",
+   "repo": "NEKOparapa/AiNiee",
+   "license": "AGPL-3.0",
+   "stars": 6679,
+   "starsDate": "2026-12-29",
+   "version": "AiNiee7.3.1",
+   "asset": {
+    "name": "AiNiee7.3.1-Windows-Portable.zip",
+    "url": "https://github.com/NEKOparapa/AiNiee/releases/download/AiNiee7.3.1/AiNiee7.3.1-Windows-Portable.zip",
+    "size": 482036316,
+    "sha256": "042ca1c4d8a9658e2bc8b662bbd4543951e1bdd51176b5e8361d18b1ca48d8b6"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "AiNiee.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/ainiee.png",
+   "homepage": "https://github.com/NEKOparapa/AiNiee",
+   "source": "B站推荐",
+   "zh": "原生中文"
+  },
+  {
    "id": "lite-xl",
    "name": "Lite XL",
    "desc": "轻量文本编辑器，Lua 插件",
@@ -10459,6 +11404,60 @@
    "zh": "官方中文"
   },
   {
+   "id": "bloatynosy",
+   "name": "Bloatynosy",
+   "desc": "Win11 精简去臃肿与隐私设置工具",
+   "category": "系统工具",
+   "repo": "builtbybel/Bloatynosy",
+   "license": "MIT",
+   "stars": 6398,
+   "starsDate": "2026-12-29",
+   "version": "1.12.10",
+   "asset": {
+    "name": "Bloatynosy-1.11.5-net48.zip",
+    "url": "https://github.com/builtbybel/Bloatynosy/releases/download/1.12.10/Bloatynosy-1.11.5-net48.zip",
+    "size": 595749,
+    "sha256": "2562bb79809608072bfdaf1e2f45b3403d1f50b67a161e45fabf94070534b2f0"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "Bloatynosy.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/bloatynosy.png",
+   "homepage": "https://github.com/builtbybel/Bloatynosy",
+   "source": "抖音/B站推荐",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "community-edition",
+   "name": "Rambox 工作台",
+   "desc": "多应用聚合工作台",
+   "category": "效率工具",
+   "repo": "ramboxapp/community-edition",
+   "license": "GPL-3.0",
+   "stars": 6370,
+   "starsDate": "2026-12-29",
+   "version": "0.8.0",
+   "asset": {
+    "name": "Rambox-0.8.0-win-x64.zip",
+    "url": "https://github.com/ramboxapp/community-edition/releases/download/0.8.0/Rambox-0.8.0-win-x64.zip",
+    "size": 85858717,
+    "sha256": "963aee0ea731ccb214855369c204bbfe94896a1ad74af289c12f1b77b1d17d56"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "Rambox.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/community-edition.png",
+   "homepage": "https://github.com/ramboxapp/community-edition",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "heidisql",
    "name": "HeidiSQL",
    "desc": "MySQL/PostgreSQL 管理工具，轻快",
@@ -10482,6 +11481,33 @@
    },
    "icon": "icons/heidisql.png",
    "homepage": "https://www.heidisql.com"
+  },
+  {
+   "id": "tagui",
+   "name": "TagUI RPA",
+   "desc": "开源RPA自动化工具",
+   "category": "效率工具",
+   "repo": "aisingapore/TagUI",
+   "license": "Apache-2.0",
+   "stars": 6355,
+   "starsDate": "2026-12-29",
+   "version": "v7.0.0",
+   "asset": {
+    "name": "TagUI_Windows.zip",
+    "url": "https://github.com/aisingapore/TagUI/releases/download/v7.0.0/TagUI_Windows.zip",
+    "size": 207861047,
+    "sha256": "877c87878f7cb57a4699b2fb90a166b3cc320dc2ca44f40a2bb6d5ef8d88b701"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "vcredist_x86.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/tagui.png",
+   "homepage": "https://github.com/aisingapore/TagUI",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "telegram-drive",
@@ -10688,29 +11714,31 @@
    "homepage": "https://github.com/pdfarranger/pdfarranger"
   },
   {
-   "id": "vita3k",
-   "name": "Vita3K",
-   "desc": "PS Vita 模拟器，掌机游戏 PC 运行",
+   "id": "vcmi",
+   "name": "VCMI",
+   "desc": "英雄无敌3 开源重制引擎",
    "category": "开源游戏",
-   "repo": "Vita3K/Vita3K",
+   "repo": "vcmi/vcmi",
    "license": "GPL-2.0",
-   "stars": 6123,
-   "starsDate": "2026-12-28",
-   "version": "continuous",
+   "stars": 6136,
+   "starsDate": "2026-12-29",
+   "version": "1.8.0",
    "asset": {
-    "name": "windows-latest.zip",
-    "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
-    "size": 38449722,
-    "sha256": "efeffed67891c4a189f18e26aa8f524a763de7ea2bd379490667d600768c789b"
+    "name": "VCMI-Windows-x64.zip",
+    "url": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-Windows-x64.zip",
+    "size": 39060522,
+    "sha256": "295b7f395b6f0cfe9e3abdc03a6e1a724135816949c8f316e0ef26da9bd5f6c2"
    },
    "install": {
     "type": "portable-zip",
     "args": "",
-    "exe": "Vita3K.exe",
+    "exe": "VCMI_client.exe",
     "stripTopDir": false
    },
-   "icon": "icons/vita3k.png",
-   "homepage": "https://github.com/Vita3K/Vita3K"
+   "icon": "icons/vcmi.png",
+   "homepage": "https://github.com/vcmi/vcmi",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "onlyoffice",
@@ -10788,6 +11816,60 @@
    "homepage": "https://github.com/pbek/QOwnNotes"
   },
   {
+   "id": "landrop",
+   "name": "LANDrop",
+   "desc": "局域网跨平台文件互传工具",
+   "category": "网络通讯",
+   "repo": "LANDrop/LANDrop",
+   "license": "BSD-3-Clause",
+   "stars": 6010,
+   "starsDate": "2026-12-29",
+   "version": "v0.4.0",
+   "asset": {
+    "name": "LANDrop-0.4.0-win.zip",
+    "url": "https://github.com/LANDrop/LANDrop/releases/download/v0.4.0/LANDrop-0.4.0-win.zip",
+    "size": 47213348,
+    "sha256": "cd4b27d77212731f70cf24d7fbcfd89cb44df060fa66efe7bd3464675afd4be4"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "LANDrop.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/landrop.png",
+   "homepage": "https://github.com/LANDrop/LANDrop",
+   "source": "B站推荐",
+   "zh": "官方中文"
+  },
+  {
+   "id": "freelens",
+   "name": "Freelens",
+   "desc": "免费开源 Kubernetes 管理工具",
+   "category": "开发工具",
+   "repo": "freelensapp/freelens",
+   "license": "MIT",
+   "stars": 5966,
+   "starsDate": "2026-12-29",
+   "version": "v2.2.0",
+   "asset": {
+    "name": "Freelens-2.2.0-windows-portable-amd64.exe",
+    "url": "https://github.com/freelensapp/freelens/releases/download/v2.2.0/Freelens-2.2.0-windows-portable-amd64.exe",
+    "size": 149294864,
+    "sha256": "f47f0b36fbe8f206786fe31db93167154689fddbdf9a2a71bd01fbef864aa9c0"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "Freelens.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/freelens.png",
+   "homepage": "https://github.com/freelensapp/freelens",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "nekodrop",
    "name": "nekodrop",
    "desc": "Windows AirDrop 工具，与苹果设备互传文件",
@@ -10812,6 +11894,33 @@
    "icon": "icons/nekodrop.png",
    "homepage": "https://github.com/zheznanohana/nekodrop",
    "trending": "近30天 +5,755 星"
+  },
+  {
+   "id": "bililive-go",
+   "name": "Bililive-go 录播",
+   "desc": "B站等直播自动录制",
+   "category": "影音播放",
+   "repo": "hr3lxphr6j/bililive-go",
+   "license": "GPL-3.0",
+   "stars": 5926,
+   "starsDate": "2026-12-29",
+   "version": "v0.8.4",
+   "asset": {
+    "name": "bililive-windows-amd64.zip",
+    "url": "https://github.com/bililive-go/bililive-go/releases/download/v0.8.4/bililive-windows-amd64.zip",
+    "size": 15462074,
+    "sha256": "ef2db2dcf5de7f268521783bb4595aaa089308039dc415bbaa62f8a6ae3def64"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "bililive-windows-amd64.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/bililive-go.png",
+   "homepage": "https://github.com/hr3lxphr6j/bililive-go",
+   "source": "B站推荐",
+   "zh": "原生中文"
   },
   {
    "id": "tmodloader",
@@ -11198,6 +12307,33 @@
    "zh": "原生中文"
   },
   {
+   "id": "ballonstranslator",
+   "name": "BallonsTranslator",
+   "desc": "漫画翻译嵌字工具",
+   "category": "AI工具",
+   "repo": "dmMaze/BallonsTranslator",
+   "license": "GPL-3.0",
+   "stars": 5422,
+   "starsDate": "2026-12-29",
+   "version": "v1.5.28",
+   "asset": {
+    "name": "Ballonstranslator_win_minium.zip",
+    "url": "https://github.com/dmMaze/BallonsTranslator/releases/download/v1.5.28/Ballonstranslator_win_minium.zip",
+    "size": 31534905,
+    "sha256": "d426844e646fa5f31dab60f19a1e6c1b5beb1a80cd673645023abe7cc4fee059"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "BallonsTranslator.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/ballonstranslator.png",
+   "homepage": "https://github.com/dmMaze/BallonsTranslator",
+   "source": "B站推荐",
+   "zh": "原生中文"
+  },
+  {
    "id": "tribler",
    "name": "Tribler",
    "desc": "去中心化 BT 下载与发现",
@@ -11221,6 +12357,33 @@
    },
    "icon": "icons/tribler.png",
    "homepage": "https://www.tribler.org"
+  },
+  {
+   "id": "pcl2-ce",
+   "name": "PCL2-CE",
+   "desc": "我的世界启动器 PCL2 社区版",
+   "category": "开源游戏",
+   "repo": "PCL-Community/PCL2-CE",
+   "license": "Apache-2.0",
+   "stars": 5358,
+   "starsDate": "2026-12-29",
+   "version": "v2.15.1",
+   "asset": {
+    "name": "PCL2_CE_Release_x64.exe",
+    "url": "https://github.com/PCL-Community/PCL-CE/releases/download/v2.15.1/PCL2_CE_Release_x64.exe",
+    "size": 23486024,
+    "sha256": "168bd8369d5ed4e5478942677562913330ef1d30a5193870af910bd18198050c"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "PCL2-CE.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/pcl2-ce.png",
+   "homepage": "https://github.com/PCL-Community/PCL2-CE",
+   "source": "B站推荐",
+   "zh": "官方中文"
   },
   {
    "id": "greenshot",
@@ -11578,6 +12741,33 @@
    "homepage": "https://github.com/wereturtle/ghostwriter"
   },
   {
+   "id": "catime",
+   "name": "Catime 猫咪时钟",
+   "desc": "桌面猫咪时钟/番茄钟",
+   "category": "桌面美化",
+   "repo": "vladelaina/Catime",
+   "license": "Apache-2.0",
+   "stars": 5074,
+   "starsDate": "2026-12-29",
+   "version": "v1.6.2",
+   "asset": {
+    "name": "catime_1.6.2.exe",
+    "url": "https://github.com/vladelaina/Catime/releases/download/v1.6.2/catime_1.6.2.exe",
+    "size": 1151192,
+    "sha256": "cca92a49dd078c8caecf6cafb5a56fb6e63cae8f7069c45fa9c1baa2b6ae8fa4"
+   },
+   "install": {
+    "type": "portable-exe",
+    "args": "",
+    "exe": "catime_1.6.2.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/catime.png",
+   "homepage": "https://github.com/vladelaina/Catime",
+   "source": "B站推荐",
+   "zh": "原生中文"
+  },
+  {
    "id": "nanomuse",
    "name": "nanoMuse",
    "desc": "nanoMuse: an open-source personal agent for every device you own. One agent with",
@@ -11728,6 +12918,33 @@
    },
    "icon": "icons/fxsound.png",
    "homepage": "https://github.com/fxsound2/fxsound-app"
+  },
+  {
+   "id": "bililiverecorder",
+   "name": "BililiveRecorder 录播姬",
+   "desc": "B站直播自动录制与弹幕保存",
+   "category": "视频剪辑",
+   "repo": "BililiveRecorder/BililiveRecorder",
+   "license": "GPL-3.0",
+   "stars": 4948,
+   "starsDate": "2026-12-29",
+   "version": "v2.20.0",
+   "asset": {
+    "name": "BililiveRecorder-WPF-Portable.zip",
+    "url": "https://github.com/BililiveRecorder/BililiveRecorder/releases/download/v2.20.0/BililiveRecorder-WPF-Portable.zip",
+    "size": 6807412,
+    "sha256": "bfdf8e9bb827f5721bc519d0207036f1f3582d447ca53900b6aa7eb8c0c7c65d"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "BililiveRecorder.WPF.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/bililiverecorder.png",
+   "homepage": "https://github.com/BililiveRecorder/BililiveRecorder",
+   "source": "B站推荐",
+   "zh": "官方中文"
   },
   {
    "id": "lap",
@@ -11958,6 +13175,33 @@
    "homepage": "https://github.com/Davidobot/BetterJoy"
   },
   {
+   "id": "openhashtab",
+   "name": "OpenHashTab",
+   "desc": "右键属性里直接看文件哈希校验值",
+   "category": "系统工具",
+   "repo": "namazso/OpenHashTab",
+   "license": "GPL-3.0",
+   "stars": 4851,
+   "starsDate": "2026-12-29",
+   "version": "3.2.0",
+   "asset": {
+    "name": "OpenHashTab_Machine_x64.msi",
+    "url": "https://github.com/namazso/OpenHashTab/releases/download/3.2.0/OpenHashTab_Machine_x64.msi",
+    "size": 2064384,
+    "sha256": "568f7c76a42f56552127bcc9ade9a5b2f54f885fe5b47a16c58d9dcded46ee60"
+   },
+   "install": {
+    "type": "msi-silent",
+    "args": "/qn INSTALLDIR=\"{dir}\"",
+    "exe": "OpenHashTab.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/openhashtab.png",
+   "homepage": "https://github.com/namazso/OpenHashTab",
+   "source": "抖音/B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "corsixth",
    "name": "CorsixTH",
    "desc": "主题医院引擎，多语言含简体中文",
@@ -12111,6 +13355,33 @@
    "zh": "官方中文"
   },
   {
+   "id": "starward",
+   "name": "Starward",
+   "desc": "米哈游游戏第三方启动器，管理多账号",
+   "category": "开源游戏",
+   "repo": "Scighost/Starward",
+   "license": "MIT",
+   "stars": 4674,
+   "starsDate": "2026-12-29",
+   "version": "0.19.6",
+   "asset": {
+    "name": "Starward_Setup_0.19.6_x64.exe",
+    "url": "https://github.com/Scighost/Starward/releases/download/0.19.6/Starward_Setup_0.19.6_x64.exe",
+    "size": 95364424,
+    "sha256": "7169a68fd2ed6732e8f4987b13c4523aa873d1a0ed2d12183d94d07d24c4c3b3"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "Starward.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/starward.png",
+   "homepage": "https://github.com/Scighost/Starward",
+   "source": "B站推荐",
+   "zh": "官方中文"
+  },
+  {
    "id": "ueli",
    "name": "ueli",
    "desc": "跨平台快速启动器，界面清爽",
@@ -12159,6 +13430,60 @@
    },
    "icon": "icons/freeplane.png",
    "homepage": "https://docs.freeplane.org"
+  },
+  {
+   "id": "streamcap",
+   "name": "StreamCap",
+   "desc": "多平台直播录制图形界面工具",
+   "category": "视频剪辑",
+   "repo": "ihmily/StreamCap",
+   "license": "Apache-2.0",
+   "stars": 4594,
+   "starsDate": "2026-12-29",
+   "version": "v1.0.3",
+   "asset": {
+    "name": "StreamCap_1.0.3_Win_x64.zip",
+    "url": "https://github.com/ihmily/StreamCap/releases/download/v1.0.3/StreamCap_1.0.3_Win_x64.zip",
+    "size": 143403582,
+    "sha256": "576224ab7fd1c87fe05ff254b650a076824b65606fc403585a36433f1946e954"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "StreamCap.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/streamcap.png",
+   "homepage": "https://github.com/ihmily/StreamCap",
+   "source": "抖音/B站推荐",
+   "zh": "原生中文"
+  },
+  {
+   "id": "carnac",
+   "name": "Carnac 按键显示",
+   "desc": "屏幕显示按键组合,录教程神器",
+   "category": "效率工具",
+   "repo": "Code52/carnac",
+   "license": "MS-PL",
+   "stars": 4553,
+   "starsDate": "2026-12-29",
+   "version": "2.3.13",
+   "asset": {
+    "name": "carnac.2.3.13.zip",
+    "url": "https://github.com/Code52/carnac/releases/download/2.3.13/carnac.2.3.13.zip",
+    "size": 7063998,
+    "sha256": "989819ac562c2d3dd717eca2fe41f264c23a929d4ab29a9777e9512811089117"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "Carnac.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/carnac.png",
+   "homepage": "https://github.com/Code52/carnac",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "bob",
@@ -12210,6 +13535,33 @@
    },
    "icon": "icons/retrobar.png",
    "homepage": "https://github.com/dremin/RetroBar"
+  },
+  {
+   "id": "shaderglass",
+   "name": "ShaderGlass",
+   "desc": "给任意窗口叠加复古 CRT 滤镜效果",
+   "category": "开源游戏",
+   "repo": "mausimus/ShaderGlass",
+   "license": "GPL-3.0",
+   "stars": 4466,
+   "starsDate": "2026-12-29",
+   "version": "v1.3.2",
+   "asset": {
+    "name": "ShaderGlass-1.3.2-win-x64.zip",
+    "url": "https://github.com/mausimus/ShaderGlass/releases/download/v1.3.2/ShaderGlass-1.3.2-win-x64.zip",
+    "size": 47059133,
+    "sha256": "d6ccda733179ae4fca040815e2e6e570a690bd7454321190cff75f74b20dd98d"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "ShaderGlass.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/shaderglass.png",
+   "homepage": "https://github.com/mausimus/ShaderGlass",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "opentabletdriver",
@@ -12312,6 +13664,33 @@
    "icon": "icons/rawtherapee.png",
    "homepage": "https://www.rawtherapee.com",
    "zh": "官方中文"
+  },
+  {
+   "id": "jupyterlab-desktop",
+   "name": "JupyterLab Desktop",
+   "desc": "JupyterLab 桌面应用版",
+   "category": "开发工具",
+   "repo": "jupyterlab/jupyterlab-desktop",
+   "license": "BSD-3-Clause",
+   "stars": 4362,
+   "starsDate": "2026-12-29",
+   "version": "v4.6.3-1",
+   "asset": {
+    "name": "JupyterLab-Setup-Windows-x64.exe",
+    "url": "https://github.com/jupyterlab/jupyterlab-desktop/releases/download/v4.6.3-1/JupyterLab-Setup-Windows-x64.exe",
+    "size": 609657014,
+    "sha256": "2229631ee9355d8be01aa10f3da4d50dcea5c14fcac105d92361bad926f42be5"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "JupyterLab.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/jupyterlab-desktop.png",
+   "homepage": "https://github.com/jupyterlab/jupyterlab-desktop",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "solvespace",
@@ -12465,6 +13844,33 @@
    },
    "icon": "icons/antimicrox.png",
    "homepage": "https://github.com/AntiMicroX/antimicrox"
+  },
+  {
+   "id": "twitchdownloader",
+   "name": "TwitchDownloader",
+   "desc": "Twitch 直播录像与弹幕下载渲染",
+   "category": "视频剪辑",
+   "repo": "lay295/TwitchDownloader",
+   "license": "MIT",
+   "stars": 4216,
+   "starsDate": "2026-12-29",
+   "version": "1.56.7",
+   "asset": {
+    "name": "TwitchDownloaderGUI-1.56.7-Windows-x64.zip",
+    "url": "https://github.com/lay295/TwitchDownloader/releases/download/1.56.7/TwitchDownloaderGUI-1.56.7-Windows-x64.zip",
+    "size": 147898242,
+    "sha256": "33dec6e47f5cd1ba89260722bad57481d748e91d7dff4f351517c8658a9d6865"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "TwitchDownloaderWPF.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/twitchdownloader.png",
+   "homepage": "https://github.com/lay295/TwitchDownloader",
+   "source": "B站推荐",
+   "zh": "官方中文"
   },
   {
    "id": "pinta",
@@ -12675,6 +14081,33 @@
    "zh": "官方中文"
   },
   {
+   "id": "picview",
+   "name": "PicView",
+   "desc": "快速看图工具，支持动图与压缩包内图片",
+   "category": "图片设计",
+   "repo": "Ruben2776/PicView",
+   "license": "GPL-3.0",
+   "stars": 4052,
+   "starsDate": "2026-12-29",
+   "version": "5.3.1",
+   "asset": {
+    "name": "PicView-v5.3.1-win-x64.zip",
+    "url": "https://github.com/Ruben2776/PicView/releases/download/5.3.1/PicView-v5.3.1-win-x64.zip",
+    "size": 40748550,
+    "sha256": "41d40fb6ba2b7ad79e3e4f8b23b1b9a73997631e9d33ffc1f9c0d3d2f12ef240"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "PicView.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/picview.png",
+   "homepage": "https://github.com/Ruben2776/PicView",
+   "source": "B站推荐",
+   "zh": "官方中文"
+  },
+  {
    "id": "boostnote-app",
    "name": "Boost Note",
    "desc": "Markdown笔记，多语言含中文线索",
@@ -12775,6 +14208,60 @@
    "icon": "icons/blood-browser.png",
    "homepage": "https://github.com/context-dot-dev/blood-browser",
    "trending": "近30天 +3,962 星"
+  },
+  {
+   "id": "openbiliclaw",
+   "name": "OpenBiliClaw",
+   "desc": "跨平台内容推荐Personal Agent,本地运行",
+   "category": "AI工具",
+   "repo": "whiteguo233/OpenBiliClaw",
+   "license": "MIT",
+   "stars": 3979,
+   "starsDate": "2026-12-29",
+   "version": "openbiliclaw-v0.3.242",
+   "asset": {
+    "name": "OpenBiliClaw-windows-0.3.242-Setup.exe",
+    "url": "https://github.com/whiteguo233/OpenBiliClaw/releases/download/openbiliclaw-v0.3.242/OpenBiliClaw-windows-0.3.242-Setup.exe",
+    "size": 113745007,
+    "sha256": "ca0c86221a88781334d48b9fe9682d64ea3cf30d69df0284a2b81b4b20c699e8"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "OpenBiliClaw.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/openbiliclaw.png",
+   "homepage": "https://github.com/whiteguo233/OpenBiliClaw",
+   "source": "平台推荐汇总",
+   "zh": "原生中文"
+  },
+  {
+   "id": "visualboyadvance-m",
+   "name": "VisualBoyAdvance-M",
+   "desc": "GBA/GBC 游戏模拟器",
+   "category": "开源游戏",
+   "repo": "visualboyadvance-m/visualboyadvance-m",
+   "license": "GPL-2.0",
+   "stars": 3976,
+   "starsDate": "2026-12-29",
+   "version": "v2.2.3",
+   "asset": {
+    "name": "visualboyadvance-m-Win-x86_64.zip",
+    "url": "https://github.com/visualboyadvance-m/visualboyadvance-m/releases/download/v2.2.3/visualboyadvance-m-Win-x86_64.zip",
+    "size": 16782451,
+    "sha256": "ad2def2d99b1bf07bd194a40f574ee3eb15401c7a7182507771bfa4d00435fc3"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "visualboyadvance-m.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/visualboyadvance-m.png",
+   "homepage": "https://github.com/visualboyadvance-m/visualboyadvance-m",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "pe-bear",
@@ -12953,6 +14440,33 @@
    "icon": "icons/tuicr.png",
    "homepage": "https://github.com/agavra/tuicr",
    "zh": "未确认中文"
+  },
+  {
+   "id": "piclist",
+   "name": "PicList 图床",
+   "desc": "PicGo增强图床上传管理",
+   "category": "效率工具",
+   "repo": "Kuingsmile/PicList",
+   "license": "MIT",
+   "stars": 3819,
+   "starsDate": "2026-12-29",
+   "version": "v3.7.1",
+   "asset": {
+    "name": "PicList-Setup-3.7.1-x64-portable.zip",
+    "url": "https://github.com/Kuingsmile/PicList/releases/download/v3.7.1/PicList-Setup-3.7.1-x64-portable.zip",
+    "size": 193046635,
+    "sha256": "42985a9d4901e73b31c5de5f9319006a80fa3d346850f9059ca422df2786e643"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "PicList.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/piclist.png",
+   "homepage": "https://github.com/Kuingsmile/PicList",
+   "source": "B站推荐",
+   "zh": "官方中文"
   },
   {
    "id": "fheroes2",
@@ -13464,6 +14978,33 @@
    "icon": "icons/armory-legacy.png",
    "homepage": "https://github.com/armory3d/armory_legacy",
    "zh": "未确认中文"
+  },
+  {
+   "id": "kicad-source-mirror",
+   "name": "KiCad",
+   "desc": "电子电路设计与 PCB 绘图工具",
+   "category": "开发工具",
+   "repo": "KiCad/kicad-source-mirror",
+   "license": "GPL-3.0",
+   "stars": 3379,
+   "starsDate": "2026-12-29",
+   "version": "10.0.9",
+   "asset": {
+    "name": "kicad-10.0.9-x86_64.exe",
+    "url": "https://github.com/KiCad/kicad-source-mirror/releases/download/10.0.9/kicad-10.0.9-x86_64.exe",
+    "size": 974011872,
+    "sha256": "57fbbddd41a2a5b9d12d7c650bb159033d508396088582be2e79ac9c1286130a"
+   },
+   "install": {
+    "type": "portable-exe",
+    "args": "",
+    "exe": "kicad-10.0.9-x86_64.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/kicad-source-mirror.png",
+   "homepage": "https://github.com/KiCad/kicad-source-mirror",
+   "source": "B站推荐",
+   "zh": "官方中文"
   },
   {
    "id": "explorer-plus-plus",
@@ -14003,6 +15544,60 @@
    "trending": "近30天 +2,885 星"
   },
   {
+   "id": "comic-translate",
+   "name": "Comic Translate",
+   "desc": "AI漫画翻译工具",
+   "category": "AI工具",
+   "repo": "ogkalu2/comic-translate",
+   "license": "Apache-2.0",
+   "stars": 3056,
+   "starsDate": "2026-12-29",
+   "version": "v3.1.0",
+   "asset": {
+    "name": "ct-3.1.0-win-setup.exe",
+    "url": "https://github.com/ogkalu2/comic-translate/releases/download/v3.1.0/ct-3.1.0-win-setup.exe",
+    "size": 39198110,
+    "sha256": "cd801820491ed6ca2fb12bf7ce9fb4c535cd700aab2954b069beb1467f6ce717"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "ComicTranslate.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/comic-translate.png",
+   "homepage": "https://github.com/ogkalu2/comic-translate",
+   "source": "B站推荐",
+   "zh": "官方中文"
+  },
+  {
+   "id": "greenlight",
+   "name": "Greenlight",
+   "desc": "Xbox 远程串流与云游戏客户端",
+   "category": "开源游戏",
+   "repo": "unknownskl/greenlight",
+   "license": "MIT",
+   "stars": 3051,
+   "starsDate": "2026-12-29",
+   "version": "v2.4.2",
+   "asset": {
+    "name": "Greenlight-2.4.2-win.zip",
+    "url": "https://github.com/unknownskl/greenlight/releases/download/v2.4.2/Greenlight-2.4.2-win.zip",
+    "size": 148116403,
+    "sha256": "ad3411f0058a11b768b4c32393c44816f30dae2e285e0ef889641b00b338917b"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "Greenlight.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/greenlight.png",
+   "homepage": "https://github.com/unknownskl/greenlight",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "mypaint",
    "name": "MyPaint",
    "desc": "专注绘画的轻量画板",
@@ -14232,6 +15827,33 @@
    "zh": "官方中文"
   },
   {
+   "id": "daozai",
+   "name": "岛仔 Daozai",
+   "desc": "免费开源 Windows 桌面灵动岛：歌词、微信QQ未读提醒、验证码复制、文件暂存、日程待办与AI额度，原生中文界面",
+   "category": "桌面美化",
+   "repo": "Renly1994/xiaotang-daozai",
+   "license": "MIT",
+   "stars": 2881,
+   "starsDate": "2026-12-29",
+   "version": "v0.6.81",
+   "asset": {
+    "name": "Daozai-v0.6.81-windows-x64.zip",
+    "url": "https://github.com/Renly1994/xiaotang-daozai/releases/download/v0.6.81/Daozai-v0.6.81-windows-x64.zip",
+    "size": 52821366,
+    "sha256": "cf7000322ffdcd308b2e1b897273ac545f868015deb69192e5ab83ef4193f2c1"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "daozai.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/daozai.png",
+   "homepage": "https://github.com/Renly1994/xiaotang-daozai",
+   "source": "抖音/B站推荐",
+   "zh": "原生中文"
+  },
+  {
    "id": "lightbulb",
    "name": "LightBulb",
    "desc": "护眼色温调节，类 f.lux",
@@ -14358,6 +15980,33 @@
    "homepage": "https://dynobo.github.io/normcap/"
   },
   {
+   "id": "sabaki",
+   "name": "Sabaki",
+   "desc": "围棋棋盘编辑器，配合 AI 复盘",
+   "category": "开源游戏",
+   "repo": "SabakiHQ/Sabaki",
+   "license": "MIT",
+   "stars": 2813,
+   "starsDate": "2026-12-29",
+   "version": "v0.60.3",
+   "asset": {
+    "name": "sabaki-v0.60.3-win-x64-portable.exe",
+    "url": "https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-win-x64-portable.exe",
+    "size": 96855446,
+    "sha256": "c4b34ff36a46a726044a1815119dfa40d0e4722729f5909efb25f15096922a5f"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "Sabaki.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/sabaki.png",
+   "homepage": "https://github.com/SabakiHQ/Sabaki",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "infernux",
    "name": "Infernux",
    "desc": "Building a Neural Network-Native Engine (3N). Python authoring, C++ runtime, Vul",
@@ -14382,6 +16031,33 @@
    "icon": "icons/infernux.png",
    "homepage": "https://github.com/ChenlizheMe/Infernux",
    "zh": "官方中文"
+  },
+  {
+   "id": "presentmon",
+   "name": "PresentMon",
+   "desc": "Intel 帧率帧时间性能监测工具",
+   "category": "系统工具",
+   "repo": "GameTechDev/PresentMon",
+   "license": "MIT",
+   "stars": 2780,
+   "starsDate": "2026-12-29",
+   "version": "v2.6.1",
+   "asset": {
+    "name": "PresentMon-2.6.1-x64.exe",
+    "url": "https://github.com/GameTechDev/PresentMon/releases/download/v2.6.1/PresentMon-2.6.1-x64.exe",
+    "size": 980320,
+    "sha256": "809c339627136cb618b1c702a330045614d90bed42a9a4c74f0d817d8142845a"
+   },
+   "install": {
+    "type": "portable-exe",
+    "args": "",
+    "exe": "PresentMon-2.6.1-x64.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/presentmon.png",
+   "homepage": "https://github.com/GameTechDev/PresentMon",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "opentv",
@@ -15019,6 +16695,33 @@
    "icon": "icons/manuskript.png",
    "homepage": "https://github.com/olivierkes/manuskript",
    "zh": "官方中文"
+  },
+  {
+   "id": "dopamine",
+   "name": "Dopamine 音乐播放器",
+   "desc": "颜值向本地音乐播放器",
+   "category": "影音播放",
+   "repo": "digimezzo/dopamine",
+   "license": "GPL-3.0",
+   "stars": 2505,
+   "starsDate": "2026-12-29",
+   "version": "v3.0.14",
+   "asset": {
+    "name": "Dopamine-3.0.14.exe",
+    "url": "https://github.com/digimezzo/dopamine/releases/download/v3.0.14/Dopamine-3.0.14.exe",
+    "size": 145163125,
+    "sha256": "d9e2933062d51b28bb2da9de48de139b281b0e36c75f421f039d5b425c33d8ff"
+   },
+   "install": {
+    "type": "portable-exe",
+    "args": "",
+    "exe": "Dopamine-3.0.14.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/dopamine.png",
+   "homepage": "https://github.com/digimezzo/dopamine",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "markflowy",
@@ -15868,6 +17571,33 @@
    "trending": "近7天 +786 星"
   },
   {
+   "id": "livesplit",
+   "name": "LiveSplit",
+   "desc": "游戏速通计时器，直播叠加显示",
+   "category": "开源游戏",
+   "repo": "LiveSplit/LiveSplit",
+   "license": "MIT",
+   "stars": 1868,
+   "starsDate": "2026-12-29",
+   "version": "1.8.37",
+   "asset": {
+    "name": "LiveSplit_1.8.37.zip",
+    "url": "https://github.com/LiveSplit/LiveSplit/releases/download/1.8.37/LiveSplit_1.8.37.zip",
+    "size": 15869856,
+    "sha256": "14bc8ef8ded9ef4033fb2f0cb6a152386d393127da18a4de14f096c5347aa991"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "LiveSplit.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/livesplit.png",
+   "homepage": "https://github.com/LiveSplit/LiveSplit",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "dosbox-staging",
    "name": "DOSBox Staging",
    "desc": "DOS 游戏模拟器，现代维护版、音效增强",
@@ -16455,6 +18185,33 @@
    "homepage": "https://getsession.org"
   },
   {
+   "id": "qucs-s",
+   "name": "Qucs-S",
+   "desc": "电路仿真工具，模拟数字电路",
+   "category": "开发工具",
+   "repo": "ra3xdh/qucs_s",
+   "license": "GPL-2.0",
+   "stars": 1553,
+   "starsDate": "2026-12-29",
+   "version": "26.2.0",
+   "asset": {
+    "name": "Qucs-S-26.2.0-win64.zip",
+    "url": "https://github.com/ra3xdh/qucs_s/releases/download/26.2.0/Qucs-S-26.2.0-win64.zip",
+    "size": 57386247,
+    "sha256": "f86044be4a99b0f3d216cd6df91fdb4943ce3adcc67127275cda60cffaa16479"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "qucs-s.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/qucs-s.png",
+   "homepage": "https://github.com/ra3xdh/qucs_s",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "mongodb-compass",
    "name": "MongoDB Compass",
    "desc": "MongoDB 官方图形管理工具",
@@ -16504,6 +18261,33 @@
    "icon": "icons/mu.png",
    "homepage": "https://github.com/mu-editor/mu",
    "zh": "官方中文"
+  },
+  {
+   "id": "ddtv",
+   "name": "DDTV",
+   "desc": "B站直播录制与弹幕工具",
+   "category": "视频剪辑",
+   "repo": "CHKZL/DDTV",
+   "license": "GPL-2.0",
+   "stars": 1504,
+   "starsDate": "2026-12-29",
+   "version": "release5.7.12",
+   "asset": {
+    "name": "DDTV-Desktop-windows-latest-win-x64-release5.7.12.zip",
+    "url": "https://github.com/CHKZL/DDTV/releases/download/release5.7.12/DDTV-Desktop-windows-latest-win-x64-release5.7.12.zip",
+    "size": 278935815,
+    "sha256": "e4df655f047abbe6416fd9bcb78d8a105c2ffdd2cfb0ea46ceb77a70786ad249"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "DDTV.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/ddtv.png",
+   "homepage": "https://github.com/CHKZL/DDTV",
+   "source": "B站推荐",
+   "zh": "原生中文"
   },
   {
    "id": "editkin",
@@ -16867,6 +18651,60 @@
    "zh": "官方中文"
   },
   {
+   "id": "nohboard",
+   "name": "NohBoard 按键可视化",
+   "desc": "键鼠输入可视化覆盖层",
+   "category": "效率工具",
+   "repo": "ThoNohT/NohBoard",
+   "license": "GPL-2.0",
+   "stars": 1303,
+   "starsDate": "2026-12-29",
+   "version": "v1.3.0",
+   "asset": {
+    "name": "NohBoard-ReWrite-v1.3.0.zip",
+    "url": "https://github.com/ThoNohT/NohBoard/releases/download/v1.3.0/NohBoard-ReWrite-v1.3.0.zip",
+    "size": 1218246,
+    "sha256": "d868ada36466e3f88d3edb023d333fac503fa48f282c27dae6148d044a65b59d"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "NohBoard.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/nohboard.png",
+   "homepage": "https://github.com/ThoNohT/NohBoard",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "tablacusexplorer",
+   "name": "Tablacus Explorer",
+   "desc": "标签页式文件管理器，可高度定制",
+   "category": "效率工具",
+   "repo": "tablacus/TablacusExplorer",
+   "license": "MIT",
+   "stars": 1295,
+   "starsDate": "2026-12-29",
+   "version": "26.12.20",
+   "asset": {
+    "name": "te261220.zip",
+    "url": "https://github.com/tablacus/TablacusExplorer/releases/download/26.12.20/te261220.zip",
+    "size": 991048,
+    "sha256": "49da8ce77a4adbab11c08eebfc68353db3862268c07782c8badd27e92218784c"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "TE64.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/tablacusexplorer.png",
+   "homepage": "https://github.com/tablacus/TablacusExplorer",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
    "id": "wandao",
    "name": "wandao",
    "desc": "万能导:多平台知识库 Markdown 全项目一键导入导出工具(导入导出效果最好),用自动化代替手动复制粘贴(有道云,飞书,语雀,阿里云知识库,知识星球,印象笔",
@@ -17048,6 +18886,33 @@
    "zh": "官方中文"
   },
   {
+   "id": "ark-pets",
+   "name": "ArkPets",
+   "desc": "明日方舟干员桌宠,重力场物理/窗口边缘站立",
+   "category": "桌面美化",
+   "repo": "isHarryh/Ark-Pets",
+   "license": "GPL-3.0",
+   "stars": 1200,
+   "starsDate": "2026-12-29",
+   "version": "v3.14.0",
+   "asset": {
+    "name": "ArkPets-v3.14.0.zip",
+    "url": "https://github.com/isHarryh/Ark-Pets/releases/download/v3.14.0/ArkPets-v3.14.0.zip",
+    "size": 88720326,
+    "sha256": "4d7ad91b3199b8962991e9e717f2d9fa471a621affb4822723a6f9bfce6f81ed"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "ArkPets.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/ark-pets.png",
+   "homepage": "https://github.com/isHarryh/Ark-Pets",
+   "source": "平台推荐汇总",
+   "zh": "原生中文"
+  },
+  {
    "id": "rmg",
    "name": "RMG",
    "desc": "N64模拟器前端",
@@ -17203,6 +19068,33 @@
    "zh": "官方中文"
   },
   {
+   "id": "zendesktop",
+   "name": "ZenDesktop",
+   "desc": "Windhawk桌面美化套件:任务栏/开始菜单/文件管理器玻璃化+歌词",
+   "category": "桌面美化",
+   "repo": "Liset999/ZenDesktop",
+   "license": "GPL-3.0",
+   "stars": 1041,
+   "starsDate": "2026-12-29",
+   "version": "v5.3.0",
+   "asset": {
+    "name": "ZenDesktop_OneKeyDeploy_v5.3.0.zip",
+    "url": "https://github.com/Liset999/ZenDesktop/releases/download/v5.3.0/ZenDesktop_OneKeyDeploy_v5.3.0.zip",
+    "size": 14004805,
+    "sha256": "6da4c8e2e5dd43049b62e1b81bc2b30d16166b49c1f9538f394337e1b68abad8"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "ZenDesktop.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/zendesktop.png",
+   "homepage": "https://github.com/Liset999/ZenDesktop",
+   "source": "抖音/B站推荐",
+   "zh": "原生中文"
+  },
+  {
    "id": "zulip",
    "name": "Zulip",
    "desc": "话题式团队聊天，开源 Slack 替代",
@@ -17278,6 +19170,33 @@
    },
    "icon": "icons/system-tray-menu.png",
    "homepage": "https://github.com/Hofknecht/SystemTrayMenu"
+  },
+  {
+   "id": "danmakufactory",
+   "name": "DanmakuFactory",
+   "desc": "弹幕文件格式转换与压制工具",
+   "category": "视频剪辑",
+   "repo": "hihkm/DanmakuFactory",
+   "license": "MIT",
+   "stars": 888,
+   "starsDate": "2026-12-29",
+   "version": "v1.70.2",
+   "asset": {
+    "name": "danmakufactory_windows_amd64.zip",
+    "url": "https://github.com/hihkm/DanmakuFactory/releases/download/v1.70.2/danmakufactory_windows_amd64.zip",
+    "size": 12356561,
+    "sha256": "1329c9d512cd661e41fb55b6897bd5162f990fd8176eb22eadb2e332695fd25b"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "danmakufactory_flutter.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/danmakufactory.png",
+   "homepage": "https://github.com/hihkm/DanmakuFactory",
+   "source": "B站推荐",
+   "zh": "原生中文"
   },
   {
    "id": "vidcoder",
@@ -17405,6 +19324,168 @@
    },
    "icon": "icons/deskglaze.png",
    "homepage": "https://github.com/perfree/deskglaze"
+  },
+  {
+   "id": "rubyinstaller2",
+   "name": "RubyInstaller",
+   "desc": "Windows Ruby 语言安装包",
+   "category": "开发工具",
+   "repo": "oneclick/rubyinstaller2",
+   "license": "BSD-3-Clause",
+   "stars": 730,
+   "starsDate": "2026-12-29",
+   "version": "RubyInstaller-4.1.0-1",
+   "asset": {
+    "name": "rubyinstaller-4.1.0-1-x64.exe",
+    "url": "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-4.1.0-1/rubyinstaller-4.1.0-1-x64.exe",
+    "size": 23026336,
+    "sha256": "028f947aa60402228dc711848910c274917c41261bc4c44a6389f75341d54c3b"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "RubyInstaller.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/rubyinstaller2.png",
+   "homepage": "https://github.com/oneclick/rubyinstaller2",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "octave",
+   "name": "GNU Octave",
+   "desc": "MATLAB 平替数值计算工具",
+   "category": "开发工具",
+   "repo": "gnu-octave/octave",
+   "license": "GPL-3.0",
+   "stars": 706,
+   "starsDate": "2026-12-29",
+   "version": "release-11-3-0",
+   "asset": {
+    "name": "octave-11.3.0-w64-64.zip",
+    "url": "https://github.com/gnu-octave/octave/releases/download/release-11-3-0/octave-11.3.0-w64-64.zip",
+    "size": 855335049,
+    "sha256": "d098ca938bb76e707e4ee19e2d3c888605d4fcb5a208e95bbfe5997701953dc3"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "octave.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/octave.png",
+   "homepage": "https://github.com/gnu-octave/octave",
+   "source": "B站推荐",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "blrec",
+   "name": "blrec",
+   "desc": "B站直播录制工具，自动开播录制",
+   "category": "视频剪辑",
+   "repo": "acgnhiki/blrec",
+   "license": "GPL-3.0",
+   "stars": 677,
+   "starsDate": "2026-12-29",
+   "version": "v2.0.0-beta.5",
+   "asset": {
+    "name": "blrec-v2.0.0-beta.5-win64.zip",
+    "url": "https://github.com/acgnhiki/blrec/releases/download/v2.0.0-beta.5/blrec-v2.0.0-beta.5-win64.zip",
+    "size": 83013413,
+    "sha256": "17de504cb38c350545dba511f81389bb0b06ba2cdf3a4457e451e30af2ec3d11"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "blrec.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/blrec.png",
+   "homepage": "https://github.com/acgnhiki/blrec",
+   "source": "B站推荐",
+   "zh": "原生中文"
+  },
+  {
+   "id": "fuyu",
+   "name": "浮屿 Fuyu",
+   "desc": "轻量悬浮灵动岛:消息/待办/剪贴板/翻译/歌词/AI状态",
+   "category": "桌面美化",
+   "repo": "TixXin/Fuyu",
+   "license": "AGPL-3.0",
+   "stars": 621,
+   "starsDate": "2026-12-29",
+   "version": "v0.4.4",
+   "asset": {
+    "name": "Fuyu_0.4.4_x64-portable.zip",
+    "url": "https://github.com/TixXin/Fuyu/releases/download/v0.4.4/Fuyu_0.4.4_x64-portable.zip",
+    "size": 33664297,
+    "sha256": "1706bfcc7434727f0c2ecadc9e42256ae8fa382cf23a1f86ca1baa38fdbba3f5"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "fuyu.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/fuyu.png",
+   "homepage": "https://github.com/TixXin/Fuyu",
+   "source": "平台推荐汇总",
+   "zh": "原生中文"
+  },
+  {
+   "id": "sunnycapturer",
+   "name": "SunnyCapturer",
+   "desc": "截图贴图录屏加离线 OCR 翻译",
+   "category": "效率工具",
+   "repo": "XMuli/SunnyCapturer",
+   "license": "GPL-3.0",
+   "stars": 620,
+   "starsDate": "2026-12-29",
+   "version": "v5.3.1",
+   "asset": {
+    "name": "SunnyCapturer_setup_5.3.1.exe",
+    "url": "https://github.com/XMuli/SunnyCapturer/releases/download/v5.3.1/SunnyCapturer_setup_5.3.1.exe",
+    "size": 87150091,
+    "sha256": "59d3b6929121f112c97414da06b1e8448fcb96f8a4d22ee40bae4d865bbe74a8"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "SunnyCapturer.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/sunnycapturer.png",
+   "homepage": "https://github.com/XMuli/SunnyCapturer",
+   "source": "抖音/B站推荐",
+   "zh": "官方中文"
+  },
+  {
+   "id": "processing4",
+   "name": "Processing",
+   "desc": "创意编程环境，做生成艺术与可视化",
+   "category": "开发工具",
+   "repo": "processing/processing4",
+   "license": "GPL-3.0",
+   "stars": 567,
+   "starsDate": "2026-12-29",
+   "version": "processing-1436-4.5.8",
+   "asset": {
+    "name": "processing-4.5.8-windows-x64-portable.zip",
+    "url": "https://github.com/processing/processing4/releases/download/processing-1436-4.5.8/processing-4.5.8-windows-x64-portable.zip",
+    "size": 517353344,
+    "sha256": "4c65a4aa533df51b708f07554109da5e9843c86da3e5bfbe959f87bd8c983740"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "Processing.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/processing4.png",
+   "homepage": "https://github.com/processing/processing4",
+   "source": "B站推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "lazpaint",
@@ -17563,6 +19644,87 @@
    "homepage": "https://github.com/Ericismee/Azr"
   },
   {
+   "id": "notchpeninsula",
+   "name": "NotchPeninsula 灵动岛",
+   "desc": "原生灵动岛,媒体歌词频谱/通知/外设电量",
+   "category": "桌面美化",
+   "repo": "GEORGEWWWU/NotchPeninsula",
+   "license": "Apache-2.0",
+   "stars": 313,
+   "starsDate": "2026-12-29",
+   "version": "NPS-v2.3.6",
+   "asset": {
+    "name": "NotchPeninsula.v.2.3.6.exe",
+    "url": "https://github.com/GEORGEWWWU/NotchPeninsula/releases/download/NPS-v2.3.6/NotchPeninsula.v.2.3.6.exe",
+    "size": 44470278,
+    "sha256": "f172db8e74887435c8a79f73e5fead100e8fdbb5405e5de9c35d75f9e8460be5"
+   },
+   "install": {
+    "type": "portable-exe",
+    "args": "",
+    "exe": "NotchPeninsula.v.2.3.6.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/notchpeninsula.png",
+   "homepage": "https://github.com/GEORGEWWWU/NotchPeninsula",
+   "source": "B站推荐",
+   "zh": "原生中文"
+  },
+  {
+   "id": "7paws",
+   "name": "7paws 3D桌面小猫",
+   "desc": "3D桌面小猫桌宠,键鼠响应/摸猫呼噜/AI定制毛色",
+   "category": "桌面美化",
+   "repo": "7wdn/7paws",
+   "license": "MIT",
+   "stars": 312,
+   "starsDate": "2026-12-29",
+   "version": "v0.6.0",
+   "asset": {
+    "name": "7paws_0.6.0-win7-x64-portable.zip",
+    "url": "https://github.com/7wdn/7paws/releases/download/v0.6.0/7paws_0.6.0-win7-x64-portable.zip",
+    "size": 215273747,
+    "sha256": "46bd462052523d05f5d91f4bfe989743b40dbcfd269e4e1c3cd372d6d708515e"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "7paws.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/7paws.png",
+   "homepage": "https://github.com/7wdn/7paws",
+   "source": "抖音/B站推荐",
+   "zh": "原生中文"
+  },
+  {
+   "id": "freefall-windows",
+   "name": "Freefall Windows版",
+   "desc": "语音+屏幕AI操作助手Windows版,中文面板",
+   "category": "AI工具",
+   "repo": "lingdujieshuo/freefall-windows",
+   "license": "MIT",
+   "stars": 312,
+   "starsDate": "2026-12-29",
+   "version": "v0.2.8",
+   "asset": {
+    "name": "Freefall_0.2.8_x64-portable.zip",
+    "url": "https://github.com/lingdujieshuo/freefall-windows/releases/download/v0.2.8/Freefall_0.2.8_x64-portable.zip",
+    "size": 96710507,
+    "sha256": "acd0c93100c9b42b167437c916c4f5fc6fd68e70d203eaa3a793be459b698ede"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "freefall-desktop.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/freefall-windows.png",
+   "homepage": "https://github.com/lingdujieshuo/freefall-windows",
+   "source": "平台推荐汇总",
+   "zh": "原生中文"
+  },
+  {
    "id": "filen",
    "name": "Filen",
    "desc": "端到端加密云盘客户端",
@@ -17586,6 +19748,114 @@
    },
    "icon": "icons/filen.png",
    "homepage": "https://filen.io"
+  },
+  {
+   "id": "snowdesktop",
+   "name": "SnowDesktop 飘雪桌面",
+   "desc": "桌面整理组件+Dock+状态栏,Steam创意工坊",
+   "category": "桌面美化",
+   "repo": "FreeFallingSnow/SnowDesktop",
+   "license": "GPL-3.0",
+   "stars": 284,
+   "starsDate": "2026-12-29",
+   "version": "v1.0.21.0",
+   "asset": {
+    "name": "SnowDesktop-portable-x64-1.0.21.0.zip",
+    "url": "https://github.com/FreeFallingSnow/SnowDesktop/releases/download/v1.0.21.0/SnowDesktop-portable-x64-1.0.21.0.zip",
+    "size": 91005697,
+    "sha256": "a630880cac64fb2d1f48a12272c936875b05e3051776461e05d0b5ba12db3698"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "SnowDesktop.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/snowdesktop.png",
+   "homepage": "https://github.com/FreeFallingSnow/SnowDesktop",
+   "source": "B站推荐",
+   "zh": "原生中文"
+  },
+  {
+   "id": "alife",
+   "name": "Alife",
+   "desc": "插件化AI Agent桌宠,一键安装",
+   "category": "桌面美化",
+   "repo": "BDFFZI/Alife",
+   "license": "AGPL-3.0",
+   "stars": 246,
+   "starsDate": "2026-12-29",
+   "version": "v5.8.4",
+   "asset": {
+    "name": "Alife.Client.Windows.zip",
+    "url": "https://github.com/BDFFZI/Alife/releases/download/v5.8.4/Alife.Client.Windows.zip",
+    "size": 82205298,
+    "sha256": "9aea535d7c0682d5e895d2a51192ddc0cda29f031d6f5b07b9cf23e0597dcfed"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "Alife.Client.Windows.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/alife.png",
+   "homepage": "https://github.com/BDFFZI/Alife",
+   "source": "平台推荐汇总",
+   "zh": "原生中文"
+  },
+  {
+   "id": "nodelane-island",
+   "name": "NodeLane Island",
+   "desc": "插件化Windows灵动岛:微信消息/歌词/天气/网速上岛",
+   "category": "桌面美化",
+   "repo": "Wy2926/nodelane-island",
+   "license": "GPL-3.0",
+   "stars": 243,
+   "starsDate": "2026-12-29",
+   "version": "v0.5.0",
+   "asset": {
+    "name": "Island-0.5.0-windows-x64.zip",
+    "url": "https://github.com/Wy2926/nodelane-island/releases/download/v0.5.0/Island-0.5.0-windows-x64.zip",
+    "size": 21600295,
+    "sha256": "4ce00c83d0bf7f3606269f7799ad3004bf3cbb55863293814ff01c6a8b84f45d"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "NodeLaneIsland.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/nodelane-island.png",
+   "homepage": "https://github.com/Wy2926/nodelane-island",
+   "source": "B站推荐",
+   "zh": "原生中文"
+  },
+  {
+   "id": "video-to-note",
+   "name": "VideoToNo",
+   "desc": "视频转结构化Markdown笔记,本地转写+大模型整理",
+   "category": "AI工具",
+   "repo": "like-attract/video-to-note",
+   "license": "MIT",
+   "stars": 240,
+   "starsDate": "2026-12-29",
+   "version": "v1.5.3",
+   "asset": {
+    "name": "VideoToNo-1.5.3-windows-x64.zip",
+    "url": "https://github.com/like-attract/video-to-note/releases/download/v1.5.3/VideoToNo-1.5.3-windows-x64.zip",
+    "size": 158813769,
+    "sha256": "e8b86d0397062e44074ced5f58d4bd9d1c5dd412cb00656765afc5793ec24d32"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "VideoToNo.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/video-to-note.png",
+   "homepage": "https://github.com/like-attract/video-to-note",
+   "source": "B站推荐",
+   "zh": "原生中文"
   },
   {
    "id": "internxt",
@@ -17690,6 +19960,33 @@
    "homepage": "https://github.com/sizwinz/FolderPainter"
   },
   {
+   "id": "desksill",
+   "name": "DeskSill 沉浸工作台",
+   "desc": "4K沉浸自习室+番茄钟待办笔记导图工作台",
+   "category": "效率工具",
+   "repo": "mmmmiss/DeskSill",
+   "license": "MIT",
+   "stars": 106,
+   "starsDate": "2026-12-29",
+   "version": "v1.3.0",
+   "asset": {
+    "name": "DeskSill-1.3.0-win-x64.zip",
+    "url": "https://github.com/mmmmiss/DeskSill/releases/download/v1.3.0/DeskSill-1.3.0-win-x64.zip",
+    "size": 252528860,
+    "sha256": "3bcca34daefca0014c96f9d5dd098cb3b554eb0c29fc4422a61c71f0788a27a6"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "DeskSill.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/desksill.png",
+   "homepage": "https://github.com/mmmmiss/DeskSill",
+   "source": "B站推荐",
+   "zh": "原生中文"
+  },
+  {
    "id": "macdesk",
    "name": "macdesk",
    "desc": "液态玻璃桌面外壳：Dock、灵动岛、菜单栏与效率套件",
@@ -17713,6 +20010,33 @@
    },
    "icon": "icons/macdesk.png",
    "homepage": "https://github.com/ibi6/macdesk"
+  },
+  {
+   "id": "winislands",
+   "name": "WinIslands 灵动岛",
+   "desc": "Windows灵动岛,歌词/通知/系统状态胶囊",
+   "category": "桌面美化",
+   "repo": "JudeKwong/WinIslands",
+   "license": "MIT",
+   "stars": 88,
+   "starsDate": "2026-12-29",
+   "version": "v3.4.0",
+   "asset": {
+    "name": "WinIslands-3.4.0-for-Windows.exe",
+    "url": "https://github.com/JudeKwong/WinIslands/releases/download/v3.4.0/WinIslands-3.4.0-for-Windows.exe",
+    "size": 135442447,
+    "sha256": "281bf01d579732ea7b502ab78d0ab37e48baabc08b85efefe0f078f4b4048dc4"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "WinIslands.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/winislands.png",
+   "homepage": "https://github.com/JudeKwong/WinIslands",
+   "source": "B站推荐",
+   "zh": "原生中文"
   },
   {
    "id": "iconger",
@@ -17740,6 +20064,141 @@
    "homepage": "https://github.com/rs4t/iconger"
   },
   {
+   "id": "wacisland",
+   "name": "Wacisland 灵动岛",
+   "desc": "Rust+D3D11第三代灵动岛",
+   "category": "桌面美化",
+   "repo": "GEORGEWWWU/Wacisland",
+   "license": "MIT",
+   "stars": 54,
+   "starsDate": "2026-12-29",
+   "version": "v1.0.3",
+   "asset": {
+    "name": "Wacisland-Windows-amd64.exe",
+    "url": "https://github.com/GEORGEWWWU/Wacisland/releases/download/v1.0.3/Wacisland-Windows-amd64.exe",
+    "size": 2405376,
+    "sha256": "b8e43022c9bbd5e463583349aaa71a7bdc41edefcc84cb531d55adf436a3c4dc"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "Wacisland.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/wacisland.png",
+   "homepage": "https://github.com/GEORGEWWWU/Wacisland",
+   "source": "B站推荐",
+   "zh": "官方中文"
+  },
+  {
+   "id": "rug",
+   "name": "Rug",
+   "desc": "桌面整理工具",
+   "category": "桌面美化",
+   "repo": "thecodeblanks/Rug",
+   "license": "MIT",
+   "stars": 39,
+   "starsDate": "2026-12-29",
+   "version": "v1.1.0",
+   "asset": {
+    "name": "Rug-v1.1.0-win-x64.zip",
+    "url": "https://github.com/thecodeblanks/Rug/releases/download/v1.1.0/Rug-v1.1.0-win-x64.zip",
+    "size": 42584616,
+    "sha256": "0a722a18f28d6802b1dfb344d5c9c999546faa9b7887b85d08d360897bdb0e98"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "Rug.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/rug.png",
+   "homepage": "https://github.com/thecodeblanks/Rug",
+   "source": "抖音推荐",
+   "zh": "未确认中文"
+  },
+  {
+   "id": "codepet",
+   "name": "CodePet 码宠",
+   "desc": "写代码涨经验的程序员养成桌宠",
+   "category": "桌面美化",
+   "repo": "jnMetaCode/codepet",
+   "license": "Apache-2.0",
+   "stars": 35,
+   "starsDate": "2026-12-29",
+   "version": "v1.1.0",
+   "asset": {
+    "name": "CodePet.Setup.1.1.0.exe",
+    "url": "https://github.com/jnMetaCode/codepet/releases/download/v1.1.0/CodePet.Setup.1.1.0.exe",
+    "size": 88875645,
+    "sha256": "13528cb0322102b01e9b876a2794bd5a13d0057bd91350deeebe4b2fda4fc950"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "CodePet.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/codepet.png",
+   "homepage": "https://github.com/jnMetaCode/codepet",
+   "source": "平台推荐汇总",
+   "zh": "原生中文"
+  },
+  {
+   "id": "snipglyph",
+   "name": "SnipGlyph",
+   "desc": "原生单文件效率套件:截图贴图/OCR/翻译/搜索/剪贴板",
+   "category": "效率工具",
+   "repo": "Aliothmoon/SnipGlyph",
+   "license": "MIT",
+   "stars": 26,
+   "starsDate": "2026-12-29",
+   "version": "v0.8.1",
+   "asset": {
+    "name": "SnipGlyph-v0.8.1-windows-amd64-portable.zip",
+    "url": "https://github.com/Aliothmoon/SnipGlyph/releases/download/v0.8.1/SnipGlyph-v0.8.1-windows-amd64-portable.zip",
+    "size": 23927816,
+    "sha256": "6bf6f49d56ccc7d3926020476df576df78dc1fdbc9f536e2dd0a02b8fc119a00"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "SnipGlyph.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/snipglyph.png",
+   "homepage": "https://github.com/Aliothmoon/SnipGlyph",
+   "source": "平台推荐汇总",
+   "zh": "原生中文"
+  },
+  {
+   "id": "danmufree",
+   "name": "DanmuFree",
+   "desc": "B站/抖音直播弹幕桌面悬浮客户端,弹幕朗读",
+   "category": "效率工具",
+   "repo": "SoraYjy/DanmuFree",
+   "license": "MIT",
+   "stars": 23,
+   "starsDate": "2026-12-29",
+   "version": "v2.0.0",
+   "asset": {
+    "name": "DanmuFree-v2.0.0-win-x64.zip",
+    "url": "https://github.com/SoraYjy/DanmuFree/releases/download/v2.0.0/DanmuFree-v2.0.0-win-x64.zip",
+    "size": 280698880,
+    "sha256": "f052dbb20abfd62075be7acc2d9660f08255b71aae0482dc6287f538d949c30e"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "DanmuFree.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/danmufree.png",
+   "homepage": "https://github.com/SoraYjy/DanmuFree",
+   "source": "抖音/B站推荐",
+   "zh": "原生中文"
+  },
+  {
    "id": "icon-swapper-gui",
    "name": "IconSwapperGui",
    "desc": "快捷方式与文件夹图标更换：图标搜索、像素编辑与 PNG 转 ICO",
@@ -17763,6 +20222,60 @@
    },
    "icon": "icons/icon-swapper-gui.png",
    "homepage": "https://github.com/aj-phillips/IconSwapperGui"
+  },
+  {
+   "id": "virtualpaper",
+   "name": "VirtualPaper",
+   "desc": "动态壁纸:图片/视频/GIF/网页壁纸+3D视差",
+   "category": "桌面美化",
+   "repo": "PaperHammer/VirtualPaper",
+   "license": "GPL-3.0",
+   "stars": 19,
+   "starsDate": "2026-12-29",
+   "version": "v0.6.2.0",
+   "asset": {
+    "name": "virtualpaper_setup_x64_full_v0_6_2_0.exe",
+    "url": "https://github.com/PaperHammer/VirtualPaper/releases/download/v0.6.2.0/virtualpaper_setup_x64_full_v0_6_2_0.exe",
+    "size": 398202203,
+    "sha256": "ce3ccd5ae5fd0e9b6de77da71cda931c960517f59c1a0cc8383d8f71e077a78e"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "VirtualPaper.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/virtualpaper.png",
+   "homepage": "https://github.com/PaperHammer/VirtualPaper",
+   "source": "平台推荐汇总",
+   "zh": "官方中文"
+  },
+  {
+   "id": "wisland-rs",
+   "name": "Wisland RS",
+   "desc": "Rust原生液态玻璃灵动岛,歌词/B站字幕/系统监控",
+   "category": "桌面美化",
+   "repo": "qianlangzi/wisland-rs",
+   "license": "MIT",
+   "stars": 14,
+   "starsDate": "2026-12-29",
+   "version": "v0.1.12",
+   "asset": {
+    "name": "wisland-rs-v0.1.12-windows-x86_64.zip",
+    "url": "https://github.com/qianlangzi/wisland-rs/releases/download/v0.1.12/wisland-rs-v0.1.12-windows-x86_64.zip",
+    "size": 11632147,
+    "sha256": "bf192a997f01608b96624ff9d558de5eb615afa5d9a9763f044c84943566d16c"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "wisland-app.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/wisland-rs.png",
+   "homepage": "https://github.com/qianlangzi/wisland-rs",
+   "source": "B站推荐",
+   "zh": "原生中文"
   },
   {
    "id": "windows-dynamic-island",
@@ -17790,6 +20303,114 @@
    "homepage": "https://github.com/thimira20011/windows-dynamic-island"
   },
   {
+   "id": "open-notes",
+   "name": "Open Notes",
+   "desc": "Apple备忘录风格本地笔记",
+   "category": "办公学习",
+   "repo": "oph07smart/open-notes",
+   "license": "MIT",
+   "stars": 11,
+   "starsDate": "2026-12-29",
+   "version": "v1.0.5",
+   "asset": {
+    "name": "Open-Notes-Portable-1.0.5.exe",
+    "url": "https://github.com/oph07smart/open-notes/releases/download/v1.0.5/Open-Notes-Portable-1.0.5.exe",
+    "size": 74451313,
+    "sha256": "64cb943a6a73ffc635378f832a9069cbe4fdfdecdcfb7d189edae591508d9658"
+   },
+   "install": {
+    "type": "portable-exe",
+    "args": "",
+    "exe": "Open-Notes-Portable-1.0.5.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/open-notes.png",
+   "homepage": "https://github.com/oph07smart/open-notes",
+   "source": "平台推荐汇总",
+   "zh": "官方中文"
+  },
+  {
+   "id": "wallpaper-studio",
+   "name": "壁纸工坊 Wallpaper Studio",
+   "desc": "动态壁纸引擎:视频/网页/EXE壁纸+组件+文件收纳",
+   "category": "桌面美化",
+   "repo": "Alinyu330/wallpaper-studio",
+   "license": "GPL-3.0",
+   "stars": 8,
+   "starsDate": "2026-12-29",
+   "version": "v1.25.1",
+   "asset": {
+    "name": "WallpaperStudio-Setup-1.25.1.exe",
+    "url": "https://github.com/Alinyu330/wallpaper-studio/releases/download/v1.25.1/WallpaperStudio-Setup-1.25.1.exe",
+    "size": 274581897,
+    "sha256": "186784e874c34e477e19d3a98080d84665c84ad904a8023e838ddbafa0dd1086"
+   },
+   "install": {
+    "type": "wizard",
+    "args": "",
+    "exe": "WallpaperStudio.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/wallpaper-studio.png",
+   "homepage": "https://github.com/Alinyu330/wallpaper-studio",
+   "source": "平台推荐汇总",
+   "zh": "原生中文"
+  },
+  {
+   "id": "shiying",
+   "name": "拾影 ShiYing",
+   "desc": "抖音/B站/YouTube视频下载+AI中文字幕",
+   "category": "效率工具",
+   "repo": "Jaqennn/ShiYing",
+   "license": "MIT",
+   "stars": 7,
+   "starsDate": "2026-12-29",
+   "version": "v0.5.0",
+   "asset": {
+    "name": "ShiYing-windows-x64.zip",
+    "url": "https://github.com/Jaqennn/ShiYing/releases/download/v0.5.0/ShiYing-windows-x64.zip",
+    "size": 13950938,
+    "sha256": "ed36d89449c1781e707e8d88df360ab34bb397a65bc133d6def0118090db484a"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "ShiYing.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/shiying.png",
+   "homepage": "https://github.com/Jaqennn/ShiYing",
+   "source": "平台推荐汇总",
+   "zh": "原生中文"
+  },
+  {
+   "id": "xiaotang-desktop-pet",
+   "name": "小唐桌宠",
+   "desc": "小狗桌宠,打字敲键盘/键鼠联动免安装",
+   "category": "桌面美化",
+   "repo": "tang785-785/XiaoTang-Desktop-Pet",
+   "license": "MIT",
+   "stars": 6,
+   "starsDate": "2026-12-29",
+   "version": "v1.2.7",
+   "asset": {
+    "name": "XiaoTangDesktopPet-Windows-v1.2.7.zip",
+    "url": "https://github.com/tang785-785/XiaoTang-Desktop-Pet/releases/download/v1.2.7/XiaoTangDesktopPet-Windows-v1.2.7.zip",
+    "size": 32952,
+    "sha256": "0443c42d8d0595a9311d19d26903b903e12975474f873edc8e4f969e82c8cffe"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "XiaoTangDesktopPet.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/xiaotang-desktop-pet.png",
+   "homepage": "https://github.com/tang785-785/XiaoTang-Desktop-Pet",
+   "source": "抖音/B站推荐",
+   "zh": "原生中文"
+  },
+  {
    "id": "dynamic-island-kodali",
    "name": "Dynamic Island (Kodali)",
    "desc": "Windows 11 灵动岛：音乐、通知、系统控制与效率工具合一（未签名测试版）",
@@ -17813,6 +20434,60 @@
    },
    "icon": "icons/dynamic-island-kodali.png",
    "homepage": "https://github.com/KODALIROSHAN2006/Dynamic_Island"
+  },
+  {
+   "id": "bilikino",
+   "name": "BiliKino 哔哩映社",
+   "desc": "Windows B站第三方客户端,液态玻璃/多屏直播",
+   "category": "影音播放",
+   "repo": "LexianLix/BiliKino",
+   "license": "MIT",
+   "stars": 5,
+   "starsDate": "2026-12-29",
+   "version": "v1.1.0",
+   "asset": {
+    "name": "BiliKino-v1.1.0-windows-x64-portable.zip",
+    "url": "https://github.com/LexianLix/BiliKino/releases/download/v1.1.0/BiliKino-v1.1.0-windows-x64-portable.zip",
+    "size": 7052028,
+    "sha256": "9c9c89ada451235df20538b1ba5cea8e93bc6592e85136544b2e3fe0c1aaed5f"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "BiliKino.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/bilikino.png",
+   "homepage": "https://github.com/LexianLix/BiliKino",
+   "source": "B站推荐",
+   "zh": "原生中文"
+  },
+  {
+   "id": "bili",
+   "name": "BiliFetch",
+   "desc": "B站/抖音/YouTube视频下载与本地增强,弹幕烧录",
+   "category": "效率工具",
+   "repo": "yunhuaix/bili-",
+   "license": "MIT",
+   "stars": 5,
+   "starsDate": "2026-12-29",
+   "version": "v1.34.3",
+   "asset": {
+    "name": "BiliFetch-v1.34.3-win64.zip",
+    "url": "https://github.com/yunhuaix/bili-/releases/download/v1.34.3/BiliFetch-v1.34.3-win64.zip",
+    "size": 251697654,
+    "sha256": "48128909903ffe6e6cd0d3c64b4300dae7441d00a87252714b9e0b0081216e02"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "BiliFetch.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/bili.png",
+   "homepage": "https://github.com/yunhuaix/bili-",
+   "source": "平台推荐汇总",
+   "zh": "原生中文"
   },
   {
    "id": "naiwa-windows-toolkit",
@@ -17839,6 +20514,33 @@
    "icon": "icons/naiwa-windows-toolkit.png",
    "homepage": "https://github.com/SXQT-KING/Naiwa-Windows-Toolkit",
    "source": "平台推荐汇总",
+   "zh": "原生中文"
+  },
+  {
+   "id": "mimi",
+   "name": "MiMi 桌面宠物",
+   "desc": "PySide6小猫桌宠,头眼平滑跟随鼠标",
+   "category": "桌面美化",
+   "repo": "Long-Zhi-Xin/MiMi",
+   "license": "MIT",
+   "stars": 2,
+   "starsDate": "2026-12-29",
+   "version": "v1.0.0",
+   "asset": {
+    "name": "MiMi-.-win64.zip",
+    "url": "https://github.com/Long-Zhi-Xin/MiMi/releases/download/v1.0.0/MiMi-.-win64.zip",
+    "size": 211348551,
+    "sha256": "7d6e119701b7c1890c204dea02d11b382f5bb5c80d14ee57871b3e4915ee3760"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "MiMi.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/mimi.png",
+   "homepage": "https://github.com/Long-Zhi-Xin/MiMi",
+   "source": "B站推荐",
    "zh": "原生中文"
   },
   {

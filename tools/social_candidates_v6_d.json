@@ -1,0 +1,623 @@
+[
+ {
+  "name": "Starship",
+  "repo": "starship/starship",
+  "category": "桌面美化",
+  "desc": "跨 Shell 终端提示符美化工具",
+  "platform": "双平台",
+  "mentions": 5,
+  "note": "流量:抖音/B站终端美化头部工具; 资产:v1.28.1 starship-i686-pc-windows-msvc.zip (4.7MB, digest=有); 许可证:ISC; ★61470; zip内exe:starship.exe; ⚠架构修正：脚本同分误选starship-i686-pc-windows-msvc.zip(32位)，应指定starship-x86_64-pc-windows-msvc.zip或.msi"
+ },
+ {
+  "name": "AList",
+  "repo": "AlistGo/alist",
+  "category": "网络通讯",
+  "desc": "多网盘聚合挂载与分享工具",
+  "platform": "双平台",
+  "mentions": 5,
+  "note": "流量:抖音/B站网盘聚合头部工具（原项目已转让，社区转 OpenList）; 资产:v3.70.0 alist-windows-386.zip (40.9MB, digest=有); 许可证:AGPL-3.0; ★50599; zip内exe:alist.exe; ⚠架构修正：脚本同分误选alist-windows-386.zip(32位)，应指定alist-windows-amd64.zip; 原项目2025年已转让商业团队，社区主流已迁OpenList，两者只建议收一（优先OpenList）"
+ },
+ {
+  "name": "Folo",
+  "repo": "RSSNext/Folo",
+  "category": "办公学习",
+  "desc": "AI RSS 阅读器，聚合订阅时间线",
+  "platform": "双平台",
+  "mentions": 5,
+  "note": "流量:抖音/B站 RSS 工具近期增星头部; 资产:desktop/v1.20.0 Folo-1.20.0-windows-x64.exe (148.8MB, digest=有); 许可证:AGPL-3.0; ★39582"
+ },
+ {
+  "name": "QtScrcpy",
+  "repo": "barry-ran/QtScrcpy",
+  "category": "网络通讯",
+  "desc": "安卓手机投屏到电脑并用键鼠控制",
+  "platform": "双平台",
+  "mentions": 5,
+  "note": "流量:抖音/B站手机投屏教程头部工具，带和平精英/抖音按键映射; 资产:v4.2.1 QtScrcpy-win-x64-v4.2.1.zip (30.9MB, digest=有); 许可证:Apache-2.0; ★33441; zip内exe:QtScrcpy-win-x64-v4.2.1/adb.exe"
+ },
+ {
+  "name": "OpenList",
+  "repo": "OpenListTeam/OpenList",
+  "category": "网络通讯",
+  "desc": "多网盘聚合挂载，AList 社区延续版",
+  "platform": "双平台",
+  "mentions": 5,
+  "note": "流量:抖音/B站网盘聚合当前主流，AList 迁移热门; 资产:v4.2.10 openlist-windows-386.zip (55.4MB, digest=有); 许可证:AGPL-3.0; ★26448; zip内exe:openlist.exe; ⚠架构修正：脚本同分误选openlist-windows-386.zip(32位)，应指定openlist-windows-amd64.zip"
+ },
+ {
+  "name": "Oh My Posh",
+  "repo": "JanDeDobbeleer/oh-my-posh",
+  "category": "桌面美化",
+  "desc": "终端提示符美化，几十套主题",
+  "platform": "双平台",
+  "mentions": 5,
+  "note": "流量:抖音/B站终端美化头部工具; 资产:v33.6.1 posh-windows-amd64.exe (14.4MB, digest=有); 许可证:MIT; ★23928"
+ },
+ {
+  "name": "PCL2-CE",
+  "repo": "PCL-Community/PCL2-CE",
+  "category": "开源游戏",
+  "desc": "我的世界启动器 PCL2 社区版",
+  "platform": "B站",
+  "mentions": 5,
+  "note": "流量:B站我的世界启动器头部，PCL2 社区维护版; 资产:v2.15.1 PCL2_CE_Release_x64.exe (22.4MB, digest=有); 许可证:Apache-2.0; ★5358"
+ },
+ {
+  "name": "BililiveRecorder 录播姬",
+  "repo": "BililiveRecorder/BililiveRecorder",
+  "category": "视频剪辑",
+  "desc": "B站直播自动录制与弹幕保存",
+  "platform": "B站",
+  "mentions": 5,
+  "note": "流量:B站录播圈头部工具，录播man必备; 资产:v2.20.0 BililiveRecorder-WPF-Portable.zip (6.5MB, digest=有); 许可证:GPL-3.0; ★4948; zip内exe:BililiveRecorder.WPF.exe"
+ },
+ {
+  "name": "Nushell",
+  "repo": "nushell/nushell",
+  "category": "开发工具",
+  "desc": "结构化数据现代终端 Shell",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站终端美化/效率教程常客; 资产:0.118.0 nu-0.118.0-x86_64-pc-windows-msvc.zip (85.8MB, digest=有); 许可证:MIT; ★41472; zip内exe:less.exe; zip主程序为nu.exe（脚本按名推断Nushell.exe对不上）"
+ },
+ {
+  "name": "Cloudreve",
+  "repo": "cloudreve/Cloudreve",
+  "category": "网络通讯",
+  "desc": "自建网盘系统，支持多存储后端",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站自建网盘教程常客; 资产:4.20.0 cloudreve_4.20.0_windows_amd64.zip (38.5MB, digest=有); 许可证:GPL-3.0; ★29124; zip内exe:cloudreve.exe"
+ },
+ {
+  "name": "TikTokDownloader",
+  "repo": "JoeanAmier/TikTokDownloader",
+  "category": "网络通讯",
+  "desc": "抖音/TikTok 作品批量下载工具",
+  "platform": "双平台",
+  "mentions": 4,
+  "note": "流量:抖音/B站抖音下载教程热门; 资产:5.8 DouK-Downloader_V5.8_Windows_X64.zip (24.2MB, digest=有); 许可证:GPL-3.0; ★18410; zip内exe:DouK-Downloader.exe"
+ },
+ {
+  "name": "Hydra Launcher",
+  "repo": "hydralauncher/hydra",
+  "category": "开源游戏",
+  "desc": "聚合多平台游戏库的开源启动器",
+  "platform": "双平台",
+  "mentions": 4,
+  "note": "流量:抖音/B站游戏启动器推荐热门; 资产:v4.4.3 hydralauncher-4.4.3-portable.exe (183.1MB, digest=有); 许可证:Apache-2.0; ★18175"
+ },
+ {
+  "name": "Escrcpy",
+  "repo": "viarotel-org/escrcpy",
+  "category": "网络通讯",
+  "desc": "图形化 scrcpy 安卓投屏控制工具",
+  "platform": "双平台",
+  "mentions": 4,
+  "note": "流量:抖音/B站投屏推荐近期热门; 资产:v3.3.1 Escrcpy-3.3.1-win-portable-x64.exe (116.1MB, digest=有); 许可证:Apache-2.0; ★12823"
+ },
+ {
+  "name": "Mem Reduct",
+  "repo": "henrypp/memreduct",
+  "category": "系统工具",
+  "desc": "轻量内存清理工具，一键释放系统内存",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站装机/内存清理合集常客; 资产:v.3.5.2 memreduct-3.5.2-setup.exe (0.4MB, digest=无); 许可证:GPL-3.0; ★11971"
+ },
+ {
+  "name": "DouyinLiveRecorder",
+  "repo": "ihmily/DouyinLiveRecorder",
+  "category": "视频剪辑",
+  "desc": "抖音等平台直播录制工具",
+  "platform": "抖音",
+  "mentions": 4,
+  "note": "流量:抖音直播录制教程热门; 资产:v4.0.7 DouyinLiveRecorder_v4.0.7-fix-soop.zip (71.2MB, digest=有); 许可证:MIT; ★11424; zip内exe:DouyinLiveRecorder_v4.0.7/DouyinLiveRecorder.exe"
+ },
+ {
+  "name": "Stellarium",
+  "repo": "Stellarium/stellarium",
+  "category": "办公学习",
+  "desc": "虚拟天文馆，模拟真实星空",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站天文/星空摄影教程常客; 资产:v26.4 stellarium-26.4-qt5-win64.exe (大小未测, digest=无); 许可证:GPL-2.0; ★10283; ⚠需资产覆盖：构建脚本会误选Linux的Stellarium-26.4-qt5-x86_64.zip，必须指定win64.exe"
+ },
+ {
+  "name": "Fluent Reader",
+  "repo": "yang991178/fluent-reader",
+  "category": "办公学习",
+  "desc": "Fluent 设计风格 RSS 阅读器",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站 RSS 阅读器推荐常客; 资产:v1.3.2 Fluent.Reader.Unpacked.1.3.2.x64.zip (157.5MB, digest=有); 许可证:BSD-3-Clause; ★9850; zip内exe:Fluent Reader.exe"
+ },
+ {
+  "name": "Blockbench",
+  "repo": "JannisX11/blockbench",
+  "category": "图片设计",
+  "desc": "我的世界方块模型与像素风3D建模",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站我的世界建模教程头部工具; 资产:v5.2.4 Blockbench_5.2.4.exe（另有_portable.exe） (大小未测, digest=有); 许可证:GPL-3.0; ★6425; ⚠需资产覆盖：构建脚本会误选Mac的Blockbench_x64_5.2.4.zip（zip内.app），必须指定.exe资产"
+ },
+ {
+  "name": "KataGo",
+  "repo": "lightvector/KataGo",
+  "category": "开源游戏",
+  "desc": "围棋 AI 引擎，复盘分析棋局",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站围棋 AI 复盘教程头部; 资产:v1.19.0 katago-v1.19.0-eigen-windows-x64+bs50.zip（CPU版，避开cuda包） (大小未测, digest=有); 许可证:MIT; ★5402; ⚠许可证需人工确认：LICENSE为MIT全文+第三方声明，构建脚本自动识别不了（spdx为空），需补license字段；另需自备权重文件才能用"
+ },
+ {
+  "name": "OBS Background Removal",
+  "repo": "royshil/obs-backgroundremoval",
+  "category": "视频剪辑",
+  "desc": "OBS 无绿幕抠像虚拟背景插件",
+  "platform": "双平台",
+  "mentions": 4,
+  "note": "流量:抖音/B站直播抠像教程常客; 资产:2.1.0 obs-backgroundremoval-2.1.0-windows-x64.msi (0.6MB, digest=有); 许可证:GPL-3.0; ★4782; OBS插件类：msi装入OBS插件目录，需OBS本体"
+ },
+ {
+  "name": "Starward",
+  "repo": "Scighost/Starward",
+  "category": "开源游戏",
+  "desc": "米哈游游戏第三方启动器，管理多账号",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站原神/崩铁启动器教程热门; 资产:0.19.6 Starward_Setup_0.19.6_x64.exe (90.9MB, digest=有); 许可证:MIT; ★4674"
+ },
+ {
+  "name": "StreamCap",
+  "repo": "ihmily/StreamCap",
+  "category": "视频剪辑",
+  "desc": "多平台直播录制图形界面工具",
+  "platform": "双平台",
+  "mentions": 4,
+  "note": "流量:抖音/B站直播录制推荐近期热门; 资产:v1.0.3 StreamCap_1.0.3_Win_x64.zip (136.8MB, digest=有); 许可证:Apache-2.0; ★4594; zip内exe:StreamCap_1.0.3_Win_x64/StreamCap.exe"
+ },
+ {
+  "name": "KiCad",
+  "repo": "KiCad/kicad-source-mirror",
+  "category": "开发工具",
+  "desc": "电子电路设计与 PCB 绘图工具",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站电子 DIY/PCB 教程常客; 资产:10.0.9 kicad-10.0.9-x86_64.exe (928.9MB, digest=有); 许可证:GPL-3.0; ★3379; 929MB大包，下载体积大"
+ },
+ {
+  "name": "VOICEVOX",
+  "repo": "VOICEVOX/voicevox",
+  "category": "AI工具",
+  "desc": "日语语音合成，动漫音色配音",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站日语配音/鬼畜音源常客; 资产:0.26.3 voicevox-windows-0.26.3.zip (大小未测, digest=有); 许可证:LGPL-3.0; ★3351; ⚠许可证需人工确认：LGPL-3.0与商业双授权，构建脚本自动识别不了，需补license字段"
+ },
+ {
+  "name": "DDTV",
+  "repo": "CHKZL/DDTV",
+  "category": "视频剪辑",
+  "desc": "B站直播录制与弹幕工具",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站录播工具推荐常客; 资产:release5.7.12 DDTV-Desktop-windows-latest-win-x64-release5.7.12.zip (266.0MB, digest=有); 许可证:GPL-2.0; ★1504; zip内exe:bin/Desktop.exe; 266MB大包"
+ },
+ {
+  "name": "blrec",
+  "repo": "acgnhiki/blrec",
+  "category": "视频剪辑",
+  "desc": "B站直播录制工具，自动开播录制",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站录播工具推荐常客; 资产:v2.0.0-beta.5 blrec-v2.0.0-beta.5-win64.zip (79.2MB, digest=有); 许可证:GPL-3.0; ★677; zip内exe:python/python.exe; zip主程序推断风险：浅层exe为python/python.exe，真入口需人工确认"
+ },
+ {
+  "name": "SunnyCapturer",
+  "repo": "XMuli/SunnyCapturer",
+  "category": "效率工具",
+  "desc": "截图贴图录屏加离线 OCR 翻译",
+  "platform": "双平台",
+  "mentions": 4,
+  "note": "流量:抖音/B站 Snipaste 平替推荐常客（已归档，后继 SnipArc）; 资产:v5.3.1 SunnyCapturer_setup_5.3.1.exe (83.1MB, digest=有); 许可证:GPL-3.0; ★620; 仓库已归档，后继SnipArc；v5.3.1为末版"
+ },
+ {
+  "name": "Processing",
+  "repo": "processing/processing4",
+  "category": "开发工具",
+  "desc": "创意编程环境，做生成艺术与可视化",
+  "platform": "B站",
+  "mentions": 4,
+  "note": "流量:B站创意编程/生成艺术教程常客; 资产:processing-1436-4.5.8 processing-4.5.8-windows-x64-portable.zip (493.4MB, digest=有); 许可证:GPL-3.0; ★567; zip内exe:Processing/Processing.exe; 493MB大包"
+ },
+ {
+  "name": "Spicetify",
+  "repo": "spicetify/cli",
+  "category": "影音播放",
+  "desc": "Spotify 界面美化与插件工具",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站 Spotify 美化教程常客; 资产:v2.46.7 spicetify-2.46.7-windows-x32.zip (7.4MB, digest=有); 许可证:LGPL-2.1; ★26049; zip内exe:spicetify.exe; ⚠架构修正：脚本同分误选spicetify-2.46.7-windows-x32.zip，应指定windows-x64.zip"
+ },
+ {
+  "name": "GitUI",
+  "repo": "gitui-org/gitui",
+  "category": "开发工具",
+  "desc": "终端 Git 图形界面，操作飞快",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站终端工具推荐常客; 资产:v0.28.1 gitui-win.msi (5.9MB, digest=有); 许可证:MIT; ★22771"
+ },
+ {
+  "name": "XHS-Downloader",
+  "repo": "JoeanAmier/XHS-Downloader",
+  "category": "网络通讯",
+  "desc": "小红书作品下载工具",
+  "platform": "双平台",
+  "mentions": 3,
+  "note": "流量:抖音/B站小红书下载教程出现; 资产:2.9 XHS-Downloader_V2.9_Windows_X64.zip (31.7MB, digest=有); 许可证:GPL-3.0; ★13799; zip内exe:XHS-Downloader-GUI.exe"
+ },
+ {
+  "name": "Bloatynosy",
+  "repo": "builtbybel/Bloatynosy",
+  "category": "系统工具",
+  "desc": "Win11 精简去臃肿与隐私设置工具",
+  "platform": "双平台",
+  "mentions": 3,
+  "note": "流量:抖音/B站 Win11 优化合集常客; 资产:1.12.10 Bloatynosy-1.11.5-net48.zip (0.6MB, digest=有); 许可证:MIT; ★6398; zip内exe:Bloatynosy-1.12.10-net48/Bloatynosy.exe"
+ },
+ {
+  "name": "VCMI",
+  "repo": "vcmi/vcmi",
+  "category": "开源游戏",
+  "desc": "英雄无敌3 开源重制引擎",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站怀旧策略游戏视频常客; 资产:1.8.0 VCMI-Windows-x64.zip (37.3MB, digest=有); 许可证:GPL-2.0; ★6136; zip内exe:VCMI_client.exe"
+ },
+ {
+  "name": "LANDrop",
+  "repo": "LANDrop/LANDrop",
+  "category": "网络通讯",
+  "desc": "局域网跨平台文件互传工具",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站隔空投送平替推荐出现; 资产:v0.4.0 LANDrop-0.4.0-win.zip (45.0MB, digest=无); 许可证:BSD-3-Clause; ★6010; zip内exe:LANDrop/LANDrop.exe"
+ },
+ {
+  "name": "Freelens",
+  "repo": "freelensapp/freelens",
+  "category": "开发工具",
+  "desc": "免费开源 Kubernetes 管理工具",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站 K8s 工具近期热门; 资产:v2.2.0 Freelens-2.2.0-windows-portable-amd64.exe (142.4MB, digest=有); 许可证:MIT; ★5966"
+ },
+ {
+  "name": "OpenHashTab",
+  "repo": "namazso/OpenHashTab",
+  "category": "系统工具",
+  "desc": "右键属性里直接看文件哈希校验值",
+  "platform": "双平台",
+  "mentions": 3,
+  "note": "流量:抖音/B站装机小工具推荐常出现; 资产:3.2.0 OpenHashTab_Machine_x64.msi (2.0MB, digest=有); 许可证:GPL-3.0; ★4851"
+ },
+ {
+  "name": "ShaderGlass",
+  "repo": "mausimus/ShaderGlass",
+  "category": "开源游戏",
+  "desc": "给任意窗口叠加复古 CRT 滤镜效果",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站怀旧游戏画质/滤镜视频出现; 资产:v1.3.2 ShaderGlass-1.3.2-win-x64.zip (44.9MB, digest=有); 许可证:GPL-3.0; ★4466; zip内exe:ShaderGlass.exe"
+ },
+ {
+  "name": "Input Overlay",
+  "repo": "univrsal/input-overlay",
+  "category": "视频剪辑",
+  "desc": "直播画面显示键鼠手柄按键",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站游戏直播布局教程常客; 资产:5.1.3 input-overlay-5.1.3-windows-x64.zip (4.1MB, digest=有); 许可证:GPL-2.0; ★4379; zip内exe:input-overlay/io_client/io_client.exe; OBS插件类：zip内io_client.exe为配置工具，插件本体需装入OBS目录，普通便携配方不完全适用"
+ },
+ {
+  "name": "JupyterLab Desktop",
+  "repo": "jupyterlab/jupyterlab-desktop",
+  "category": "开发工具",
+  "desc": "JupyterLab 桌面应用版",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站 Python 数据分析教程出现; 资产:v4.6.3-1 JupyterLab-Setup-Windows-x64.exe (581.4MB, digest=有); 许可证:BSD-3-Clause; ★4362; 581MB大包"
+ },
+ {
+  "name": "PicView",
+  "repo": "Ruben2776/PicView",
+  "category": "图片设计",
+  "desc": "快速看图工具，支持动图与压缩包内图片",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站看图软件推荐近期热门; 资产:5.3.1 PicView-v5.3.1-win-x64.zip (38.9MB, digest=有); 许可证:GPL-3.0; ★4052; zip内exe:PicView-v5.3.1-win-x64/PicView.exe"
+ },
+ {
+  "name": "VisualBoyAdvance-M",
+  "repo": "visualboyadvance-m/visualboyadvance-m",
+  "category": "开源游戏",
+  "desc": "GBA/GBC 游戏模拟器",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站 GBA 模拟器教程常客; 资产:v2.2.3 visualboyadvance-m-Win-x86_64.zip (16.0MB, digest=有); 许可证:GPL-2.0; ★3976; zip内exe:visualboyadvance-m.exe"
+ },
+ {
+  "name": "Bloxstrap",
+  "repo": "bloxstraplabs/bloxstrap",
+  "category": "开源游戏",
+  "desc": "Roblox 第三方启动器，解锁帧率与画质",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站 Roblox 优化教程常客; 资产:v2.12.0 Corestrap-v2.12.0.exe (12.0MB, digest=有); 许可证:MIT; ★3329; 资产名Corestrap-v2.12.0.exe（项目已改名Corestrap）"
+ },
+ {
+  "name": "Greenlight",
+  "repo": "unknownskl/greenlight",
+  "category": "开源游戏",
+  "desc": "Xbox 远程串流与云游戏客户端",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站 Xbox 串流教程出现; 资产:v2.4.2 Greenlight-2.4.2-win.zip (141.3MB, digest=有); 许可证:MIT; ★3051; zip内exe:Greenlight.exe"
+ },
+ {
+  "name": "Sabaki",
+  "repo": "SabakiHQ/Sabaki",
+  "category": "开源游戏",
+  "desc": "围棋棋盘编辑器，配合 AI 复盘",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站围棋复盘工具推荐常客; 资产:v0.60.3 sabaki-v0.60.3-win-x64-portable.exe (92.4MB, digest=有); 许可证:MIT; ★2813"
+ },
+ {
+  "name": "PresentMon",
+  "repo": "GameTechDev/PresentMon",
+  "category": "系统工具",
+  "desc": "Intel 帧率帧时间性能监测工具",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站硬件评测/帧数监测常客; 资产:v2.6.1 PresentMon-2.6.1-x64.exe (0.9MB, digest=有); 许可证:MIT; ★2780"
+ },
+ {
+  "name": "LiveSplit",
+  "repo": "LiveSplit/LiveSplit",
+  "category": "开源游戏",
+  "desc": "游戏速通计时器，直播叠加显示",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站速通/挑战直播常客; 资产:1.8.37 LiveSplit_1.8.37.zip (15.1MB, digest=有); 许可证:MIT; ★1868; zip内exe:LiveSplit.exe"
+ },
+ {
+  "name": "Qucs-S",
+  "repo": "ra3xdh/qucs_s",
+  "category": "开发工具",
+  "desc": "电路仿真工具，模拟数字电路",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站电子仿真教程出现; 资产:26.2.0 Qucs-S-26.2.0-win64.zip (54.7MB, digest=有); 许可证:GPL-2.0; ★1553; zip内exe:bin/ngspice.exe; zip浅层exe为bin/ngspice.exe，真入口qucs-s.exe需确认"
+ },
+ {
+  "name": "NohBoard",
+  "repo": "ThoNohT/NohBoard",
+  "category": "视频剪辑",
+  "desc": "直播时在画面上显示键盘鼠标按键",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站游戏直播 OBS 布局教程常客; 资产:v1.3.0 NohBoard-ReWrite-v1.3.0.zip (1.2MB, digest=无); 许可证:GPL-2.0; ★1303; zip内exe:NohBoard.exe"
+ },
+ {
+  "name": "Tablacus Explorer",
+  "repo": "tablacus/TablacusExplorer",
+  "category": "效率工具",
+  "desc": "标签页式文件管理器，可高度定制",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站文件管理器平替推荐常客; 资产:26.12.20 te261220.zip (0.9MB, digest=有); 许可证:MIT; ★1295; zip内exe:TE32.exe; zip内含TE32/TE64，主程序应取TE64.exe（脚本浅层exe推断可能取TE32）"
+ },
+ {
+  "name": "DanmakuFactory",
+  "repo": "hihkm/DanmakuFactory",
+  "category": "视频剪辑",
+  "desc": "弹幕文件格式转换与压制工具",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站录播弹幕处理教程常客; 资产:v1.70.2 danmakufactory_windows_amd64.zip (11.8MB, digest=有); 许可证:MIT; ★888; zip内exe:danmakufactory_flutter.exe"
+ },
+ {
+  "name": "RubyInstaller",
+  "repo": "oneclick/rubyinstaller2",
+  "category": "开发工具",
+  "desc": "Windows Ruby 语言安装包",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站 Ruby 环境教程出现; 资产:RubyInstaller-4.1.0-1 rubyinstaller-4.1.0-1-x64.exe (22.0MB, digest=有); 许可证:BSD-3-Clause; ★730"
+ },
+ {
+  "name": "GNU Octave",
+  "repo": "gnu-octave/octave",
+  "category": "开发工具",
+  "desc": "MATLAB 平替数值计算工具",
+  "platform": "B站",
+  "mentions": 3,
+  "note": "流量:B站 MATLAB 平替推荐常客; 资产:release-11-3-0 octave-11.3.0-w64-64.zip (815.7MB, digest=有); 许可证:GPL-3.0; ★706; zip内exe:octave-11.3.0-w64-64/octave-launch-firsttime.exe; 815MB大包；zip浅层exe为octave-launch-firsttime.exe，入口需确认"
+ },
+ {
+  "name": "Robo 3T",
+  "repo": "Studio3T/robomongo",
+  "category": "开发工具",
+  "desc": "MongoDB 图形管理工具",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站数据库工具合集出现; 资产:v1.4.4 robo3t-1.4.4-windows-x86_64-e6ac9ec5.zip (79.0MB, digest=无); 许可证:GPL-3.0; ★9341; zip内exe:robo3t-1.4.4-windows-x86_64-e6ac9ec5/QtWebEngineProcess.exe; zip浅层exe为QtWebEngineProcess.exe，真入口robo3t.exe需确认"
+ },
+ {
+  "name": "SuperCollider",
+  "repo": "supercollider/supercollider",
+  "category": "影音播放",
+  "desc": "音频合成与算法作曲平台",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站算法作曲教程出现; 资产:Version-3.14.1 SuperCollider-3.14.1-win64.zip (132.2MB, digest=有); 许可证:GPL-3.0; ★6909; zip内exe:SuperCollider/QtWebEngineProcess.exe; zip浅层exe为QtWebEngineProcess.exe，真入口scide.exe需确认"
+ },
+ {
+  "name": "gdu",
+  "repo": "dundee/gdu",
+  "category": "系统工具",
+  "desc": "终端快速分析磁盘占用空间",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站清理C盘/磁盘分析视频出现; 资产:v6.0.0 gdu_windows_amd64.exe.zip (7.8MB, digest=有); 许可证:MIT; ★6308; zip内exe:gdu_windows_amd64.exe"
+ },
+ {
+  "name": "TwitchDownloader",
+  "repo": "lay295/TwitchDownloader",
+  "category": "视频剪辑",
+  "desc": "Twitch 直播录像与弹幕下载渲染",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站海外直播录播教程出现; 资产:1.56.7 TwitchDownloaderGUI-1.56.7-Windows-x64.zip (141.0MB, digest=有); 许可证:MIT; ★4216; zip内exe:ffmpeg.exe; zip浅层exe为ffmpeg.exe，真入口TwitchDownloaderGUI.exe需确认"
+ },
+ {
+  "name": "Goxel",
+  "repo": "guillaumechereau/goxel",
+  "category": "图片设计",
+  "desc": "体素像素风 3D 建模工具",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站体素建模视频出现; 资产:v0.15.1 goxel-0.15.1-windows.zip (3.1MB, digest=无); 许可证:GPL-3.0; ★3296; zip内exe:goxel.exe"
+ },
+ {
+  "name": "PhotoDemon",
+  "repo": "tannerhelland/PhotoDemon",
+  "category": "图片设计",
+  "desc": "轻量图片编辑与批量处理工具",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站图片编辑平替推荐出现; 资产:v2025.12 PhotoDemon-2025.12.zip (21.6MB, digest=有); 许可证:MIT; ★2470; zip内exe:PhotoDemon/PhotoDemon.exe"
+ },
+ {
+  "name": "MilkyTracker",
+  "repo": "milkytracker/MilkyTracker",
+  "category": "影音播放",
+  "desc": "芯片音乐 Tracker 作曲工具",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站芯片音乐制作出现; 资产:v1.05.01 milkytracker-1.05.01-win64.zip (1.3MB, digest=无); 许可证:GPL-3.0; ★2160; zip内exe:milkytracker-1.05.01-win64/MilkyTracker.exe"
+ },
+ {
+  "name": "BiglyBT",
+  "repo": "BiglySoftware/BiglyBT",
+  "category": "网络通讯",
+  "desc": "功能丰富的 BT 下载客户端",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站下载工具推荐出现; 资产:v4.2.0.0 GitHub_BiglyBT_Windows_Installer.exe (79.1MB, digest=有); 许可证:GPL-2.0; ★2005"
+ },
+ {
+  "name": "Workrave",
+  "repo": "rcaelers/workrave",
+  "category": "效率工具",
+  "desc": "定时提醒休息，预防久坐劳损",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站护眼/健康办公合集出现; 资产:v1_11_6 workrave-windows-1.11.6-portable.zip (70.6MB, digest=有); 许可证:GPL-3.0; ★1869; zip内exe:Workrave/bin/gdbus.exe; zip浅层exe为gdbus.exe，真入口Workrave.exe需确认"
+ },
+ {
+  "name": "Quod Libet",
+  "repo": "quodlibet/quodlibet",
+  "category": "影音播放",
+  "desc": "可高度定制的本地音乐播放器",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站音乐播放器合集出现; 资产:release-4.7.1 quodlibet-4.7.1-portable.exe (72.0MB, digest=有); 许可证:GPL-2.0; ★1780"
+ },
+ {
+  "name": "WinCDEmu",
+  "repo": "sysprogs/WinCDEmu",
+  "category": "系统工具",
+  "desc": "开源虚拟光驱，挂载 ISO 镜像",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站装机/镜像挂载教程出现; 资产:v4.1 PortableWinCDEmu-4.0.exe (0.7MB, digest=无); 许可证:LGPL-3.0; ★1477"
+ },
+ {
+  "name": "Bochs",
+  "repo": "bochs-emu/Bochs",
+  "category": "系统工具",
+  "desc": "x86 模拟器，跑老系统与怀旧软件",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站怀旧系统/模拟器视频出现; 资产:REL_3_1_FINAL Bochs-win64-3.1.exe (7.7MB, digest=有); 许可证:LGPL-2.1; ★1419"
+ },
+ {
+  "name": "Arx Libertatis",
+  "repo": "arx/ArxLibertatis",
+  "category": "开源游戏",
+  "desc": "Arx Fatalis 开源引擎重制",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站经典 RPG 重制推荐; 资产:1.2.1 arx-libertatis-1.2.1-windows.zip (11.2MB, digest=无); 许可证:GPL-3.0; ★1135; zip内exe:arx-portable.exe"
+ },
+ {
+  "name": "Nestopia UE",
+  "repo": "0ldsk00l/nestopia",
+  "category": "开源游戏",
+  "desc": "FC 红白机游戏模拟器",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站红白机怀旧视频出现; 资产:2.0.0 nestopia-2.0.0-windows-x86_64.zip (37.0MB, digest=有); 许可证:GPL-2.0; ★963; zip内exe:nestopia.exe"
+ },
+ {
+  "name": "PulseView",
+  "repo": "sigrokproject/pulseview",
+  "category": "开发工具",
+  "desc": "逻辑分析仪信号查看软件",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站电子测量教程出现; 资产:continuous pulseview-NIGHTLY-x86_64-release-installer.exe (43.2MB, digest=有); 许可证:GPL-3.0; ★845"
+ },
+ {
+  "name": "BambooTracker",
+  "repo": "rerrahkr/BambooTracker",
+  "category": "影音播放",
+  "desc": "YM2608 芯片音乐作曲工具",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站芯片音乐合集出现; 资产:v0.6.5 BambooTracker-v0.6.5-windows-10-64bit.zip (14.0MB, digest=无); 许可证:GPL-2.0; ★602; zip内exe:BambooTracker-v0.6.5-windows-10-64bit/BambooTracker.exe"
+ },
+ {
+  "name": "wxMaxima",
+  "repo": "wxMaxima-developers/wxmaxima",
+  "category": "办公学习",
+  "desc": "计算机代数系统图形界面",
+  "platform": "B站",
+  "mentions": 2,
+  "note": "流量:B站数学软件合集出现; 资产:Version-26.12.2 wxMaxima-26.12.2-win64.zip (19.8MB, digest=有); 许可证:GPL-3.0; ★562; zip内exe:wxMaxima-26.12.2-win64/bin/wxmaxima-cli.exe; zip浅层exe为wxmaxima-cli.exe，GUI入口wxmaxima.exe需确认"
+ }
+]

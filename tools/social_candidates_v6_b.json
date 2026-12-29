@@ -1,0 +1,1064 @@
+[
+ {
+  "name": "LibreOffice",
+  "repo": "LibreOffice/core",
+  "category": "办公学习",
+  "desc": "开源办公套件（文档/表格/演示）",
+  "platform": "双平台",
+  "mentions": "头部高频：v5频次档6，本轮办公/装机汇总再现",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），Windows包在官网；需官网直链/特殊配方才能收"
+ },
+ {
+  "name": "VS Code",
+  "repo": "microsoft/vscode",
+  "category": "开发工具",
+  "desc": "代码编辑器（源码开源，官方发行版含闭源组件）",
+  "platform": "双平台",
+  "mentions": "头部高频：v5频次档6，本轮装机清单再现",
+  "note": "GitHub release无资产（v5核实），Windows包在官网；且发行版许可证需单独评估，VSCodium已收录"
+ },
+ {
+  "name": "VLC",
+  "repo": "videolan/vlc",
+  "category": "影音播放",
+  "desc": "万能媒体播放器",
+  "platform": "双平台",
+  "mentions": "头部高频：v5频次档6，本轮播放器横评再现",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），官网有Win64安装包；需官网直链配方"
+ },
+ {
+  "name": "Firefox",
+  "repo": "mozilla-firefox/firefox",
+  "category": "网络通讯",
+  "desc": "开源浏览器",
+  "platform": "双平台",
+  "mentions": "头部高频：v5频次档6，装机必备常客",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），官网有Win64安装包；需官网直链配方"
+ },
+ {
+  "name": "SumatraPDF",
+  "repo": "sumatrapdfreader/sumatrapdf",
+  "category": "办公学习",
+  "desc": "极轻量PDF/电子书阅读器",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档5，本轮装机清单再现",
+  "note": "v5核实GitHub release无资产，Windows包在官网；需官网直链配方"
+ },
+ {
+  "name": "Blender",
+  "repo": "blender/blender",
+  "category": "图片设计",
+  "desc": "三维创作套件（建模/动画/剪辑）",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档5，本轮绘画/3D汇总再现",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），官网有Win64安装包且体积大；需官网直链配方"
+ },
+ {
+  "name": "GIMP",
+  "repo": "GNOME/gimp",
+  "category": "图片设计",
+  "desc": "图像编辑软件（PS平替）",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档5，本轮绘画汇总再现",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），官网有Win64安装包；需官网直链配方"
+ },
+ {
+  "name": "Dolphin Emulator",
+  "repo": "dolphin-emu/dolphin",
+  "category": "开源游戏",
+  "desc": "GameCube/Wii模拟器",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档5，本轮模拟器横评再现",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），官网有Win64便携包；需官网直链配方"
+ },
+ {
+  "name": "Mindustry",
+  "repo": "Anuken/Mindustry",
+  "category": "开源游戏",
+  "desc": "工厂建造+塔防即时战略游戏",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档5，本轮开源游戏榜再现（公开汇总称约30k星）",
+  "note": "v5核实GitHub资产只有jar，无Windows exe/zip；需jar启动配方或itch.io包，Steam版付费"
+ },
+ {
+  "name": "OpenTTD",
+  "repo": "OpenTTD/OpenTTD",
+  "category": "开源游戏",
+  "desc": "运输大亨式经营模拟游戏",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档5，本轮开源游戏榜再现",
+  "note": "v5核实GitHub release无资产，官网有Windows包；需官网直链配方"
+ },
+ {
+  "name": "RetroArch",
+  "repo": "libretro/RetroArch",
+  "category": "开源游戏",
+  "desc": "多核心复古游戏模拟前端",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档5，本轮模拟器横评再现",
+  "note": "v5核实GitHub资产只有源码tar.xz，Windows包在官网/Steam；需官网直链配方"
+ },
+ {
+  "name": "CrystalDiskInfo",
+  "repo": "CrystalDewWorld/CrystalDiskInfo",
+  "category": "系统工具",
+  "desc": "硬盘健康SMART监测",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档5，本轮装机/运维清单再现",
+  "note": "v5核实GitHub无latest release，官网有Windows包；需官网直链配方"
+ },
+ {
+  "name": "Inkscape",
+  "repo": "inkscape/inkscape",
+  "category": "图片设计",
+  "desc": "矢量图形编辑器（AI平替）",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档4，本轮设计汇总再现",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），官网有Win64包；需官网直链配方"
+ },
+ {
+  "name": "Krita",
+  "repo": "KDE/krita",
+  "category": "图片设计",
+  "desc": "数字绘画软件",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档4，本轮绘画汇总再现",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），官网有Win64包；需官网直链配方"
+ },
+ {
+  "name": "Kdenlive",
+  "repo": "KDE/kdenlive",
+  "category": "视频剪辑",
+  "desc": "多轨道视频剪辑（PR平替）",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档4，本轮剪辑横评再现",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），官网有Win64包；需官网直链配方"
+ },
+ {
+  "name": "LosslessCut",
+  "repo": "mifi/lossless-cut",
+  "category": "视频剪辑",
+  "desc": "无损视频切割/合并",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档4，UP主剪辑工具常客",
+  "note": "v5核实Windows资产只有7z（及appx），与ComfyUI同类问题；需7z解压配方支持"
+ },
+ {
+  "name": "RPCS3",
+  "repo": "RPCS3/rpcs3",
+  "category": "开源游戏",
+  "desc": "PS3模拟器",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档4，本轮模拟器横评再现",
+  "note": "v5核实GitHub release无资产，官网有Win64包；需官网直链配方，需自备固件"
+ },
+ {
+  "name": "0 A.D.",
+  "repo": "0ad/0ad",
+  "category": "开源游戏",
+  "desc": "古代文明即时战略游戏",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档4，本轮开源游戏榜再现",
+  "note": "v5核实GitHub release无资产，官网有Windows包；需官网直链配方"
+ },
+ {
+  "name": "The Battle for Wesnoth",
+  "repo": "wesnoth/wesnoth",
+  "category": "开源游戏",
+  "desc": "奇幻回合制战棋游戏",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档4，本轮开源游戏榜再现",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），官网/Steam有Windows版；需官网直链配方"
+ },
+ {
+  "name": "mpv",
+  "repo": "mpv-player/mpv",
+  "category": "影音播放",
+  "desc": "极简高性能播放器",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档4，本轮播放器横评再现",
+  "note": "无官方Windows构建（第三方构建），v5核实许可证未确认；mpv.net/SMPlayer已收录，收录需定构建来源"
+ },
+ {
+  "name": "Thunderbird",
+  "repo": "mozilla-thunderbird/thunderbird-desktop",
+  "category": "网络通讯",
+  "desc": "邮件日历客户端",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档4，装机办公常客",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），官网有Win64包；需官网直链配方"
+ },
+ {
+  "name": "Node.js",
+  "repo": "nodejs/node",
+  "category": "开发工具",
+  "desc": "JavaScript运行时",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档4，开发装机必备",
+  "note": "v5核实GitHub release无资产，官网有Win64 msi；需官网直链配方，属运行时非桌面应用需评估定位"
+ },
+ {
+  "name": "Python",
+  "repo": "python/cpython",
+  "category": "开发工具",
+  "desc": "编程语言运行时",
+  "platform": "双平台",
+  "mentions": "高频：v5频次档4，开发/办公自动化装机必备",
+  "note": "不在GitHub发Windows包（v5核实：无latest release），官网有Win64安装包；属运行时需评估定位"
+ },
+ {
+  "name": "CrystalDiskMark",
+  "repo": "CrystalDewWorld/CrystalDiskMark",
+  "category": "系统工具",
+  "desc": "硬盘测速工具",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档3，本轮运维清单再现",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "NanaZip",
+  "repo": "M2Team/NanaZip",
+  "category": "系统工具",
+  "desc": "Win11风格现代化压缩工具（7-Zip分支）",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：两份装机清单均推荐与7-Zip二选一",
+  "note": "GitHub有release，资产多为msixbundle待核是否符合配方；7-Zip已收录"
+ },
+ {
+  "name": "Optimizer",
+  "repo": "hellzerg/optimizer",
+  "category": "系统工具",
+  "desc": "Windows系统优化/隐私设置工具",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：极简软件目录收录，系统优化类常客",
+  "note": "GitHub有Windows exe release待核"
+ },
+ {
+  "name": "OptimizerDuck",
+  "repo": null,
+  "category": "系统工具",
+  "desc": "免安装Windows系统优化工具",
+  "platform": "B站",
+  "mentions": "本轮新线索：B站GitHub神器合集摘要提及，公开摘要称1.3万星以上（未独立核实）",
+  "note": "repo待核实，勿凭摘要星数入选；先找官方仓库"
+ },
+ {
+  "name": "WinUtil (Chris Titus Tech)",
+  "repo": "ChrisTitusTech/winutil",
+  "category": "系统工具",
+  "desc": "Windows优化装机脚本工具",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档3，装机优化视频常客",
+  "note": "本质PowerShell脚本，无传统安装包；需脚本类配方评估"
+ },
+ {
+  "name": "Win11Debloat",
+  "repo": "Raphire/Win11Debloat",
+  "category": "系统工具",
+  "desc": "移除Win11预装应用脚本",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，系统精简话题常客",
+  "note": "脚本类，无安装包；需脚本类配方评估"
+ },
+ {
+  "name": "Sophia Script",
+  "repo": "farag2/Sophia-Script-for-Windows",
+  "category": "系统工具",
+  "desc": "Windows深度调校脚本集",
+  "platform": "公开汇总",
+  "mentions": "长尾：系统优化社区常被引用",
+  "note": "脚本类，无安装包；需脚本类配方评估"
+ },
+ {
+  "name": "Wireshark",
+  "repo": "wireshark/wireshark",
+  "category": "系统工具",
+  "desc": "网络抓包分析",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档3，开发/运维装机常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "FreeFileSync",
+  "repo": "FreeFileSync/FreeFileSync",
+  "category": "系统工具",
+  "desc": "文件夹同步备份工具",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，备份话题常客",
+  "note": "免费版与捐赠版功能差异/许可证待核，官网发包为主"
+ },
+ {
+  "name": "HotPE",
+  "repo": "VirtualHotBar/HotPE",
+  "category": "系统工具",
+  "desc": "开源Win11 PE工具箱",
+  "platform": "B站",
+  "mentions": "偶见：v5频次档2，v5直接看到B站线索",
+  "note": "PE系统镜像类，非普通桌面软件；收录定位待评估"
+ },
+ {
+  "name": "Open Hardware Monitor",
+  "repo": "openhardwaremonitor/openhardwaremonitor",
+  "category": "系统工具",
+  "desc": "开源硬件温度/传感器监控",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，硬件监控平替",
+  "note": "GitHub有Windows zip待核；LibreHardwareMonitor已收录"
+ },
+ {
+  "name": "Snappy Driver Installer Origin",
+  "repo": "snappy-driver-installer-origin/snappy-driver-installer-origin",
+  "category": "系统工具",
+  "desc": "开源驱动安装工具（可离线）",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，本轮装机清单再现",
+  "note": "官网发包为主，驱动来源合规待核"
+ },
+ {
+  "name": "TestDisk + PhotoRec",
+  "repo": "cgsecurity/testdisk",
+  "category": "系统工具",
+  "desc": "分区修复与文件恢复",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：运维装机清单称数据恢复最后希望",
+  "note": "官网发Windows zip为主，GitHub资产形态待核"
+ },
+ {
+  "name": "scrcpy",
+  "repo": "Genymobile/scrcpy",
+  "category": "系统工具",
+  "desc": "电脑投屏控制安卓手机",
+  "platform": "双平台",
+  "mentions": "本轮新线索：运维清单提及，抖音/B站投屏教程常客",
+  "note": "GitHub有Windows zip release，含adb组件待核配方"
+ },
+ {
+  "name": "EarTrumpet",
+  "repo": "File-New-Project/EarTrumpet",
+  "category": "系统工具",
+  "desc": "每应用独立音量控制托盘工具",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：小众开源神器清单首推，v5桌面美化头部亦提及",
+  "note": "主渠道微软商店，GitHub资产形态待核"
+ },
+ {
+  "name": "Files",
+  "repo": "files-community/Files",
+  "category": "系统工具",
+  "desc": "现代化文件管理器（资源管理器替代）",
+  "platform": "双平台",
+  "mentions": "常见：v5候选，文件管理器话题常客",
+  "note": "v5核实GitHub release无资产，主渠道微软商店/官网；需特殊配方"
+ },
+ {
+  "name": "SCSKiller",
+  "repo": null,
+  "category": "系统工具",
+  "desc": "系统流氓软件清理工具",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：中文Windows开源工具汇总提及，称4.9k星（未独立核实）",
+  "note": "repo待核实（汇总仅给winget id），先找官方仓库"
+ },
+ {
+  "name": "net-merge",
+  "repo": "net-merge/net-merge",
+  "category": "系统工具",
+  "desc": "多网聚合下载提速工具",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：中文Windows开源工具汇总提及",
+  "note": "需管理员权限与路由设置，GitHub release待核"
+ },
+ {
+  "name": "VirtualBox",
+  "repo": "VirtualBox/virtualbox",
+  "category": "系统工具",
+  "desc": "虚拟机软件（开源基础版）",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档3，装机/开发常客",
+  "note": "官网发Windows包为主；扩展包闭源需区分，GitHub资产形态待核"
+ },
+ {
+  "name": "QEMU",
+  "repo": "qemu/qemu",
+  "category": "系统工具",
+  "desc": "通用机器模拟/虚拟化",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2",
+  "note": "Windows构建为第三方/官网链接，官方GitHub无Win包待核"
+ },
+ {
+  "name": "Zotero",
+  "repo": "zotero/zotero",
+  "category": "办公学习",
+  "desc": "文献管理工具（论文党必备）",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档3，B站论文工具常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Okular",
+  "repo": "KDE/okular",
+  "category": "办公学习",
+  "desc": "文档/PDF阅读器",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，KDE套件常客",
+  "note": "官网/商店发包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Mnemosyne",
+  "repo": "mnemosyne-proj/mnemosyne",
+  "category": "办公学习",
+  "desc": "记忆卡片工具（Anki同类）",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1，学习工具汇总",
+  "note": "GitHub/官网资产形态待核；Anki已收录"
+ },
+ {
+  "name": "Typst",
+  "repo": "typst/typst",
+  "category": "办公学习",
+  "desc": "现代排版系统（LaTeX平替，论文党）",
+  "platform": "B站",
+  "mentions": "本轮新线索：中文社区论文排版话题热度高",
+  "note": "GitHub有Windows exe/zip，属命令行工具需评估定位"
+ },
+ {
+  "name": "Open Notes",
+  "repo": "oph07smart/open-notes",
+  "category": "办公学习",
+  "desc": "Apple备忘录风格本地笔记",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：公开搜索结果，2026-11新建项目",
+  "note": "新项目热度未核实，GitHub有Windows setup exe待核；勿仅凭搜索排名入选"
+ },
+ {
+  "name": "Openote",
+  "repo": "Kingdaniel4747/openote",
+  "category": "办公学习",
+  "desc": "手写笔记/PDF批注（OneNote平替）",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：公开搜索结果，Windows手写学习定位",
+  "note": "新项目热度未核实，GitHub有Windows setup exe待核"
+ },
+ {
+  "name": "TiddlyWiki",
+  "repo": "TiddlyWiki/TiddlyWiki5",
+  "category": "办公学习",
+  "desc": "单文件知识库",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "单HTML文件形态，无传统Windows安装包；定位待评估"
+ },
+ {
+  "name": "Kodi",
+  "repo": "xbmc/xbmc",
+  "category": "影音播放",
+  "desc": "媒体中心/电视盒子界面播放器",
+  "platform": "双平台",
+  "mentions": "本轮新线索：播放器横评媒体库首选",
+  "note": "官网发Windows包为主，GitHub资产形态待核；插件生态合规需提示"
+ },
+ {
+  "name": "MediaInfo",
+  "repo": "MediaArea/MediaInfo",
+  "category": "影音播放",
+  "desc": "媒体文件参数查看",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，压制/影音工具常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "DownKyi",
+  "repo": null,
+  "category": "影音播放",
+  "desc": "B站视频下载工具",
+  "platform": "B站",
+  "mentions": "长尾：v5报告提及B站线索，B站下载话题常客",
+  "note": "repo待核实；与BBDown/BilibiliDown已收录功能重叠，核实后再定"
+ },
+ {
+  "name": "AB Download Manager",
+  "repo": "amir1376/ab-download-manager",
+  "category": "网络通讯",
+  "desc": "多线程下载管理器（IDM平替）",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：v5核实通过但未入选（unselected_ok，约20k星）",
+  "note": "已通过v5资产核实，优先复查入选"
+ },
+ {
+  "name": "Avidemux",
+  "repo": "mean00/avidemux2",
+  "category": "视频剪辑",
+  "desc": "视频切割转码工具",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，剪辑平替汇总常客",
+  "note": "官网/SourceForge发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "MKVToolNix",
+  "repo": "mbunkus/mkvtoolnix",
+  "category": "视频剪辑",
+  "desc": "MKV封装/混流工具",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，压制组常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Olive",
+  "repo": "olive-editor/olive",
+  "category": "视频剪辑",
+  "desc": "开源非线性视频剪辑（开发中）",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：Adobe平替汇总提及PR对应项",
+  "note": "仍在开发期，GitHub Windows资产待核；成熟度需标注"
+ },
+ {
+  "name": "Shutter Encoder",
+  "repo": null,
+  "category": "视频剪辑",
+  "desc": "转码/剪切/字幕烧录工具箱（UP主常用）",
+  "platform": "双平台",
+  "mentions": "本轮新线索：UP主工作流工具话题常客",
+  "note": "repo待核实，官网发Windows包为主"
+ },
+ {
+  "name": "Aegisub",
+  "repo": "Aegisub/Aegisub",
+  "category": "视频剪辑",
+  "desc": "字幕制作编辑器（字幕组标配）",
+  "platform": "双平台",
+  "mentions": "本轮新线索：字幕组/B站投稿工作流常客",
+  "note": "GitHub/官网Windows资产待核，维护状态待核"
+ },
+ {
+  "name": "vokoscreenNG",
+  "repo": "vkohaupt/vokoscreenNG",
+  "category": "视频剪辑",
+  "desc": "开源录屏工具",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "GitHub/官网资产形态待核；OBS已收录"
+ },
+ {
+  "name": "Scribus",
+  "repo": "scribusproject/scribus",
+  "category": "图片设计",
+  "desc": "桌面排版软件（InDesign平替）",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，本轮设计汇总再现",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "digiKam",
+  "repo": "KDE/digikam",
+  "category": "图片设计",
+  "desc": "照片管理/修图软件",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，摄影工作流常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Penpot",
+  "repo": "penpot/penpot",
+  "category": "图片设计",
+  "desc": "开源UI设计平台（Figma平替）",
+  "platform": "双平台",
+  "mentions": "偶见：v5频次档2，设计平替话题常客",
+  "note": "以Web/自托管为主，无传统Windows桌面包；定位待评估"
+ },
+ {
+  "name": "ArmorPaint",
+  "repo": "armory3d/armorpaint",
+  "category": "图片设计",
+  "desc": "3D纹理绘制（Substance Painter平替）",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1，本轮Adobe平替汇总再现",
+  "note": "官方二进制付费、源码自编译，收录合规待核"
+ },
+ {
+  "name": "QGIS",
+  "repo": "qgis/QGIS",
+  "category": "图片设计",
+  "desc": "开源地理信息/地图制图软件",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：地图/数据可视化话题常客",
+  "note": "官网发Windows包为主且体积大，GitHub资产形态待核"
+ },
+ {
+  "name": "Watt Toolkit",
+  "repo": "BeyondDimension/SteamTools",
+  "category": "开源游戏",
+  "desc": "Steam工具箱（账号/库存/加速）",
+  "platform": "抖音",
+  "mentions": "高频：v5频次档4，抖音Steam工具话题常客",
+  "note": "GitHub有Windows包待核；加速功能合规需单独评估"
+ },
+ {
+  "name": "Azahar",
+  "repo": "azahar-emu/azahar",
+  "category": "开源游戏",
+  "desc": "任天堂3DS模拟器（Citra继任）",
+  "platform": "B站",
+  "mentions": "常见：v5频次档3，本轮模拟器横评再现",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "DS4Windows",
+  "repo": "Ryochan7/DS4Windows",
+  "category": "开源游戏",
+  "desc": "PS手柄映射工具",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档3，手柄教程常客",
+  "note": "GitHub有Windows zip待核"
+ },
+ {
+  "name": "ScummVM",
+  "repo": "scummvm/scummvm",
+  "category": "开源游戏",
+  "desc": "经典冒险游戏引擎运行器",
+  "platform": "公开汇总",
+  "mentions": "常见：v5频次档3，复古游戏话题常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Xonotic",
+  "repo": "xonotic/xonotic",
+  "category": "开源游戏",
+  "desc": "快节奏竞技场FPS",
+  "platform": "公开汇总",
+  "mentions": "常见：v5频次档3，本轮开源游戏榜再现",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Ruffle",
+  "repo": "ruffle-rs/ruffle",
+  "category": "开源游戏",
+  "desc": "Flash播放器模拟器",
+  "platform": "双平台",
+  "mentions": "偶见：v5频次档2，怀旧Flash话题常客",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "Snes9x",
+  "repo": "snes9xgit/snes9x",
+  "category": "开源游戏",
+  "desc": "SNES模拟器",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，模拟器汇总常客",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "Teeworlds / DDNet",
+  "repo": "ddnet/ddnet",
+  "category": "开源游戏",
+  "desc": "2D多人平台竞技游戏",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2",
+  "note": "GitHub/官网Windows包待核"
+ },
+ {
+  "name": "Xenia",
+  "repo": "xenia-project/xenia",
+  "category": "开源游戏",
+  "desc": "Xbox 360模拟器",
+  "platform": "双平台",
+  "mentions": "偶见：v5频次档2，本轮模拟器横评提及Canary版",
+  "note": "GitHub有Windows包待核，Canary与正式版需区分"
+ },
+ {
+  "name": "ares",
+  "repo": "ares-emulator/ares",
+  "category": "开源游戏",
+  "desc": "多系统高精度模拟器",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，模拟器汇总常客",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "itch.io 客户端",
+  "repo": "itchio/itch",
+  "category": "开源游戏",
+  "desc": "独立游戏平台客户端",
+  "platform": "双平台",
+  "mentions": "偶见：v5频次档2，独立游戏话题常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "xemu",
+  "repo": "xemu-project/xemu",
+  "category": "开源游戏",
+  "desc": "初代Xbox模拟器",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，本轮模拟器汇总再现",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "Beyond All Reason",
+  "repo": "beyond-all-reason/Beyond-All-Reason",
+  "category": "开源游戏",
+  "desc": "横扫千军式RTS游戏",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，RTS话题常客",
+  "note": "官网启动器发包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Dungeon Crawl Stone Soup",
+  "repo": "crawl/crawl",
+  "category": "开源游戏",
+  "desc": "经典Roguelike地牢游戏",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "EasyRPG Player",
+  "repo": "EasyRPG/Player",
+  "category": "开源游戏",
+  "desc": "RPG Maker 2000/2003游戏运行器",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，怀旧RPG话题常客",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "Freeciv",
+  "repo": "freeciv/freeciv",
+  "category": "开源游戏",
+  "desc": "文明式回合策略游戏",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Hedgewars",
+  "repo": null,
+  "category": "开源游戏",
+  "desc": "回合制炮兵对战游戏（百战天虫式）",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，本轮开源游戏清单再现",
+  "note": "repo待核实，官网发Windows包为主"
+ },
+ {
+  "name": "FlightGear",
+  "repo": null,
+  "category": "开源游戏",
+  "desc": "专业级开源飞行模拟器",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2",
+  "note": "repo待核实，官网发Windows包且体积大"
+ },
+ {
+  "name": "Dwarf Fortress 免费版",
+  "repo": null,
+  "category": "开源游戏",
+  "desc": "矮人要塞模拟游戏（免费版）",
+  "platform": "双平台",
+  "mentions": "偶见：v5频次档2，模拟经营话题常客",
+  "note": "免费版官网分发，Steam版付费；开源状态待核（游戏本体非开源）"
+ },
+ {
+  "name": "Zero-K",
+  "repo": "ZeroK-RTS/Zero-K",
+  "category": "开源游戏",
+  "desc": "即时战略游戏",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "官网/Steam分发为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Cataclysm: Bright Nights",
+  "repo": "cataclysmbnteam/Cataclysm-BN",
+  "category": "开源游戏",
+  "desc": "末日生存Roguelike（CDDA分支）",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "GitHub有Windows包待核；CDDA已收录"
+ },
+ {
+  "name": "FreeOrion",
+  "repo": "freeorion/freeorion",
+  "category": "开源游戏",
+  "desc": "太空4X策略游戏",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "GitHub/官网Windows包待核"
+ },
+ {
+  "name": "MegaGlest",
+  "repo": "MegaGlest/megaglest-source",
+  "category": "开源游戏",
+  "desc": "奇幻即时战略游戏",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "GitHub资产形态待核，维护状态待核"
+ },
+ {
+  "name": "Naev",
+  "repo": "naev/naev",
+  "category": "开源游戏",
+  "desc": "太空贸易战斗游戏",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "Pioneer",
+  "repo": "pioneerspacesim/pioneer",
+  "category": "开源游戏",
+  "desc": "太空模拟游戏",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "Red Eclipse",
+  "repo": "redeclipse/base",
+  "category": "开源游戏",
+  "desc": "竞技场FPS",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "官网/Steam分发为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Solarus",
+  "repo": "solarus-games/solarus",
+  "category": "开源游戏",
+  "desc": "2D动作RPG引擎",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "GitHub有Windows包待核，属引擎+游戏运行器定位待评估"
+ },
+ {
+  "name": "Stunt Rally",
+  "repo": "stuntrally/stuntrally",
+  "category": "开源游戏",
+  "desc": "特技拉力赛车游戏",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "GitHub/官网Windows包待核"
+ },
+ {
+  "name": "BZFlag",
+  "repo": "BZFlag-Dev/bzflag",
+  "category": "开源游戏",
+  "desc": "坦克对战游戏",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "Mesen",
+  "repo": null,
+  "category": "开源游戏",
+  "desc": "NES/SNES高精度模拟器",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：模拟器横评任天堂向推荐",
+  "note": "repo待核实（SourMesen系），先找官方仓库"
+ },
+ {
+  "name": "x360ce",
+  "repo": "x360ce/x360ce",
+  "category": "开源游戏",
+  "desc": "手柄模拟Xbox360控制器",
+  "platform": "双平台",
+  "mentions": "偶见：v5频次档2，手柄教程常客",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "Kirikiri / krkrz",
+  "repo": "krkrz/krkrz",
+  "category": "开源游戏",
+  "desc": "吉里吉里视觉小说引擎",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1，Galgame话题",
+  "note": "属引擎而非成品游戏，定位待评估"
+ },
+ {
+  "name": "FileZilla",
+  "repo": "filezilla/filezilla",
+  "category": "网络通讯",
+  "desc": "FTP客户端",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档3，建站/运维常客",
+  "note": "官网发Windows包为主，捆绑争议与GitHub资产形态待核"
+ },
+ {
+  "name": "PuTTY",
+  "repo": "PuTTY/PuTTY",
+  "category": "网络通讯",
+  "desc": "SSH终端客户端",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档3，运维装机常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "WinSCP",
+  "repo": "winscp/winscp",
+  "category": "网络通讯",
+  "desc": "SFTP客户端",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档3，运维装机常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Tailscale",
+  "repo": "tailscale/tailscale",
+  "category": "网络通讯",
+  "desc": "组网工具（客户端开源）",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档3，远程组网话题常客",
+  "note": "官网发Windows包为主；组网用途合规需评估"
+ },
+ {
+  "name": "ZeroTier",
+  "repo": "zerotier/ZeroTierOne",
+  "category": "网络通讯",
+  "desc": "虚拟组网工具",
+  "platform": "双平台",
+  "mentions": "偶见：v5频次档2，联机组网话题常客",
+  "note": "官网发Windows包为主；组网用途合规需评估"
+ },
+ {
+  "name": "Element",
+  "repo": "element-hq/element-desktop",
+  "category": "网络通讯",
+  "desc": "Matrix通讯客户端",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "Signal Desktop",
+  "repo": "signalapp/Signal-Desktop",
+  "category": "网络通讯",
+  "desc": "端到端加密通讯",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2，隐私通讯话题常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "LibreWolf",
+  "repo": null,
+  "category": "网络通讯",
+  "desc": "去遥测Firefox分支浏览器",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：隐私浏览器话题常客",
+  "note": "主仓库在Codeberg/GitLab，GitHub镜像与Windows包来源待核"
+ },
+ {
+  "name": "Waterfox",
+  "repo": "BrowserWorks/Waterfox",
+  "category": "网络通讯",
+  "desc": "Firefox分支浏览器",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：浏览器平替话题常客",
+  "note": "GitHub/官网Windows包待核"
+ },
+ {
+  "name": "Portmaster",
+  "repo": "safing/portmaster",
+  "category": "网络通讯",
+  "desc": "应用级防火墙/流量监控",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：隐私网络工具话题常客",
+  "note": "GitHub有Windows包待核"
+ },
+ {
+  "name": "Headscale",
+  "repo": "juanfont/headscale",
+  "category": "网络通讯",
+  "desc": "自托管组网控制面",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "服务端软件，无Windows桌面包可能性高；定位待评估"
+ },
+ {
+  "name": "IntelliJ IDEA Community",
+  "repo": "JetBrains/intellij-community",
+  "category": "开发工具",
+  "desc": "Java IDE社区版",
+  "platform": "双平台",
+  "mentions": "常见：v5频次档3，Java开发装机常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Eclipse IDE",
+  "repo": "eclipse-ide/eclipseide",
+  "category": "开发工具",
+  "desc": "Java IDE",
+  "platform": "公开汇总",
+  "mentions": "偶见：v5频次档2",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "TortoiseGit",
+  "repo": "tortoisegit/tortoisegit",
+  "category": "开发工具",
+  "desc": "Git资源管理器集成",
+  "platform": "双平台",
+  "mentions": "偶见：v5频次档2，Windows开发常客",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Hoppscotch",
+  "repo": "hoppscotch/hoppscotch",
+  "category": "开发工具",
+  "desc": "API调试工具（Postman平替）",
+  "platform": "双平台",
+  "mentions": "长尾：v5频次档1，API工具平替话题常客",
+  "note": "以Web为主，桌面版资产形态待核"
+ },
+ {
+  "name": "NetBeans",
+  "repo": "apache/netbeans",
+  "category": "开发工具",
+  "desc": "Java IDE",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Qt Creator",
+  "repo": "qt-creator/qt-creator",
+  "category": "开发工具",
+  "desc": "Qt开发IDE",
+  "platform": "公开汇总",
+  "mentions": "长尾：v5频次档1",
+  "note": "官网发Windows包为主，GitHub资产形态待核"
+ },
+ {
+  "name": "Go",
+  "repo": "golang/go",
+  "category": "开发工具",
+  "desc": "编程语言工具链",
+  "platform": "双平台",
+  "mentions": "偶见：v5频次档2，开发装机常客",
+  "note": "官网发Windows包为主；属工具链定位待评估"
+ },
+ {
+  "name": "Rust",
+  "repo": "rust-lang/rust",
+  "category": "开发工具",
+  "desc": "编程语言工具链",
+  "platform": "双平台",
+  "mentions": "偶见：v5频次档2，开发装机常客",
+  "note": "官网rustup分发为主；属工具链定位待评估"
+ },
+ {
+  "name": "Superfile",
+  "repo": "yorukot/superfile",
+  "category": "开发工具",
+  "desc": "终端文件管理器",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：小众开源神器清单推荐",
+  "note": "GitHub有Windows包待核，终端工具定位待评估"
+ },
+ {
+  "name": "Atuin",
+  "repo": "atuinsh/atuin",
+  "category": "开发工具",
+  "desc": "命令历史数据库/同步",
+  "platform": "公开汇总",
+  "mentions": "本轮新线索：小众开源神器清单推荐",
+  "note": "GitHub有Windows包待核，终端工具定位待评估"
+ }
+]
