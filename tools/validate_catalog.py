@@ -75,6 +75,9 @@ def main():
         for field in ("id", "name", "desc", "category", "repo", "license", "stars",
                       "starsDate", "version", "asset", "install", "icon", "homepage"):
             if field not in app or app[field] in ("", None):
+                # 官网直链款无 GitHub 仓库，repo 允许为空（须有 official 字段）
+                if field == "repo" and app.get("sourceType") == "official" and app.get("official"):
+                    continue
                 problems.append(f"缺字段 {field}")
         asset = app.get("asset", {})
         for field in ("name", "url", "size", "sha256"):
@@ -84,7 +87,17 @@ def main():
             problems.append("sha256 不是 64 位小写十六进制")
         if not isinstance(asset.get("size"), int) or asset.get("size", 0) <= 0:
             problems.append("asset.size 非正整数")
-        if not str(asset.get("url", "")).startswith("https://github.com/"):
+        url = str(asset.get("url", ""))
+        if app.get("sourceType") == "official":
+            hosts = ("download.mozilla.org", "ftp.mozilla.org", "download-installer.cdn.mozilla.net",
+                     "get.videolan.org", "download.videolan.org", "www.videolan.org")
+            if not url.startswith("https://") or url.split("/")[2] not in hosts:
+                problems.append("官网直链 asset.url 域名不在白名单")
+            off = app.get("official", {})
+            for f in ("kind", "domain", "versionProbe", "checksumSource"):
+                if not off.get(f):
+                    problems.append(f"缺 official.{f}")
+        elif not url.startswith("https://github.com/"):
             problems.append("asset.url 不是 GitHub 下载链接")
         inst = app.get("install", {})
         if inst.get("type") not in INSTALL_TYPES:

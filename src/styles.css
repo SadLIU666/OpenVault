@@ -851,6 +851,7 @@ input, select { font: inherit; }
 .tag-source { background: rgba(255, 138, 61, 0.16); color: #ffd9ae; border: 1px solid rgba(255, 170, 90, 0.45); }
 
 .tag-zh { background: rgba(120, 220, 160, 0.16); color: #b9f0cd; border: 1px solid rgba(120, 220, 160, 0.45); }
+.tag-official { background: rgba(110, 170, 255, 0.16); color: #bcd8ff; border: 1px solid rgba(120, 180, 255, 0.5); }
 
 /* ---------- v0.5.0 界面优化 ---------- */
 :root { --glass-strength: 1; }
@@ -961,3 +962,4 @@ html[data-theme="dark"] .btn-danger-outline:hover { background: rgba(255, 130, 1
 /* 浅色卡片上的来源/中文角标原为玻璃面配色，压奶油卡太淡，一并修 */
 html:not([data-theme="dark"]) .tag-source { background: rgba(255, 150, 70, 0.2); color: #8f4c0c; border-color: rgba(220, 130, 50, 0.55); }
 html:not([data-theme="dark"]) .tag-zh { background: rgba(80, 200, 130, 0.2); color: #1c6336; border-color: rgba(60, 170, 105, 0.55); }
+html:not([data-theme="dark"]) .tag-official { background: rgba(90, 150, 240, 0.18); color: #17457e; border-color: rgba(70, 130, 220, 0.55); }

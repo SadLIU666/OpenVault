@@ -115,6 +115,92 @@ pub fn looks_like_windows_x64(name: &str) -> bool {
 }
 
 
+
+/* ---------------- 官网直链通道（v0.6.1 小通道：Firefox + VLC） ----------------
+   官网源与 GitHub 源并存：catalog 条目 sourceType="official" 时，
+   下载只走官网域名白名单直连，不经 GitHub 镜像；安装前探测官网
+   最新版并取官方公布的 SHA256，校验失败拒绝执行。 */
+
+/// 官网直链允许的初始域名（重定向到官网镜像网络由哈希校验兜底）。
+pub const OFFICIAL_HOSTS: &[&str] = &[
+    "download.mozilla.org",
+    "ftp.mozilla.org",
+    "download-installer.cdn.mozilla.net",
+    "product-details.mozilla.org",
+    "get.videolan.org",
+    "download.videolan.org",
+    "www.videolan.org",
+];
+
+pub fn is_allowed_official_url(url: &str) -> bool {
+    let rest = match url.strip_prefix("https://") {
+        Some(r) => r,
+        None => return false,
+    };
+    let host = rest.split(['/', '?', '#']).next().unwrap_or("");
+    OFFICIAL_HOSTS.contains(&host)
+}
+
+/// 从 Mozilla product-details JSON 取 LATEST_FIREFOX_VERSION。
+pub fn parse_firefox_latest_version(json_text: &str) -> Option<String> {
+    let key = "\"LATEST_FIREFOX_VERSION\"";
+    let pos = json_text.find(key)? + key.len();
+    let rest = &json_text[pos..];
+    let start = rest.find('"')? + 1;
+    let end = rest[start..].find('"')? + start;
+    let v = rest[start..end].trim().to_string();
+    if v.is_empty() { None } else { Some(v) }
+}
+
+/// 从 VideoLAN 下载页 HTML 取最高 vlc-X.Y.Z 版本号。
+pub fn parse_vlc_latest_version(html: &str) -> Option<String> {
+    let mut best: Option<String> = None;
+    let bytes = html.as_bytes();
+    let mut i = 0;
+    while i + 4 < bytes.len() {
+        if &html[i..i + 4] == "vlc-" {
+            let mut j = i + 4;
+            while j < bytes.len() && (bytes[j].is_ascii_digit() || bytes[j] == b'.') {
+                j += 1;
+            }
+            let v = html[i + 4..j].trim_end_matches('.').to_string();
+            if v.matches('.').count() >= 2
+                && best.as_ref().map(|b| compare_versions(&v, b) > 0).unwrap_or(true)
+            {
+                best = Some(v);
+            }
+            i = j;
+        } else {
+            i += 1;
+        }
+    }
+    best
+}
+
+/// 从 Mozilla SHA256SUMS 文本取指定相对路径的哈希。
+pub fn parse_sha256sums(text: &str, rel_path: &str) -> Option<String> {
+    for line in text.lines() {
+        let line = line.trim();
+        if let Some((hash, path)) = line.split_once(char::is_whitespace) {
+            let path = path.trim().trim_start_matches('*');
+            if path == rel_path && hash.len() == 64 && hash.chars().all(|c| c.is_ascii_hexdigit()) {
+                return Some(hash.to_ascii_lowercase());
+            }
+        }
+    }
+    None
+}
+
+/// 从 .sha256 旁文件取哈希（形如 "<hash>  <filename>"）。
+pub fn parse_sha256_sidecar(text: &str) -> Option<String> {
+    let hash = text.split_whitespace().next()?;
+    if hash.len() == 64 && hash.chars().all(|c| c.is_ascii_hexdigit()) {
+        Some(hash.to_ascii_lowercase())
+    } else {
+        None
+    }
+}
+
 /* ---------------- 自更新（开源宝库本体）纯逻辑 ---------------- */
 
 /// 自更新只允许的仓库与资产命名模式。
@@ -1036,6 +1122,37 @@ pub fn remove_installed_record<V>(
 #[cfg(test)]
 mod tests {
     use super::*;
+
+
+    #[test]
+    fn official_whitelist() {
+        assert!(is_allowed_official_url("https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=zh-CN"));
+        assert!(is_allowed_official_url("https://ftp.mozilla.org/pub/firefox/releases/162.0.2/SHA256SUMS"));
+        assert!(is_allowed_official_url("https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe"));
+        assert!(!is_allowed_official_url("http://download.mozilla.org/x.exe"));
+        assert!(!is_allowed_official_url("https://download.mozilla.org.evil.com/x.exe"));
+        assert!(!is_allowed_official_url("https://github.com/a/b/releases/download/v1/x.exe"));
+    }
+
+    #[test]
+    fn official_version_parse() {
+        let j = r#"{"LATEST_FIREFOX_VERSION": "162.0.2", "FIREFOX_ESR": "153.9.0esr"}"#;
+        assert_eq!(parse_firefox_latest_version(j).as_deref(), Some("162.0.2"));
+        assert!(parse_firefox_latest_version("{}").is_none());
+        let html = "old vlc-2.0.10 new vlc-3.0.24-win64.exe";
+        assert_eq!(parse_vlc_latest_version(html).as_deref(), Some("3.0.24"));
+        assert!(parse_vlc_latest_version("no version").is_none());
+    }
+
+    #[test]
+    fn official_hash_parse() {
+        let sums = "abc  update/win64/zh-CN/x.mar\n6afeb09540618de84cb373eba8c1c80be3625eae8249e90169920eea703ee759  win64/zh-CN/Firefox Setup 162.0.2.exe\n";
+        assert_eq!(parse_sha256sums(sums, "win64/zh-CN/Firefox Setup 162.0.2.exe").as_deref(),
+            Some("6afeb09540618de84cb373eba8c1c80be3625eae8249e90169920eea703ee759"));
+        let sums2 = "d711e1e1fe52052748c39080c7dce63f6b7e4c315efedf1774a3f1957b782ff3  vlc-3.0.24-win64.exe\n";
+        assert_eq!(parse_sha256_sidecar(sums2).as_deref(), Some("d711e1e1fe52052748c39080c7dce63f6b7e4c315efedf1774a3f1957b782ff3"));
+        assert!(parse_sha256_sidecar("notahash file").is_none());
+    }
 
     #[test]
     fn mirror_join() {

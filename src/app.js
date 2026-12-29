@@ -13,7 +13,7 @@ const isPreview = !invoke;
 /* ---------------- 常量 ---------------- */
 
 const CATEGORIES = ["AI工具", "视频剪辑", "图片设计", "效率工具", "办公学习", "影音播放", "开发工具", "桌面美化", "开源游戏", "系统工具", "网络通讯"];
-const APP_VERSION = "0.6.0";
+const APP_VERSION = "0.6.1";
 // 目录里 category 写法未必与导航完全一致，用关键词兜底匹配
 const CATEGORY_KEYWORDS = {
   "AI工具": ["ai", "人工智能", "大模型"],
@@ -547,6 +547,7 @@ function cardHTML(app, idx) {
   const tags = ['<span class="tag">' + esc(appCategory(app)) + "</span>"];
   if (app.trending) tags.push('<span class="tag tag-trending">近期热门 ' + esc(app.trending) + "</span>");
   if (app.source) tags.push('<span class="tag tag-source">' + esc(app.source) + "</span>");
+  if (app.sourceType === "official") tags.push('<span class="tag tag-official">官网直连</span>');
   if (["原生中文", "官方中文", "社区汉化"].includes(app.zh)) {
     tags.push('<span class="tag tag-zh">中文</span>');
   }
@@ -562,7 +563,7 @@ function cardHTML(app, idx) {
     '<article class="card" data-card="' + esc(app.id) + '" style="animation-delay:' + Math.min(idx * 35, 420) + 'ms" tabindex="0" role="button" aria-label="' + esc(app.name) + ' 详情">' +
       '<div class="card-top">' + iconHTML(app) +
         "<div><div class=\"card-name\">" + esc(app.name) + "</div>" +
-        '<div class="card-stars"><span class="star">★</span> ' + fmtStars(app.stars) +
+        '<div class="card-stars">' + (app.sourceType === "official" ? "官网直连 · 官方源" : '<span class="star">★</span> ' + fmtStars(app.stars)) +
         (hasUpdate(app.id) ? '<span class="update-dot" title="有新版本"></span>' : "") + "</div></div>" +
       '<button type="button" class="fav-btn' + (favorites.has(app.id) ? " on" : "") +
       '" data-action="favorite" data-id="' + esc(app.id) + '" aria-label="收藏">' +
@@ -845,10 +846,11 @@ function renderDrawer() {
   $("#drawerBody").innerHTML =
     '<div class="drawer-top"><div class="detail-head" style="margin:0">' + iconHTML(app, "large") +
       "<div><div class=\"detail-name\">" + esc(app.name) + "</div>" +
-      '<div class="detail-stars"><span class="star">★</span> ' + fmtStars(app.stars) +
-      (app.starsDate ? " · 星标数据 " + esc(fmtDate(app.starsDate)) : "") +
+      '<div class="detail-stars">' + (app.sourceType === "official" ? "官网直连 · 官方源" : '<span class="star">★</span> ' + fmtStars(app.stars)) +
+      (app.sourceType !== "official" && app.starsDate ? " · 星标数据 " + esc(fmtDate(app.starsDate)) : "") +
       (app.trending ? " · 近期热门 " + esc(app.trending) : "") +
       (app.source ? " · " + esc(app.source) : "") +
+      (app.sourceType === "official" ? " · 官网直连" : "") +
       (app.zh ? " · 界面语言 " + esc(app.zh) : "") + "</div></div></div>" +
       '<button class="icon-btn" type="button" data-drawer-action="close" aria-label="关闭详情">' +
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>' +
@@ -867,7 +869,10 @@ function renderDrawer() {
         : infoCell("安装类型", typeInfo.label)) +
     "</div>" +
     '<div class="drawer-section"><div class="drawer-section-title">安装方式</div>' +
-      '<div class="install-type-note"><b>' + esc(typeInfo.label) + "</b>　" + esc(typeInfo.note.replace(/^[^：]+：/, "")) + "</div></div>" +
+      '<div class="install-type-note"><b>' + esc(typeInfo.label) + "</b>　" + esc(typeInfo.note.replace(/^[^：]+：/, "")) + "</div>" +
+      (app.sourceType === "official"
+        ? '<p class="setting-hint">官网直连下载（不经 GitHub 镜像），安装前自动探测官网最新版并用官方公布的 SHA256 校验，校验不一致拒绝执行。</p>'
+        : "") + "</div>" +
     '<div class="drawer-section"><div class="drawer-section-title">安装目录</div>' +
       '<div class="dir-row"><input class="text-input" id="drawerDirInput" type="text" spellcheck="false" value="' + esc(dirValue) + '">' +
       '<button class="btn btn-ghost" type="button" data-drawer-action="pick-dir">选择…</button></div>' +

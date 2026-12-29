@@ -2,7 +2,9 @@ mod core;
 
 use core::{
     choose_uninstall_plan, compare_versions, decide_update, derive_install_root,
-    display_name_score, mirror_url, normalize_product_code, normalize_win_path, notes_summary,
+    display_name_score, is_allowed_official_url, mirror_url, normalize_product_code,
+    normalize_win_path, notes_summary, parse_firefox_latest_version, parse_sha256_sidecar,
+    parse_sha256sums, parse_vlc_latest_version,
     parse_self_release, process_image_running, remove_installed_record, restart_helper_script,
     safe_zip_entry, shortcut_file_name, silent_install_args, sort_uninstaller_candidates,
     split_args, synthesize_release_from_tag, tag_from_release_url,
@@ -203,6 +205,10 @@ async fn candidate_urls(client: &reqwest::Client, settings: &Settings, original:
 /// strict=true 时只用手动所选线路（自更新手动/官方模式），失败不自动换线，
 /// 由 UI 提示一键切自动重试；strict=false 为原有行为（手动优先、失败切换、官方兜底）。
 async fn candidate_urls_ex(client: &reqwest::Client, settings: &Settings, original: &str, strict: bool) -> Vec<(String, String)> {
+    // 官网直链通道：只走官网域名白名单直连，不经 GitHub 镜像、不测速
+    if is_allowed_official_url(original) {
+        return vec![("官网直连".to_string(), original.to_string())];
+    }
     let mut order: Vec<(&str, &str)> = Vec::new();
     if settings.mirror_mode == "manual" {
         if let Some(m) = MIRRORS.iter().find(|(n, _)| *n == settings.mirror) {
@@ -306,7 +312,8 @@ async fn download_with_fallback_event_ex(
 ) -> Result<String, String> {
     let client = http_client();
     emit_progress_event(app, event, id, "测速选线", 0.0, 0, total_expected, 0,
-        if strict { "正在连接所选更新线路…" } else { "正在测速选择镜像线路…" });
+        if is_allowed_official_url(original_url) { "正在连接官网直连（不经镜像）…" }
+        else if strict { "正在连接所选更新线路…" } else { "正在测速选择镜像线路…" });
     let candidates = candidate_urls_ex(&client, settings, original_url, strict).await;
     let part = dest.with_extension("part");
     let mut last_err = String::new();
@@ -499,6 +506,78 @@ fn now_string() -> String {
     format!("{}", secs)
 }
 
+
+/* ---------------- 官网直链通道（Firefox + VLC 先行） ---------------- */
+
+struct OfficialAsset {
+    version: String,
+    url: String,
+    name: String,
+    sha256: String,
+}
+
+async fn fetch_text(client: &reqwest::Client, url: &str) -> Result<String, String> {
+    if !is_allowed_official_url(url) {
+        return Err(format!("官网域名不在白名单: {}", url));
+    }
+    let resp = client.get(url).timeout(Duration::from_secs(20)).send().await
+        .map_err(|e| e.to_string())?;
+    if !resp.status().is_success() {
+        return Err(format!("HTTP {}", resp.status().as_u16()));
+    }
+    resp.text().await.map_err(|e| e.to_string())
+}
+
+/// 探测官网最新版并取官方公布 SHA256。探测失败如实报错，
+/// 不拿目录里的旧版配方冒充新版安装。
+async fn resolve_official_asset(meta: &serde_json::Value) -> Result<OfficialAsset, String> {
+    let client = http_client();
+    let kind = meta["official"]["kind"].as_str().unwrap_or("");
+    match kind {
+        "firefox" => {
+            let json = fetch_text(&client, "https://product-details.mozilla.org/1.0/firefox_versions.json").await
+                .map_err(|e| format!("Firefox 官网版本探测失败（{}），未安装旧版冒充新版", e))?;
+            let version = parse_firefox_latest_version(&json)
+                .ok_or("Firefox 官网版本探测失败（无法解析版本号），未安装旧版冒充新版")?;
+            let sums_url = format!("https://ftp.mozilla.org/pub/firefox/releases/{}/SHA256SUMS", version);
+            let sums = fetch_text(&client, &sums_url).await
+                .map_err(|e| format!("Firefox 官方校验和获取失败（{}），拒绝无校验安装", e))?;
+            let rel = format!("win64/zh-CN/Firefox Setup {}.exe", version);
+            let sha256 = parse_sha256sums(&sums, &rel)
+                .ok_or("Firefox 官方 SHA256SUMS 中未找到简体中文 x64 安装包哈希，拒绝无校验安装")?;
+            Ok(OfficialAsset {
+                url: format!("https://ftp.mozilla.org/pub/firefox/releases/{}/win64/zh-CN/Firefox%20Setup%20{}.exe", version, version),
+                name: format!("Firefox Setup {}.exe", version),
+                version,
+                sha256,
+            })
+        }
+        "vlc" => {
+            let html = fetch_text(&client, "https://www.videolan.org/vlc/download-windows.html").await
+                .map_err(|e| format!("VLC 官网版本探测失败（{}），未安装旧版冒充新版", e))?;
+            let version = parse_vlc_latest_version(&html)
+                .ok_or("VLC 官网版本探测失败（无法解析版本号），未安装旧版冒充新版")?;
+            let name = format!("vlc-{}-win64.exe", version);
+            let hash_url = format!("https://get.videolan.org/vlc/{}/win64/{}.sha256", version, name);
+            let sidecar = fetch_text(&client, &hash_url).await
+                .map_err(|e| format!("VLC 官方校验和获取失败（{}），拒绝无校验安装", e))?;
+            let sha256 = parse_sha256_sidecar(&sidecar)
+                .ok_or("VLC 官方 .sha256 文件无法解析，拒绝无校验安装")?;
+            Ok(OfficialAsset {
+                url: format!("https://get.videolan.org/vlc/{}/win64/{}", version, name),
+                name,
+                version,
+                sha256,
+            })
+        }
+        _ => Err("未知官网源类型".into()),
+    }
+}
+
+async fn probe_official_version(meta: &serde_json::Value) -> Result<String, String> {
+    Ok(resolve_official_asset(meta).await?.version)
+}
+
 #[tauri::command]
 async fn install_app(app: AppHandle, state: State<'_, Shared>, id: String, dir: String) -> Result<serde_json::Value, String> {
     let meta = find_app(&id).ok_or("目录中找不到该软件")?;
@@ -541,10 +620,38 @@ async fn install_inner(
     cancel: Arc<AtomicBool>,
 ) -> Result<InstalledApp, String> {
     let asset = &meta["asset"];
-    let url = asset["url"].as_str().ok_or("资产地址缺失")?;
-    let asset_name = asset["name"].as_str().unwrap_or("package.bin");
-    let size = asset["size"].as_u64().unwrap_or(0);
-    let expect_sha = asset["sha256"].as_str().unwrap_or("").to_ascii_lowercase();
+    // 官网直链款：安装前探测官网最新版+官方哈希，动态解析资产；
+    // 目录里的版本/哈希只是快照，探测失败如实报错不装旧版冒充新版。
+    let official = if meta["sourceType"].as_str() == Some("official") {
+        emit_progress(app, id, "测速选线", 0.0, 0, 0, 0, "正在探测官网最新版…");
+        Some(resolve_official_asset(meta).await?)
+    } else {
+        None
+    };
+    let url_owned;
+    let name_owned;
+    let sha_owned;
+    let version_owned;
+    let (url, asset_name, size, expect_sha, record_version) = match &official {
+        Some(o) => {
+            url_owned = o.url.clone();
+            name_owned = o.name.clone();
+            sha_owned = o.sha256.clone();
+            version_owned = o.version.clone();
+            // 动态版本大小未知，下载时以 Content-Length 为准；与目录快照同版时用快照大小
+            let size = if o.version == meta["version"].as_str().unwrap_or("") {
+                asset["size"].as_u64().unwrap_or(0)
+            } else { 0 };
+            (url_owned.as_str(), name_owned.as_str(), size, sha_owned.clone(), version_owned.as_str())
+        }
+        None => (
+            asset["url"].as_str().ok_or("资产地址缺失")?,
+            asset["name"].as_str().unwrap_or("package.bin"),
+            asset["size"].as_u64().unwrap_or(0),
+            asset["sha256"].as_str().unwrap_or("").to_ascii_lowercase(),
+            meta["version"].as_str().unwrap_or(""),
+        ),
+    };
     let install = &meta["install"];
     let install_type = install["type"].as_str().unwrap_or("wizard").to_string();
     let exe_name = install["exe"].as_str().unwrap_or("").to_string();
@@ -614,7 +721,7 @@ async fn install_inner(
                 let _ = &pkg;
             }
             return Ok(InstalledApp {
-                version: meta["version"].as_str().unwrap_or("").into(),
+                version: record_version.into(),
                 dir: dir.into(),
                 exe_path: find_exe(&target_dir, &exe_name).map(|p| p.display().to_string()).unwrap_or_default(),
                 installed_at: now_string(),
@@ -637,7 +744,7 @@ async fn install_inner(
         create_shortcut(exe, meta["name"].as_str().unwrap_or(id));
     }
     Ok(InstalledApp {
-        version: meta["version"].as_str().unwrap_or("").into(),
+        version: record_version.into(),
         dir: dir.into(),
         exe_path: exe_path.map(|p| p.display().to_string()).unwrap_or_default(),
         installed_at: now_string(),
@@ -1286,6 +1393,17 @@ async fn check_updates(state: State<'_, Shared>) -> Result<serde_json::Value, St
     let mut out = Vec::new();
     for (id, cur) in installed {
         let meta = find_app(&id);
+        // 官网直链款：探测官网最新版比较，不走 GitHub API
+        if meta.as_ref().map(|m| m["sourceType"].as_str() == Some("official")).unwrap_or(false) {
+            match probe_official_version(meta.as_ref().unwrap()).await {
+                Ok(latest) => {
+                    let has = compare_versions(&latest, &cur) > 0;
+                    out.push(serde_json::json!({"id":id,"latestVersion":latest,"hasUpdate":has,"error":""}));
+                }
+                Err(e) => out.push(serde_json::json!({"id":id,"latestVersion":cur,"hasUpdate":false,"error":e})),
+            }
+            continue;
+        }
         let repo = meta.as_ref().and_then(|m| m["repo"].as_str()).unwrap_or("").to_string();
         if repo.is_empty() {
             out.push(serde_json::json!({"id":id,"latestVersion":cur,"hasUpdate":false,"error":"无仓库信息"}));

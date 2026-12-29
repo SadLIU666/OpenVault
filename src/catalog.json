@@ -20567,6 +20567,77 @@
    },
    "icon": "icons/atelier.png",
    "homepage": "https://github.com/polichdev/Atelier"
+  },
+  {
+   "id": "firefox",
+   "name": "Firefox 火狐浏览器",
+   "desc": "Mozilla 开源浏览器，简体中文完整安装包，官网直连下载",
+   "category": "网络通讯",
+   "repo": "",
+   "license": "MPL-2.0",
+   "stars": 0,
+   "starsDate": "2026-12-29",
+   "version": "162.0.2",
+   "asset": {
+    "name": "Firefox Setup 162.0.2.exe",
+    "url": "https://ftp.mozilla.org/pub/firefox/releases/162.0.2/win64/zh-CN/Firefox%20Setup%20162.0.2.exe",
+    "size": 97485864,
+    "sha256": "6afeb09540618de84cb373eba8c1c80be3625eae8249e90169920eea703ee759"
+   },
+   "install": {
+    "type": "exe-silent",
+    "args": "/S /InstallDirectoryPath=\"{dir}\"",
+    "exe": "firefox.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/firefox.png",
+   "homepage": "https://www.mozilla.org/zh-CN/firefox/",
+   "source": "抖音/B站推荐",
+   "zh": "官方中文",
+   "sourceType": "official",
+   "official": {
+    "kind": "firefox",
+    "domain": "ftp.mozilla.org",
+    "versionProbe": "https://product-details.mozilla.org/1.0/firefox_versions.json",
+    "checksumSource": "Mozilla 官方 SHA256SUMS",
+    "latestUrl": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=zh-CN",
+    "uninstall": "安装目录\\uninstall\\helper.exe /S"
+   }
+  },
+  {
+   "id": "vlc",
+   "name": "VLC 媒体播放器",
+   "desc": "万能开源播放器，几乎什么格式都能播，官网直连下载",
+   "category": "影音播放",
+   "repo": "",
+   "license": "GPL-2.0",
+   "stars": 0,
+   "starsDate": "2026-12-29",
+   "version": "3.0.24",
+   "asset": {
+    "name": "vlc-3.0.24-win64.exe",
+    "url": "https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
+    "size": 46269360,
+    "sha256": "d711e1e1fe52052748c39080c7dce63f6b7e4c315efedf1774a3f1957b782ff3"
+   },
+   "install": {
+    "type": "exe-silent",
+    "args": "/S /D={dir}",
+    "exe": "vlc.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/vlc.png",
+   "homepage": "https://www.videolan.org/vlc/",
+   "source": "抖音/B站推荐",
+   "zh": "官方中文",
+   "sourceType": "official",
+   "official": {
+    "kind": "vlc",
+    "domain": "get.videolan.org",
+    "versionProbe": "https://www.videolan.org/vlc/download-windows.html",
+    "checksumSource": "VideoLAN 官方 .sha256 旁文件",
+    "uninstall": "安装目录\\uninstall.exe /S"
+   }
   }
  ]
 }
