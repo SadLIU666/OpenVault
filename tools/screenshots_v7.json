@@ -1,0 +1,502 @@
+{
+ "opencode": {
+  "screenshot": "https://raw.githubusercontent.com/anomalyco/opencode/HEAD/services/site/public/v1/docs/assets/lander/screenshot.png",
+  "source": "README真截图",
+  "note": "README真截图；alt「OpenCode Terminal UI」（1824x1488，约459KB，已验证200）"
+ },
+ "orca": {
+  "screenshot": "https://raw.githubusercontent.com/stablyai/orca/HEAD/docs/assets/readme-features/chat-or-terminal.webp",
+  "source": "README真截图",
+  "note": "README真截图；章节「Chat or Terminal」（800x500，约123KB，已验证200）"
+ },
+ "yt-dlp": {
+  "screenshot": null,
+  "source": "无",
+  "note": "纯CLI，README只有banner.svg+徽章，无界面图"
+ },
+ "ollama": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README只有logo，官网为插画，无真界面图"
+ },
+ "cc-switch": {
+  "screenshot": "https://raw.githubusercontent.com/farion1231/cc-switch/HEAD/assets/release-notes/v4.0.0/main-en.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Screenshots」，alt「Main interface: sidebar, Direct / Routing / Aggreg」（2144x1422，约393KB，已验证200）"
+ },
+ "scrcpy": {
+  "screenshot": "https://raw.githubusercontent.com/Genymobile/scrcpy/HEAD/assets/screenshot-debian-600.jpg",
+  "source": "README真截图",
+  "note": "手机镜像真截图，尺寸偏小427x600；章节「scrcpy (v5.2)」，alt「screenshot」（427x600，约43KB，已验证200）"
+ },
+ "moneyprinterturbo": {
+  "screenshot": "https://raw.githubusercontent.com/harry0703/MoneyPrinterTurbo/HEAD/docs/webui.jpg",
+  "source": "README真截图",
+  "note": "README「界面预览」WebUI截图（同页MangoDisk/视频封面已排除）（2300x1982，约191KB，已验证200）"
+ },
+ "powertoys": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README hero为工具图标拼贴，非界面截图"
+ },
+ "codex": {
+  "screenshot": "https://raw.githubusercontent.com/openai/codex/main/.github/codex-cli-splash.png",
+  "source": "README真截图",
+  "note": "CLI splash图，含真终端界面；alt「Codex CLI splash [w=80]」（1898x1190，约356KB，已验证200）"
+ },
+ "rustdesk": {
+  "screenshot": "https://github.com/rustdesk/rustdesk/assets/28412477/db82d4e7-c4bc-4823-8e6f-6af7eadf7651",
+  "source": "README真截图",
+  "note": "README真截图；章节「Screenshots」，alt「Connection Manager」（930x605，约260KB，已验证200）"
+ },
+ "pi": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README吉祥物图，官网hero为多窗拼贴，无单张真界面图"
+ },
+ "godot": {
+  "screenshot": "https://raw.githubusercontent.com/godotengine/godot-design/master/screenshots/editor_tps_demo_1920x1080.jpg",
+  "source": "README真截图",
+  "note": "README真截图；章节「Free, open source and community-driven」，alt「Screenshot of a 3D scene in the Godot Engine edito」（1920x1080，约575KB，已验证200）"
+ },
+ "t3code": {
+  "screenshot": "https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/.github/readme/hero.webp",
+  "source": "README真截图",
+  "note": "hero图，桌面+手机真界面同框；alt「T3 Code on desktop with a finished Claude thread, 」（2000x1367，约142KB，已验证200）"
+ },
+ "open-design": {
+  "screenshot": "https://raw.githubusercontent.com/nexu-io/open-design/HEAD/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Core pages」，alt「OpenDesign Home page with the prototype composer a」（3012x1896，约477KB，已验证200）"
+ },
+ "deno": {
+  "screenshot": null,
+  "source": "无",
+  "note": "纯CLI运行时，README只有logo+徽章"
+ },
+ "localsend": {
+  "screenshot": "https://localsend.org/img/screenshot-pc.webp",
+  "source": "README真截图",
+  "note": "官网PC截图，界面在笔记本框内；章节「Screenshots」，alt「PC screenshot」（2000x1182，约54KB，已验证200）"
+ },
+ "windows-terminal": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README只有品牌/logo图，无终端界面图"
+ },
+ "neovim": {
+  "screenshot": "https://neovim.io/images/showcase/telescope_helptags.png",
+  "source": "官网截图",
+  "note": "官网/screenshots/ TUI+telescope界面（1316x881，约131KB，已验证200）"
+ },
+ "stirling-pdf": {
+  "screenshot": "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/HEAD/docs/images/home-light.png",
+  "source": "README真截图",
+  "note": "README真截图；alt「Stirling PDF - Dashboard」（3200x1800，约223KB，已验证200）"
+ },
+ "zed": {
+  "screenshot": "https://raw.githubusercontent.com/zed-industries/zed/HEAD/assets/readme/screenshot.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Zed」，alt「Zed screenshot」（3456x2168，约1213KB，已验证200）"
+ },
+ "bun": {
+  "screenshot": null,
+  "source": "无",
+  "note": "纯CLI运行时，README只有吉祥物logo+徽章"
+ },
+ "omniroute": {
+  "screenshot": "https://raw.githubusercontent.com/cheaper-inference/OmniRoute/HEAD/docs/screenshots/MainOmniRoute.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「OmniRoute — The Free AI Gateway」，alt「OmniRoute Dashboard [w=820]」（3280x2166，约167KB，已验证200）"
+ },
+ "openhands": {
+  "screenshot": "https://assets.openhands.dev/screenshot/automation-preview.png",
+  "source": "README真截图",
+  "note": "README真截图；alt「Agent Canvas automation preview [w=100]」（3840x2160，约400KB，已验证200）"
+ },
+ "worldmonitor": {
+  "screenshot": "https://raw.githubusercontent.com/koala73/worldmonitor/HEAD/docs/images/worldmonitor-7-mar-2026.jpg",
+  "source": "README真截图",
+  "note": "README真截图；章节「World Monitor」，alt「World Monitor Dashboard」（2940x1912，约326KB，已验证200）"
+ },
+ "ragflow": {
+  "screenshot": "https://raw.githubusercontent.com/infiniflow/ragflow-docs/refs/heads/image/image/chunking.gif",
+  "source": "README真截图",
+  "note": "chunking演示动图约2.9MB，建议截帧转存；章节「🎮 Get Started」，alt「Chunking demonstration [w=1200]」（2257x1853，约2915KB，已验证200）"
+ },
+ "uv": {
+  "screenshot": null,
+  "source": "无",
+  "note": "纯CLI，README只有基准柱状图"
+ },
+ "syncthing": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README只有logo，官网首页无界面截图"
+ },
+ "rtk": {
+  "screenshot": "https://raw.githubusercontent.com/rtk-ai/rtk/HEAD/.github/assets/before-after.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Out of the box: the bash compressor」，alt「cargo test on a 48-test crate: 71 lines of raw out」（2560x1120，约601KB，已验证200）"
+ },
+ "lobechat": {
+  "screenshot": "https://hub-apac-1.lobeobjects.space/blog/assets/ed6fc1ef1e21e4add545c1e83c32fcb4.webp",
+  "source": "README真截图",
+  "note": "博客配图含左侧文案，右侧为真界面；官网402无法取图；章节「`Day 1` Welcome to the team」，alt「Before it starts, it reads up」（1968x1042，约81KB，已验证200）"
+ },
+ "photocraft": {
+  "screenshot": "https://raw.githubusercontent.com/storytold/photocraft/HEAD/docs/images/photocraft-demo.jpg",
+  "source": "README真截图",
+  "note": "README真截图；alt「PhotoCraft editing Hokusai [w=100]」（2400x1500，约1052KB，已验证200）"
+ },
+ "fzf": {
+  "screenshot": "https://raw.githubusercontent.com/junegunn/i/master/fzf-0.77.0.png",
+  "source": "README真截图",
+  "note": "README真截图（3840x2160，约384KB，已验证200）"
+ },
+ "lazygit": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README只有logo、视频封面、赞助商头像，无界面图"
+ },
+ "affine": {
+  "screenshot": "https://affine.pro/overview/Write-1440.webp",
+  "source": "官网截图",
+  "note": "官网文档编辑器界面（README动图5-9MB弃用）（1440x1000，约58KB，已验证200）"
+ },
+ "ventoy": {
+  "screenshot": "https://www.ventoy.net/static/img/screen/screen_uefi.png",
+  "source": "README真截图",
+  "note": "UEFI启动菜单真截图（alt误写avatar）；章节「Features」，alt「avatar」（1012x724，约203KB，已验证200）"
+ },
+ "obs-studio": {
+  "screenshot": "https://obsproject.com/assets/images/features-new/hero_32_1_1.png",
+  "source": "官网截图",
+  "note": "官网OBS主界面（README.rst只有徽章）（1485x1181，约208KB，已验证200）"
+ },
+ "appflowy": {
+  "screenshot": "https://github.com/user-attachments/assets/1c12d629-40a0-4f35-9451-97498cf31a25",
+  "source": "README真截图",
+  "note": "README真截图；alt「AppFlowy Kanban Board for To-dos [w=1040]」（2560x1532，约395KB，已验证200）"
+ },
+ "caddy": {
+  "screenshot": null,
+  "source": "无",
+  "note": "CLI服务器，README只有logo/证书图"
+ },
+ "daily-stock-analysis": {
+  "screenshot": "https://raw.githubusercontent.com/ZhuLinsen/daily_stock_analysis/HEAD/docs/assets/readme_workspace_preview.gif",
+  "source": "README真截图",
+  "note": "工作台预览动图640x320偏小；章节「🖥️ 产品预览」，alt「DSA Web 工作台演示 [w=640]」（640x320，约759KB，已验证200）"
+ },
+ "gpt4all": {
+  "screenshot": "https://www.nomic.ai/images/gpt4all.png",
+  "source": "官网截图",
+  "note": "官网GPT4All桌面应用界面（README只有系统图标）（1483x849，约47KB，已验证200）"
+ },
+ "hindsight": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README为架构/流程示意图，无产品界面图"
+ },
+ "tabby": {
+  "screenshot": "https://raw.githubusercontent.com/Eugeny/tabby/HEAD/docs/readme-terminal.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Terminal features」（2724x1810，约727KB，已验证200）"
+ },
+ "strata": {
+  "screenshot": "https://raw.githubusercontent.com/Niko1221/Strata/HEAD/docs/media/app-chat.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Desktop app」，alt「Strata desktop app with a chat and live code previ」（3200x1910，约302KB，已验证200）"
+ },
+ "freellmapi": {
+  "screenshot": "https://raw.githubusercontent.com/tashfeenahmed/freellmapi/HEAD/repo-assets/desktop.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Desktop app」，alt「FreeLLMAPI desktop app」（1600x888，约739KB，已验证200）"
+ },
+ "anythingllm": {
+  "screenshot": "https://anythingllm.com/images/home/documentchat-poster.webp",
+  "source": "官网截图",
+  "note": "官网视频海报帧（README动图31MB过大弃用）（1852x1080，约29KB，已验证200）"
+ },
+ "deeptutor": {
+  "screenshot": "https://raw.githubusercontent.com/HKUDS/DeepTutor/HEAD/assets/figs/web-dev/overview.png",
+  "source": "README真截图",
+  "note": "README真截图；alt「DeepTutor Home and workspace navigation [w=900]」（2940x1800，约328KB，已验证200）"
+ },
+ "alacritty": {
+  "screenshot": "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/promo/alacritty-readme.png",
+  "source": "README真截图",
+  "note": "README真截图；alt「Alacritty - A fast, cross-platform, OpenGL termina」（1172x631，约128KB，已验证200）"
+ },
+ "marktext": {
+  "screenshot": "https://raw.githubusercontent.com/marktext/marktext/HEAD/docs/assets/marktext.png?raw=true",
+  "source": "README真截图",
+  "note": "README真截图；章节「Screenshot」（2440x1598，约630KB，已验证200）"
+ },
+ "memos": {
+  "screenshot": "https://raw.githubusercontent.com/usememos/.github/refs/heads/main/assets/previews/timeline-light.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Simple note-taking for your everyday thoughts.」，alt「The Memos timeline with a memo composer and recent」（1448x1086，约377KB，已验证200）"
+ },
+ "drawio": {
+  "screenshot": "https://www.drawio.com/img/home/editor-classic-aws.png",
+  "source": "官网截图",
+  "note": "官网编辑器Classic主题界面（README无图）（2400x1156，约270KB，已验证200）"
+ },
+ "open-code-review": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README为highlights/benchmark宣传图，官网JS渲染无静态图"
+ },
+ "rclone": {
+  "screenshot": null,
+  "source": "无",
+  "note": "纯CLI，README只有logo+徽章"
+ },
+ "cliproxyapi": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README图片全为赞助商广告图，文档站JS渲染无静态图"
+ },
+ "motrix": {
+  "screenshot": "https://raw.githubusercontent.com/agalwood/Motrix/HEAD/screenshots/motrix-dashboard-en-light.webp",
+  "source": "README真截图",
+  "note": "README真截图；章节「Dashboard」，alt「Motrix Dashboard」（1828x1344，约97KB，已验证200）"
+ },
+ "goose": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README只有徽章，官网只有logo横幅"
+ },
+ "typst": {
+  "screenshot": "https://typst.app/assets/videos/app-2x.webp",
+  "source": "官网截图",
+  "note": "官网编辑器视频海报帧（优于README代码/排版对照图）（1300x800，约97KB，已验证200）"
+ },
+ "colibri": {
+  "screenshot": "https://raw.githubusercontent.com/JustVugg/colibri/HEAD/docs/media/desktop/desktop-chat.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Desktop app」，alt「the colibri window: a question, the reasoning fold」（1618x1072，约69KB，已验证200）"
+ },
+ "joplin": {
+  "screenshot": "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png",
+  "source": "README真截图",
+  "note": "桌面+手机设备框合成图，界面为真（1205x734，约602KB，已验证200）"
+ },
+ "lx-music-desktop": {
+  "screenshot": "https://raw.githubusercontent.com/lyswhut/lx-music-desktop/HEAD/doc/images/app.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「用户界面」，alt「lx-music desktop UI [w=100]」（1114x718，约487KB，已验证200）"
+ },
+ "herdr": {
+  "screenshot": "https://herdr.dev/showcase/herdrdev-herdr-layout-examples-chat-b8aba509-tile.webp",
+  "source": "官网截图",
+  "note": "官网showcase布局界面（README只有logo徽章）（960x600，约38KB，已验证200）"
+ },
+ "powershell": {
+  "screenshot": null,
+  "source": "无",
+  "note": "纯CLI，README只有logo"
+ },
+ "craft-anything": {
+  "screenshot": "https://raw.githubusercontent.com/storytold/craft-anything/HEAD/docs/images/make.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「How it works」，alt「The Make screen: pick a website, an app or a game 」（2160x1500，约322KB，已验证200）"
+ },
+ "imhex": {
+  "screenshot": "https://github.com/user-attachments/assets/902a7c4c-410d-490f-999e-14c856fec027",
+  "source": "README真截图",
+  "note": "README真截图；章节「Screenshots」，alt「Hex editor, patterns and data information」（1830x1121，约356KB，已验证200）"
+ },
+ "upscayl": {
+  "screenshot": "https://upscayl.org/home/desktop-screenshot-2.webp",
+  "source": "官网截图",
+  "note": "官网Desktop Screenshot（README只有横幅/下载按钮）（1200x874，约62KB，已验证200）"
+ },
+ "cherry-studio": {
+  "screenshot": "https://raw.githubusercontent.com/CherryHQ/cherry-studio/HEAD/.github/images/readme/agent-light-en.webp",
+  "source": "README真截图",
+  "note": "README真截图；章节「🌠 Screenshots」，alt「Cherry Studio agent workspace creating a presentat」（2208x1444，约309KB，已验证200）"
+ },
+ "chatgpt-desktop": {
+  "screenshot": "https://raw.githubusercontent.com/lencx/ChatGPT/HEAD/docs/static/chatgpt-v2.gif",
+  "source": "README真截图",
+  "note": "演示动图，首帧即真界面（960x732，约376KB，已验证200）"
+ },
+ "dive": {
+  "screenshot": "https://raw.githubusercontent.com/wagoodman/dive/HEAD/.data/demo-ci.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「for example」，alt「Image」（1280x763，约177KB，已验证200）"
+ },
+ "lazydocker": {
+  "screenshot": "https://raw.githubusercontent.com/jesseduffield/lazydocker/HEAD/docs/resources/demo3.gif",
+  "source": "README真截图",
+  "note": "demo动图约5.3MB（README相对路径已修正为docs/resources/），建议截帧转存（1706x960，约5319KB，已验证200）"
+ },
+ "magpie-agent": {
+  "screenshot": "https://raw.githubusercontent.com/yetone/magpie/HEAD/site/public/img/agents-light.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Your plans. Your data. Any agent.」，alt「magpie [w=900]」（2080x1256，约211KB，已验证200）"
+ },
+ "dbeaver": {
+  "screenshot": "https://dbeaver.io/product/dbeaver-sql-editor.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「DBeaver」，alt「[w=400]」（2648x1734，约367KB，已验证200）"
+ },
+ "airi": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README只有banner.avif，官网JS渲染只有og图"
+ },
+ "jadx": {
+  "screenshot": "https://user-images.githubusercontent.com/118523/142730720-839f017e-38db-423e-b53f-39f5f0a0316f.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「JADX」，alt「jadx-gui screenshot [w=700]」（1029x667，约95KB，已验证200）"
+ },
+ "ruff": {
+  "screenshot": null,
+  "source": "无",
+  "note": "纯CLI，README只有基准图+logo"
+ },
+ "spotube-2": {
+  "screenshot": "https://raw.githubusercontent.com/team-spotube/spotube/HEAD/assets/feature-graphics/readme-hero.png",
+  "source": "README真截图",
+  "note": "feature-graphic宣传合成图，桌面真界面为主体；alt「Spotube Desktop」（2490x1842，约569KB，已验证200）"
+ },
+ "spotube": {
+  "screenshot": "https://raw.githubusercontent.com/KRTirtho/spotube/HEAD/assets/feature-graphics/readme-hero.png",
+  "source": "README真截图",
+  "note": "feature-graphic宣传合成图，桌面真界面为主体；alt「Spotube Desktop」（2490x1842，约569KB，已验证200）"
+ },
+ "localai": {
+  "screenshot": "https://localai.io/media/launcher-home-light.webp",
+  "source": "官网截图",
+  "note": "官网Launcher主界面（README只有赞助商/吉祥物hero）（1400x900，约57KB，已验证200）"
+ },
+ "x64dbg": {
+  "screenshot": "https://raw.githubusercontent.com/x64dbg/x64dbg/HEAD/.github/screenshots/cpu-light.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Screenshots」，alt「main interface (light)」（1226x753，约51KB，已验证200）"
+ },
+ "umi-ocr": {
+  "screenshot": "https://tupian.li/images/2023/11/19/65599097aba8e.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「截图OCR」，alt「2-截图-1.png」（1780x860，约385KB，已验证200）"
+ },
+ "bruno": {
+  "screenshot": "https://raw.githubusercontent.com/usebruno/bruno/HEAD/assets/images/landing-2-dark.png",
+  "source": "README真截图",
+  "note": "landing图真界面；章节「Bruno - Opensource IDE for exploring and testing APIs.」，alt「bruno」（1552x1012，约346KB，已验证200）"
+ },
+ "nvm-windows": {
+  "screenshot": null,
+  "source": "无",
+  "note": "纯CLI，README只有头像+徽章"
+ },
+ "siyuan": {
+  "screenshot": "https://b3log.org/siyuan/static/feature0.png",
+  "source": "README真截图",
+  "note": "桌面+手机同框真界面；章节「💡 Introduction」，alt「This week’s reading plan in SiYuan on desktop and 」（1920x1116，约1045KB，已验证200）"
+ },
+ "text-generation-webui": {
+  "screenshot": "https://raw.githubusercontent.com/oobabooga/screenshots/refs/heads/main/CHAT-4.8.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「TextGen」，alt「Chat mode」（1686x998，约92KB，已验证200）"
+ },
+ "traffic-monitor": {
+  "screenshot": "https://raw.githubusercontent.com/zhongyang219/TrafficMonitor/HEAD/Screenshots/main.png",
+  "source": "README真截图",
+  "note": "截图区主窗口图，尺寸偏小328x449；章节「截图」（328x449，约20KB，已验证200）"
+ },
+ "helix": {
+  "screenshot": "https://raw.githubusercontent.com/helix-editor/helix/HEAD/screenshot.png",
+  "source": "README真截图",
+  "note": "README真截图；alt「Screenshot」（2023x1530，约358KB，已验证200）"
+ },
+ "pandoc": {
+  "screenshot": null,
+  "source": "无",
+  "note": "纯CLI，README只有徽章"
+ },
+ "jan": {
+  "screenshot": "https://www.jan.ai/_next/static/media/app-jan.fe40673b.png",
+  "source": "官网截图",
+  "note": "官网Jan App Interface（README只有横幅）（1370x834，约137KB，已验证200）"
+ },
+ "zen-browser": {
+  "screenshot": "https://zen-browser.app/media/split-views/poster.webp",
+  "source": "官网截图",
+  "note": "官网功能视频海报帧，浏览器侧栏+页面真界面（1280x859，约46KB，已验证200）"
+ },
+ "logseq": {
+  "screenshot": "https://user-images.githubusercontent.com/25513724/221387376-4dc419c2-0d0a-460c-a920-2d211e78b456.gif",
+  "source": "README真截图",
+  "note": "demo动图，首帧即真界面；章节「🤔 Why Logseq?」，alt「logseq-demo」（1442x818，约246KB，已验证200）"
+ },
+ "freefall": {
+  "screenshot": "https://raw.githubusercontent.com/walidboulanouar/freefall/HEAD/assets/freefall-app-popover-light.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「The macOS app」，alt「The Freefall menu-bar popover: a field to ask Free」（720x762，约86KB，已验证200）"
+ },
+ "sunshine": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README只有图标徽章，docs站无界面截图"
+ },
+ "hyper": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README只有banner，官网只有og图"
+ },
+ "artcraft": {
+  "screenshot": "https://raw.githubusercontent.com/storytold/github-media/22a27373707b13f48fc56405f1f89ca143c43d5d/character-posing.webp",
+  "source": "README真截图",
+  "note": "README demo动图webp 800x674约4.1MB，建议截帧转存"
+ },
+ "yazi": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README只有赞助图，官网/features无界面图"
+ },
+ "handy": {
+  "screenshot": null,
+  "source": "无",
+  "note": "README/官网只有赞助商logo与og横幅"
+ },
+ "aria2": {
+  "screenshot": null,
+  "source": "无",
+  "note": "纯CLI，README.rst纯文本无图"
+ },
+ "openhuman": {
+  "screenshot": "https://raw.githubusercontent.com/tinyhumansai/openhuman/HEAD/docs/demo.gif",
+  "source": "README真截图",
+  "note": "walkthrough动图约1.1MB，首帧即真界面；alt「A walkthrough of the OpenHuman desktop app」（800x594，约1108KB，已验证200）"
+ },
+ "qbittorrent": {
+  "screenshot": "https://www.qbittorrent.org/img/screenshots/linux/1.webp",
+  "source": "官网截图",
+  "note": "官网/screenshots主窗口（README只有徽章）（1228x809，约56KB，已验证200）"
+ },
+ "sharex": {
+  "screenshot": "https://getsharex.com/img/ShareX_Screenshot.png",
+  "source": "README真截图",
+  "note": "图片编辑器真截图（官网图，README引用）；alt「ShareX Screenshot」（1132x777，约128KB，已验证200）"
+ },
+ "nushell": {
+  "screenshot": "https://www.nushell.sh/frontpage/ls-example.png",
+  "source": "官网截图",
+  "note": "官网ls命令终端截图（README动图首帧近黑弃用）（1402x501，约23KB，已验证200）"
+ },
+ "argus": {
+  "screenshot": "https://raw.githubusercontent.com/Ray-lea/Argus/HEAD/docs/images/screenshot-light.png",
+  "source": "README真截图",
+  "note": "README真截图；章节「Argus」，alt「Argus 进程页，按名称升序排列的应用及其资源占用。上方曲线展示最近一分钟的 CPU、内存、磁盘、」（1600x1000，约451KB，已验证200）"
+ },
+ "croc": {
+  "screenshot": "https://raw.githubusercontent.com/schollz/croc/HEAD/src/install/customization.gif",
+  "source": "README真截图",
+  "note": "终端演示动图，首帧即真界面；章节「About」，alt「Example」（800x450，约581KB，已验证200）"
+ }
+}

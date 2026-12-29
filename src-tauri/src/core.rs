@@ -130,6 +130,20 @@ pub const OFFICIAL_HOSTS: &[&str] = &[
     "get.videolan.org",
     "download.videolan.org",
     "www.videolan.org",
+    // v0.7.0 官网 6 款
+    "download.blender.org",
+    "www.blender.org",
+    "mirrors.ocf.berkeley.edu",
+    "download.gimp.org",
+    "www.gimp.org",
+    "download.documentfoundation.org",
+    "www.libreoffice.org",
+    "download.kde.org",
+    "krita.org",
+    "media.inkscape.org",
+    "inkscape.org",
+    "dl.dolphin-emu.org",
+    "dolphin-emu.org",
 ];
 
 pub fn is_allowed_official_url(url: &str) -> bool {
@@ -199,6 +213,113 @@ pub fn parse_sha256_sidecar(text: &str) -> Option<String> {
     } else {
         None
     }
+}
+
+
+/// 从 HTML 中取 marker 后最高版本号（如 href="5.3.5/"、Blender5.3/）。
+pub fn parse_highest_version(html: &str, marker: &str) -> Option<String> {
+    let mut best: Option<String> = None;
+    let mut rest = html;
+    while let Some(pos) = rest.find(marker) {
+        let after = &rest[pos + marker.len()..];
+        let v: String = after.chars().take_while(|c| c.is_ascii_digit() || *c == '.').collect();
+        let v = v.trim_end_matches('.').to_string();
+        if v.contains('.') && v.chars().next().map(|c| c.is_ascii_digit()).unwrap_or(false)
+            && best.as_ref().map(|b| compare_versions(&v, b) > 0).unwrap_or(true) {
+            best = Some(v);
+        }
+        rest = after;
+    }
+    best
+}
+
+/// GIMP 目录页 0.0_LATEST-IS-3.2.8 标记。
+pub fn parse_gimp_latest_version(html: &str) -> Option<String> {
+    parse_highest_version(html, "LATEST-IS-")
+}
+
+/// LibreOffice stable 目录版本子目录（href="26.8.4/"）。
+pub fn parse_libreoffice_latest_version(html: &str) -> Option<String> {
+    parse_highest_version(html, "href=\"")
+        .filter(|v| v.matches('.').count() >= 2)
+}
+
+/// 从 mirrorlist 页面取官方 SHA256（64 位十六进制）。
+pub fn parse_mirrorlist_sha256(html: &str) -> Option<String> {
+    let bytes = html.as_bytes();
+    let mut i = 0;
+    while i + 64 <= bytes.len() {
+        let w = &html[i..i + 64];
+        if w.chars().all(|c| c.is_ascii_hexdigit())
+            && (i == 0 || !bytes[i - 1].is_ascii_hexdigit())
+            && (i + 64 == bytes.len() || !bytes[i + 64].is_ascii_hexdigit()) {
+            return Some(w.to_ascii_lowercase());
+        }
+        i += 1;
+    }
+    None
+}
+
+/* ---------------- 目录热更新 / 镜像线路远程更新（v0.7.0） ---------------- */
+
+/// 远程 catalog 校验：结构、数量、资产 URL 白名单、镜像表清洗。
+/// 返回清洗后的镜像线路（名称, 前缀）；catalog 本体由调用方保存。
+pub fn validate_remote_catalog(v: &serde_json::Value) -> Result<Vec<(String, String)>, String> {
+    let apps = v["apps"].as_array().ok_or("远程目录缺少 apps 数组")?;
+    if apps.len() < 100 {
+        return Err(format!("远程目录只有 {} 款，疑似异常，已拒绝", apps.len()));
+    }
+    if v["version"].as_u64().unwrap_or(0) == 0 {
+        return Err("远程目录缺少 version".into());
+    }
+    let mut seen = std::collections::HashSet::new();
+    for a in apps {
+        let id = a["id"].as_str().ok_or("远程目录条目缺 id")?;
+        if !seen.insert(id.to_string()) {
+            return Err(format!("远程目录 id 重复: {}", id));
+        }
+        let url = a["asset"]["url"].as_str().ok_or("远程目录条目缺 asset.url")?;
+        let ok = url.starts_with("https://github.com/") || is_allowed_official_url(url);
+        if !ok {
+            return Err(format!("远程目录条目 {} 资产域名不在白名单", id));
+        }
+        let sha = a["asset"]["sha256"].as_str().unwrap_or("");
+        if sha.len() != 64 || !sha.chars().all(|c| c.is_ascii_hexdigit()) {
+            return Err(format!("远程目录条目 {} sha256 非法", id));
+        }
+    }
+    // 镜像线路表：随 catalog 下发，只接受 https 前缀，官方源固定第一条
+    let mut mirrors: Vec<(String, String)> = vec![("官方源".into(), String::new())];
+    if let Some(list) = v["mirrors"].as_array() {
+        for m in list {
+            let name = m["name"].as_str().unwrap_or("").trim();
+            let prefix = m["prefix"].as_str().unwrap_or("").trim();
+            if name.is_empty() || name == "官方源" || mirrors.iter().any(|(n, _)| n == name) {
+                continue;
+            }
+            if prefix.starts_with("https://") && prefix.ends_with('/') && !prefix.contains(char::is_whitespace) {
+                mirrors.push((name.to_string(), prefix.to_string()));
+            }
+        }
+    }
+    if mirrors.len() < 2 {
+        // 远程表异常时回退内置表，不让用户只剩官方源
+        return Ok(MIRRORS.iter().map(|(n, p)| (n.to_string(), p.to_string())).collect());
+    }
+    Ok(mirrors)
+}
+
+/// 导出清单解析（收藏+已装）：返回 (收藏 id, 已装 id)。
+pub fn parse_export_list(v: &serde_json::Value) -> Result<(Vec<String>, Vec<String>), String> {
+    if v["app"].as_str() != Some("OpenVault") {
+        return Err("不是开源宝库导出的清单文件".into());
+    }
+    let ids = |key: &str| -> Vec<String> {
+        v[key].as_array().map(|a| a.iter()
+            .filter_map(|x| x.as_str().or_else(|| x["id"].as_str()).map(|s| s.to_string()))
+            .collect()).unwrap_or_default()
+    };
+    Ok((ids("favorites"), ids("installed")))
 }
 
 /* ---------------- 自更新（开源宝库本体）纯逻辑 ---------------- */
@@ -1152,6 +1273,50 @@ mod tests {
         let sums2 = "d711e1e1fe52052748c39080c7dce63f6b7e4c315efedf1774a3f1957b782ff3  vlc-3.0.24-win64.exe\n";
         assert_eq!(parse_sha256_sidecar(sums2).as_deref(), Some("d711e1e1fe52052748c39080c7dce63f6b7e4c315efedf1774a3f1957b782ff3"));
         assert!(parse_sha256_sidecar("notahash file").is_none());
+    }
+
+    #[test]
+    fn official_hosts_v7() {
+        assert!(is_allowed_official_url("https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe"));
+        assert!(is_allowed_official_url("https://dl.dolphin-emu.org/releases/2612/dolphin-2612-x64.7z"));
+        assert!(!is_allowed_official_url("https://download.gimp.org.evil.com/x.exe"));
+    }
+
+    #[test]
+    fn official_v7_parse() {
+        assert_eq!(parse_gimp_latest_version("href=\"0.0_LATEST-IS-3.2.8\"").as_deref(), Some("3.2.8"));
+        assert_eq!(parse_highest_version("href=\"5.3.5/\" href=\"6.0.5/\"", "href=\"").as_deref(), Some("6.0.5"));
+        let ml = "SHA256: ee44cbdb322e78eb730ccc4f6a3363443f71918b8ac7970dd3297a44da4588db end";
+        assert_eq!(parse_mirrorlist_sha256(ml).as_deref(),
+            Some("ee44cbdb322e78eb730ccc4f6a3363443f71918b8ac7970dd3297a44da4588db"));
+    }
+
+    #[test]
+    fn remote_catalog_validate() {
+        let mut apps = Vec::new();
+        for i in 0..120 {
+            apps.push(serde_json::json!({"id": format!("a{}", i),
+                "asset": {"url": "https://github.com/a/b/releases/download/v1/x.exe",
+                          "sha256": "a".repeat(64)}}));
+        }
+        let v = serde_json::json!({"version": 7, "apps": apps,
+            "mirrors": [{"name": "gh-proxy", "prefix": "https://gh-proxy.com/"},
+                        {"name": "evil", "prefix": "http://evil.com/"}]});
+        let m = validate_remote_catalog(&v).unwrap();
+        assert_eq!(m.len(), 2);
+        assert_eq!(m[1].0, "gh-proxy");
+        let bad = serde_json::json!({"version": 7, "apps": []});
+        assert!(validate_remote_catalog(&bad).is_err());
+    }
+
+    #[test]
+    fn export_list_parse() {
+        let v = serde_json::json!({"app": "OpenVault", "favorites": ["a"],
+            "installed": [{"id": "b"}, "c"]});
+        let (f, i) = parse_export_list(&v).unwrap();
+        assert_eq!(f, vec!["a"]);
+        assert_eq!(i, vec!["b", "c"]);
+        assert!(parse_export_list(&serde_json::json!({"app": "x"})).is_err());
     }
 
     #[test]

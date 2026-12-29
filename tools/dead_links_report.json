@@ -1,0 +1,7 @@
+{
+ "total": 802,
+ "ok": 802,
+ "dead": [],
+ "note": "首轮96款全为宿主网络超时误报，低并发复检后剩余如上",
+ "fixed": "ffmpeg-builds 原 BtbN/FFmpeg-Builds 滚动资产 404，修复为 yt-dlp/FFmpeg-Builds latest（大小/SHA256 按官方 checksums.sha256 更新）"
+}

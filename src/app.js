@@ -13,7 +13,7 @@ const isPreview = !invoke;
 /* ---------------- 常量 ---------------- */
 
 const CATEGORIES = ["AI工具", "视频剪辑", "图片设计", "效率工具", "办公学习", "影音播放", "开发工具", "桌面美化", "开源游戏", "系统工具", "网络通讯"];
-const APP_VERSION = "0.6.1";
+const APP_VERSION = "0.7.0";
 // 目录里 category 写法未必与导航完全一致，用关键词兜底匹配
 const CATEGORY_KEYWORDS = {
   "AI工具": ["ai", "人工智能", "大模型"],
@@ -102,6 +102,8 @@ let filterPortable = false, filterInstalled = false, filterNoWizard = false;
 let density = localStorage.getItem("ov-density") || "card";
 let themeMode = localStorage.getItem("ov-theme") || "warm";
 let glassLevel = Number(localStorage.getItem("ov-glass") || 100);
+let catalogMeta = null;
+let deadLinks = new Map(); // id -> status（死链巡检结果）
 let favorites = new Set(JSON.parse(localStorage.getItem("ov-favorites") || "[]"));
 let searchHistory = JSON.parse(localStorage.getItem("ov-search-history") || "[]");
 let bundleQueue = null;    // {bundle, ids, idx, results, cancelled}
@@ -296,7 +298,12 @@ async function loadData() {
     }
     applyState({
       settings: { defaultDir: "D:\\开源软件", mirrorMode: "auto", mirror: "", updateMirrorMode: "auto", updateMirror: "" },
-      installed: {},
+      installed: {
+        opencode: { version: "v2.6.0", dir: "D:\\开源软件\\OpenCode AI编程", installedAt: 1798000000000 },
+        daozai: { version: "v0.6.81", dir: "D:\\开源软件\\岛仔 Daozai", installedAt: 1798000000000 },
+        fluxdown: { version: "v0.6.14", dir: "D:\\开源软件\\FluxDown", installedAt: 1798000000000 },
+      },
+      catalogMeta: { version: 7, generated: "2026-12-29", count: 813, remote: false },
       mirrors: [
         { name: "直连 GitHub", prefix: "" },
         { name: "镜像线路 A（预览示例）", prefix: "https://example.invalid/" },
@@ -318,9 +325,12 @@ function applyState(state) {
       updateMirrorMode: ["official", "manual"].includes(state.settings.updateMirrorMode)
         ? state.settings.updateMirrorMode : "auto",
       updateMirror: state.settings.updateMirror || "",
+      trayMinimize: state.settings.trayMinimize !== false,
+      updateNotify: state.settings.updateNotify !== false,
     };
   }
   installed = state.installed || {};
+  if (state.catalogMeta) catalogMeta = state.catalogMeta;
   if (state.appVersion) appVersion = String(state.appVersion);
   if (typeof state.portable === "boolean") appPortable = state.portable;
   if (Array.isArray(state.mirrors)) mirrors = state.mirrors;
@@ -691,7 +701,17 @@ function renderInstalled() {
       '<p class="empty-text">去「热门发现」挑一款，一键安装后会出现在这里。</p></div>';
     return;
   }
-  wrap.innerHTML = ids.map((id) => {
+  const updCount = ids.filter((id) => { const u = updates.get(id); return u && u.hasUpdate; }).length;
+  const bar = '<div class="installed-bar">' +
+    '<button type="button" class="btn btn-ghost btn-small" id="checkAllUpdatesBtn">检查全部更新</button>' +
+    '<button type="button" class="btn btn-primary btn-small" id="updateAllBtn"' + (updCount ? "" : " disabled") + '>一键更新全部' + (updCount ? "（" + updCount + "）" : "") + '</button>' +
+    '<button type="button" class="btn btn-ghost btn-small" id="deadLinkBtn">死链巡检</button>' +
+    '<button type="button" class="btn btn-ghost btn-small" id="exportListBtn2">导出清单</button>' +
+    '<button type="button" class="btn btn-ghost btn-small" id="importListBtn2">导入清单</button>' +
+    (bundleQueue ? '<span class="setting-hint">队列 ' + bundleQueue.idx + "/" + bundleQueue.ids.length +
+      ' <button type="button" class="btn btn-ghost btn-small" id="queueCancelBtn">取消队列</button></span>' : "") +
+    '</div>';
+  wrap.innerHTML = bar + ids.map((id) => {
     const app = appById.get(id) || { id: id, name: id, desc: "" };
     const rec = installed[id] || {};
     const upd = updates.get(id);
@@ -717,6 +737,16 @@ function renderInstalled() {
         "</div></div>"
     );
   }).join("");
+}
+
+function bindInstalledBar() {
+  const on = (sel, fn) => { const el = $(sel); if (el) el.addEventListener("click", fn); };
+  on("#checkAllUpdatesBtn", () => checkUpdates(true));
+  on("#updateAllBtn", updateAllInstalled);
+  on("#deadLinkBtn", runDeadLinkCheck);
+  on("#exportListBtn2", exportList);
+  on("#importListBtn2", () => { const f = $("#importListFile"); if (f) f.click(); });
+  on("#queueCancelBtn", () => { if (bundleQueue) bundleQueue.cancelled = true; toast("队列将在当前软件完成后停止"); });
 }
 
 function taskStatusPill(task) {
@@ -788,7 +818,7 @@ function renderMain() {
   $("#mainFoot").textContent = isPreview
     ? "预览模式：当前为浏览器降级预览，安装与测速为模拟效果；正式版在应用内完成真实下载、校验与安装。"
     : "软件来自 GitHub 开源项目，下载后会先校验 SHA-256 再安装。";
-  if (page === "installed") renderInstalled();
+  if (page === "installed") { renderInstalled(); bindInstalledBar(); }
   else if (page === "downloads") renderDownloads();
   else renderGrid();
   renderSearchPanel();
@@ -878,18 +908,24 @@ function renderDrawer() {
       '<button class="btn btn-ghost" type="button" data-drawer-action="pick-dir">选择…</button></div>' +
       (rec ? '<p class="setting-hint">已安装版本 ' + esc(fmtVersion(rec.version || app.version)) + (rec.installedAt ? " · 安装于 " + esc(fmtDate(rec.installedAt)) : "") + "</p>" : "") +
     "</div>" +
-    (app.repo
+    (app.screenshot
+      ? '<div class="drawer-section"><div class="drawer-section-title">界面截图</div>' +
+        '<img class="detail-shot" alt="' + esc(app.name) + ' 界面截图" onerror="this.remove()" src="' +
+        esc(app.screenshot) + '">' +
+        '<p class="setting-hint">截图来源：' + esc(app.screenshotSource || "项目 README") + '</p></div>'
+      : app.repo
       ? '<div class="drawer-section"><div class="drawer-section-title">预览</div>' +
-        '<img class="detail-shot" alt="' + esc(app.name) + ' 预览图" loading="lazy" src="https://opengraph.githubassets.com/1/' +
-        esc(app.repo) + '"></div>'
+        '<img class="detail-shot" alt="' + esc(app.name) + ' 预览图" onerror="this.remove()" src="https://opengraph.githubassets.com/1/' +
+        esc(app.repo) + '">' +
+        '<p class="setting-hint">GitHub 社交预览卡（非软件界面截图）</p></div>'
       : "") +
     (app.zh
-      ? '<div class="drawer-section"><div class="drawer-section-title">中文界面</div>' +
+      ? '<div class="drawer-section"><div class="drawer-section-title">界面语言</div>' +
         '<p class="setting-hint">' + esc(
           app.zh === "原生中文" ? "原生中文界面，打开即中文。"
           : app.zh === "官方中文" ? "官方带简体中文，在软件设置里切换语言为简体中文即可。"
           : app.zh === "社区汉化" ? "社区汉化：需按项目说明安装汉化包后显示中文。"
-          : "未确认中文界面，可能为英文界面。") + "</p></div>"
+          : app.zh === "无中文" ? "无中文界面，为英文界面。" : "未确认中文界面，可能为英文界面。") + "</p></div>"
       : "") +
     (() => {
       const similar = apps.filter((a) => a.id !== app.id && appCategory(a) === appCategory(app))
@@ -982,6 +1018,18 @@ function showScrim(show) {
 
 function renderSettings() {
   $("#settingsDirInput").value = settings.defaultDir || "";
+  const metaEl = $("#catalogMetaText");
+  if (metaEl) {
+    const m = catalogMeta || {};
+    metaEl.textContent = "目录版本 v" + (m.version != null ? m.version : (catalog.version || "—")) +
+      " · " + (m.count != null ? m.count : apps.length) + " 款" +
+      ((m.generated || catalog.generated) ? " · 更新于 " + fmtDate(m.generated || catalog.generated) : "") +
+      (m.remote ? " · 远程目录" : " · 内置目录");
+  }
+  const trayCheck = $("#trayMinimizeCheck");
+  if (trayCheck) trayCheck.checked = settings.trayMinimize !== false;
+  const notifyCheck = $("#updateNotifyCheck");
+  if (notifyCheck) notifyCheck.checked = settings.updateNotify !== false;
   document.querySelectorAll("#mirrorModeSeg button").forEach((btn) => {
     const selected = btn.dataset.mode === settings.mirrorMode;
     btn.classList.toggle("selected", selected);
@@ -1468,6 +1516,11 @@ async function checkUpdates(manual) {
       updates = new Map((results || []).map((r) => [r.id, r]));
       const count = (results || []).filter((r) => r.hasUpdate).length;
       if (manual) toast(count ? "发现 " + count + " 个软件有更新" : "已是最新版本");
+      if (count && settings.updateNotify) {
+        const names = (results || []).filter((r) => r.hasUpdate)
+          .map((r) => (appById.get(r.id) || {}).name || r.id).slice(0, 5).join("、");
+        try { await invoke("notify_updates", { count: count, names: names }); } catch (e) {}
+      }
     } else if (manual) {
       await new Promise((r) => setTimeout(r, 700));
       toast("预览模式：未真正联网检查更新");
@@ -1657,6 +1710,110 @@ function onInstallProgress(payload) {
 
 /* ---------------- 事件绑定 ---------------- */
 
+/* ---------------- v0.7.0：批量更新 / 死链 / 导出导入 / 目录热更新 ---------------- */
+
+async function runQueue(name, ids) {
+  if (bundleQueue) { toast("已有队列进行中"); return; }
+  bundleQueue = { name: name, ids: ids.slice(), idx: 0, results: [], cancelled: false };
+  renderAll();
+  for (const id of bundleQueue.ids) {
+    if (bundleQueue.cancelled) break;
+    bundleQueue.idx++;
+    const app = appById.get(id);
+    if (!app) { bundleQueue.results.push({ id: id, ok: false, msg: "目录中不存在" }); continue; }
+    const rec = installed[id];
+    const ok = await startInstall(app, rec && rec.dir ? rec.dir : defaultDirFor(app));
+    bundleQueue.results.push({ id: id, ok: !!ok });
+    renderAll();
+  }
+  const done = bundleQueue.results.filter((r) => r.ok).length;
+  const failed = bundleQueue.results.filter((r) => !r.ok);
+  toast(name + "完成：" + done + "/" + bundleQueue.ids.length + " 成功" +
+    (failed.length ? "，失败 " + failed.length + " 款已跳过" : ""));
+  bundleQueue = null;
+  renderAll();
+}
+
+async function updateAllInstalled() {
+  await checkUpdates(false);
+  const ids = Object.keys(installed).filter((id) => {
+    const u = updates.get(id); return u && u.hasUpdate;
+  });
+  if (!ids.length) { toast("没有可更新的软件"); return; }
+  runQueue("批量更新", ids);
+}
+
+async function runDeadLinkCheck() {
+  if (!invoke) { toast("预览模式：未真正巡检"); return; }
+  toast("正在巡检已装软件链接…");
+  try {
+    const results = await invoke("check_dead_links", { ids: Object.keys(installed) });
+    deadLinks = new Map((results || []).filter((r) => !r.ok).map((r) => [r.id, r.status]));
+    toast(deadLinks.size
+      ? "巡检完成：" + deadLinks.size + " 款链接失效（已标灰，刷新目录可尝试修复）"
+      : "巡检完成：链接全部可用");
+    renderAll();
+  } catch (e) { toast("巡检失败：" + errText(e)); }
+}
+
+function exportList() {
+  const data = {
+    app: "OpenVault", version: 1, exportedAt: new Date().toISOString(),
+    favorites: [...favorites],
+    installed: Object.keys(installed).map((id) => ({
+      id: id, name: (appById.get(id) || {}).name || id,
+      version: installed[id].version || "",
+    })),
+  };
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "openvault-list.json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+  toast("清单已导出（收藏 " + data.favorites.length + " · 已装 " + data.installed.length + "）");
+}
+
+async function importListFile(file) {
+  try {
+    const text = await file.text();
+    let parsed;
+    if (invoke) parsed = await invoke("parse_import_list", { text: text });
+    else {
+      const v = JSON.parse(text);
+      if (v.app !== "OpenVault") throw new Error("不是开源宝库导出的清单文件");
+      parsed = {
+        favorites: v.favorites || [],
+        installed: (v.installed || []).map((x) => x.id || x),
+      };
+    }
+    (parsed.favorites || []).forEach((id) => { if (appById.has(id)) favorites.add(id); });
+    saveFavorites();
+    const toInstall = (parsed.installed || []).filter((id) => appById.has(id) && !installed[id]);
+    toast("已恢复收藏，清单里 " + toInstall.length + " 款待安装");
+    renderAll();
+    if (toInstall.length) runQueue("导入安装", toInstall);
+  } catch (e) { toast("导入失败：" + errText(e)); }
+}
+
+async function refreshCatalog() {
+  const status = $("#catalogRefreshStatus");
+  if (!invoke) { if (status) status.textContent = "预览模式：未真正拉取远程目录"; return; }
+  if (status) status.textContent = "正在拉取远程目录…";
+  try {
+    const res = await invoke("refresh_catalog");
+    if (status) status.textContent = res.message || "";
+    if (res.ok) {
+      await loadData();
+      renderAll();
+      renderSettings();
+      toast(res.message);
+    }
+  } catch (e) {
+    if (status) status.textContent = "刷新失败：" + errText(e);
+  }
+}
+
 async function startBundle(bundleId, ids) {
   const bundle = BUNDLES.find((b) => b.id === bundleId);
   if (!bundle || !ids.length) { toast("请先勾选要安装的软件"); return; }
@@ -1810,6 +1967,25 @@ function bindEvents() {
     renderToolbar();
   });
   $("#speedTestBtn").addEventListener("click", runSpeedTest);
+  const catBtn = $("#catalogRefreshBtn");
+  if (catBtn) catBtn.addEventListener("click", refreshCatalog);
+  const trayCheck = $("#trayMinimizeCheck");
+  if (trayCheck) trayCheck.addEventListener("change", () => {
+    settings.trayMinimize = trayCheck.checked; saveSettings();
+  });
+  const notifyCheck = $("#updateNotifyCheck");
+  if (notifyCheck) notifyCheck.addEventListener("change", () => {
+    settings.updateNotify = notifyCheck.checked; saveSettings();
+  });
+  const expBtn = $("#exportListBtn");
+  if (expBtn) expBtn.addEventListener("click", exportList);
+  const impBtn = $("#importListBtn");
+  const impFile = $("#importListFile");
+  if (impBtn && impFile) impBtn.addEventListener("click", () => impFile.click());
+  if (impFile) impFile.addEventListener("change", () => {
+    if (impFile.files && impFile.files[0]) importListFile(impFile.files[0]);
+    impFile.value = "";
+  });
   document.querySelectorAll("#themeSeg button").forEach((btn) => {
     btn.addEventListener("click", () => {
       themeMode = btn.dataset.theme;
@@ -1873,6 +2049,15 @@ async function init() {
       await listen("self-update-progress", (e) => onSelfUpdateProgress(e && e.payload ? e.payload : e));
       await listen("uninstall-progress", (e) => onUninstallProgress(e && e.payload ? e.payload : e));
     } catch (e) { /* 事件监听失败不阻塞界面，安装结果仍由 invoke 返回 */ }
+  }
+  if (invoke) {
+    // 启动静默热更新目录（失败回退当前目录，不打扰）
+    setTimeout(async () => {
+      try {
+        const res = await invoke("refresh_catalog");
+        if (res && res.ok) { await loadData(); renderAll(); }
+      } catch (e) { /* 静默失败 */ }
+    }, 900);
   }
   if (invoke && Object.keys(installed).length > 0) {
     // 已装软件静默检查更新（不阻塞首屏，失败不打扰）

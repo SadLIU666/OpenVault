@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "generated": "2026-12-29",
  "apps": [
   {
@@ -27,7 +27,9 @@
    "icon": "icons/opencode.png",
    "homepage": "https://github.com/anomalyco/opencode",
    "source": "平台推荐",
-   "zh": "官方中文"
+   "zh": "官方中文",
+   "screenshot": "https://raw.githubusercontent.com/anomalyco/opencode/HEAD/services/site/public/v1/docs/assets/lander/screenshot.png",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "orca",
@@ -53,7 +55,10 @@
    },
    "icon": "icons/orca.png",
    "homepage": "https://github.com/stablyai/orca",
-   "trending": "近30天 +76,287 星"
+   "trending": "近30天 +76,287 星",
+   "screenshot": "https://raw.githubusercontent.com/stablyai/orca/HEAD/docs/assets/readme-features/chat-or-terminal.webp",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "yt-dlp",
@@ -78,7 +83,8 @@
     "stripTopDir": false
    },
    "icon": "icons/yt-dlp.png",
-   "homepage": "https://github.com/yt-dlp/yt-dlp"
+   "homepage": "https://github.com/yt-dlp/yt-dlp",
+   "zh": "无中文"
   },
   {
    "id": "ollama",
@@ -103,7 +109,8 @@
     "stripTopDir": false
    },
    "icon": "icons/ollama.png",
-   "homepage": "https://ollama.com"
+   "homepage": "https://ollama.com",
+   "zh": "无中文"
   },
   {
    "id": "cc-switch",
@@ -129,7 +136,10 @@
    },
    "icon": "icons/cc-switch.png",
    "homepage": "https://github.com/farion1231/cc-switch",
-   "trending": "近30天 +7,627 星"
+   "trending": "近30天 +7,627 星",
+   "screenshot": "https://raw.githubusercontent.com/farion1231/cc-switch/HEAD/assets/release-notes/v4.0.0/main-en.png",
+   "screenshotSource": "README真截图",
+   "zh": "原生中文"
   },
   {
    "id": "scrcpy",
@@ -156,7 +166,9 @@
    "icon": "icons/scrcpy.png",
    "homepage": "https://github.com/Genymobile/scrcpy",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文",
+   "screenshot": "https://raw.githubusercontent.com/Genymobile/scrcpy/HEAD/assets/screenshot-debian-600.jpg",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "moneyprinterturbo",
@@ -182,7 +194,10 @@
    },
    "icon": "icons/moneyprinterturbo.png",
    "homepage": "https://github.com/harry0703/MoneyPrinterTurbo",
-   "trending": "近30天 +5,328 星"
+   "trending": "近30天 +5,328 星",
+   "screenshot": "https://raw.githubusercontent.com/harry0703/MoneyPrinterTurbo/HEAD/docs/webui.jpg",
+   "screenshotSource": "README真截图",
+   "zh": "原生中文"
   },
   {
    "id": "powertoys",
@@ -207,7 +222,8 @@
     "stripTopDir": false
    },
    "icon": "icons/powertoys.png",
-   "homepage": "https://github.com/microsoft/PowerToys"
+   "homepage": "https://github.com/microsoft/PowerToys",
+   "zh": "官方中文"
   },
   {
    "id": "codex",
@@ -233,7 +249,10 @@
    },
    "icon": "icons/codex.png",
    "homepage": "https://github.com/openai/codex",
-   "trending": "近30天 +4,222 星"
+   "trending": "近30天 +4,222 星",
+   "screenshot": "https://raw.githubusercontent.com/openai/codex/main/.github/codex-cli-splash.png",
+   "screenshotSource": "README真截图",
+   "zh": "无中文"
   },
   {
    "id": "rustdesk",
@@ -258,7 +277,10 @@
     "stripTopDir": false
    },
    "icon": "icons/rustdesk.png",
-   "homepage": "https://rustdesk.com"
+   "homepage": "https://rustdesk.com",
+   "screenshot": "https://github.com/rustdesk/rustdesk/assets/28412477/db82d4e7-c4bc-4823-8e6f-6af7eadf7651",
+   "screenshotSource": "README真截图",
+   "zh": "原生中文"
   },
   {
    "id": "pi",
@@ -284,7 +306,8 @@
    },
    "icon": "icons/pi.png",
    "homepage": "https://github.com/earendil-works/pi",
-   "trending": "近30天 +6,034 星"
+   "trending": "近30天 +6,034 星",
+   "zh": "官方中文"
   },
   {
    "id": "godot",
@@ -309,7 +332,10 @@
     "stripTopDir": false
    },
    "icon": "icons/godot.png",
-   "homepage": "https://godotengine.org"
+   "homepage": "https://godotengine.org",
+   "screenshot": "https://raw.githubusercontent.com/godotengine/godot-design/master/screenshots/editor_tps_demo_1920x1080.jpg",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "t3code",
@@ -335,7 +361,10 @@
    },
    "icon": "icons/t3code.png",
    "homepage": "https://github.com/pingdotgg/t3code",
-   "trending": "近30天 +32,790 星"
+   "trending": "近30天 +32,790 星",
+   "screenshot": "https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/.github/readme/hero.webp",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "open-design",
@@ -361,7 +390,9 @@
    },
    "icon": "icons/open-design.png",
    "homepage": "https://github.com/nexu-io/open-design",
-   "zh": "官方中文"
+   "zh": "官方中文",
+   "screenshot": "https://raw.githubusercontent.com/nexu-io/open-design/HEAD/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "deno",
@@ -386,7 +417,8 @@
     "stripTopDir": false
    },
    "icon": "icons/deno.png",
-   "homepage": "https://github.com/denoland/deno"
+   "homepage": "https://github.com/denoland/deno",
+   "zh": "无中文"
   },
   {
    "id": "localsend",
@@ -411,7 +443,10 @@
     "stripTopDir": false
    },
    "icon": "icons/localsend.png",
-   "homepage": "https://localsend.org"
+   "homepage": "https://localsend.org",
+   "screenshot": "https://localsend.org/img/screenshot-pc.webp",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "windows-terminal",
@@ -436,7 +471,8 @@
     "stripTopDir": true
    },
    "icon": "icons/windows-terminal.png",
-   "homepage": "https://github.com/microsoft/terminal"
+   "homepage": "https://github.com/microsoft/terminal",
+   "zh": "官方中文"
   },
   {
    "id": "neovim",
@@ -461,7 +497,10 @@
     "stripTopDir": true
    },
    "icon": "icons/neovim.png",
-   "homepage": "https://neovim.io"
+   "homepage": "https://neovim.io",
+   "screenshot": "https://neovim.io/images/showcase/telescope_helptags.png",
+   "screenshotSource": "官网截图",
+   "zh": "官方中文"
   },
   {
    "id": "stirling-pdf",
@@ -486,7 +525,10 @@
     "stripTopDir": false
    },
    "icon": "icons/stirling-pdf.png",
-   "homepage": "https://stirlingpdf.io"
+   "homepage": "https://stirlingpdf.io",
+   "screenshot": "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/HEAD/docs/images/home-light.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "zed",
@@ -511,7 +553,10 @@
     "stripTopDir": false
    },
    "icon": "icons/zed.png",
-   "homepage": "https://zed.dev"
+   "homepage": "https://zed.dev",
+   "screenshot": "https://raw.githubusercontent.com/zed-industries/zed/HEAD/assets/readme/screenshot.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "bun",
@@ -536,7 +581,8 @@
     "stripTopDir": true
    },
    "icon": "icons/bun.png",
-   "homepage": "https://github.com/oven-sh/bun"
+   "homepage": "https://github.com/oven-sh/bun",
+   "zh": "无中文"
   },
   {
    "id": "omniroute",
@@ -562,7 +608,10 @@
    },
    "icon": "icons/omniroute.png",
    "homepage": "https://github.com/cheaper-inference/OmniRoute",
-   "trending": "近30天 +6,693 星"
+   "trending": "近30天 +6,693 星",
+   "screenshot": "https://raw.githubusercontent.com/cheaper-inference/OmniRoute/HEAD/docs/screenshots/MainOmniRoute.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "openhands",
@@ -589,7 +638,9 @@
    "icon": "icons/openhands.png",
    "homepage": "https://github.com/All-Hands-AI/OpenHands",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文",
+   "screenshot": "https://assets.openhands.dev/screenshot/automation-preview.png",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "worldmonitor",
@@ -615,7 +666,10 @@
    },
    "icon": "icons/worldmonitor.png",
    "homepage": "https://github.com/koala73/worldmonitor",
-   "trending": "近30天 +5,309 星"
+   "trending": "近30天 +5,309 星",
+   "screenshot": "https://raw.githubusercontent.com/koala73/worldmonitor/HEAD/docs/images/worldmonitor-7-mar-2026.jpg",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "ragflow",
@@ -642,7 +696,9 @@
    "icon": "icons/ragflow.png",
    "homepage": "https://github.com/infiniflow/ragflow",
    "source": "平台推荐汇总",
-   "zh": "官方中文"
+   "zh": "官方中文",
+   "screenshot": "https://raw.githubusercontent.com/infiniflow/ragflow-docs/refs/heads/image/image/chunking.gif",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "uv",
@@ -667,7 +723,8 @@
     "stripTopDir": false
    },
    "icon": "icons/uv.png",
-   "homepage": "https://github.com/astral-sh/uv"
+   "homepage": "https://github.com/astral-sh/uv",
+   "zh": "无中文"
   },
   {
    "id": "syncthing",
@@ -719,7 +776,10 @@
    },
    "icon": "icons/rtk.png",
    "homepage": "https://github.com/rtk-ai/rtk",
-   "trending": "近30天 +3,673 星"
+   "trending": "近30天 +3,673 星",
+   "screenshot": "https://raw.githubusercontent.com/rtk-ai/rtk/HEAD/.github/assets/before-after.png",
+   "screenshotSource": "README真截图",
+   "zh": "无中文"
   },
   {
    "id": "lobechat",
@@ -744,7 +804,10 @@
     "stripTopDir": false
    },
    "icon": "icons/lobechat.png",
-   "homepage": "https://lobehub.com"
+   "homepage": "https://lobehub.com",
+   "screenshot": "https://hub-apac-1.lobeobjects.space/blog/assets/ed6fc1ef1e21e4add545c1e83c32fcb4.webp",
+   "screenshotSource": "README真截图",
+   "zh": "原生中文"
   },
   {
    "id": "photocraft",
@@ -770,7 +833,10 @@
    },
    "icon": "icons/photocraft.png",
    "homepage": "https://github.com/storytold/photocraft",
-   "trending": "近30天 +4,916 星"
+   "trending": "近30天 +4,916 星",
+   "screenshot": "https://raw.githubusercontent.com/storytold/photocraft/HEAD/docs/images/photocraft-demo.jpg",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "fzf",
@@ -797,7 +863,9 @@
    "icon": "icons/fzf.png",
    "homepage": "https://github.com/junegunn/fzf",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文",
+   "screenshot": "https://raw.githubusercontent.com/junegunn/i/master/fzf-0.77.0.png",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "lazygit",
@@ -822,7 +890,8 @@
     "stripTopDir": false
    },
    "icon": "icons/lazygit.png",
-   "homepage": "https://github.com/jesseduffield/lazygit"
+   "homepage": "https://github.com/jesseduffield/lazygit",
+   "zh": "官方中文"
   },
   {
    "id": "affine",
@@ -847,7 +916,10 @@
     "stripTopDir": false
    },
    "icon": "icons/affine.png",
-   "homepage": "https://affine.pro"
+   "homepage": "https://affine.pro",
+   "screenshot": "https://affine.pro/overview/Write-1440.webp",
+   "screenshotSource": "官网截图",
+   "zh": "原生中文"
   },
   {
    "id": "ventoy",
@@ -872,7 +944,10 @@
     "stripTopDir": true
    },
    "icon": "icons/ventoy.png",
-   "homepage": "https://www.ventoy.net"
+   "homepage": "https://www.ventoy.net",
+   "screenshot": "https://www.ventoy.net/static/img/screen/screen_uefi.png",
+   "screenshotSource": "README真截图",
+   "zh": "原生中文"
   },
   {
    "id": "obs-studio",
@@ -898,7 +973,9 @@
    },
    "icon": "icons/obs-studio.png",
    "homepage": "https://obsproject.com",
-   "zh": "官方中文"
+   "zh": "官方中文",
+   "screenshot": "https://obsproject.com/assets/images/features-new/hero_32_1_1.png",
+   "screenshotSource": "官网截图"
   },
   {
    "id": "appflowy",
@@ -924,7 +1001,9 @@
    },
    "icon": "icons/appflowy.png",
    "homepage": "https://appflowy.io",
-   "zh": "官方中文"
+   "zh": "官方中文",
+   "screenshot": "https://github.com/user-attachments/assets/1c12d629-40a0-4f35-9451-97498cf31a25",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "caddy",
@@ -949,7 +1028,8 @@
     "stripTopDir": false
    },
    "icon": "icons/caddy.png",
-   "homepage": "https://github.com/caddyserver/caddy"
+   "homepage": "https://github.com/caddyserver/caddy",
+   "zh": "无中文"
   },
   {
    "id": "daily-stock-analysis",
@@ -975,7 +1055,9 @@
    },
    "icon": "icons/daily-stock-analysis.png",
    "homepage": "https://github.com/ZhuLinsen/daily_stock_analysis",
-   "zh": "原生中文"
+   "zh": "原生中文",
+   "screenshot": "https://raw.githubusercontent.com/ZhuLinsen/daily_stock_analysis/HEAD/docs/assets/readme_workspace_preview.gif",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "gpt4all",
@@ -1000,7 +1082,10 @@
     "stripTopDir": false
    },
    "icon": "icons/gpt4all.png",
-   "homepage": "https://gpt4all.io"
+   "homepage": "https://gpt4all.io",
+   "screenshot": "https://www.nomic.ai/images/gpt4all.png",
+   "screenshotSource": "官网截图",
+   "zh": "官方中文"
   },
   {
    "id": "hindsight",
@@ -1026,7 +1111,8 @@
    },
    "icon": "icons/hindsight.png",
    "homepage": "https://github.com/hindsightai/hindsight",
-   "trending": "近90天 +32,918 星"
+   "trending": "近90天 +32,918 星",
+   "zh": "官方中文"
   },
   {
    "id": "tabby",
@@ -1051,7 +1137,10 @@
     "stripTopDir": false
    },
    "icon": "icons/tabby.png",
-   "homepage": "https://tabby.sh"
+   "homepage": "https://tabby.sh",
+   "screenshot": "https://raw.githubusercontent.com/Eugeny/tabby/HEAD/docs/readme-terminal.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "strata",
@@ -1077,7 +1166,10 @@
    },
    "icon": "icons/strata.png",
    "homepage": "https://github.com/Niko1221/Strata",
-   "trending": "近30天 +22,084 星"
+   "trending": "近30天 +22,084 星",
+   "screenshot": "https://raw.githubusercontent.com/Niko1221/Strata/HEAD/docs/media/app-chat.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "freellmapi",
@@ -1103,7 +1195,10 @@
    },
    "icon": "icons/freellmapi.png",
    "homepage": "https://github.com/tashfeenahmed/freellmapi",
-   "trending": "近30天 +10,480 星"
+   "trending": "近30天 +10,480 星",
+   "screenshot": "https://raw.githubusercontent.com/tashfeenahmed/freellmapi/HEAD/repo-assets/desktop.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "anythingllm",
@@ -1128,7 +1223,10 @@
     "stripTopDir": false
    },
    "icon": "icons/anythingllm.png",
-   "homepage": "https://anythingllm.com"
+   "homepage": "https://anythingllm.com",
+   "screenshot": "https://anythingllm.com/images/home/documentchat-poster.webp",
+   "screenshotSource": "官网截图",
+   "zh": "官方中文"
   },
   {
    "id": "deeptutor",
@@ -1154,7 +1252,10 @@
    },
    "icon": "icons/deeptutor.png",
    "homepage": "https://github.com/HKUDS/DeepTutor",
-   "trending": "近30天 +5,781 星"
+   "trending": "近30天 +5,781 星",
+   "screenshot": "https://raw.githubusercontent.com/HKUDS/DeepTutor/HEAD/assets/figs/web-dev/overview.png",
+   "screenshotSource": "README真截图",
+   "zh": "原生中文"
   },
   {
    "id": "alacritty",
@@ -1179,7 +1280,10 @@
     "stripTopDir": false
    },
    "icon": "icons/alacritty.png",
-   "homepage": "https://alacritty.org"
+   "homepage": "https://alacritty.org",
+   "screenshot": "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/promo/alacritty-readme.png",
+   "screenshotSource": "README真截图",
+   "zh": "无中文"
   },
   {
    "id": "marktext",
@@ -1204,7 +1308,10 @@
     "stripTopDir": false
    },
    "icon": "icons/marktext.png",
-   "homepage": "https://marktext.app"
+   "homepage": "https://marktext.app",
+   "screenshot": "https://raw.githubusercontent.com/marktext/marktext/HEAD/docs/assets/marktext.png?raw=true",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "memos",
@@ -1230,7 +1337,9 @@
    },
    "icon": "icons/memos.png",
    "homepage": "https://github.com/usememos/memos",
-   "zh": "原生中文"
+   "zh": "原生中文",
+   "screenshot": "https://raw.githubusercontent.com/usememos/.github/refs/heads/main/assets/previews/timeline-light.png",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "drawio",
@@ -1255,7 +1364,10 @@
     "stripTopDir": false
    },
    "icon": "icons/drawio.png",
-   "homepage": "https://www.drawio.com"
+   "homepage": "https://www.drawio.com",
+   "screenshot": "https://www.drawio.com/img/home/editor-classic-aws.png",
+   "screenshotSource": "官网截图",
+   "zh": "官方中文"
   },
   {
    "id": "open-code-review",
@@ -1281,7 +1393,8 @@
    },
    "icon": "icons/open-code-review.png",
    "homepage": "https://github.com/alibaba/open-code-review",
-   "trending": "近30天 +5,348 星"
+   "trending": "近30天 +5,348 星",
+   "zh": "原生中文"
   },
   {
    "id": "rclone",
@@ -1306,7 +1419,8 @@
     "stripTopDir": true
    },
    "icon": "icons/rclone.png",
-   "homepage": "https://github.com/rclone/rclone"
+   "homepage": "https://github.com/rclone/rclone",
+   "zh": "无中文"
   },
   {
    "id": "cliproxyapi",
@@ -1358,7 +1472,10 @@
     "stripTopDir": false
    },
    "icon": "icons/motrix.png",
-   "homepage": "https://motrix.app"
+   "homepage": "https://motrix.app",
+   "screenshot": "https://raw.githubusercontent.com/agalwood/Motrix/HEAD/screenshots/motrix-dashboard-en-light.webp",
+   "screenshotSource": "README真截图",
+   "zh": "原生中文"
   },
   {
    "id": "goose",
@@ -1385,7 +1502,7 @@
    "icon": "icons/goose.png",
    "homepage": "https://github.com/aaif-goose/goose",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "typst",
@@ -1412,7 +1529,9 @@
    "icon": "icons/typst.png",
    "homepage": "https://github.com/typst/typst",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文",
+   "screenshot": "https://typst.app/assets/videos/app-2x.webp",
+   "screenshotSource": "官网截图"
   },
   {
    "id": "colibri",
@@ -1438,7 +1557,10 @@
    },
    "icon": "icons/colibri.png",
    "homepage": "https://github.com/JustVugg/colibri",
-   "trending": "近30天 +4,161 星"
+   "trending": "近30天 +4,161 星",
+   "screenshot": "https://raw.githubusercontent.com/JustVugg/colibri/HEAD/docs/media/desktop/desktop-chat.png",
+   "screenshotSource": "README真截图",
+   "zh": "无中文"
   },
   {
    "id": "joplin",
@@ -1464,7 +1586,9 @@
    },
    "icon": "icons/joplin.png",
    "homepage": "https://joplinapp.org",
-   "zh": "官方中文"
+   "zh": "官方中文",
+   "screenshot": "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "lx-music-desktop",
@@ -1490,7 +1614,9 @@
    },
    "icon": "icons/lx-music-desktop.png",
    "homepage": "https://github.com/lyswhut/lx-music-desktop",
-   "zh": "原生中文"
+   "zh": "原生中文",
+   "screenshot": "https://raw.githubusercontent.com/lyswhut/lx-music-desktop/HEAD/doc/images/app.png",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "herdr",
@@ -1516,7 +1642,10 @@
    },
    "icon": "icons/herdr.png",
    "homepage": "https://github.com/herdrdev/herdr",
-   "trending": "近30天 +3,576 星"
+   "trending": "近30天 +3,576 星",
+   "screenshot": "https://herdr.dev/showcase/herdrdev-herdr-layout-examples-chat-b8aba509-tile.webp",
+   "screenshotSource": "官网截图",
+   "zh": "未确认中文"
   },
   {
    "id": "powershell",
@@ -1541,7 +1670,8 @@
     "stripTopDir": false
    },
    "icon": "icons/powershell.png",
-   "homepage": "https://github.com/PowerShell/PowerShell"
+   "homepage": "https://github.com/PowerShell/PowerShell",
+   "zh": "官方中文"
   },
   {
    "id": "craft-anything",
@@ -1567,7 +1697,10 @@
    },
    "icon": "icons/craft-anything.png",
    "homepage": "https://github.com/storytold/craft-anything",
-   "trending": "近30天 +11,575 星"
+   "trending": "近30天 +11,575 星",
+   "screenshot": "https://raw.githubusercontent.com/storytold/craft-anything/HEAD/docs/images/make.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "imhex",
@@ -1592,7 +1725,10 @@
     "stripTopDir": false
    },
    "icon": "icons/imhex.png",
-   "homepage": "https://imhex.werwolv.net"
+   "homepage": "https://imhex.werwolv.net",
+   "screenshot": "https://github.com/user-attachments/assets/902a7c4c-410d-490f-999e-14c856fec027",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "upscayl",
@@ -1617,7 +1753,10 @@
     "stripTopDir": false
    },
    "icon": "icons/upscayl.png",
-   "homepage": "https://upscayl.org"
+   "homepage": "https://upscayl.org",
+   "screenshot": "https://upscayl.org/home/desktop-screenshot-2.webp",
+   "screenshotSource": "官网截图",
+   "zh": "官方中文"
   },
   {
    "id": "cherry-studio",
@@ -1642,7 +1781,10 @@
     "stripTopDir": false
    },
    "icon": "icons/cherry-studio.png",
-   "homepage": "https://cherry-ai.com"
+   "homepage": "https://cherry-ai.com",
+   "screenshot": "https://raw.githubusercontent.com/CherryHQ/cherry-studio/HEAD/.github/images/readme/agent-light-en.webp",
+   "screenshotSource": "README真截图",
+   "zh": "原生中文"
   },
   {
    "id": "chatgpt-desktop",
@@ -1667,7 +1809,10 @@
     "stripTopDir": false
    },
    "icon": "icons/chatgpt-desktop.png",
-   "homepage": "https://github.com/lencx/ChatGPT"
+   "homepage": "https://github.com/lencx/ChatGPT",
+   "screenshot": "https://raw.githubusercontent.com/lencx/ChatGPT/HEAD/docs/static/chatgpt-v2.gif",
+   "screenshotSource": "README真截图",
+   "zh": "无中文"
   },
   {
    "id": "dive",
@@ -1692,7 +1837,10 @@
     "stripTopDir": false
    },
    "icon": "icons/dive.png",
-   "homepage": "https://github.com/wagoodman/dive"
+   "homepage": "https://github.com/wagoodman/dive",
+   "screenshot": "https://raw.githubusercontent.com/wagoodman/dive/HEAD/.data/demo-ci.png",
+   "screenshotSource": "README真截图",
+   "zh": "无中文"
   },
   {
    "id": "lazydocker",
@@ -1717,7 +1865,10 @@
     "stripTopDir": false
    },
    "icon": "icons/lazydocker.png",
-   "homepage": "https://github.com/jesseduffield/lazydocker"
+   "homepage": "https://github.com/jesseduffield/lazydocker",
+   "screenshot": "https://raw.githubusercontent.com/jesseduffield/lazydocker/HEAD/docs/resources/demo3.gif",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "magpie-agent",
@@ -1743,7 +1894,10 @@
    },
    "icon": "icons/magpie-agent.png",
    "homepage": "https://github.com/yetone/magpie",
-   "trending": "近30天 +10,451 星"
+   "trending": "近30天 +10,451 星",
+   "screenshot": "https://raw.githubusercontent.com/yetone/magpie/HEAD/site/public/img/agents-light.png",
+   "screenshotSource": "README真截图",
+   "zh": "原生中文"
   },
   {
    "id": "dbeaver",
@@ -1768,7 +1922,10 @@
     "stripTopDir": true
    },
    "icon": "icons/dbeaver.png",
-   "homepage": "https://dbeaver.io"
+   "homepage": "https://dbeaver.io",
+   "screenshot": "https://dbeaver.io/product/dbeaver-sql-editor.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "airi",
@@ -1820,7 +1977,10 @@
     "stripTopDir": false
    },
    "icon": "icons/jadx.png",
-   "homepage": "https://github.com/skylot/jadx"
+   "homepage": "https://github.com/skylot/jadx",
+   "screenshot": "https://user-images.githubusercontent.com/118523/142730720-839f017e-38db-423e-b53f-39f5f0a0316f.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "ruff",
@@ -1845,7 +2005,8 @@
     "stripTopDir": false
    },
    "icon": "icons/ruff.png",
-   "homepage": "https://github.com/astral-sh/ruff"
+   "homepage": "https://github.com/astral-sh/ruff",
+   "zh": "无中文"
   },
   {
    "id": "spotube-2",
@@ -1871,7 +2032,9 @@
    },
    "icon": "icons/spotube-2.png",
    "homepage": "https://github.com/team-spotube/spotube",
-   "zh": "未确认中文"
+   "zh": "官方中文",
+   "screenshot": "https://raw.githubusercontent.com/team-spotube/spotube/HEAD/assets/feature-graphics/readme-hero.png",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "spotube",
@@ -1896,7 +2059,10 @@
     "stripTopDir": false
    },
    "icon": "icons/spotube.png",
-   "homepage": "https://spotube.krtirtho.dev"
+   "homepage": "https://spotube.krtirtho.dev",
+   "screenshot": "https://raw.githubusercontent.com/KRTirtho/spotube/HEAD/assets/feature-graphics/readme-hero.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "localai",
@@ -1923,7 +2089,9 @@
    "icon": "icons/localai.png",
    "homepage": "https://github.com/mudler/LocalAI",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "官方中文",
+   "screenshot": "https://localai.io/media/launcher-home-light.webp",
+   "screenshotSource": "官网截图"
   },
   {
    "id": "x64dbg",
@@ -1948,7 +2116,10 @@
     "stripTopDir": false
    },
    "icon": "icons/x64dbg.png",
-   "homepage": "https://x64dbg.com"
+   "homepage": "https://x64dbg.com",
+   "screenshot": "https://raw.githubusercontent.com/x64dbg/x64dbg/HEAD/.github/screenshots/cpu-light.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "umi-ocr",
@@ -1973,7 +2144,10 @@
     "stripTopDir": false
    },
    "icon": "icons/umi-ocr.png",
-   "homepage": "https://github.com/hiroi-sora/Umi-OCR"
+   "homepage": "https://github.com/hiroi-sora/Umi-OCR",
+   "screenshot": "https://tupian.li/images/2023/11/19/65599097aba8e.png",
+   "screenshotSource": "README真截图",
+   "zh": "原生中文"
   },
   {
    "id": "bruno",
@@ -1998,7 +2172,10 @@
     "stripTopDir": false
    },
    "icon": "icons/bruno.png",
-   "homepage": "https://www.usebruno.com"
+   "homepage": "https://www.usebruno.com",
+   "screenshot": "https://raw.githubusercontent.com/usebruno/bruno/HEAD/assets/images/landing-2-dark.png",
+   "screenshotSource": "README真截图",
+   "zh": "无中文"
   },
   {
    "id": "nvm-windows",
@@ -2023,7 +2200,8 @@
     "stripTopDir": false
    },
    "icon": "icons/nvm-windows.png",
-   "homepage": "https://github.com/coreybutler/nvm-windows"
+   "homepage": "https://github.com/coreybutler/nvm-windows",
+   "zh": "无中文"
   },
   {
    "id": "siyuan",
@@ -2049,7 +2227,9 @@
    },
    "icon": "icons/siyuan.png",
    "homepage": "https://b3log.org/siyuan/",
-   "zh": "官方中文"
+   "zh": "官方中文",
+   "screenshot": "https://b3log.org/siyuan/static/feature0.png",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "text-generation-webui",
@@ -2076,7 +2256,9 @@
    "icon": "icons/text-generation-webui.png",
    "homepage": "https://github.com/oobabooga/text-generation-webui",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文",
+   "screenshot": "https://raw.githubusercontent.com/oobabooga/screenshots/refs/heads/main/CHAT-4.8.png",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "traffic-monitor",
@@ -2101,7 +2283,10 @@
     "stripTopDir": true
    },
    "icon": "icons/traffic-monitor.png",
-   "homepage": "https://github.com/zhongyang219/TrafficMonitor"
+   "homepage": "https://github.com/zhongyang219/TrafficMonitor",
+   "screenshot": "https://raw.githubusercontent.com/zhongyang219/TrafficMonitor/HEAD/Screenshots/main.png",
+   "screenshotSource": "README真截图",
+   "zh": "原生中文"
   },
   {
    "id": "helix",
@@ -2126,7 +2311,10 @@
     "stripTopDir": true
    },
    "icon": "icons/helix.png",
-   "homepage": "https://helix-editor.com"
+   "homepage": "https://helix-editor.com",
+   "screenshot": "https://raw.githubusercontent.com/helix-editor/helix/HEAD/screenshot.png",
+   "screenshotSource": "README真截图",
+   "zh": "无中文"
   },
   {
    "id": "pandoc",
@@ -2151,7 +2339,8 @@
     "stripTopDir": true
    },
    "icon": "icons/pandoc.png",
-   "homepage": "https://github.com/jgm/pandoc"
+   "homepage": "https://github.com/jgm/pandoc",
+   "zh": "无中文"
   },
   {
    "id": "jan",
@@ -2176,7 +2365,10 @@
     "stripTopDir": false
    },
    "icon": "icons/jan.png",
-   "homepage": "https://jan.ai"
+   "homepage": "https://jan.ai",
+   "screenshot": "https://www.jan.ai/_next/static/media/app-jan.fe40673b.png",
+   "screenshotSource": "官网截图",
+   "zh": "官方中文"
   },
   {
    "id": "zen-browser",
@@ -2201,7 +2393,10 @@
     "stripTopDir": false
    },
    "icon": "icons/zen-browser.png",
-   "homepage": "https://zen-browser.app"
+   "homepage": "https://zen-browser.app",
+   "screenshot": "https://zen-browser.app/media/split-views/poster.webp",
+   "screenshotSource": "官网截图",
+   "zh": "官方中文"
   },
   {
    "id": "logseq",
@@ -2227,7 +2422,9 @@
    },
    "icon": "icons/logseq.png",
    "homepage": "https://logseq.com",
-   "zh": "官方中文"
+   "zh": "官方中文",
+   "screenshot": "https://user-images.githubusercontent.com/25513724/221387376-4dc419c2-0d0a-460c-a920-2d211e78b456.gif",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "freefall",
@@ -2253,7 +2450,10 @@
    },
    "icon": "icons/freefall.png",
    "homepage": "https://github.com/walidboulanouar/freefall",
-   "trending": "近30天 +46,035 星"
+   "trending": "近30天 +46,035 星",
+   "screenshot": "https://raw.githubusercontent.com/walidboulanouar/freefall/HEAD/assets/freefall-app-popover-light.png",
+   "screenshotSource": "README真截图",
+   "zh": "无中文"
   },
   {
    "id": "sunshine",
@@ -2280,7 +2480,7 @@
    "icon": "icons/sunshine.png",
    "homepage": "https://github.com/LizardByte/Sunshine",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "hyper",
@@ -2305,7 +2505,8 @@
     "stripTopDir": false
    },
    "icon": "icons/hyper.png",
-   "homepage": "https://hyper.is"
+   "homepage": "https://hyper.is",
+   "zh": "无中文"
   },
   {
    "id": "artcraft",
@@ -2331,7 +2532,10 @@
    },
    "icon": "icons/artcraft.png",
    "homepage": "https://github.com/storytold/artcraft",
-   "trending": "近90天 +41,918 星"
+   "trending": "近90天 +41,918 星",
+   "screenshot": "https://raw.githubusercontent.com/storytold/github-media/22a27373707b13f48fc56405f1f89ca143c43d5d/character-posing.webp",
+   "screenshotSource": "README真截图",
+   "zh": "无中文"
   },
   {
    "id": "yazi",
@@ -2356,7 +2560,8 @@
     "stripTopDir": true
    },
    "icon": "icons/yazi.png",
-   "homepage": "https://yazi-rs.github.io"
+   "homepage": "https://yazi-rs.github.io",
+   "zh": "无中文"
   },
   {
    "id": "handy",
@@ -2382,7 +2587,8 @@
    },
    "icon": "icons/handy.png",
    "homepage": "https://github.com/cjpais/Handy",
-   "trending": "近30天 +3,604 星"
+   "trending": "近30天 +3,604 星",
+   "zh": "官方中文"
   },
   {
    "id": "aria2",
@@ -2407,7 +2613,8 @@
     "stripTopDir": true
    },
    "icon": "icons/aria2.png",
-   "homepage": "https://github.com/aria2/aria2"
+   "homepage": "https://github.com/aria2/aria2",
+   "zh": "无中文"
   },
   {
    "id": "openhuman",
@@ -2433,7 +2640,9 @@
    },
    "icon": "icons/openhuman.png",
    "homepage": "https://github.com/tinyhumansai/openhuman",
-   "zh": "官方中文"
+   "zh": "官方中文",
+   "screenshot": "https://raw.githubusercontent.com/tinyhumansai/openhuman/HEAD/docs/demo.gif",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "qbittorrent",
@@ -2459,7 +2668,9 @@
    },
    "icon": "icons/qbittorrent.png",
    "homepage": "https://www.qbittorrent.org",
-   "zh": "官方中文"
+   "zh": "官方中文",
+   "screenshot": "https://www.qbittorrent.org/img/screenshots/linux/1.webp",
+   "screenshotSource": "官网截图"
   },
   {
    "id": "sharex",
@@ -2484,7 +2695,10 @@
     "stripTopDir": false
    },
    "icon": "icons/sharex.png",
-   "homepage": "https://getsharex.com"
+   "homepage": "https://getsharex.com",
+   "screenshot": "https://getsharex.com/img/ShareX_Screenshot.png",
+   "screenshotSource": "README真截图",
+   "zh": "官方中文"
   },
   {
    "id": "nushell",
@@ -2511,7 +2725,9 @@
    "icon": "icons/nushell.png",
    "homepage": "https://github.com/nushell/nushell",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文",
+   "screenshot": "https://www.nushell.sh/frontpage/ls-example.png",
+   "screenshotSource": "官网截图"
   },
   {
    "id": "argus",
@@ -2537,7 +2753,11 @@
    },
    "icon": "icons/argus.png",
    "homepage": "https://github.com/Ray-lea/Argus",
-   "trending": "近30天 +38,153 星"
+   "trending": "近30天 +38,153 星",
+   "screenshot": "https://raw.githubusercontent.com/Ray-lea/Argus/HEAD/docs/images/screenshot-light.png",
+   "screenshotSource": "README真截图",
+   "source": "抖音推荐",
+   "zh": "原生中文"
   },
   {
    "id": "croc",
@@ -2564,7 +2784,9 @@
    "icon": "icons/croc.png",
    "homepage": "https://github.com/schollz/croc",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文",
+   "screenshot": "https://raw.githubusercontent.com/schollz/croc/HEAD/src/install/customization.gif",
+   "screenshotSource": "README真截图"
   },
   {
    "id": "sculta",
@@ -2590,7 +2812,8 @@
    },
    "icon": "icons/sculta.png",
    "homepage": "https://github.com/wrong-nebula/sculta",
-   "trending": "近30天 +41,009 星"
+   "trending": "近30天 +41,009 星",
+   "zh": "无中文"
   },
   {
    "id": "open-generative-ai",
@@ -2616,7 +2839,8 @@
    },
    "icon": "icons/open-generative-ai.png",
    "homepage": "https://github.com/Anil-matcha/Open-Generative-AI",
-   "trending": "近30天 +3,858 星"
+   "trending": "近30天 +3,858 星",
+   "zh": "官方中文"
   },
   {
    "id": "filee",
@@ -2642,7 +2866,8 @@
    },
    "icon": "icons/filee.png",
    "homepage": "https://github.com/KnifeLemon/Filee",
-   "trending": "近30天 +8,188 星"
+   "trending": "近30天 +8,188 星",
+   "zh": "官方中文"
   },
   {
    "id": "insomnia",
@@ -2667,7 +2892,8 @@
     "stripTopDir": false
    },
    "icon": "icons/insomnia.png",
-   "homepage": "https://insomnia.rest"
+   "homepage": "https://insomnia.rest",
+   "zh": "无中文"
   },
   {
    "id": "openscreen",
@@ -2718,7 +2944,8 @@
     "stripTopDir": false
    },
    "icon": "icons/trilium.png",
-   "homepage": "https://github.com/TriliumNext/Trilium"
+   "homepage": "https://github.com/TriliumNext/Trilium",
+   "zh": "官方中文"
   },
   {
    "id": "folo",
@@ -2770,7 +2997,8 @@
     "stripTopDir": false
    },
    "icon": "icons/lapce.png",
-   "homepage": "https://lapce.dev"
+   "homepage": "https://lapce.dev",
+   "zh": "未确认中文"
   },
   {
    "id": "rufus",
@@ -2795,7 +3023,8 @@
     "stripTopDir": false
    },
    "icon": "icons/rufus.png",
-   "homepage": "https://rufus.ie"
+   "homepage": "https://rufus.ie",
+   "zh": "官方中文"
   },
   {
    "id": "claude-code-router",
@@ -2847,7 +3076,8 @@
     "stripTopDir": false
    },
    "icon": "icons/restic.png",
-   "homepage": "https://github.com/restic/restic"
+   "homepage": "https://github.com/restic/restic",
+   "zh": "无中文"
   },
   {
    "id": "pnpm",
@@ -2872,7 +3102,8 @@
     "stripTopDir": false
    },
    "icon": "icons/pnpm.png",
-   "homepage": "https://github.com/pnpm/pnpm"
+   "homepage": "https://github.com/pnpm/pnpm",
+   "zh": "无中文"
   },
   {
    "id": "cua",
@@ -2898,7 +3129,8 @@
    },
    "icon": "icons/cua.png",
    "homepage": "https://github.com/trycua/cua",
-   "trending": "近30天 +4,179 星"
+   "trending": "近30天 +4,179 星",
+   "zh": "官方中文"
   },
   {
    "id": "freecad",
@@ -2975,7 +3207,8 @@
     "stripTopDir": false
    },
    "icon": "icons/k9s.png",
-   "homepage": "https://github.com/derailed/k9s"
+   "homepage": "https://github.com/derailed/k9s",
+   "zh": "无中文"
   },
   {
    "id": "balena-etcher",
@@ -3000,7 +3233,8 @@
     "stripTopDir": false
    },
    "icon": "icons/balena-etcher.png",
-   "homepage": "https://etcher.balena.io"
+   "homepage": "https://etcher.balena.io",
+   "zh": "官方中文"
   },
   {
    "id": "another-redis",
@@ -3025,7 +3259,8 @@
     "stripTopDir": false
    },
    "icon": "icons/another-redis.png",
-   "homepage": "https://github.com/qishibo/AnotherRedisDesktopManager"
+   "homepage": "https://github.com/qishibo/AnotherRedisDesktopManager",
+   "zh": "原生中文"
   },
   {
    "id": "dbx",
@@ -3051,7 +3286,8 @@
    },
    "icon": "icons/dbx.png",
    "homepage": "https://github.com/t8y2/dbx",
-   "trending": "近90天 +11,654 星"
+   "trending": "近90天 +11,654 星",
+   "zh": "官方中文"
   },
   {
    "id": "nginx-windows",
@@ -3076,7 +3312,8 @@
     "stripTopDir": true
    },
    "icon": "icons/nginx-windows.png",
-   "homepage": "https://github.com/nginx/nginx"
+   "homepage": "https://github.com/nginx/nginx",
+   "zh": "无中文"
   },
   {
    "id": "explorerpatcher",
@@ -3101,7 +3338,8 @@
     "stripTopDir": false
    },
    "icon": "icons/explorerpatcher.png",
-   "homepage": "https://github.com/valinet/ExplorerPatcher"
+   "homepage": "https://github.com/valinet/ExplorerPatcher",
+   "zh": "未确认中文"
   },
   {
    "id": "vscodium",
@@ -3126,7 +3364,8 @@
     "stripTopDir": false
    },
    "icon": "icons/vscodium.png",
-   "homepage": "https://vscodium.com"
+   "homepage": "https://vscodium.com",
+   "zh": "官方中文"
   },
   {
    "id": "shadps4",
@@ -3151,7 +3390,8 @@
     "stripTopDir": false
    },
    "icon": "icons/shadps4.png",
-   "homepage": "https://github.com/shadps4-emu/shadPS4"
+   "homepage": "https://github.com/shadps4-emu/shadPS4",
+   "zh": "无中文"
   },
   {
    "id": "pear-desktop",
@@ -3176,7 +3416,8 @@
     "stripTopDir": false
    },
    "icon": "icons/pear-desktop.png",
-   "homepage": "https://github.com/th-ch/youtube-music"
+   "homepage": "https://github.com/th-ch/youtube-music",
+   "zh": "官方中文"
   },
   {
    "id": "yesplaymusic",
@@ -3254,7 +3495,8 @@
     "stripTopDir": false
    },
    "icon": "icons/anki.png",
-   "homepage": "https://apps.ankiweb.net"
+   "homepage": "https://apps.ankiweb.net",
+   "zh": "官方中文"
   },
   {
    "id": "qtscrcpy",
@@ -3308,7 +3550,7 @@
    "icon": "icons/atuin.png",
    "homepage": "https://github.com/atuinsh/atuin",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "deskflow",
@@ -3360,7 +3602,8 @@
     "stripTopDir": true
    },
    "icon": "icons/windterm.png",
-   "homepage": "https://github.com/kingToolbox/WindTerm"
+   "homepage": "https://github.com/kingToolbox/WindTerm",
+   "zh": "未确认中文"
   },
   {
    "id": "brackets",
@@ -3385,7 +3628,8 @@
     "stripTopDir": false
    },
    "icon": "icons/brackets.png",
-   "homepage": "https://github.com/adobe/brackets"
+   "homepage": "https://github.com/adobe/brackets",
+   "zh": "官方中文"
   },
   {
    "id": "minikube",
@@ -3410,7 +3654,8 @@
     "stripTopDir": false
    },
    "icon": "icons/minikube.png",
-   "homepage": "https://github.com/kubernetes/minikube"
+   "homepage": "https://github.com/kubernetes/minikube",
+   "zh": "官方中文"
   },
   {
    "id": "flameshot",
@@ -3435,7 +3680,8 @@
     "stripTopDir": false
    },
    "icon": "icons/flameshot.png",
-   "homepage": "https://flameshot.org"
+   "homepage": "https://flameshot.org",
+   "zh": "官方中文"
   },
   {
    "id": "lux-downloader",
@@ -3460,7 +3706,8 @@
     "stripTopDir": false
    },
    "icon": "icons/lux-downloader.png",
-   "homepage": "https://github.com/iawia002/lux"
+   "homepage": "https://github.com/iawia002/lux",
+   "zh": "未确认中文"
   },
   {
    "id": "annie",
@@ -3486,7 +3733,7 @@
    },
    "icon": "icons/annie.png",
    "homepage": "https://github.com/iawia002/annie",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "composio",
@@ -3512,7 +3759,7 @@
    },
    "icon": "icons/composio.png",
    "homepage": "https://github.com/ComposioHQ/composio",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "pixelle-video",
@@ -3564,7 +3811,8 @@
     "stripTopDir": false
    },
    "icon": "icons/barrier.png",
-   "homepage": "https://github.com/debauchee/barrier"
+   "homepage": "https://github.com/debauchee/barrier",
+   "zh": "官方中文"
   },
   {
    "id": "keepassxc",
@@ -3615,7 +3863,8 @@
     "stripTopDir": false
    },
    "icon": "icons/gdevelop.png",
-   "homepage": "https://gdevelop.io"
+   "homepage": "https://gdevelop.io",
+   "zh": "官方中文"
   },
   {
    "id": "gopeed",
@@ -3641,7 +3890,8 @@
    },
    "icon": "icons/gopeed.png",
    "homepage": "https://github.com/GopeedLab/gopeed",
-   "trending": "近30天 +2,583 星"
+   "trending": "近30天 +2,583 星",
+   "zh": "原生中文"
   },
   {
    "id": "notepad-plus-plus",
@@ -3666,7 +3916,8 @@
     "stripTopDir": false
    },
    "icon": "icons/notepad-plus-plus.png",
-   "homepage": "https://notepad-plus-plus.org"
+   "homepage": "https://notepad-plus-plus.org",
+   "zh": "官方中文"
   },
   {
    "id": "micro-editor",
@@ -3691,7 +3942,8 @@
     "stripTopDir": true
    },
    "icon": "icons/micro-editor.png",
-   "homepage": "https://github.com/zyedidia/micro"
+   "homepage": "https://github.com/zyedidia/micro",
+   "zh": "无中文"
   },
   {
    "id": "wezterm",
@@ -3716,7 +3968,8 @@
     "stripTopDir": false
    },
    "icon": "icons/wezterm.png",
-   "homepage": "https://wezfurlong.org/wezterm/"
+   "homepage": "https://wezfurlong.org/wezterm/",
+   "zh": "无中文"
   },
   {
    "id": "concat",
@@ -3742,7 +3995,8 @@
    },
    "icon": "icons/concat.png",
    "homepage": "https://github.com/jub0t/Concat",
-   "trending": "近30天 +7,252 星"
+   "trending": "近30天 +7,252 星",
+   "zh": "官方中文"
   },
   {
    "id": "arke",
@@ -3768,7 +4022,9 @@
    },
    "icon": "icons/arke.png",
    "homepage": "https://github.com/Koimsurai/Arke",
-   "trending": "近30天 +28,182 星"
+   "trending": "近30天 +28,182 星",
+   "source": "抖音推荐",
+   "zh": "未确认中文"
   },
   {
    "id": "koodo-reader",
@@ -3793,7 +4049,8 @@
     "stripTopDir": false
    },
    "icon": "icons/koodo-reader.png",
-   "homepage": "https://koodo.960960.xyz"
+   "homepage": "https://koodo.960960.xyz",
+   "zh": "原生中文"
   },
   {
    "id": "cloudreve",
@@ -3845,7 +4102,8 @@
     "stripTopDir": false
    },
    "icon": "icons/void-editor.png",
-   "homepage": "https://github.com/voideditor/void"
+   "homepage": "https://github.com/voideditor/void",
+   "zh": "社区汉化"
   },
   {
    "id": "ultimatevocalremovergui",
@@ -3897,7 +4155,8 @@
     "stripTopDir": false
    },
    "icon": "icons/unigetui.png",
-   "homepage": "https://github.com/marticliment/UniGetUI"
+   "homepage": "https://github.com/marticliment/UniGetUI",
+   "zh": "官方中文"
   },
   {
    "id": "screentogif",
@@ -3922,7 +4181,8 @@
     "stripTopDir": false
    },
    "icon": "icons/screentogif.png",
-   "homepage": "https://www.screentogif.com"
+   "homepage": "https://www.screentogif.com",
+   "zh": "官方中文"
   },
   {
    "id": "xerj",
@@ -3948,7 +4208,8 @@
    },
    "icon": "icons/xerj.png",
    "homepage": "https://github.com/xerj-org/xerj",
-   "trending": "近90天 +24,933 星"
+   "trending": "近90天 +24,933 星",
+   "zh": "无中文"
   },
   {
    "id": "readest",
@@ -3973,7 +4234,8 @@
     "stripTopDir": false
    },
    "icon": "icons/readest.png",
-   "homepage": "https://readest.com"
+   "homepage": "https://readest.com",
+   "zh": "原生中文"
   },
   {
    "id": "wox",
@@ -3998,7 +4260,8 @@
     "stripTopDir": false
    },
    "icon": "icons/wox.png",
-   "homepage": "https://www.wox.one"
+   "homepage": "https://www.wox.one",
+   "zh": "原生中文"
   },
   {
    "id": "misterdownloadmanager",
@@ -4024,7 +4287,8 @@
    },
    "icon": "icons/misterdownloadmanager.png",
    "homepage": "https://github.com/anefzaoui/misterdownloadmanager",
-   "trending": "近30天 +8,618 星"
+   "trending": "近30天 +8,618 星",
+   "zh": "官方中文"
   },
   {
    "id": "fnm",
@@ -4049,7 +4313,8 @@
     "stripTopDir": false
    },
    "icon": "icons/fnm.png",
-   "homepage": "https://github.com/Schniz/fnm"
+   "homepage": "https://github.com/Schniz/fnm",
+   "zh": "无中文"
   },
   {
    "id": "switchhosts",
@@ -4126,7 +4391,8 @@
     "stripTopDir": false
    },
    "icon": "icons/cmder.png",
-   "homepage": "https://github.com/cmderdev/cmder"
+   "homepage": "https://github.com/cmderdev/cmder",
+   "zh": "无中文"
   },
   {
    "id": "calibre",
@@ -4151,7 +4417,8 @@
     "stripTopDir": false
    },
    "icon": "icons/calibre.png",
-   "homepage": "https://calibre-ebook.com"
+   "homepage": "https://calibre-ebook.com",
+   "zh": "官方中文"
   },
   {
    "id": "quicklook",
@@ -4176,7 +4443,8 @@
     "stripTopDir": false
    },
    "icon": "icons/quicklook.png",
-   "homepage": "https://github.com/QL-Win/QuickLook"
+   "homepage": "https://github.com/QL-Win/QuickLook",
+   "zh": "官方中文"
   },
   {
    "id": "ghost-downloader-3",
@@ -4202,7 +4470,8 @@
    },
    "icon": "icons/ghost-downloader-3.png",
    "homepage": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-   "trending": "近30天 +6,001 星"
+   "trending": "近30天 +6,001 星",
+   "zh": "原生中文"
   },
   {
    "id": "rembg",
@@ -4229,7 +4498,7 @@
    "icon": "icons/rembg.png",
    "homepage": "https://github.com/danielgatis/rembg",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "openlist",
@@ -4281,7 +4550,8 @@
     "stripTopDir": true
    },
    "icon": "icons/pulumi.png",
-   "homepage": "https://github.com/pulumi/pulumi"
+   "homepage": "https://github.com/pulumi/pulumi",
+   "zh": "无中文"
   },
   {
    "id": "cli",
@@ -4308,7 +4578,7 @@
    "icon": "icons/cli.png",
    "homepage": "https://github.com/spicetify/cli",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "magnitude",
@@ -4334,7 +4604,8 @@
    },
    "icon": "icons/magnitude.png",
    "homepage": "https://github.com/magnitudedev/magnitude",
-   "trending": "近30天 +16,746 星"
+   "trending": "近30天 +16,746 星",
+   "zh": "无中文"
   },
   {
    "id": "radare2",
@@ -4359,7 +4630,8 @@
     "stripTopDir": true
    },
    "icon": "icons/radare2.png",
-   "homepage": "https://github.com/radareorg/radare2"
+   "homepage": "https://github.com/radareorg/radare2",
+   "zh": "无中文"
   },
   {
    "id": "moli",
@@ -4385,7 +4657,7 @@
    },
    "icon": "icons/moli.png",
    "homepage": "https://github.com/lexmount/moli",
-   "zh": "官方中文"
+   "zh": "未确认中文"
   },
   {
    "id": "navidrome",
@@ -4463,7 +4735,8 @@
    },
    "icon": "icons/autoclip.png",
    "homepage": "https://github.com/zhouxiaoka/autoclip",
-   "trending": "近30天 +7,319 星"
+   "trending": "近30天 +7,319 星",
+   "zh": "官方中文"
   },
   {
    "id": "bongocat",
@@ -4516,7 +4789,8 @@
    },
    "icon": "icons/rustyfiles.png",
    "homepage": "https://github.com/gelenmedya/rustyfiles",
-   "zh": "官方中文"
+   "zh": "官方中文",
+   "source": "抖音推荐"
   },
   {
    "id": "super-productivity",
@@ -4541,7 +4815,8 @@
     "stripTopDir": false
    },
    "icon": "icons/super-productivity.png",
-   "homepage": "https://github.com/johannesjo/super-productivity"
+   "homepage": "https://github.com/johannesjo/super-productivity",
+   "zh": "官方中文"
   },
   {
    "id": "sqlitebrowser",
@@ -4566,7 +4841,8 @@
     "stripTopDir": false
    },
    "icon": "icons/sqlitebrowser.png",
-   "homepage": "https://sqlitebrowser.org"
+   "homepage": "https://sqlitebrowser.org",
+   "zh": "官方中文"
   },
   {
    "id": "pdfcraft",
@@ -4592,7 +4868,8 @@
    },
    "icon": "icons/pdfcraft.png",
    "homepage": "https://github.com/storytold/pdfcraft",
-   "trending": "近30天 +2,873 星"
+   "trending": "近30天 +2,873 星",
+   "zh": "官方中文"
   },
   {
    "id": "brave",
@@ -4617,7 +4894,8 @@
     "stripTopDir": false
    },
    "icon": "icons/brave.png",
-   "homepage": "https://brave.com"
+   "homepage": "https://brave.com",
+   "zh": "官方中文"
   },
   {
    "id": "superfile",
@@ -4644,7 +4922,7 @@
    "icon": "icons/superfile.png",
    "homepage": "https://github.com/yorukot/superfile",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "jcode",
@@ -4670,7 +4948,8 @@
    },
    "icon": "icons/jcode.png",
    "homepage": "https://github.com/1jehuang/jcode",
-   "trending": "近7天 +691 星"
+   "trending": "近7天 +691 星",
+   "zh": "无中文"
   },
   {
    "id": "beekeepers-studio",
@@ -4695,7 +4974,8 @@
     "stripTopDir": false
    },
    "icon": "icons/beekeepers-studio.png",
-   "homepage": "https://www.beekeeperstudio.io"
+   "homepage": "https://www.beekeeperstudio.io",
+   "zh": "无中文"
   },
   {
    "id": "oh-my-posh",
@@ -4722,7 +5002,7 @@
    "icon": "icons/oh-my-posh.png",
    "homepage": "https://github.com/JanDeDobbeleer/oh-my-posh",
    "source": "平台推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "bulk-crap-uninstaller",
@@ -4747,7 +5027,8 @@
     "stripTopDir": false
    },
    "icon": "icons/bulk-crap-uninstaller.png",
-   "homepage": "https://www.bcuninstaller.com"
+   "homepage": "https://www.bcuninstaller.com",
+   "zh": "官方中文"
   },
   {
    "id": "buzz",
@@ -4772,7 +5053,8 @@
     "stripTopDir": false
    },
    "icon": "icons/buzz.png",
-   "homepage": "https://github.com/chidiwilliams/buzz"
+   "homepage": "https://github.com/chidiwilliams/buzz",
+   "zh": "官方中文"
   },
   {
    "id": "video2x",
@@ -4797,7 +5079,8 @@
     "stripTopDir": false
    },
    "icon": "icons/video2x.png",
-   "homepage": "https://github.com/k4yt3x/video2x"
+   "homepage": "https://github.com/k4yt3x/video2x",
+   "zh": "无中文"
   },
   {
    "id": "solidcraft",
@@ -4823,7 +5106,8 @@
    },
    "icon": "icons/solidcraft.png",
    "homepage": "https://github.com/tangency-labs/solidcraft",
-   "trending": "近30天 +4,379 星"
+   "trending": "近30天 +4,379 星",
+   "zh": "官方中文"
   },
   {
    "id": "atlas",
@@ -4849,7 +5133,7 @@
    },
    "icon": "icons/atlas.png",
    "homepage": "https://github.com/Atlas-OS/Atlas",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "wave-terminal",
@@ -4874,7 +5158,8 @@
     "stripTopDir": false
    },
    "icon": "icons/wave-terminal.png",
-   "homepage": "https://www.waveterm.dev"
+   "homepage": "https://www.waveterm.dev",
+   "zh": "无中文"
   },
   {
    "id": "gitui",
@@ -4901,7 +5186,7 @@
    "icon": "icons/gitui.png",
    "homepage": "https://github.com/gitui-org/gitui",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "github-desktop",
@@ -4926,7 +5211,8 @@
     "stripTopDir": false
    },
    "icon": "icons/github-desktop.png",
-   "homepage": "https://desktop.github.com"
+   "homepage": "https://desktop.github.com",
+   "zh": "无中文"
   },
   {
    "id": "deskreen",
@@ -4977,7 +5263,8 @@
     "stripTopDir": false
    },
    "icon": "icons/fancontrol.png",
-   "homepage": "https://github.com/Rem0o/FanControl.Releases"
+   "homepage": "https://github.com/Rem0o/FanControl.Releases",
+   "zh": "无中文"
   },
   {
    "id": "openspeedy",
@@ -5056,7 +5343,7 @@
    },
    "icon": "icons/auto-claude-code-research-in-sleep.png",
    "homepage": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "translucenttb",
@@ -5081,7 +5368,8 @@
     "stripTopDir": false
    },
    "icon": "icons/translucenttb.png",
-   "homepage": "https://github.com/TranslucentTB/TranslucentTB"
+   "homepage": "https://github.com/TranslucentTB/TranslucentTB",
+   "zh": "官方中文"
   },
   {
    "id": "dism-plus-plus",
@@ -5106,7 +5394,8 @@
     "stripTopDir": false
    },
    "icon": "icons/dism-plus-plus.png",
-   "homepage": "https://github.com/Chuyu-Team/Dism-Multi-language"
+   "homepage": "https://github.com/Chuyu-Team/Dism-Multi-language",
+   "zh": "原生中文"
   },
   {
    "id": "contextmenumanager",
@@ -5158,7 +5447,8 @@
     "stripTopDir": false
    },
    "icon": "icons/lively-wallpaper.png",
-   "homepage": "https://rocksdanister.github.io/lively/"
+   "homepage": "https://rocksdanister.github.io/lively/",
+   "zh": "官方中文"
   },
   {
    "id": "moonlight",
@@ -5183,7 +5473,8 @@
     "stripTopDir": false
    },
    "icon": "icons/moonlight.png",
-   "homepage": "https://moonlight-stream.org"
+   "homepage": "https://moonlight-stream.org",
+   "zh": "官方中文"
   },
   {
    "id": "phonebox",
@@ -5209,7 +5500,8 @@
    },
    "icon": "icons/phonebox.png",
    "homepage": "https://github.com/ersinkoc/phonebox",
-   "trending": "近30天 +12,133 星"
+   "trending": "近30天 +12,133 星",
+   "zh": "官方中文"
   },
   {
    "id": "sandboxie-plus",
@@ -5234,7 +5526,8 @@
     "stripTopDir": false
    },
    "icon": "icons/sandboxie-plus.png",
-   "homepage": "https://sandboxie-plus.com"
+   "homepage": "https://sandboxie-plus.com",
+   "zh": "官方中文"
   },
   {
    "id": "cutter",
@@ -5259,7 +5552,8 @@
     "stripTopDir": true
    },
    "icon": "icons/cutter.png",
-   "homepage": "https://cutter.re"
+   "homepage": "https://cutter.re",
+   "zh": "官方中文"
   },
   {
    "id": "filmcraft",
@@ -5285,7 +5579,8 @@
    },
    "icon": "icons/filmcraft.png",
    "homepage": "https://github.com/storytold/filmcraft",
-   "trending": "近90天 +20,299 星"
+   "trending": "近90天 +20,299 星",
+   "zh": "官方中文"
   },
   {
    "id": "ab-download-manager",
@@ -5312,7 +5607,7 @@
    "icon": "icons/ab-download-manager.png",
    "homepage": "https://github.com/amir1376/ab-download-manager",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "simplex",
@@ -5337,7 +5632,8 @@
     "stripTopDir": false
    },
    "icon": "icons/simplex.png",
-   "homepage": "https://simplex.chat"
+   "homepage": "https://simplex.chat",
+   "zh": "官方中文"
   },
   {
    "id": "wordcraft",
@@ -5363,7 +5659,8 @@
    },
    "icon": "icons/wordcraft.png",
    "homepage": "https://github.com/storytold/wordcraft",
-   "trending": "近90天 +19,550 星"
+   "trending": "近90天 +19,550 星",
+   "zh": "官方中文"
   },
   {
    "id": "yaak",
@@ -5388,7 +5685,8 @@
     "stripTopDir": false
    },
    "icon": "icons/yaak.png",
-   "homepage": "https://yaak.app"
+   "homepage": "https://yaak.app",
+   "zh": "官方中文"
   },
   {
    "id": "learnharness",
@@ -5414,7 +5712,8 @@
    },
    "icon": "icons/learnharness.png",
    "homepage": "https://github.com/amosblomqvist/learnharness",
-   "trending": "近30天 +6,369 星"
+   "trending": "近30天 +6,369 星",
+   "zh": "无中文"
   },
   {
    "id": "kiri",
@@ -5440,7 +5739,8 @@
    },
    "icon": "icons/kiri.png",
    "homepage": "https://github.com/libracoder/kiri",
-   "trending": "近30天 +5,386 星"
+   "trending": "近30天 +5,386 星",
+   "zh": "官方中文"
   },
   {
    "id": "audacity",
@@ -5493,7 +5793,7 @@
    "icon": "icons/ruffle.png",
    "homepage": "https://github.com/ruffle-rs/ruffle",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "seelen-ui",
@@ -5518,7 +5818,9 @@
     "stripTopDir": false
    },
    "icon": "icons/seelen-ui.png",
-   "homepage": "https://github.com/eythaann/Seelen-UI"
+   "homepage": "https://github.com/eythaann/Seelen-UI",
+   "source": "抖音推荐",
+   "zh": "官方中文"
   },
   {
    "id": "pot",
@@ -5543,7 +5845,8 @@
     "stripTopDir": false
    },
    "icon": "icons/pot.png",
-   "homepage": "https://pot-app.com"
+   "homepage": "https://pot-app.com",
+   "zh": "原生中文"
   },
   {
    "id": "dsh-desktop",
@@ -5569,7 +5872,8 @@
    },
    "icon": "icons/dsh-desktop.png",
    "homepage": "https://github.com/dataelement/dsh-desktop",
-   "trending": "近30天 +3,187 星"
+   "trending": "近30天 +3,187 星",
+   "zh": "原生中文"
   },
   {
    "id": "nuclear",
@@ -5621,7 +5925,8 @@
    },
    "icon": "icons/tailremote.png",
    "homepage": "https://github.com/LewisOrton/tailremote",
-   "trending": "近30天 +19,201 星"
+   "trending": "近30天 +19,201 星",
+   "zh": "官方中文"
   },
   {
    "id": "optimizer",
@@ -5648,7 +5953,7 @@
    "icon": "icons/optimizer.png",
    "homepage": "https://github.com/hellzerg/optimizer",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "blood",
@@ -5674,7 +5979,8 @@
    },
    "icon": "icons/blood.png",
    "homepage": "https://github.com/anomalyco/blood",
-   "trending": "近30天 +18,830 星"
+   "trending": "近30天 +18,830 星",
+   "zh": "无中文"
   },
   {
    "id": "winrust",
@@ -5699,7 +6005,8 @@
     "stripTopDir": false
    },
    "icon": "icons/winrust.png",
-   "homepage": "https://github.com/HuhDept/WinRust"
+   "homepage": "https://github.com/HuhDept/WinRust",
+   "zh": "官方中文"
   },
   {
    "id": "rust-anything",
@@ -5725,7 +6032,8 @@
    },
    "icon": "icons/rust-anything.png",
    "homepage": "https://github.com/erkamyaman/rust-anything",
-   "trending": "近30天 +7,454 星"
+   "trending": "近30天 +7,454 星",
+   "zh": "未确认中文"
   },
   {
    "id": "imagemagick",
@@ -5750,7 +6058,8 @@
     "stripTopDir": false
    },
    "icon": "icons/imagemagick.png",
-   "homepage": "https://github.com/ImageMagick/ImageMagick"
+   "homepage": "https://github.com/ImageMagick/ImageMagick",
+   "zh": "无中文"
   },
   {
    "id": "mailspring",
@@ -5775,7 +6084,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mailspring.png",
-   "homepage": "https://getmailspring.com"
+   "homepage": "https://getmailspring.com",
+   "zh": "官方中文"
   },
   {
    "id": "openra",
@@ -5800,7 +6110,8 @@
     "stripTopDir": false
    },
    "icon": "icons/openra.png",
-   "homepage": "https://github.com/OpenRA/OpenRA"
+   "homepage": "https://github.com/OpenRA/OpenRA",
+   "zh": "无中文"
   },
   {
    "id": "surfsense",
@@ -5852,7 +6163,8 @@
    },
    "icon": "icons/openidea.png",
    "homepage": "https://github.com/l0ng-ai/openidea",
-   "trending": "近30天 +7,112 星"
+   "trending": "近30天 +7,112 星",
+   "zh": "官方中文"
   },
   {
    "id": "lightcraft",
@@ -5878,7 +6190,8 @@
    },
    "icon": "icons/lightcraft.png",
    "homepage": "https://github.com/storytold/lightcraft",
-   "trending": "近90天 +17,265 星"
+   "trending": "近90天 +17,265 星",
+   "zh": "官方中文"
   },
   {
    "id": "orcaslicer",
@@ -5903,7 +6216,8 @@
     "stripTopDir": false
    },
    "icon": "icons/orcaslicer.png",
-   "homepage": "https://github.com/SoftFever/OrcaSlicer"
+   "homepage": "https://github.com/SoftFever/OrcaSlicer",
+   "zh": "官方中文"
   },
   {
    "id": "magpie",
@@ -5928,7 +6242,8 @@
     "stripTopDir": false
    },
    "icon": "icons/magpie.png",
-   "homepage": "https://github.com/Blinue/Magpie"
+   "homepage": "https://github.com/Blinue/Magpie",
+   "zh": "原生中文"
   },
   {
    "id": "system-informer",
@@ -5953,7 +6268,8 @@
     "stripTopDir": false
    },
    "icon": "icons/system-informer.png",
-   "homepage": "https://systeminformer.io"
+   "homepage": "https://systeminformer.io",
+   "zh": "无中文"
   },
   {
    "id": "metrolist",
@@ -5979,7 +6295,7 @@
    },
    "icon": "icons/metrolist.png",
    "homepage": "https://github.com/MetrolistGroup/Metrolist",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "pakeplus",
@@ -6030,7 +6346,8 @@
     "stripTopDir": false
    },
    "icon": "icons/cryptomator.png",
-   "homepage": "https://github.com/cryptomator/cryptomator"
+   "homepage": "https://github.com/cryptomator/cryptomator",
+   "zh": "官方中文"
   },
   {
    "id": "openrct2",
@@ -6055,7 +6372,8 @@
     "stripTopDir": false
    },
    "icon": "icons/openrct2.png",
-   "homepage": "https://github.com/OpenRCT2/OpenRCT2"
+   "homepage": "https://github.com/OpenRCT2/OpenRCT2",
+   "zh": "官方中文"
   },
   {
    "id": "rscode",
@@ -6081,7 +6399,8 @@
    },
    "icon": "icons/rscode.png",
    "homepage": "https://github.com/rokartur/rscode",
-   "trending": "近30天 +16,676 星"
+   "trending": "近30天 +16,676 星",
+   "zh": "社区汉化"
   },
   {
    "id": "mpc-hc",
@@ -6106,7 +6425,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mpc-hc.png",
-   "homepage": "https://github.com/clsid2/mpc-hc"
+   "homepage": "https://github.com/clsid2/mpc-hc",
+   "zh": "官方中文"
   },
   {
    "id": "flow-launcher",
@@ -6131,7 +6451,8 @@
     "stripTopDir": false
    },
    "icon": "icons/flow-launcher.png",
-   "homepage": "https://www.flowlauncher.com"
+   "homepage": "https://www.flowlauncher.com",
+   "zh": "官方中文"
   },
   {
    "id": "quarkdown",
@@ -6158,7 +6479,7 @@
    "icon": "icons/quarkdown.png",
    "homepage": "https://github.com/iamgio/quarkdown",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "pcsx2",
@@ -6210,7 +6531,8 @@
    },
    "icon": "icons/horizon.png",
    "homepage": "https://github.com/horizon-rust/horizon",
-   "trending": "近30天 +4,453 星"
+   "trending": "近30天 +4,453 星",
+   "zh": "官方中文"
   },
   {
    "id": "genoffice",
@@ -6236,7 +6558,8 @@
    },
    "icon": "icons/genoffice.png",
    "homepage": "https://github.com/genspark-ai/genoffice",
-   "trending": "近30天 +3,070 星"
+   "trending": "近30天 +3,070 星",
+   "zh": "官方中文"
   },
   {
    "id": "eigent",
@@ -6314,7 +6637,8 @@
     "stripTopDir": false
    },
    "icon": "icons/electerm.png",
-   "homepage": "https://electerm.github.io"
+   "homepage": "https://electerm.github.io",
+   "zh": "原生中文"
   },
   {
    "id": "xournalpp",
@@ -6417,7 +6741,8 @@
     "stripTopDir": false
    },
    "icon": "icons/komorebi.png",
-   "homepage": "https://github.com/LGUG2Z/komorebi"
+   "homepage": "https://github.com/LGUG2Z/komorebi",
+   "zh": "无中文"
   },
   {
    "id": "imageglass",
@@ -6442,7 +6767,8 @@
     "stripTopDir": true
    },
    "icon": "icons/imageglass.png",
-   "homepage": "https://imageglass.org"
+   "homepage": "https://imageglass.org",
+   "zh": "官方中文"
   },
   {
    "id": "subtitle-edit",
@@ -6467,7 +6793,8 @@
     "stripTopDir": false
    },
    "icon": "icons/subtitle-edit.png",
-   "homepage": "https://github.com/SubtitleEdit/subtitleedit"
+   "homepage": "https://github.com/SubtitleEdit/subtitleedit",
+   "zh": "官方中文"
   },
   {
    "id": "ppsspp",
@@ -6518,7 +6845,8 @@
     "stripTopDir": false
    },
    "icon": "icons/duplicati.png",
-   "homepage": "https://duplicati.com"
+   "homepage": "https://duplicati.com",
+   "zh": "官方中文"
   },
   {
    "id": "everythingtoolbar",
@@ -6543,7 +6871,8 @@
     "stripTopDir": false
    },
    "icon": "icons/everythingtoolbar.png",
-   "homepage": "https://github.com/stnkl/EverythingToolbar"
+   "homepage": "https://github.com/stnkl/EverythingToolbar",
+   "zh": "官方中文"
   },
   {
    "id": "kopia",
@@ -6568,7 +6897,8 @@
     "stripTopDir": true
    },
    "icon": "icons/kopia.png",
-   "homepage": "https://kopia.io"
+   "homepage": "https://kopia.io",
+   "zh": "无中文"
   },
   {
    "id": "omniget",
@@ -6619,7 +6949,8 @@
     "stripTopDir": false
    },
    "icon": "icons/notesnook.png",
-   "homepage": "https://notesnook.com"
+   "homepage": "https://notesnook.com",
+   "zh": "无中文"
   },
   {
    "id": "anarlog",
@@ -6645,7 +6976,8 @@
    },
    "icon": "icons/anarlog.png",
    "homepage": "https://github.com/fastrepl/anarlog",
-   "trending": "近30天 +5,091 星"
+   "trending": "近30天 +5,091 星",
+   "zh": "官方中文"
   },
   {
    "id": "crossdesk",
@@ -6671,7 +7003,8 @@
    },
    "icon": "icons/crossdesk.png",
    "homepage": "https://github.com/kunkundi/crossdesk",
-   "trending": "近30天 +6,042 星"
+   "trending": "近30天 +6,042 星",
+   "zh": "原生中文"
   },
   {
    "id": "espanso",
@@ -6696,7 +7029,8 @@
     "stripTopDir": false
    },
    "icon": "icons/espanso.png",
-   "homepage": "https://espanso.org"
+   "homepage": "https://espanso.org",
+   "zh": "无中文"
   },
   {
    "id": "notepadnext",
@@ -6721,7 +7055,8 @@
     "stripTopDir": false
    },
    "icon": "icons/notepadnext.png",
-   "homepage": "https://github.com/dail8859/NotepadNext"
+   "homepage": "https://github.com/dail8859/NotepadNext",
+   "zh": "官方中文"
   },
   {
    "id": "playnite",
@@ -6746,7 +7081,8 @@
     "stripTopDir": false
    },
    "icon": "icons/playnite.png",
-   "homepage": "https://github.com/JosefNemec/Playnite"
+   "homepage": "https://github.com/JosefNemec/Playnite",
+   "zh": "官方中文"
   },
   {
    "id": "bitwarden",
@@ -6823,7 +7159,8 @@
     "stripTopDir": false
    },
    "icon": "icons/zettlr.png",
-   "homepage": "https://www.zettlr.com"
+   "homepage": "https://www.zettlr.com",
+   "zh": "官方中文"
   },
   {
    "id": "luanti",
@@ -6848,7 +7185,8 @@
     "stripTopDir": true
    },
    "icon": "icons/luanti.png",
-   "homepage": "https://github.com/luanti-org/luanti"
+   "homepage": "https://github.com/luanti-org/luanti",
+   "zh": "官方中文"
   },
   {
    "id": "apkstart",
@@ -6874,7 +7212,8 @@
    },
    "icon": "icons/apkstart.png",
    "homepage": "https://github.com/RoutineMiku/apkstart",
-   "trending": "近30天 +3,791 星"
+   "trending": "近30天 +3,791 星",
+   "zh": "原生中文"
   },
   {
    "id": "noca",
@@ -6900,7 +7239,8 @@
    },
    "icon": "icons/noca.png",
    "homepage": "https://github.com/NVIDIA/NOCA",
-   "trending": "近30天 +13,918 星"
+   "trending": "近30天 +13,918 星",
+   "zh": "无中文"
   },
   {
    "id": "darktable",
@@ -6951,7 +7291,8 @@
     "stripTopDir": false
    },
    "icon": "icons/bbdown.png",
-   "homepage": "https://github.com/nilaoda/BBDown"
+   "homepage": "https://github.com/nilaoda/BBDown",
+   "zh": "原生中文"
   },
   {
    "id": "autohotkey",
@@ -6976,7 +7317,8 @@
     "stripTopDir": false
    },
    "icon": "icons/autohotkey.png",
-   "homepage": "https://www.autohotkey.com"
+   "homepage": "https://www.autohotkey.com",
+   "zh": "无中文"
   },
   {
    "id": "cataclysm-dda",
@@ -7001,7 +7343,8 @@
     "stripTopDir": false
    },
    "icon": "icons/cataclysm-dda.png",
-   "homepage": "https://github.com/CleverRaven/Cataclysm-DDA"
+   "homepage": "https://github.com/CleverRaven/Cataclysm-DDA",
+   "zh": "官方中文"
   },
   {
    "id": "chat",
@@ -7052,7 +7395,8 @@
     "stripTopDir": false
    },
    "icon": "icons/colmap.png",
-   "homepage": "https://colmap.github.io"
+   "homepage": "https://colmap.github.io",
+   "zh": "无中文"
   },
   {
    "id": "broot",
@@ -7079,7 +7423,7 @@
    "icon": "icons/broot.png",
    "homepage": "https://github.com/Canop/broot",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "meshroom",
@@ -7104,7 +7448,8 @@
     "stripTopDir": true
    },
    "icon": "icons/meshroom.png",
-   "homepage": "https://alicevision.org"
+   "homepage": "https://alicevision.org",
+   "zh": "无中文"
   },
   {
    "id": "tiled",
@@ -7129,7 +7474,8 @@
     "stripTopDir": false
    },
    "icon": "icons/tiled.png",
-   "homepage": "https://www.mapeditor.org"
+   "homepage": "https://www.mapeditor.org",
+   "zh": "官方中文"
   },
   {
    "id": "glazewm",
@@ -7154,7 +7500,8 @@
     "stripTopDir": false
    },
    "icon": "icons/glazewm.png",
-   "homepage": "https://github.com/glzr-io/glazewm"
+   "homepage": "https://github.com/glzr-io/glazewm",
+   "zh": "无中文"
   },
   {
    "id": "note-gen",
@@ -7232,7 +7579,8 @@
     "stripTopDir": false
    },
    "icon": "icons/keeweb.png",
-   "homepage": "https://keeweb.info"
+   "homepage": "https://keeweb.info",
+   "zh": "无中文"
   },
   {
    "id": "volta",
@@ -7257,7 +7605,8 @@
     "stripTopDir": false
    },
    "icon": "icons/volta.png",
-   "homepage": "https://github.com/volta-cli/volta"
+   "homepage": "https://github.com/volta-cli/volta",
+   "zh": "无中文"
   },
   {
    "id": "heroic",
@@ -7282,7 +7631,8 @@
     "stripTopDir": false
    },
    "icon": "icons/heroic.png",
-   "homepage": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher"
+   "homepage": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+   "zh": "官方中文"
   },
   {
    "id": "copyq",
@@ -7307,7 +7657,8 @@
     "stripTopDir": false
    },
    "icon": "icons/copyq.png",
-   "homepage": "https://hluk.github.io/CopyQ/"
+   "homepage": "https://hluk.github.io/CopyQ/",
+   "zh": "官方中文"
   },
   {
    "id": "dust",
@@ -7332,7 +7683,8 @@
     "stripTopDir": true
    },
    "icon": "icons/dust.png",
-   "homepage": "https://github.com/bootandy/dust"
+   "homepage": "https://github.com/bootandy/dust",
+   "zh": "无中文"
   },
   {
    "id": "escrcpy",
@@ -7385,7 +7737,8 @@
    },
    "icon": "icons/spotifast.png",
    "homepage": "https://github.com/crmne/spotifast",
-   "trending": "近90天 +8,007 星"
+   "trending": "近90天 +8,007 星",
+   "zh": "官方中文"
   },
   {
    "id": "vectorcraft",
@@ -7411,7 +7764,8 @@
    },
    "icon": "icons/vectorcraft.png",
    "homepage": "https://github.com/storytold/vectorcraft",
-   "trending": "近90天 +12,669 星"
+   "trending": "近90天 +12,669 星",
+   "zh": "官方中文"
   },
   {
    "id": "koboldcpp",
@@ -7436,7 +7790,8 @@
     "stripTopDir": false
    },
    "icon": "icons/koboldcpp.png",
-   "homepage": "https://github.com/LostRuins/koboldcpp"
+   "homepage": "https://github.com/LostRuins/koboldcpp",
+   "zh": "未确认中文"
   },
   {
    "id": "discordchatexporter",
@@ -7462,7 +7817,7 @@
    },
    "icon": "icons/discordchatexporter.png",
    "homepage": "https://github.com/Tyrrrz/DiscordChatExporter",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "veracrypt",
@@ -7487,7 +7842,8 @@
     "stripTopDir": false
    },
    "icon": "icons/veracrypt.png",
-   "homepage": "https://veracrypt.io"
+   "homepage": "https://veracrypt.io",
+   "zh": "官方中文"
   },
   {
    "id": "driverstoreexplorer",
@@ -7540,7 +7896,8 @@
    },
    "icon": "icons/hex.png",
    "homepage": "https://github.com/anomalyco/hex",
-   "trending": "近30天 +3,260 星"
+   "trending": "近30天 +3,260 星",
+   "zh": "官方中文"
   },
   {
    "id": "apollo",
@@ -7573,16 +7930,16 @@
    "name": "FFmpeg",
    "desc": "音视频处理瑞士军刀，转码/剪切/提取命令行工具",
    "category": "视频剪辑",
-   "repo": "BtbN/FFmpeg-Builds",
+   "repo": "yt-dlp/FFmpeg-Builds",
    "license": "MIT",
    "stars": 12220,
    "starsDate": "2026-12-28",
    "version": "latest",
    "asset": {
     "name": "ffmpeg-master-latest-win64-gpl.zip",
-    "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip",
-    "size": 208020170,
-    "sha256": "f1a09831b2502b96f6985e253fde59071f95905123e8520aeace03bd95b1d978"
+    "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip",
+    "size": 207979459,
+    "sha256": "9349deef8b844ff9abf24772ba6c94651a65021f1e639cca58e9b984570e2fa1"
    },
    "install": {
     "type": "portable-zip",
@@ -7591,7 +7948,8 @@
     "stripTopDir": true
    },
    "icon": "icons/ffmpeg-builds.png",
-   "homepage": "https://github.com/BtbN/FFmpeg-Builds"
+   "homepage": "https://github.com/yt-dlp/FFmpeg-Builds",
+   "zh": "无中文"
   },
   {
    "id": "deskbox",
@@ -7722,7 +8080,8 @@
     "stripTopDir": false
    },
    "icon": "icons/qutebrowser.png",
-   "homepage": "https://qutebrowser.org"
+   "homepage": "https://qutebrowser.org",
+   "zh": "无中文"
   },
   {
    "id": "unciv",
@@ -7747,7 +8106,8 @@
     "stripTopDir": false
    },
    "icon": "icons/unciv.png",
-   "homepage": "https://github.com/yairm210/Unciv"
+   "homepage": "https://github.com/yairm210/Unciv",
+   "zh": "官方中文"
   },
   {
    "id": "rapidraw",
@@ -7799,7 +8159,7 @@
    },
    "icon": "icons/venera.png",
    "homepage": "https://github.com/venera-app/venera",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "dnspyex",
@@ -7824,7 +8184,8 @@
     "stripTopDir": false
    },
    "icon": "icons/dnspyex.png",
-   "homepage": "https://github.com/dnSpyEx/dnSpy"
+   "homepage": "https://github.com/dnSpyEx/dnSpy",
+   "zh": "官方中文"
   },
   {
    "id": "cindy",
@@ -7875,7 +8236,8 @@
     "stripTopDir": true
    },
    "icon": "icons/lighttable.png",
-   "homepage": "https://github.com/LightTable/LightTable"
+   "homepage": "https://github.com/LightTable/LightTable",
+   "zh": "无中文"
   },
   {
    "id": "pixelorama",
@@ -7900,7 +8262,8 @@
     "stripTopDir": true
    },
    "icon": "icons/pixelorama.png",
-   "homepage": "https://orama-interactive.itch.io/pixelorama"
+   "homepage": "https://orama-interactive.itch.io/pixelorama",
+   "zh": "官方中文"
   },
   {
    "id": "chocolatey",
@@ -7925,7 +8288,8 @@
     "stripTopDir": false
    },
    "icon": "icons/chocolatey.png",
-   "homepage": "https://github.com/chocolatey/choco"
+   "homepage": "https://github.com/chocolatey/choco",
+   "zh": "无中文"
   },
   {
    "id": "openfilm",
@@ -7951,7 +8315,8 @@
    },
    "icon": "icons/openfilm.png",
    "homepage": "https://github.com/openfilm/openfilm",
-   "trending": "近90天 +9,678 星"
+   "trending": "近90天 +9,678 星",
+   "zh": "官方中文"
   },
   {
    "id": "prism-launcher",
@@ -7976,7 +8341,8 @@
     "stripTopDir": false
    },
    "icon": "icons/prism-launcher.png",
-   "homepage": "https://github.com/PrismLauncher/PrismLauncher"
+   "homepage": "https://github.com/PrismLauncher/PrismLauncher",
+   "zh": "官方中文"
   },
   {
    "id": "listen1-desktop",
@@ -8003,7 +8369,7 @@
    "icon": "icons/listen1-desktop.png",
    "homepage": "https://github.com/listen1/listen1_desktop",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "原生中文"
   },
   {
    "id": "vidbee",
@@ -8081,7 +8447,8 @@
     "stripTopDir": true
    },
    "icon": "icons/piper-tts.png",
-   "homepage": "https://github.com/rhasspy/piper"
+   "homepage": "https://github.com/rhasspy/piper",
+   "zh": "无中文"
   },
   {
    "id": "hmcl",
@@ -8106,7 +8473,8 @@
     "stripTopDir": false
    },
    "icon": "icons/hmcl.png",
-   "homepage": "https://github.com/HMCL-dev/HMCL"
+   "homepage": "https://github.com/HMCL-dev/HMCL",
+   "zh": "原生中文"
   },
   {
    "id": "blinko",
@@ -8157,7 +8525,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mremoteng.png",
-   "homepage": "https://mremoteng.org"
+   "homepage": "https://mremoteng.org",
+   "zh": "官方中文"
   },
   {
    "id": "duckstation",
@@ -8182,7 +8551,8 @@
     "stripTopDir": false
    },
    "icon": "icons/duckstation.png",
-   "homepage": "https://github.com/stenzek/duckstation"
+   "homepage": "https://github.com/stenzek/duckstation",
+   "zh": "官方中文"
   },
   {
    "id": "nectarlink",
@@ -8208,7 +8578,8 @@
    },
    "icon": "icons/nectarlink.png",
    "homepage": "https://github.com/thtbee/nectarlink",
-   "trending": "近30天 +3,654 星"
+   "trending": "近30天 +3,654 星",
+   "zh": "官方中文"
   },
   {
    "id": "lichii",
@@ -8234,7 +8605,8 @@
    },
    "icon": "icons/lichii.png",
    "homepage": "https://github.com/zortos293/Lichii",
-   "trending": "近90天 +10,819 星"
+   "trending": "近90天 +10,819 星",
+   "zh": "官方中文"
   },
   {
    "id": "openscad",
@@ -8259,7 +8631,8 @@
     "stripTopDir": true
    },
    "icon": "icons/openscad.png",
-   "homepage": "https://openscad.org"
+   "homepage": "https://openscad.org",
+   "zh": "官方中文"
   },
   {
    "id": "captura",
@@ -8284,7 +8657,8 @@
     "stripTopDir": false
    },
    "icon": "icons/captura.png",
-   "homepage": "https://mathewsachin.github.io/Captura/"
+   "homepage": "https://mathewsachin.github.io/Captura/",
+   "zh": "官方中文"
   },
   {
    "id": "lmms",
@@ -8335,7 +8709,8 @@
     "stripTopDir": false
    },
    "icon": "icons/windhawk.png",
-   "homepage": "https://windhawk.net"
+   "homepage": "https://windhawk.net",
+   "zh": "官方中文"
   },
   {
    "id": "mame",
@@ -8360,7 +8735,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mame.png",
-   "homepage": "https://github.com/mamedev/mame"
+   "homepage": "https://github.com/mamedev/mame",
+   "zh": "官方中文"
   },
   {
    "id": "feishin",
@@ -8385,7 +8761,8 @@
     "stripTopDir": false
    },
    "icon": "icons/feishin.png",
-   "homepage": "https://github.com/jeffvli/feishin"
+   "homepage": "https://github.com/jeffvli/feishin",
+   "zh": "官方中文"
   },
   {
    "id": "whisper-desktop",
@@ -8410,7 +8787,8 @@
     "stripTopDir": false
    },
    "icon": "icons/whisper-desktop.png",
-   "homepage": "https://github.com/Const-me/Whisper"
+   "homepage": "https://github.com/Const-me/Whisper",
+   "zh": "无中文"
   },
   {
    "id": "basalt",
@@ -8436,7 +8814,8 @@
    },
    "icon": "icons/basalt.png",
    "homepage": "https://github.com/jesdga95/basalt",
-   "trending": "近30天 +8,364 星"
+   "trending": "近30天 +8,364 星",
+   "zh": "官方中文"
   },
   {
    "id": "easy-diffusion",
@@ -8461,7 +8840,8 @@
     "stripTopDir": false
    },
    "icon": "icons/easy-diffusion.png",
-   "homepage": "https://easydiffusion.github.io"
+   "homepage": "https://easydiffusion.github.io",
+   "zh": "无中文"
   },
   {
    "id": "bili23-downloader",
@@ -8513,7 +8893,8 @@
     "stripTopDir": true
    },
    "icon": "icons/cemu.png",
-   "homepage": "https://github.com/cemu-project/Cemu"
+   "homepage": "https://github.com/cemu-project/Cemu",
+   "zh": "官方中文"
   },
   {
    "id": "redis-windows",
@@ -8538,7 +8919,8 @@
     "stripTopDir": false
    },
    "icon": "icons/redis-windows.png",
-   "homepage": "https://github.com/tporadowski/redis"
+   "homepage": "https://github.com/tporadowski/redis",
+   "zh": "无中文"
   },
   {
    "id": "effectcraft",
@@ -8564,7 +8946,8 @@
    },
    "icon": "icons/effectcraft.png",
    "homepage": "https://github.com/storytold/effectcraft",
-   "trending": "近90天 +10,148 星"
+   "trending": "近90天 +10,148 星",
+   "zh": "无中文"
   },
   {
    "id": "smooth-shell",
@@ -8589,7 +8972,8 @@
     "stripTopDir": false
    },
    "icon": "icons/smooth-shell.png",
-   "homepage": "https://github.com/fursonek/smooth"
+   "homepage": "https://github.com/fursonek/smooth",
+   "zh": "官方中文"
   },
   {
    "id": "gridea",
@@ -8640,7 +9024,8 @@
     "stripTopDir": false
    },
    "icon": "icons/webtorrent-desktop.png",
-   "homepage": "https://webtorrent.io/desktop"
+   "homepage": "https://webtorrent.io/desktop",
+   "zh": "无中文"
   },
   {
    "id": "devilutionx",
@@ -8691,7 +9076,8 @@
     "stripTopDir": true
    },
    "icon": "icons/sioyek.png",
-   "homepage": "https://github.com/ahrm/sioyek"
+   "homepage": "https://github.com/ahrm/sioyek",
+   "zh": "无中文"
   },
   {
    "id": "rubick",
@@ -8743,7 +9129,8 @@
     "stripTopDir": false
    },
    "icon": "icons/auto-dark-mode.png",
-   "homepage": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode"
+   "homepage": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode",
+   "zh": "官方中文"
   },
   {
    "id": "open-video-downloader",
@@ -8768,7 +9155,8 @@
     "stripTopDir": false
    },
    "icon": "icons/open-video-downloader.png",
-   "homepage": "https://github.com/jely2002/youtube-dl-gui"
+   "homepage": "https://github.com/jely2002/youtube-dl-gui",
+   "zh": "官方中文"
   },
   {
    "id": "weylus",
@@ -8794,7 +9182,7 @@
    },
    "icon": "icons/weylus.png",
    "homepage": "https://github.com/H-M-H/Weylus",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "keyviz",
@@ -8820,7 +9208,7 @@
    },
    "icon": "icons/keyviz.png",
    "homepage": "https://github.com/mulaRahul/keyviz",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "fluent-reader",
@@ -8872,7 +9260,8 @@
     "stripTopDir": false
    },
    "icon": "icons/librehardwaremonitor.png",
-   "homepage": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor"
+   "homepage": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+   "zh": "无中文"
   },
   {
    "id": "pi-web",
@@ -8898,7 +9287,8 @@
    },
    "icon": "icons/pi-web.png",
    "homepage": "https://github.com/agegr/pi-web",
-   "trending": "近24小时 +305 星"
+   "trending": "近24小时 +305 星",
+   "zh": "官方中文"
   },
   {
    "id": "twinkle-tray",
@@ -8923,7 +9313,8 @@
     "stripTopDir": false
    },
    "icon": "icons/twinkle-tray.png",
-   "homepage": "https://twinkletray.com"
+   "homepage": "https://twinkletray.com",
+   "zh": "官方中文"
   },
   {
    "id": "lf-file-manager",
@@ -8948,7 +9339,8 @@
     "stripTopDir": false
    },
    "icon": "icons/lf-file-manager.png",
-   "homepage": "https://github.com/gokcehan/lf"
+   "homepage": "https://github.com/gokcehan/lf",
+   "zh": "无中文"
   },
   {
    "id": "musicfreedesktop",
@@ -8999,7 +9391,8 @@
     "stripTopDir": false
    },
    "icon": "icons/prusaslicer.png",
-   "homepage": "https://www.prusa3d.com/prusaslicer/"
+   "homepage": "https://www.prusa3d.com/prusaslicer/",
+   "zh": "官方中文"
   },
   {
    "id": "git-for-windows",
@@ -9024,7 +9417,8 @@
     "stripTopDir": false
    },
    "icon": "icons/git-for-windows.png",
-   "homepage": "https://gitforwindows.org"
+   "homepage": "https://gitforwindows.org",
+   "zh": "官方中文"
   },
   {
    "id": "open-shell",
@@ -9049,7 +9443,8 @@
     "stripTopDir": false
    },
    "icon": "icons/open-shell.png",
-   "homepage": "https://github.com/Open-Shell/Open-Shell-Menu"
+   "homepage": "https://github.com/Open-Shell/Open-Shell-Menu",
+   "zh": "官方中文"
   },
   {
    "id": "simplewall",
@@ -9074,7 +9469,8 @@
     "stripTopDir": false
    },
    "icon": "icons/simplewall.png",
-   "homepage": "https://github.com/henrypp/simplewall"
+   "homepage": "https://github.com/henrypp/simplewall",
+   "zh": "官方中文"
   },
   {
    "id": "winmerge",
@@ -9099,7 +9495,8 @@
     "stripTopDir": false
    },
    "icon": "icons/winmerge.png",
-   "homepage": "https://winmerge.org"
+   "homepage": "https://winmerge.org",
+   "zh": "官方中文"
   },
   {
    "id": "terax-ai",
@@ -9125,7 +9522,7 @@
    },
    "icon": "icons/terax-ai.png",
    "homepage": "https://github.com/crynta/terax-ai",
-   "zh": "官方中文"
+   "zh": "未确认中文"
   },
   {
    "id": "mediago",
@@ -9176,7 +9573,8 @@
     "stripTopDir": false
    },
    "icon": "icons/xdm.png",
-   "homepage": "https://xtremedownloadmanager.com"
+   "homepage": "https://xtremedownloadmanager.com",
+   "zh": "官方中文"
   },
   {
    "id": "spyder",
@@ -9201,7 +9599,8 @@
     "stripTopDir": false
    },
    "icon": "icons/spyder.png",
-   "homepage": "https://github.com/spyder-ide/spyder"
+   "homepage": "https://github.com/spyder-ide/spyder",
+   "zh": "官方中文"
   },
   {
    "id": "opensky",
@@ -9227,7 +9626,8 @@
    },
    "icon": "icons/opensky.png",
    "homepage": "https://github.com/saadkamal/opensky",
-   "trending": "近30天 +9,392 星"
+   "trending": "近30天 +9,392 星",
+   "zh": "官方中文"
   },
   {
    "id": "cadcraft",
@@ -9253,7 +9653,8 @@
    },
    "icon": "icons/cadcraft.png",
    "homepage": "https://github.com/storytold/cadcraft",
-   "trending": "近90天 +9,173 星"
+   "trending": "近90天 +9,173 星",
+   "zh": "官方中文"
   },
   {
    "id": "robomongo",
@@ -9280,7 +9681,7 @@
    "icon": "icons/robomongo.png",
    "homepage": "https://github.com/Studio3T/robomongo",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "conemu",
@@ -9306,7 +9707,7 @@
    },
    "icon": "icons/conemu.png",
    "homepage": "https://github.com/Maximus5/ConEmu",
-   "zh": "官方中文"
+   "zh": "未确认中文"
   },
   {
    "id": "min-browser",
@@ -9331,7 +9732,8 @@
     "stripTopDir": false
    },
    "icon": "icons/min-browser.png",
-   "homepage": "https://minbrowser.org"
+   "homepage": "https://minbrowser.org",
+   "zh": "官方中文"
   },
   {
    "id": "zyfun",
@@ -9410,7 +9812,7 @@
    "icon": "icons/stabilitymatrix.png",
    "homepage": "https://github.com/LykosAI/StabilityMatrix",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "libresprite",
@@ -9435,7 +9837,8 @@
     "stripTopDir": false
    },
    "icon": "icons/libresprite.png",
-   "homepage": "https://libresprite.github.io"
+   "homepage": "https://libresprite.github.io",
+   "zh": "官方中文"
   },
   {
    "id": "love2d",
@@ -9460,7 +9863,8 @@
     "stripTopDir": true
    },
    "icon": "icons/love2d.png",
-   "homepage": "https://love2d.org"
+   "homepage": "https://love2d.org",
+   "zh": "无中文"
   },
   {
    "id": "redis-insight",
@@ -9485,7 +9889,8 @@
     "stripTopDir": false
    },
    "icon": "icons/redis-insight.png",
-   "homepage": "https://github.com/redis/RedisInsight"
+   "homepage": "https://github.com/redis/RedisInsight",
+   "zh": "无中文"
   },
   {
    "id": "wireless-device-battery-monitor",
@@ -9511,7 +9916,8 @@
    },
    "icon": "icons/wireless-device-battery-monitor.png",
    "homepage": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
-   "trending": "近30天 +2,903 星"
+   "trending": "近30天 +2,903 星",
+   "zh": "官方中文"
   },
   {
    "id": "wsm",
@@ -9537,7 +9943,8 @@
    },
    "icon": "icons/wsm.png",
    "homepage": "https://github.com/mxhm11cr/WSM",
-   "trending": "近30天 +8,724 星"
+   "trending": "近30天 +8,724 星",
+   "zh": "官方中文"
   },
   {
    "id": "weasel",
@@ -9564,7 +9971,7 @@
    "icon": "icons/weasel.png",
    "homepage": "https://github.com/rime/weasel",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "原生中文"
   },
   {
    "id": "git-extensions",
@@ -9589,7 +9996,8 @@
     "stripTopDir": false
    },
    "icon": "icons/git-extensions.png",
-   "homepage": "https://github.com/gitextensions/gitextensions"
+   "homepage": "https://github.com/gitextensions/gitextensions",
+   "zh": "官方中文"
   },
   {
    "id": "opentoonz",
@@ -9614,7 +10022,8 @@
     "stripTopDir": false
    },
    "icon": "icons/opentoonz.png",
-   "homepage": "https://opentoonz.github.io"
+   "homepage": "https://opentoonz.github.io",
+   "zh": "官方中文"
   },
   {
    "id": "cerebro",
@@ -9639,7 +10048,8 @@
     "stripTopDir": false
    },
    "icon": "icons/cerebro.png",
-   "homepage": "https://cerebroapp.com"
+   "homepage": "https://cerebroapp.com",
+   "zh": "无中文"
   },
   {
    "id": "floorp",
@@ -9664,7 +10074,8 @@
     "stripTopDir": false
    },
    "icon": "icons/floorp.png",
-   "homepage": "https://floorp.app"
+   "homepage": "https://floorp.app",
+   "zh": "官方中文"
   },
   {
    "id": "vibe",
@@ -9689,7 +10100,8 @@
     "stripTopDir": false
    },
    "icon": "icons/vibe.png",
-   "homepage": "https://github.com/thewh1teagle/vibe"
+   "homepage": "https://github.com/thewh1teagle/vibe",
+   "zh": "官方中文"
   },
   {
    "id": "mockoon",
@@ -9714,7 +10126,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mockoon.png",
-   "homepage": "https://github.com/mockoon/mockoon"
+   "homepage": "https://github.com/mockoon/mockoon",
+   "zh": "无中文"
   },
   {
    "id": "stable-diffusion-cpp",
@@ -9739,7 +10152,8 @@
     "stripTopDir": false
    },
    "icon": "icons/stable-diffusion-cpp.png",
-   "homepage": "https://github.com/leejet/stable-diffusion.cpp"
+   "homepage": "https://github.com/leejet/stable-diffusion.cpp",
+   "zh": "无中文"
   },
   {
    "id": "pinokio",
@@ -9764,7 +10178,8 @@
     "stripTopDir": false
    },
    "icon": "icons/pinokio.png",
-   "homepage": "https://github.com/pinokiocomputer/pinokio"
+   "homepage": "https://github.com/pinokiocomputer/pinokio",
+   "zh": "无中文"
   },
   {
    "id": "mumble",
@@ -9789,7 +10204,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mumble.png",
-   "homepage": "https://www.mumble.info"
+   "homepage": "https://www.mumble.info",
+   "zh": "官方中文"
   },
   {
    "id": "ace-music-v1-flash",
@@ -9815,7 +10231,8 @@
    },
    "icon": "icons/ace-music-v1-flash.png",
    "homepage": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-   "trending": "近30天 +8,469 星"
+   "trending": "近30天 +8,469 星",
+   "zh": "原生中文"
   },
   {
    "id": "gridcraft",
@@ -9841,7 +10258,8 @@
    },
    "icon": "icons/gridcraft.png",
    "homepage": "https://github.com/storytold/gridcraft",
-   "trending": "近90天 +8,260 星"
+   "trending": "近90天 +8,260 星",
+   "zh": "官方中文"
   },
   {
    "id": "fast-anything",
@@ -9867,7 +10285,8 @@
    },
    "icon": "icons/fast-anything.png",
    "homepage": "https://github.com/EL4CTEO/fast-anything",
-   "trending": "近30天 +3,679 星"
+   "trending": "近30天 +3,679 星",
+   "zh": "无中文"
   },
   {
    "id": "peazip",
@@ -9892,7 +10311,8 @@
     "stripTopDir": true
    },
    "icon": "icons/peazip.png",
-   "homepage": "https://peazip.github.io"
+   "homepage": "https://peazip.github.io",
+   "zh": "官方中文"
   },
   {
    "id": "podman-desktop",
@@ -9917,7 +10337,8 @@
     "stripTopDir": false
    },
    "icon": "icons/podman-desktop.png",
-   "homepage": "https://podman-desktop.io"
+   "homepage": "https://podman-desktop.io",
+   "zh": "无中文"
   },
   {
    "id": "suwayomi",
@@ -9942,7 +10363,8 @@
     "stripTopDir": true
    },
    "icon": "icons/suwayomi.png",
-   "homepage": "https://github.com/Suwayomi/Suwayomi-Server"
+   "homepage": "https://github.com/Suwayomi/Suwayomi-Server",
+   "zh": "官方中文"
   },
   {
    "id": "alvr",
@@ -9968,7 +10390,7 @@
    },
    "icon": "icons/alvr.png",
    "homepage": "https://github.com/alvr-org/ALVR",
-   "zh": "官方中文"
+   "zh": "未确认中文"
   },
   {
    "id": "waifu2x-caffe",
@@ -10020,7 +10442,8 @@
    },
    "icon": "icons/twindesk.png",
    "homepage": "https://github.com/InukaAsith/TwinDesk",
-   "trending": "近30天 +3,174 星"
+   "trending": "近30天 +3,174 星",
+   "zh": "官方中文"
   },
   {
    "id": "fontforge",
@@ -10045,7 +10468,8 @@
     "stripTopDir": false
    },
    "icon": "icons/fontforge.png",
-   "homepage": "https://github.com/fontforge/fontforge"
+   "homepage": "https://github.com/fontforge/fontforge",
+   "zh": "官方中文"
   },
   {
    "id": "parabolic",
@@ -10070,7 +10494,8 @@
     "stripTopDir": false
    },
    "icon": "icons/parabolic.png",
-   "homepage": "https://github.com/NickvisionApps/Parabolic"
+   "homepage": "https://github.com/NickvisionApps/Parabolic",
+   "zh": "官方中文"
   },
   {
    "id": "dupeguru",
@@ -10097,7 +10522,7 @@
    "icon": "icons/dupeguru.png",
    "homepage": "https://github.com/arsenetar/dupeguru",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "taskbarx",
@@ -10122,7 +10547,8 @@
     "stripTopDir": false
    },
    "icon": "icons/taskbarx.png",
-   "homepage": "https://chrisandriessen.nl/taskbarx"
+   "homepage": "https://chrisandriessen.nl/taskbarx",
+   "zh": "无中文"
   },
   {
    "id": "bleachbit",
@@ -10147,7 +10573,8 @@
     "stripTopDir": true
    },
    "icon": "icons/bleachbit.png",
-   "homepage": "https://www.bleachbit.org"
+   "homepage": "https://www.bleachbit.org",
+   "zh": "官方中文"
   },
   {
    "id": "nvidia-profile-inspector",
@@ -10172,7 +10599,8 @@
     "stripTopDir": false
    },
    "icon": "icons/nvidia-profile-inspector.png",
-   "homepage": "https://github.com/Orbmu2k/nvidiaProfileInspector"
+   "homepage": "https://github.com/Orbmu2k/nvidiaProfileInspector",
+   "zh": "无中文"
   },
   {
    "id": "rio-terminal",
@@ -10197,7 +10625,8 @@
     "stripTopDir": false
    },
    "icon": "icons/rio-terminal.png",
-   "homepage": "https://github.com/raphamorim/rio"
+   "homepage": "https://github.com/raphamorim/rio",
+   "zh": "无中文"
   },
   {
    "id": "go-music-dl",
@@ -10248,7 +10677,8 @@
     "stripTopDir": false
    },
    "icon": "icons/headlamp.png",
-   "homepage": "https://github.com/kubernetes-sigs/headlamp"
+   "homepage": "https://github.com/kubernetes-sigs/headlamp",
+   "zh": "官方中文"
   },
   {
    "id": "endless-sky",
@@ -10273,7 +10703,8 @@
     "stripTopDir": false
    },
    "icon": "icons/endless-sky.png",
-   "homepage": "https://github.com/endless-sky/endless-sky"
+   "homepage": "https://github.com/endless-sky/endless-sky",
+   "zh": "无中文"
   },
   {
    "id": "veloren",
@@ -10298,7 +10729,8 @@
     "stripTopDir": false
    },
    "icon": "icons/veloren.png",
-   "homepage": "https://github.com/veloren/veloren"
+   "homepage": "https://github.com/veloren/veloren",
+   "zh": "官方中文"
   },
   {
    "id": "winc",
@@ -10324,7 +10756,8 @@
    },
    "icon": "icons/winc.png",
    "homepage": "https://github.com/DEEIX-AI/Winc",
-   "trending": "近90天 +7,129 星"
+   "trending": "近90天 +7,129 星",
+   "zh": "原生中文"
   },
   {
    "id": "mgba",
@@ -10351,7 +10784,7 @@
    "icon": "icons/mgba.png",
    "homepage": "https://github.com/mgba-emu/mgba",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "ditto",
@@ -10376,7 +10809,8 @@
     "stripTopDir": false
    },
    "icon": "icons/ditto.png",
-   "homepage": "https://ditto-cp.sourceforge.io"
+   "homepage": "https://ditto-cp.sourceforge.io",
+   "zh": "官方中文"
   },
   {
    "id": "aidlc-workflows",
@@ -10402,7 +10836,8 @@
    },
    "icon": "icons/aidlc-workflows.png",
    "homepage": "https://github.com/awslabs/aidlc-workflows",
-   "trending": "近7天 +906 星"
+   "trending": "近7天 +906 星",
+   "zh": "无中文"
   },
   {
    "id": "wickedengine",
@@ -10428,7 +10863,7 @@
    },
    "icon": "icons/wickedengine.png",
    "homepage": "https://github.com/turanszkij/WickedEngine",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "prism-download-manager",
@@ -10454,7 +10889,8 @@
    },
    "icon": "icons/prism-download-manager.png",
    "homepage": "https://github.com/FortoGraphy/prism-download-manager",
-   "trending": "近30天 +5,100 星"
+   "trending": "近30天 +5,100 星",
+   "zh": "官方中文"
   },
   {
    "id": "persepolis",
@@ -10479,7 +10915,8 @@
     "stripTopDir": false
    },
    "icon": "icons/persepolis.png",
-   "homepage": "https://persepolisdm.github.io"
+   "homepage": "https://persepolisdm.github.io",
+   "zh": "官方中文"
   },
   {
    "id": "rancher-desktop",
@@ -10504,7 +10941,8 @@
     "stripTopDir": false
    },
    "icon": "icons/rancher-desktop.png",
-   "homepage": "https://rancherdesktop.io"
+   "homepage": "https://rancherdesktop.io",
+   "zh": "官方中文"
   },
   {
    "id": "dbgate",
@@ -10529,7 +10967,8 @@
     "stripTopDir": false
    },
    "icon": "icons/dbgate.png",
-   "homepage": "https://dbgate.org"
+   "homepage": "https://dbgate.org",
+   "zh": "官方中文"
   },
   {
    "id": "caprine",
@@ -10554,7 +10993,8 @@
     "stripTopDir": false
    },
    "icon": "icons/caprine.png",
-   "homepage": "https://github.com/sindresorhus/caprine"
+   "homepage": "https://github.com/sindresorhus/caprine",
+   "zh": "无中文"
   },
   {
    "id": "splayer",
@@ -10657,7 +11097,8 @@
     "stripTopDir": true
    },
    "icon": "icons/renpy.png",
-   "homepage": "https://www.renpy.org"
+   "homepage": "https://www.renpy.org",
+   "zh": "官方中文"
   },
   {
    "id": "sigil",
@@ -10682,7 +11123,8 @@
     "stripTopDir": false
    },
    "icon": "icons/sigil.png",
-   "homepage": "https://github.com/Sigil-Ebook/Sigil"
+   "homepage": "https://github.com/Sigil-Ebook/Sigil",
+   "zh": "官方中文"
   },
   {
    "id": "cura",
@@ -10734,7 +11176,8 @@
    },
    "icon": "icons/zword.png",
    "homepage": "https://github.com/sai2fast/zword",
-   "trending": "近30天 +7,067 星"
+   "trending": "近30天 +7,067 星",
+   "zh": "无中文"
   },
   {
    "id": "shattered-pixel-dungeon",
@@ -10761,7 +11204,7 @@
    "icon": "icons/shattered-pixel-dungeon.png",
    "homepage": "https://github.com/00-Evan/shattered-pixel-dungeon",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "sharpkeys",
@@ -10786,7 +11229,8 @@
     "stripTopDir": false
    },
    "icon": "icons/sharpkeys.png",
-   "homepage": "https://github.com/randyrants/sharpkeys"
+   "homepage": "https://github.com/randyrants/sharpkeys",
+   "zh": "无中文"
   },
   {
    "id": "openshot",
@@ -10838,7 +11282,7 @@
    },
    "icon": "icons/eglantine.png",
    "homepage": "https://github.com/Eglantine-Community/Eglantine",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "lorien",
@@ -10864,7 +11308,7 @@
    },
    "icon": "icons/lorien.png",
    "homepage": "https://github.com/mbrlabs/Lorien",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "sourcegit",
@@ -10889,7 +11333,8 @@
     "stripTopDir": true
    },
    "icon": "icons/sourcegit.png",
-   "homepage": "https://github.com/sourcegit-scm/sourcegit"
+   "homepage": "https://github.com/sourcegit-scm/sourcegit",
+   "zh": "原生中文"
   },
   {
    "id": "mydouyin",
@@ -10942,7 +11387,7 @@
    "icon": "icons/supercollider.png",
    "homepage": "https://github.com/supercollider/supercollider",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "aeri",
@@ -10968,7 +11413,8 @@
    },
    "icon": "icons/aeri.png",
    "homepage": "https://github.com/grapedjuice/aeri",
-   "trending": "近30天 +5,330 星"
+   "trending": "近30天 +5,330 星",
+   "zh": "官方中文"
   },
   {
    "id": "openmw",
@@ -10995,7 +11441,7 @@
    "icon": "icons/openmw.png",
    "homepage": "https://github.com/OpenMW/openmw",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "notepad3",
@@ -11020,7 +11466,8 @@
     "stripTopDir": false
    },
    "icon": "icons/notepad3.png",
-   "homepage": "https://www.rizonesoft.com/downloads/notepad3"
+   "homepage": "https://www.rizonesoft.com/downloads/notepad3",
+   "zh": "官方中文"
   },
   {
    "id": "little-big-mouse",
@@ -11045,7 +11492,8 @@
     "stripTopDir": false
    },
    "icon": "icons/little-big-mouse.png",
-   "homepage": "https://github.com/mgth/LittleBigMouse"
+   "homepage": "https://github.com/mgth/LittleBigMouse",
+   "zh": "官方中文"
   },
   {
    "id": "deskdive",
@@ -11071,7 +11519,8 @@
    },
    "icon": "icons/deskdive.png",
    "homepage": "https://github.com/lymvista/DeskDive",
-   "trending": "近30天 +6,829 星"
+   "trending": "近30天 +6,829 星",
+   "zh": "无中文"
   },
   {
    "id": "material-maker",
@@ -11096,7 +11545,8 @@
     "stripTopDir": true
    },
    "icon": "icons/material-maker.png",
-   "homepage": "https://www.materialmaker.org"
+   "homepage": "https://www.materialmaker.org",
+   "zh": "官方中文"
   },
   {
    "id": "ludusavi",
@@ -11121,7 +11571,8 @@
     "stripTopDir": false
    },
    "icon": "icons/ludusavi.png",
-   "homepage": "https://github.com/mtkennerly/ludusavi"
+   "homepage": "https://github.com/mtkennerly/ludusavi",
+   "zh": "官方中文"
   },
   {
    "id": "standard-notes",
@@ -11146,7 +11597,8 @@
     "stripTopDir": false
    },
    "icon": "icons/standard-notes.png",
-   "homepage": "https://standardnotes.com"
+   "homepage": "https://standardnotes.com",
+   "zh": "官方中文"
   },
   {
    "id": "sharpemu",
@@ -11172,7 +11624,7 @@
    },
    "icon": "icons/sharpemu.png",
    "homepage": "https://github.com/sharpemu/sharpemu",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "librecad",
@@ -11197,7 +11649,8 @@
     "stripTopDir": false
    },
    "icon": "icons/librecad.png",
-   "homepage": "https://github.com/LibreCAD/LibreCAD"
+   "homepage": "https://github.com/LibreCAD/LibreCAD",
+   "zh": "官方中文"
   },
   {
    "id": "gephi",
@@ -11222,7 +11675,8 @@
     "stripTopDir": false
    },
    "icon": "icons/gephi.png",
-   "homepage": "https://github.com/gephi/gephi"
+   "homepage": "https://github.com/gephi/gephi",
+   "zh": "官方中文"
   },
   {
    "id": "stretchly",
@@ -11300,7 +11754,8 @@
     "stripTopDir": true
    },
    "icon": "icons/lite-xl.png",
-   "homepage": "https://lite-xl.com"
+   "homepage": "https://lite-xl.com",
+   "zh": "无中文"
   },
   {
    "id": "dua-cli",
@@ -11325,7 +11780,8 @@
     "stripTopDir": true
    },
    "icon": "icons/dua-cli.png",
-   "homepage": "https://github.com/Byron/dua-cli"
+   "homepage": "https://github.com/Byron/dua-cli",
+   "zh": "官方中文"
   },
   {
    "id": "caesium",
@@ -11350,7 +11806,8 @@
     "stripTopDir": true
    },
    "icon": "icons/caesium.png",
-   "homepage": "https://saerasoft.com/caesium/"
+   "homepage": "https://saerasoft.com/caesium/",
+   "zh": "官方中文"
   },
   {
    "id": "defold",
@@ -11375,7 +11832,8 @@
     "stripTopDir": true
    },
    "icon": "icons/defold.png",
-   "homepage": "https://defold.com"
+   "homepage": "https://defold.com",
+   "zh": "官方中文"
   },
   {
    "id": "vikunja",
@@ -11428,7 +11886,7 @@
    "icon": "icons/bloatynosy.png",
    "homepage": "https://github.com/builtbybel/Bloatynosy",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "community-edition",
@@ -11455,7 +11913,7 @@
    "icon": "icons/community-edition.png",
    "homepage": "https://github.com/ramboxapp/community-edition",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "heidisql",
@@ -11480,7 +11938,8 @@
     "stripTopDir": false
    },
    "icon": "icons/heidisql.png",
-   "homepage": "https://www.heidisql.com"
+   "homepage": "https://www.heidisql.com",
+   "zh": "未确认中文"
   },
   {
    "id": "tagui",
@@ -11507,7 +11966,7 @@
    "icon": "icons/tagui.png",
    "homepage": "https://github.com/aisingapore/TagUI",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "telegram-drive",
@@ -11558,7 +12017,8 @@
     "stripTopDir": false
    },
    "icon": "icons/rainmeter.png",
-   "homepage": "https://www.rainmeter.net"
+   "homepage": "https://www.rainmeter.net",
+   "zh": "官方中文"
   },
   {
    "id": "1remote",
@@ -11584,7 +12044,7 @@
    },
    "icon": "icons/1remote.png",
    "homepage": "https://github.com/1Remote/1Remote",
-   "zh": "未确认中文"
+   "zh": "原生中文"
   },
   {
    "id": "chainner",
@@ -11635,7 +12095,8 @@
     "stripTopDir": false
    },
    "icon": "icons/tic80.png",
-   "homepage": "https://github.com/nesbox/TIC-80"
+   "homepage": "https://github.com/nesbox/TIC-80",
+   "zh": "无中文"
   },
   {
    "id": "jellyfin-media-player",
@@ -11660,7 +12121,8 @@
     "stripTopDir": false
    },
    "icon": "icons/jellyfin-media-player.png",
-   "homepage": "https://jellyfin.org"
+   "homepage": "https://jellyfin.org",
+   "zh": "无中文"
   },
   {
    "id": "redot-engine",
@@ -11686,7 +12148,7 @@
    },
    "icon": "icons/redot-engine.png",
    "homepage": "https://github.com/Redot-Engine/redot-engine",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "pdf-arranger",
@@ -11711,7 +12173,8 @@
     "stripTopDir": true
    },
    "icon": "icons/pdf-arranger.png",
-   "homepage": "https://github.com/pdfarranger/pdfarranger"
+   "homepage": "https://github.com/pdfarranger/pdfarranger",
+   "zh": "官方中文"
   },
   {
    "id": "vcmi",
@@ -11738,7 +12201,7 @@
    "icon": "icons/vcmi.png",
    "homepage": "https://github.com/vcmi/vcmi",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "onlyoffice",
@@ -11763,7 +12226,8 @@
     "stripTopDir": false
    },
    "icon": "icons/onlyoffice.png",
-   "homepage": "https://www.onlyoffice.com"
+   "homepage": "https://www.onlyoffice.com",
+   "zh": "官方中文"
   },
   {
    "id": "meshlab",
@@ -11788,7 +12252,8 @@
     "stripTopDir": false
    },
    "icon": "icons/meshlab.png",
-   "homepage": "https://www.meshlab.net"
+   "homepage": "https://www.meshlab.net",
+   "zh": "无中文"
   },
   {
    "id": "qownnotes",
@@ -11813,7 +12278,8 @@
     "stripTopDir": false
    },
    "icon": "icons/qownnotes.png",
-   "homepage": "https://github.com/pbek/QOwnNotes"
+   "homepage": "https://github.com/pbek/QOwnNotes",
+   "zh": "官方中文"
   },
   {
    "id": "landrop",
@@ -11867,7 +12333,7 @@
    "icon": "icons/freelens.png",
    "homepage": "https://github.com/freelensapp/freelens",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "nekodrop",
@@ -11893,7 +12359,8 @@
    },
    "icon": "icons/nekodrop.png",
    "homepage": "https://github.com/zheznanohana/nekodrop",
-   "trending": "近30天 +5,755 星"
+   "trending": "近30天 +5,755 星",
+   "zh": "官方中文"
   },
   {
    "id": "bililive-go",
@@ -11945,7 +12412,8 @@
     "stripTopDir": false
    },
    "icon": "icons/tmodloader.png",
-   "homepage": "https://github.com/tModLoader/tModLoader"
+   "homepage": "https://github.com/tModLoader/tModLoader",
+   "zh": "官方中文"
   },
   {
    "id": "natron",
@@ -11971,7 +12439,7 @@
    },
    "icon": "icons/natron.png",
    "homepage": "https://natrongithub.github.io",
-   "zh": "官方中文"
+   "zh": "无中文"
   },
   {
    "id": "tabularis",
@@ -12023,7 +12491,8 @@
    },
    "icon": "icons/reims-go.png",
    "homepage": "https://github.com/Nwflower/Reims-Go",
-   "trending": "近30天 +5,788 星"
+   "trending": "近30天 +5,788 星",
+   "zh": "官方中文"
   },
   {
    "id": "floral-notepaper",
@@ -12075,7 +12544,8 @@
    },
    "icon": "icons/mail.png",
    "homepage": "https://github.com/flectar/mail",
-   "trending": "近30天 +3,727 星"
+   "trending": "近30天 +3,727 星",
+   "zh": "官方中文"
   },
   {
    "id": "duplicacy",
@@ -12100,7 +12570,8 @@
     "stripTopDir": false
    },
    "icon": "icons/duplicacy.png",
-   "homepage": "https://github.com/gilbertchen/duplicacy"
+   "homepage": "https://github.com/gilbertchen/duplicacy",
+   "zh": "无中文"
   },
   {
    "id": "wewechat",
@@ -12126,7 +12597,7 @@
    },
    "icon": "icons/wewechat.png",
    "homepage": "https://github.com/trazyn/weweChat",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "pomotroid",
@@ -12177,7 +12648,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mpv-net.png",
-   "homepage": "https://github.com/mpvnet-player/mpv.net"
+   "homepage": "https://github.com/mpvnet-player/mpv.net",
+   "zh": "官方中文"
   },
   {
    "id": "supertuxkart",
@@ -12202,7 +12674,8 @@
     "stripTopDir": false
    },
    "icon": "icons/supertuxkart.png",
-   "homepage": "https://github.com/supertuxkart/stk-code"
+   "homepage": "https://github.com/supertuxkart/stk-code",
+   "zh": "官方中文"
   },
   {
    "id": "bambu-studio",
@@ -12227,7 +12700,8 @@
     "stripTopDir": false
    },
    "icon": "icons/bambu-studio.png",
-   "homepage": "https://bambulab.com/en/download/studio"
+   "homepage": "https://bambulab.com/en/download/studio",
+   "zh": "官方中文"
   },
   {
    "id": "altsnap",
@@ -12252,7 +12726,8 @@
     "stripTopDir": false
    },
    "icon": "icons/altsnap.png",
-   "homepage": "https://github.com/RamonUnch/AltSnap"
+   "homepage": "https://github.com/RamonUnch/AltSnap",
+   "zh": "官方中文"
   },
   {
    "id": "picard",
@@ -12356,7 +12831,8 @@
     "stripTopDir": false
    },
    "icon": "icons/tribler.png",
-   "homepage": "https://www.tribler.org"
+   "homepage": "https://www.tribler.org",
+   "zh": "官方中文"
   },
   {
    "id": "pcl2-ce",
@@ -12408,7 +12884,8 @@
     "stripTopDir": false
    },
    "icon": "icons/greenshot.png",
-   "homepage": "https://getgreenshot.org"
+   "homepage": "https://getgreenshot.org",
+   "zh": "官方中文"
   },
   {
    "id": "melonds",
@@ -12433,7 +12910,8 @@
     "stripTopDir": false
    },
    "icon": "icons/melonds.png",
-   "homepage": "https://github.com/melonDS-emu/melonDS"
+   "homepage": "https://github.com/melonDS-emu/melonDS",
+   "zh": "无中文"
   },
   {
    "id": "simplenote",
@@ -12458,7 +12936,8 @@
     "stripTopDir": false
    },
    "icon": "icons/simplenote.png",
-   "homepage": "https://simplenote.com"
+   "homepage": "https://simplenote.com",
+   "zh": "无中文"
   },
   {
    "id": "panda3d",
@@ -12483,7 +12962,8 @@
     "stripTopDir": false
    },
    "icon": "icons/panda3d.png",
-   "homepage": "https://github.com/panda3d/panda3d"
+   "homepage": "https://github.com/panda3d/panda3d",
+   "zh": "无中文"
   },
   {
    "id": "angry-ip-scanner",
@@ -12508,7 +12988,8 @@
     "stripTopDir": false
    },
    "icon": "icons/angry-ip-scanner.png",
-   "homepage": "https://angryip.org"
+   "homepage": "https://angryip.org",
+   "zh": "官方中文"
   },
   {
    "id": "colanode",
@@ -12534,7 +13015,7 @@
    },
    "icon": "icons/colanode.png",
    "homepage": "https://github.com/colanode/colanode",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "ldtk",
@@ -12559,7 +13040,8 @@
     "stripTopDir": false
    },
    "icon": "icons/ldtk.png",
-   "homepage": "https://ldtk.io"
+   "homepage": "https://ldtk.io",
+   "zh": "无中文"
   },
   {
    "id": "thisiswin11",
@@ -12585,7 +13067,7 @@
    },
    "icon": "icons/thisiswin11.png",
    "homepage": "https://github.com/builtbybel/ThisIsWin11",
-   "zh": "官方中文"
+   "zh": "未确认中文"
   },
   {
    "id": "86box",
@@ -12636,7 +13118,8 @@
     "stripTopDir": false
    },
    "icon": "icons/kmonad.png",
-   "homepage": "https://github.com/kmonad/kmonad"
+   "homepage": "https://github.com/kmonad/kmonad",
+   "zh": "无中文"
   },
   {
    "id": "simplenes",
@@ -12662,7 +13145,7 @@
    },
    "icon": "icons/simplenes.png",
    "homepage": "https://github.com/amhndu/SimpleNES",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "win-dynamic-desktop",
@@ -12687,7 +13170,8 @@
     "stripTopDir": false
    },
    "icon": "icons/win-dynamic-desktop.png",
-   "homepage": "https://github.com/t1m0thyj/WinDynamicDesktop"
+   "homepage": "https://github.com/t1m0thyj/WinDynamicDesktop",
+   "zh": "官方中文"
   },
   {
    "id": "desktopnaotu",
@@ -12738,7 +13222,8 @@
     "stripTopDir": false
    },
    "icon": "icons/ghostwriter.png",
-   "homepage": "https://github.com/wereturtle/ghostwriter"
+   "homepage": "https://github.com/wereturtle/ghostwriter",
+   "zh": "官方中文"
   },
   {
    "id": "catime",
@@ -12816,7 +13301,8 @@
     "stripTopDir": false
    },
    "icon": "icons/jabref.png",
-   "homepage": "https://www.jabref.org"
+   "homepage": "https://www.jabref.org",
+   "zh": "官方中文"
   },
   {
    "id": "double-commander",
@@ -12841,7 +13327,8 @@
     "stripTopDir": true
    },
    "icon": "icons/double-commander.png",
-   "homepage": "https://doublecmd.sourceforge.io"
+   "homepage": "https://doublecmd.sourceforge.io",
+   "zh": "官方中文"
   },
   {
    "id": "cyberduck",
@@ -12866,7 +13353,8 @@
     "stripTopDir": false
    },
    "icon": "icons/cyberduck.png",
-   "homepage": "https://github.com/iterate-ch/cyberduck"
+   "homepage": "https://github.com/iterate-ch/cyberduck",
+   "zh": "官方中文"
   },
   {
    "id": "qtox",
@@ -12917,7 +13405,8 @@
     "stripTopDir": false
    },
    "icon": "icons/fxsound.png",
-   "homepage": "https://github.com/fxsound2/fxsound-app"
+   "homepage": "https://github.com/fxsound2/fxsound-app",
+   "zh": "未确认中文"
   },
   {
    "id": "bililiverecorder",
@@ -12995,7 +13484,8 @@
     "stripTopDir": false
    },
    "icon": "icons/windirstat.png",
-   "homepage": "https://windirstat.net"
+   "homepage": "https://windirstat.net",
+   "zh": "官方中文"
   },
   {
    "id": "7-zip",
@@ -13020,7 +13510,8 @@
     "stripTopDir": false
    },
    "icon": "icons/7-zip.png",
-   "homepage": "https://www.7-zip.org"
+   "homepage": "https://www.7-zip.org",
+   "zh": "官方中文"
   },
   {
    "id": "oink",
@@ -13072,7 +13563,7 @@
    },
    "icon": "icons/gameboy-live.png",
    "homepage": "https://github.com/HFO4/gameboy.live",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "mpc-be",
@@ -13097,7 +13588,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mpc-be.png",
-   "homepage": "https://github.com/Aleksoid1978/MPC-BE"
+   "homepage": "https://github.com/Aleksoid1978/MPC-BE",
+   "zh": "官方中文"
   },
   {
    "id": "ferdium",
@@ -13122,7 +13614,8 @@
     "stripTopDir": false
    },
    "icon": "icons/ferdium.png",
-   "homepage": "https://github.com/ferdium/ferdium-app"
+   "homepage": "https://github.com/ferdium/ferdium-app",
+   "zh": "官方中文"
   },
   {
    "id": "openrgb",
@@ -13147,7 +13640,8 @@
     "stripTopDir": true
    },
    "icon": "icons/openrgb.png",
-   "homepage": "https://openrgb.org"
+   "homepage": "https://openrgb.org",
+   "zh": "官方中文"
   },
   {
    "id": "betterjoy",
@@ -13172,7 +13666,8 @@
     "stripTopDir": false
    },
    "icon": "icons/betterjoy.png",
-   "homepage": "https://github.com/Davidobot/BetterJoy"
+   "homepage": "https://github.com/Davidobot/BetterJoy",
+   "zh": "无中文"
   },
   {
    "id": "openhashtab",
@@ -13199,7 +13694,7 @@
    "icon": "icons/openhashtab.png",
    "homepage": "https://github.com/namazso/OpenHashTab",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "corsixth",
@@ -13276,7 +13771,8 @@
     "stripTopDir": false
    },
    "icon": "icons/dwm-blur-glass.png",
-   "homepage": "https://github.com/Maplespe/DWMBlurGlass"
+   "homepage": "https://github.com/Maplespe/DWMBlurGlass",
+   "zh": "官方中文"
   },
   {
    "id": "franz",
@@ -13301,7 +13797,8 @@
     "stripTopDir": false
    },
    "icon": "icons/franz.png",
-   "homepage": "https://github.com/meetfranz/franz"
+   "homepage": "https://github.com/meetfranz/franz",
+   "zh": "官方中文"
   },
   {
    "id": "pdfsam",
@@ -13326,7 +13823,8 @@
     "stripTopDir": false
    },
    "icon": "icons/pdfsam.png",
-   "homepage": "https://github.com/torakiki/pdfsam"
+   "homepage": "https://github.com/torakiki/pdfsam",
+   "zh": "官方中文"
   },
   {
    "id": "desktop-cc-gui",
@@ -13404,7 +13902,8 @@
     "stripTopDir": false
    },
    "icon": "icons/ueli.png",
-   "homepage": "https://ueli.app"
+   "homepage": "https://ueli.app",
+   "zh": "官方中文"
   },
   {
    "id": "freeplane",
@@ -13429,7 +13928,8 @@
     "stripTopDir": false
    },
    "icon": "icons/freeplane.png",
-   "homepage": "https://docs.freeplane.org"
+   "homepage": "https://docs.freeplane.org",
+   "zh": "官方中文"
   },
   {
    "id": "streamcap",
@@ -13483,7 +13983,7 @@
    "icon": "icons/carnac.png",
    "homepage": "https://github.com/Code52/carnac",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "bob",
@@ -13509,7 +14009,8 @@
    },
    "icon": "icons/bob.png",
    "homepage": "https://github.com/Bndrwe/bob",
-   "trending": "近30天 +4,537 星"
+   "trending": "近30天 +4,537 星",
+   "zh": "无中文"
   },
   {
    "id": "retrobar",
@@ -13534,7 +14035,8 @@
     "stripTopDir": false
    },
    "icon": "icons/retrobar.png",
-   "homepage": "https://github.com/dremin/RetroBar"
+   "homepage": "https://github.com/dremin/RetroBar",
+   "zh": "无中文"
   },
   {
    "id": "shaderglass",
@@ -13561,7 +14063,7 @@
    "icon": "icons/shaderglass.png",
    "homepage": "https://github.com/mausimus/ShaderGlass",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "opentabletdriver",
@@ -13587,7 +14089,7 @@
    },
    "icon": "icons/opentabletdriver.png",
    "homepage": "https://github.com/OpenTabletDriver/OpenTabletDriver",
-   "zh": "官方中文"
+   "zh": "未确认中文"
   },
   {
    "id": "rizin",
@@ -13612,7 +14114,8 @@
     "stripTopDir": true
    },
    "icon": "icons/rizin.png",
-   "homepage": "https://github.com/rizinorg/rizin"
+   "homepage": "https://github.com/rizinorg/rizin",
+   "zh": "无中文"
   },
   {
    "id": "buttercup",
@@ -13637,7 +14140,8 @@
     "stripTopDir": false
    },
    "icon": "icons/buttercup.png",
-   "homepage": "https://buttercup.pw"
+   "homepage": "https://buttercup.pw",
+   "zh": "官方中文"
   },
   {
    "id": "rawtherapee",
@@ -13690,7 +14194,7 @@
    "icon": "icons/jupyterlab-desktop.png",
    "homepage": "https://github.com/jupyterlab/jupyterlab-desktop",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "solvespace",
@@ -13767,7 +14271,8 @@
     "stripTopDir": false
    },
    "icon": "icons/surge-xt.png",
-   "homepage": "https://surge-synthesizer.github.io"
+   "homepage": "https://surge-synthesizer.github.io",
+   "zh": "无中文"
   },
   {
    "id": "sonora",
@@ -13818,7 +14323,8 @@
     "stripTopDir": false
    },
    "icon": "icons/pulsar.png",
-   "homepage": "https://pulsar-edit.dev"
+   "homepage": "https://pulsar-edit.dev",
+   "zh": "无中文"
   },
   {
    "id": "antimicrox",
@@ -13843,7 +14349,8 @@
     "stripTopDir": true
    },
    "icon": "icons/antimicrox.png",
-   "homepage": "https://github.com/AntiMicroX/antimicrox"
+   "homepage": "https://github.com/AntiMicroX/antimicrox",
+   "zh": "官方中文"
   },
   {
    "id": "twitchdownloader",
@@ -13895,7 +14402,8 @@
     "stripTopDir": false
    },
    "icon": "icons/pinta.png",
-   "homepage": "https://www.pinta-project.com"
+   "homepage": "https://www.pinta-project.com",
+   "zh": "官方中文"
   },
   {
    "id": "eac-desktop",
@@ -13974,7 +14482,7 @@
    "icon": "icons/warzone2100.png",
    "homepage": "https://github.com/Warzone2100/warzone2100",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "p2p",
@@ -14000,7 +14508,7 @@
    },
    "icon": "icons/p2p.png",
    "homepage": "https://github.com/miroslavpejic85/p2p",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "rusty-teams",
@@ -14026,7 +14534,8 @@
    },
    "icon": "icons/rusty-teams.png",
    "homepage": "https://github.com/danieldaeschle/rusty-teams",
-   "trending": "近30天 +3,969 星"
+   "trending": "近30天 +3,969 星",
+   "zh": "官方中文"
   },
   {
    "id": "devzat",
@@ -14052,7 +14561,7 @@
    },
    "icon": "icons/devzat.png",
    "homepage": "https://github.com/quackduck/devzat",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "thonny",
@@ -14131,7 +14640,7 @@
    },
    "icon": "icons/boostnote-app.png",
    "homepage": "https://github.com/BoostIO/BoostNote-App",
-   "zh": "官方中文"
+   "zh": "无中文"
   },
   {
    "id": "cherrytree",
@@ -14156,7 +14665,8 @@
     "stripTopDir": false
    },
    "icon": "icons/cherrytree.png",
-   "homepage": "https://www.giuspen.net/cherrytree"
+   "homepage": "https://www.giuspen.net/cherrytree",
+   "zh": "官方中文"
   },
   {
    "id": "furnace",
@@ -14181,7 +14691,8 @@
     "stripTopDir": false
    },
    "icon": "icons/furnace.png",
-   "homepage": "https://tildearrow.org/furnace"
+   "homepage": "https://tildearrow.org/furnace",
+   "zh": "官方中文"
   },
   {
    "id": "blood-browser",
@@ -14207,7 +14718,8 @@
    },
    "icon": "icons/blood-browser.png",
    "homepage": "https://github.com/context-dot-dev/blood-browser",
-   "trending": "近30天 +3,962 星"
+   "trending": "近30天 +3,962 星",
+   "zh": "无中文"
   },
   {
    "id": "openbiliclaw",
@@ -14261,7 +14773,7 @@
    "icon": "icons/visualboyadvance-m.png",
    "homepage": "https://github.com/visualboyadvance-m/visualboyadvance-m",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "pe-bear",
@@ -14286,7 +14798,8 @@
     "stripTopDir": false
    },
    "icon": "icons/pe-bear.png",
-   "homepage": "https://github.com/hasherezade/pe-bear"
+   "homepage": "https://github.com/hasherezade/pe-bear",
+   "zh": "官方中文"
   },
   {
    "id": "ai-novel-writing-assistant",
@@ -14338,7 +14851,7 @@
    },
    "icon": "icons/ambient.png",
    "homepage": "https://github.com/AmbientRun/Ambient",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "fort-firewall",
@@ -14363,7 +14876,8 @@
     "stripTopDir": false
    },
    "icon": "icons/fort-firewall.png",
-   "homepage": "https://github.com/tnodir/fort"
+   "homepage": "https://github.com/tnodir/fort",
+   "zh": "官方中文"
   },
   {
    "id": "dosbox-x",
@@ -14388,7 +14902,8 @@
     "stripTopDir": false
    },
    "icon": "icons/dosbox-x.png",
-   "homepage": "https://github.com/joncampbell123/dosbox-x"
+   "homepage": "https://github.com/joncampbell123/dosbox-x",
+   "zh": "官方中文"
   },
   {
    "id": "qview",
@@ -14413,7 +14928,8 @@
     "stripTopDir": false
    },
    "icon": "icons/qview.png",
-   "homepage": "https://interversehq.com/qview/"
+   "homepage": "https://interversehq.com/qview/",
+   "zh": "官方中文"
   },
   {
    "id": "tuicr",
@@ -14439,7 +14955,7 @@
    },
    "icon": "icons/tuicr.png",
    "homepage": "https://github.com/agavra/tuicr",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "piclist",
@@ -14492,7 +15008,7 @@
    },
    "icon": "icons/fheroes2.png",
    "homepage": "https://github.com/ihhub/fheroes2",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "geany",
@@ -14517,7 +15033,8 @@
     "stripTopDir": false
    },
    "icon": "icons/geany.png",
-   "homepage": "https://www.geany.org"
+   "homepage": "https://www.geany.org",
+   "zh": "官方中文"
   },
   {
    "id": "texstudio",
@@ -14542,7 +15059,8 @@
     "stripTopDir": false
    },
    "icon": "icons/texstudio.png",
-   "homepage": "https://www.texstudio.org"
+   "homepage": "https://www.texstudio.org",
+   "zh": "官方中文"
   },
   {
    "id": "yakyak",
@@ -14568,7 +15086,7 @@
    },
    "icon": "icons/yakyak.png",
    "homepage": "https://github.com/yakyak/yakyak",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "desmume",
@@ -14593,7 +15111,8 @@
     "stripTopDir": false
    },
    "icon": "icons/desmume.png",
-   "homepage": "https://github.com/TASEmulators/desmume"
+   "homepage": "https://github.com/TASEmulators/desmume",
+   "zh": "无中文"
   },
   {
    "id": "privatezilla",
@@ -14618,7 +15137,8 @@
     "stripTopDir": false
    },
    "icon": "icons/privatezilla.png",
-   "homepage": "https://github.com/builtbybel/privatezilla"
+   "homepage": "https://github.com/builtbybel/privatezilla",
+   "zh": "官方中文"
   },
   {
    "id": "echobird",
@@ -14695,7 +15215,8 @@
     "stripTopDir": false
    },
    "icon": "icons/soundswitch.png",
-   "homepage": "https://soundswitch.aaflalo.me"
+   "homepage": "https://soundswitch.aaflalo.me",
+   "zh": "官方中文"
   },
   {
    "id": "arduino-ide",
@@ -14772,7 +15293,8 @@
     "stripTopDir": true
    },
    "icon": "icons/nomacs.png",
-   "homepage": "https://nomacs.org"
+   "homepage": "https://nomacs.org",
+   "zh": "官方中文"
   },
   {
    "id": "tern",
@@ -14798,7 +15320,8 @@
    },
    "icon": "icons/tern.png",
    "homepage": "https://github.com/stencil-hq/tern",
-   "trending": "近30天 +3,453 星"
+   "trending": "近30天 +3,453 星",
+   "zh": "官方中文"
   },
   {
    "id": "detect-it-easy",
@@ -14823,7 +15346,8 @@
     "stripTopDir": false
    },
    "icon": "icons/detect-it-easy.png",
-   "homepage": "https://github.com/horsicq/DIE-engine"
+   "homepage": "https://github.com/horsicq/DIE-engine",
+   "zh": "官方中文"
   },
   {
    "id": "openuu",
@@ -14849,7 +15373,8 @@
    },
    "icon": "icons/openuu.png",
    "homepage": "https://github.com/onekb/OpenUU",
-   "trending": "近30天 +3,291 星"
+   "trending": "近30天 +3,291 星",
+   "zh": "原生中文"
   },
   {
    "id": "cairo-shell",
@@ -14874,7 +15399,8 @@
     "stripTopDir": false
    },
    "icon": "icons/cairo-shell.png",
-   "homepage": "https://github.com/cairoshell/cairoshell"
+   "homepage": "https://github.com/cairoshell/cairoshell",
+   "zh": "官方中文"
   },
   {
    "id": "ksnip",
@@ -14899,7 +15425,8 @@
     "stripTopDir": false
    },
    "icon": "icons/ksnip.png",
-   "homepage": "https://github.com/ksnip/ksnip"
+   "homepage": "https://github.com/ksnip/ksnip",
+   "zh": "官方中文"
   },
   {
    "id": "clypra",
@@ -14925,7 +15452,7 @@
    },
    "icon": "icons/clypra.png",
    "homepage": "https://github.com/AIEraDev/Clypra",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "fluffychat",
@@ -14977,7 +15504,7 @@
    },
    "icon": "icons/armory-legacy.png",
    "homepage": "https://github.com/armory3d/armory_legacy",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "kicad-source-mirror",
@@ -15029,7 +15556,8 @@
     "stripTopDir": false
    },
    "icon": "icons/explorer-plus-plus.png",
-   "homepage": "https://explorerplusplus.com"
+   "homepage": "https://explorerplusplus.com",
+   "zh": "无中文"
   },
   {
    "id": "openspot-music-app",
@@ -15080,7 +15608,8 @@
     "stripTopDir": false
    },
    "icon": "icons/novelwriter.png",
-   "homepage": "https://novelwriter.io"
+   "homepage": "https://novelwriter.io",
+   "zh": "官方中文"
   },
   {
    "id": "goldendict-ng",
@@ -15159,7 +15688,7 @@
    "icon": "icons/supertux.png",
    "homepage": "https://github.com/SuperTux/supertux",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "hexchat",
@@ -15210,7 +15739,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mod-organizer-2.png",
-   "homepage": "https://github.com/ModOrganizer2/modorganizer"
+   "homepage": "https://github.com/ModOrganizer2/modorganizer",
+   "zh": "官方中文"
   },
   {
    "id": "zebar",
@@ -15236,7 +15766,7 @@
    },
    "icon": "icons/zebar.png",
    "homepage": "https://github.com/glzr-io/zebar",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "hain",
@@ -15261,7 +15791,8 @@
     "stripTopDir": false
    },
    "icon": "icons/hain.png",
-   "homepage": "https://github.com/appetizermonster/hain"
+   "homepage": "https://github.com/appetizermonster/hain",
+   "zh": "无中文"
   },
   {
    "id": "secure-ux-theme",
@@ -15286,7 +15817,8 @@
     "stripTopDir": false
    },
    "icon": "icons/secure-ux-theme.png",
-   "homepage": "https://github.com/namazso/SecureUxTheme"
+   "homepage": "https://github.com/namazso/SecureUxTheme",
+   "zh": "无中文"
   },
   {
    "id": "widelands",
@@ -15313,7 +15845,7 @@
    "icon": "icons/widelands.png",
    "homepage": "https://github.com/widelands/widelands",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "contour-terminal",
@@ -15338,7 +15870,8 @@
     "stripTopDir": false
    },
    "icon": "icons/contour-terminal.png",
-   "homepage": "https://github.com/contour-terminal/contour"
+   "homepage": "https://github.com/contour-terminal/contour",
+   "zh": "无中文"
   },
   {
    "id": "gzdoom",
@@ -15363,7 +15896,8 @@
     "stripTopDir": false
    },
    "icon": "icons/gzdoom.png",
-   "homepage": "https://github.com/ZDoom/gzdoom"
+   "homepage": "https://github.com/ZDoom/gzdoom",
+   "zh": "无中文"
   },
   {
    "id": "tdl-next",
@@ -15389,7 +15923,8 @@
    },
    "icon": "icons/tdl-next.png",
    "homepage": "https://github.com/beautifulrem/tdl-next",
-   "trending": "近30天 +2,363 星"
+   "trending": "近30天 +2,363 星",
+   "zh": "无中文"
   },
   {
    "id": "tauon",
@@ -15414,7 +15949,8 @@
     "stripTopDir": false
    },
    "icon": "icons/tauon.png",
-   "homepage": "https://tauonmusicbox.rocks"
+   "homepage": "https://tauonmusicbox.rocks",
+   "zh": "官方中文"
   },
   {
    "id": "roundedtb",
@@ -15439,7 +15975,8 @@
     "stripTopDir": false
    },
    "icon": "icons/roundedtb.png",
-   "homepage": "https://github.com/torchgm/RoundedTB"
+   "homepage": "https://github.com/torchgm/RoundedTB",
+   "zh": "无中文"
   },
   {
    "id": "gortex",
@@ -15465,7 +16002,7 @@
    },
    "icon": "icons/gortex.png",
    "homepage": "https://github.com/zzet/gortex",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "dev-cpp",
@@ -15490,7 +16027,8 @@
     "stripTopDir": false
    },
    "icon": "icons/dev-cpp.png",
-   "homepage": "https://github.com/Embarcadero/Dev-Cpp"
+   "homepage": "https://github.com/Embarcadero/Dev-Cpp",
+   "zh": "官方中文"
   },
   {
    "id": "jpegview",
@@ -15515,7 +16053,8 @@
     "stripTopDir": false
    },
    "icon": "icons/jpegview.png",
-   "homepage": "https://github.com/sylikc/jpegview"
+   "homepage": "https://github.com/sylikc/jpegview",
+   "zh": "官方中文"
   },
   {
    "id": "h3-ncnn-vulkan",
@@ -15541,7 +16080,8 @@
    },
    "icon": "icons/h3-ncnn-vulkan.png",
    "homepage": "https://github.com/nihui/h3-ncnn-vulkan",
-   "trending": "近30天 +2,885 星"
+   "trending": "近30天 +2,885 星",
+   "zh": "无中文"
   },
   {
    "id": "comic-translate",
@@ -15595,7 +16135,7 @@
    "icon": "icons/greenlight.png",
    "homepage": "https://github.com/unknownskl/greenlight",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "mypaint",
@@ -15620,7 +16160,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mypaint.png",
-   "homepage": "http://mypaint.app"
+   "homepage": "http://mypaint.app",
+   "zh": "官方中文"
   },
   {
    "id": "descent3",
@@ -15646,7 +16187,7 @@
    },
    "icon": "icons/descent3.png",
    "homepage": "https://github.com/DescentDevelopers/Descent3",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "thorium",
@@ -15671,7 +16212,8 @@
     "stripTopDir": false
    },
    "icon": "icons/thorium.png",
-   "homepage": "https://thorium.edrlab.org"
+   "homepage": "https://thorium.edrlab.org",
+   "zh": "官方中文"
   },
   {
    "id": "exifcleaner",
@@ -15722,7 +16264,8 @@
     "stripTopDir": false
    },
    "icon": "icons/lume-desktop.png",
-   "homepage": "https://github.com/HloongDev/Lumedesktop"
+   "homepage": "https://github.com/HloongDev/Lumedesktop",
+   "zh": "原生中文"
   },
   {
    "id": "trenchbroom",
@@ -15747,7 +16290,8 @@
     "stripTopDir": false
    },
    "icon": "icons/trenchbroom.png",
-   "homepage": "https://trenchbroom.github.io"
+   "homepage": "https://trenchbroom.github.io",
+   "zh": "无中文"
   },
   {
    "id": "gitnuro",
@@ -15772,7 +16316,8 @@
     "stripTopDir": false
    },
    "icon": "icons/gitnuro.png",
-   "homepage": "https://github.com/JetpackDuba/Gitnuro"
+   "homepage": "https://github.com/JetpackDuba/Gitnuro",
+   "zh": "无中文"
   },
   {
    "id": "fastsh",
@@ -15798,7 +16343,8 @@
    },
    "icon": "icons/fastsh.png",
    "homepage": "https://github.com/QwinkleTee/fastsh",
-   "trending": "近30天 +2,894 星"
+   "trending": "近30天 +2,894 星",
+   "zh": "无中文"
   },
   {
    "id": "rssguard",
@@ -15876,7 +16422,8 @@
     "stripTopDir": false
    },
    "icon": "icons/lightbulb.png",
-   "homepage": "https://github.com/Tyrrrz/LightBulb"
+   "homepage": "https://github.com/Tyrrrz/LightBulb",
+   "zh": "官方中文"
   },
   {
    "id": "bizhawk",
@@ -15901,7 +16448,8 @@
     "stripTopDir": false
    },
    "icon": "icons/bizhawk.png",
-   "homepage": "https://github.com/TASEmulators/BizHawk"
+   "homepage": "https://github.com/TASEmulators/BizHawk",
+   "zh": "无中文"
   },
   {
    "id": "smapi",
@@ -15926,7 +16474,8 @@
     "stripTopDir": true
    },
    "icon": "icons/smapi.png",
-   "homepage": "https://github.com/Pathoschild/SMAPI"
+   "homepage": "https://github.com/Pathoschild/SMAPI",
+   "zh": "官方中文"
   },
   {
    "id": "extraterm",
@@ -15952,7 +16501,7 @@
    },
    "icon": "icons/extraterm.png",
    "homepage": "https://github.com/sedwards2009/extraterm",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "normcap",
@@ -15977,7 +16526,8 @@
     "stripTopDir": false
    },
    "icon": "icons/normcap.png",
-   "homepage": "https://dynobo.github.io/normcap/"
+   "homepage": "https://dynobo.github.io/normcap/",
+   "zh": "官方中文"
   },
   {
    "id": "sabaki",
@@ -16004,7 +16554,7 @@
    "icon": "icons/sabaki.png",
    "homepage": "https://github.com/SabakiHQ/Sabaki",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "infernux",
@@ -16057,7 +16607,7 @@
    "icon": "icons/presentmon.png",
    "homepage": "https://github.com/GameTechDev/PresentMon",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "opentv",
@@ -16083,7 +16633,8 @@
    },
    "icon": "icons/opentv.png",
    "homepage": "https://github.com/nexu-io/opentv",
-   "trending": "近30天 +2,770 星"
+   "trending": "近30天 +2,770 星",
+   "zh": "官方中文"
   },
   {
    "id": "picotorrent",
@@ -16108,7 +16659,8 @@
     "stripTopDir": false
    },
    "icon": "icons/picotorrent.png",
-   "homepage": "https://github.com/picotorrent/PicoTorrent"
+   "homepage": "https://github.com/picotorrent/PicoTorrent",
+   "zh": "官方中文"
   },
   {
    "id": "flycast",
@@ -16133,7 +16685,8 @@
     "stripTopDir": false
    },
    "icon": "icons/flycast.png",
-   "homepage": "https://github.com/flyinghead/flycast"
+   "homepage": "https://github.com/flyinghead/flycast",
+   "zh": "官方中文"
   },
   {
    "id": "syncplay",
@@ -16184,7 +16737,8 @@
     "stripTopDir": false
    },
    "icon": "icons/ckan.png",
-   "homepage": "https://github.com/KSP-CKAN/CKAN"
+   "homepage": "https://github.com/KSP-CKAN/CKAN",
+   "zh": "官方中文"
   },
   {
    "id": "ungoogled-chromium",
@@ -16209,7 +16763,8 @@
     "stripTopDir": true
    },
    "icon": "icons/ungoogled-chromium.png",
-   "homepage": "https://ungoogled-software.github.io"
+   "homepage": "https://ungoogled-software.github.io",
+   "zh": "官方中文"
   },
   {
    "id": "rpi-imager",
@@ -16234,7 +16789,8 @@
     "stripTopDir": false
    },
    "icon": "icons/rpi-imager.png",
-   "homepage": "https://www.raspberrypi.com/software"
+   "homepage": "https://www.raspberrypi.com/software",
+   "zh": "官方中文"
   },
   {
    "id": "data-analysis-agent",
@@ -16285,7 +16841,8 @@
     "stripTopDir": false
    },
    "icon": "icons/antares.png",
-   "homepage": "https://antares-sql.app"
+   "homepage": "https://antares-sql.app",
+   "zh": "官方中文"
   },
   {
    "id": "universal-media-server",
@@ -16310,7 +16867,8 @@
     "stripTopDir": false
    },
    "icon": "icons/universal-media-server.png",
-   "homepage": "https://www.universalmediaserver.com"
+   "homepage": "https://www.universalmediaserver.com",
+   "zh": "官方中文"
   },
   {
    "id": "steam-rom-manager",
@@ -16337,7 +16895,7 @@
    "icon": "icons/steam-rom-manager.png",
    "homepage": "https://github.com/SteamGridDB/steam-rom-manager",
    "source": "抖音/B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "firecamp",
@@ -16362,7 +16920,8 @@
     "stripTopDir": false
    },
    "icon": "icons/firecamp.png",
-   "homepage": "https://github.com/firecamp-dev/firecamp"
+   "homepage": "https://github.com/firecamp-dev/firecamp",
+   "zh": "无中文"
   },
   {
    "id": "wsa-next",
@@ -16388,7 +16947,8 @@
    },
    "icon": "icons/wsa-next.png",
    "homepage": "https://github.com/wesmar/wsa-next",
-   "trending": "近30天 +2,637 星"
+   "trending": "近30天 +2,637 星",
+   "zh": "官方中文"
   },
   {
    "id": "modrinth-app",
@@ -16413,7 +16973,8 @@
     "stripTopDir": false
    },
    "icon": "icons/modrinth-app.png",
-   "homepage": "https://github.com/modrinth/code"
+   "homepage": "https://github.com/modrinth/code",
+   "zh": "官方中文"
   },
   {
    "id": "fluidsynth",
@@ -16439,7 +17000,7 @@
    },
    "icon": "icons/fluidsynth.png",
    "homepage": "https://github.com/FluidSynth/fluidsynth",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "git-cola",
@@ -16491,7 +17052,7 @@
    },
    "icon": "icons/wireless-device-battery-monitor-2.png",
    "homepage": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "synfig",
@@ -16516,7 +17077,8 @@
     "stripTopDir": false
    },
    "icon": "icons/synfig.png",
-   "homepage": "https://www.synfig.org"
+   "homepage": "https://www.synfig.org",
+   "zh": "官方中文"
   },
   {
    "id": "tools3000",
@@ -16542,7 +17104,9 @@
    },
    "icon": "icons/tools3000.png",
    "homepage": "https://github.com/yuan278501381/Tools3000",
-   "trending": "近30天 +2,357 星"
+   "trending": "近30天 +2,357 星",
+   "source": "抖音推荐",
+   "zh": "原生中文"
   },
   {
    "id": "sidebar-diagnostics",
@@ -16567,7 +17131,8 @@
     "stripTopDir": false
    },
    "icon": "icons/sidebar-diagnostics.png",
-   "homepage": "https://github.com/ArcadeRenegade/SidebarDiagnostics"
+   "homepage": "https://github.com/ArcadeRenegade/SidebarDiagnostics",
+   "zh": "官方中文"
   },
   {
    "id": "hyperbox",
@@ -16593,7 +17158,8 @@
    },
    "icon": "icons/hyperbox.png",
    "homepage": "https://github.com/daedlock/hyperbox",
-   "trending": "近30天 +2,548 星"
+   "trending": "近30天 +2,548 星",
+   "zh": "无中文"
   },
   {
    "id": "nheko",
@@ -16618,7 +17184,8 @@
     "stripTopDir": false
    },
    "icon": "icons/nheko.png",
-   "homepage": "https://nheko.im"
+   "homepage": "https://nheko.im",
+   "zh": "官方中文"
   },
   {
    "id": "frame-rust",
@@ -16643,7 +17210,8 @@
     "stripTopDir": false
    },
    "icon": "icons/frame-rust.png",
-   "homepage": "https://github.com/aliumutidiz/frame-rust"
+   "homepage": "https://github.com/aliumutidiz/frame-rust",
+   "zh": "官方中文"
   },
   {
    "id": "elevenclock",
@@ -16668,7 +17236,8 @@
     "stripTopDir": false
    },
    "icon": "icons/elevenclock.png",
-   "homepage": "https://github.com/marticliment/ElevenClock"
+   "homepage": "https://github.com/marticliment/ElevenClock",
+   "zh": "官方中文"
   },
   {
    "id": "manuskript",
@@ -16721,7 +17290,7 @@
    "icon": "icons/dopamine.png",
    "homepage": "https://github.com/digimezzo/dopamine",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "markflowy",
@@ -16772,7 +17341,8 @@
     "stripTopDir": false
    },
    "icon": "icons/unetbootin.png",
-   "homepage": "https://github.com/unetbootin/unetbootin"
+   "homepage": "https://github.com/unetbootin/unetbootin",
+   "zh": "官方中文"
   },
   {
    "id": "supersonic",
@@ -16797,7 +17367,8 @@
     "stripTopDir": false
    },
    "icon": "icons/supersonic.png",
-   "homepage": "https://github.com/dweymouth/supersonic"
+   "homepage": "https://github.com/dweymouth/supersonic",
+   "zh": "官方中文"
   },
   {
    "id": "ttkmusicplayer",
@@ -16848,7 +17419,8 @@
     "stripTopDir": false
    },
    "icon": "icons/r2modman.png",
-   "homepage": "https://github.com/ebkr/r2modmanPlus"
+   "homepage": "https://github.com/ebkr/r2modmanPlus",
+   "zh": "官方中文"
   },
   {
    "id": "celestia",
@@ -16925,7 +17497,8 @@
     "stripTopDir": false
    },
    "icon": "icons/pixel-perch.png",
-   "homepage": "https://github.com/Rover1218/PixelPerch"
+   "homepage": "https://github.com/Rover1218/PixelPerch",
+   "zh": "官方中文"
   },
   {
    "id": "paperlib",
@@ -16977,7 +17550,7 @@
    },
    "icon": "icons/open-cowork.png",
    "homepage": "https://github.com/OpenCoworkAI/open-cowork",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "vim",
@@ -17002,7 +17575,8 @@
     "stripTopDir": false
    },
    "icon": "icons/vim.png",
-   "homepage": "https://github.com/vim/vim-win32-installer"
+   "homepage": "https://github.com/vim/vim-win32-installer",
+   "zh": "官方中文"
   },
   {
    "id": "mattermost",
@@ -17027,7 +17601,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mattermost.png",
-   "homepage": "https://mattermost.com"
+   "homepage": "https://mattermost.com",
+   "zh": "官方中文"
   },
   {
    "id": "dngrep",
@@ -17052,7 +17627,8 @@
     "stripTopDir": false
    },
    "icon": "icons/dngrep.png",
-   "homepage": "https://dngrep.github.io"
+   "homepage": "https://dngrep.github.io",
+   "zh": "官方中文"
   },
   {
    "id": "sameboy",
@@ -17077,7 +17653,8 @@
     "stripTopDir": false
    },
    "icon": "icons/sameboy.png",
-   "homepage": "https://github.com/LIJI32/SameBoy"
+   "homepage": "https://github.com/LIJI32/SameBoy",
+   "zh": "无中文"
   },
   {
    "id": "arcmd",
@@ -17154,7 +17731,8 @@
     "stripTopDir": false
    },
    "icon": "icons/grepwin.png",
-   "homepage": "https://tools.stefankueng.com/grepWin.html"
+   "homepage": "https://tools.stefankueng.com/grepWin.html",
+   "zh": "官方中文"
   },
   {
    "id": "soundux",
@@ -17180,7 +17758,7 @@
    },
    "icon": "icons/soundux.png",
    "homepage": "https://github.com/Soundux/Soundux",
-   "zh": "官方中文"
+   "zh": "未确认中文"
   },
   {
    "id": "kopuz",
@@ -17232,7 +17810,7 @@
    },
    "icon": "icons/interception.png",
    "homepage": "https://github.com/oblitum/Interception",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "tidgi-desktop",
@@ -17284,7 +17862,7 @@
    },
    "icon": "icons/vidcutter.png",
    "homepage": "https://github.com/ozmartian/vidcutter",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "pencil2d",
@@ -17309,7 +17887,8 @@
     "stripTopDir": true
    },
    "icon": "icons/pencil2d.png",
-   "homepage": "https://www.pencil2d.org"
+   "homepage": "https://www.pencil2d.org",
+   "zh": "官方中文"
   },
   {
    "id": "ferrite",
@@ -17414,7 +17993,7 @@
    "icon": "icons/boilr.png",
    "homepage": "https://github.com/PhilipK/BoilR",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "muelle",
@@ -17439,7 +18018,8 @@
     "stripTopDir": false
    },
    "icon": "icons/muelle.png",
-   "homepage": "https://github.com/crafter-station/Muelle"
+   "homepage": "https://github.com/crafter-station/Muelle",
+   "zh": "官方中文"
   },
   {
    "id": "winpaletter",
@@ -17464,7 +18044,8 @@
     "stripTopDir": false
    },
    "icon": "icons/winpaletter.png",
-   "homepage": "https://github.com/Abdelrhman-AK/WinPaletter"
+   "homepage": "https://github.com/Abdelrhman-AK/WinPaletter",
+   "zh": "官方中文"
   },
   {
    "id": "md3music",
@@ -17516,7 +18097,7 @@
    },
    "icon": "icons/iwe.png",
    "homepage": "https://github.com/iwe-org/iwe",
-   "zh": "官方中文"
+   "zh": "未确认中文"
   },
   {
    "id": "splayer-next",
@@ -17568,7 +18149,8 @@
    },
    "icon": "icons/rustyard.png",
    "homepage": "https://github.com/rustyardorg/rustyard",
-   "trending": "近7天 +786 星"
+   "trending": "近7天 +786 星",
+   "zh": "官方中文"
   },
   {
    "id": "livesplit",
@@ -17595,7 +18177,7 @@
    "icon": "icons/livesplit.png",
    "homepage": "https://github.com/LiveSplit/LiveSplit",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "dosbox-staging",
@@ -17620,7 +18202,8 @@
     "stripTopDir": true
    },
    "icon": "icons/dosbox-staging.png",
-   "homepage": "https://github.com/dosbox-staging/dosbox-staging"
+   "homepage": "https://github.com/dosbox-staging/dosbox-staging",
+   "zh": "无中文"
   },
   {
    "id": "t-clock",
@@ -17645,7 +18228,8 @@
     "stripTopDir": false
    },
    "icon": "icons/t-clock.png",
-   "homepage": "https://github.com/White-Tiger/T-Clock"
+   "homepage": "https://github.com/White-Tiger/T-Clock",
+   "zh": "无中文"
   },
   {
    "id": "atrium-desktop",
@@ -17696,7 +18280,8 @@
     "stripTopDir": false
    },
    "icon": "icons/loot.png",
-   "homepage": "https://github.com/loot/loot"
+   "homepage": "https://github.com/loot/loot",
+   "zh": "官方中文"
   },
   {
    "id": "workspacer",
@@ -17721,7 +18306,8 @@
     "stripTopDir": false
    },
    "icon": "icons/workspacer.png",
-   "homepage": "https://github.com/workspacer/workspacer"
+   "homepage": "https://github.com/workspacer/workspacer",
+   "zh": "无中文"
   },
   {
    "id": "funes",
@@ -17747,7 +18333,8 @@
    },
    "icon": "icons/funes.png",
    "homepage": "https://github.com/huggingface/funes",
-   "trending": "近7天 +909 星"
+   "trending": "近7天 +909 星",
+   "zh": "无中文"
   },
   {
    "id": "amical",
@@ -17824,7 +18411,8 @@
     "stripTopDir": true
    },
    "icon": "icons/tuxguitar.png",
-   "homepage": "https://www.tuxguitar.app"
+   "homepage": "https://www.tuxguitar.app",
+   "zh": "官方中文"
   },
   {
    "id": "rocket-chat",
@@ -17849,7 +18437,8 @@
     "stripTopDir": false
    },
    "icon": "icons/rocket-chat.png",
-   "homepage": "https://rocket.chat"
+   "homepage": "https://rocket.chat",
+   "zh": "官方中文"
   },
   {
    "id": "sucrose",
@@ -17900,7 +18489,8 @@
     "stripTopDir": false
    },
    "icon": "icons/delta-chat.png",
-   "homepage": "https://delta.chat"
+   "homepage": "https://delta.chat",
+   "zh": "官方中文"
   },
   {
    "id": "hidhide",
@@ -17925,7 +18515,8 @@
     "stripTopDir": false
    },
    "icon": "icons/hidhide.png",
-   "homepage": "https://github.com/nefarius/HidHide"
+   "homepage": "https://github.com/nefarius/HidHide",
+   "zh": "无中文"
   },
   {
    "id": "jitsi-meet",
@@ -17950,7 +18541,8 @@
     "stripTopDir": false
    },
    "icon": "icons/jitsi-meet.png",
-   "homepage": "https://jitsi.org"
+   "homepage": "https://jitsi.org",
+   "zh": "官方中文"
   },
   {
    "id": "fastflix",
@@ -17975,7 +18567,8 @@
     "stripTopDir": false
    },
    "icon": "icons/fastflix.png",
-   "homepage": "https://fastflix.org"
+   "homepage": "https://fastflix.org",
+   "zh": "无中文"
   },
   {
    "id": "brimdeck",
@@ -18053,7 +18646,8 @@
     "stripTopDir": false
    },
    "icon": "icons/vortex.png",
-   "homepage": "https://github.com/Nexus-Mods/Vortex"
+   "homepage": "https://github.com/Nexus-Mods/Vortex",
+   "zh": "无中文"
   },
   {
    "id": "fceux",
@@ -18080,7 +18674,7 @@
    "icon": "icons/fceux.png",
    "homepage": "https://github.com/TASEmulators/fceux",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "mdx-notes",
@@ -18131,7 +18725,8 @@
     "stripTopDir": false
    },
    "icon": "icons/pdf4qt.png",
-   "homepage": "https://jakubmelka.github.io"
+   "homepage": "https://jakubmelka.github.io",
+   "zh": "官方中文"
   },
   {
    "id": "taskbarxi",
@@ -18157,7 +18752,7 @@
    },
    "icon": "icons/taskbarxi.png",
    "homepage": "https://github.com/ChrisAnd1998/TaskbarXI",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "session",
@@ -18182,7 +18777,8 @@
     "stripTopDir": false
    },
    "icon": "icons/session.png",
-   "homepage": "https://getsession.org"
+   "homepage": "https://getsession.org",
+   "zh": "官方中文"
   },
   {
    "id": "qucs-s",
@@ -18209,7 +18805,7 @@
    "icon": "icons/qucs-s.png",
    "homepage": "https://github.com/ra3xdh/qucs_s",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "mongodb-compass",
@@ -18234,7 +18830,8 @@
     "stripTopDir": false
    },
    "icon": "icons/mongodb-compass.png",
-   "homepage": "https://www.mongodb.com/products/tools/compass"
+   "homepage": "https://www.mongodb.com/products/tools/compass",
+   "zh": "无中文"
   },
   {
    "id": "mu",
@@ -18313,7 +18910,7 @@
    },
    "icon": "icons/editkin.png",
    "homepage": "https://github.com/Hao0321/Editkin",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "owncloud-desktop",
@@ -18338,7 +18935,8 @@
     "stripTopDir": false
    },
    "icon": "icons/owncloud-desktop.png",
-   "homepage": "https://owncloud.com"
+   "homepage": "https://owncloud.com",
+   "zh": "无中文"
   },
   {
    "id": "mpv-easy-player",
@@ -18389,7 +18987,8 @@
     "stripTopDir": false
    },
    "icon": "icons/capframex.png",
-   "homepage": "https://github.com/CXWorld/CapFrameX"
+   "homepage": "https://github.com/CXWorld/CapFrameX",
+   "zh": "官方中文"
   },
   {
    "id": "fedora-media-writer",
@@ -18414,7 +19013,8 @@
     "stripTopDir": false
    },
    "icon": "icons/fedora-media-writer.png",
-   "homepage": "https://fedoraproject.org"
+   "homepage": "https://fedoraproject.org",
+   "zh": "官方中文"
   },
   {
    "id": "smarttaskbar",
@@ -18441,7 +19041,7 @@
    "icon": "icons/smarttaskbar.png",
    "homepage": "https://github.com/Oliviaophia/SmartTaskbar",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "cat-cursor",
@@ -18467,7 +19067,8 @@
    },
    "icon": "icons/cat-cursor.png",
    "homepage": "https://github.com/brocketdesign/cat-cursor",
-   "trending": "近24小时 +464 星"
+   "trending": "近24小时 +464 星",
+   "zh": "官方中文"
   },
   {
    "id": "teledrive",
@@ -18545,7 +19146,7 @@
    },
    "icon": "icons/beaver-notes.png",
    "homepage": "https://github.com/Beaver-Notes/Beaver-Notes",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "hydrogen",
@@ -18622,7 +19223,8 @@
     "stripTopDir": true
    },
    "icon": "icons/beeftext.png",
-   "homepage": "https://beeftext.org"
+   "homepage": "https://beeftext.org",
+   "zh": "官方中文"
   },
   {
    "id": "rigs-of-rods",
@@ -18675,7 +19277,7 @@
    "icon": "icons/nohboard.png",
    "homepage": "https://github.com/ThoNohT/NohBoard",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "tablacusexplorer",
@@ -18702,7 +19304,7 @@
    "icon": "icons/tablacusexplorer.png",
    "homepage": "https://github.com/tablacus/TablacusExplorer",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "wandao",
@@ -18832,7 +19434,7 @@
    },
    "icon": "icons/realsr-ncnn-vulkan.png",
    "homepage": "https://github.com/nihui/realsr-ncnn-vulkan",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "qmplay2",
@@ -18857,7 +19459,8 @@
     "stripTopDir": false
    },
    "icon": "icons/qmplay2.png",
-   "homepage": "https://github.com/zaps166/QMPlay2"
+   "homepage": "https://github.com/zaps166/QMPlay2",
+   "zh": "官方中文"
   },
   {
    "id": "stashdock",
@@ -18883,7 +19486,7 @@
    },
    "icon": "icons/stashdock.png",
    "homepage": "https://github.com/StashDock/StashDock",
-   "zh": "官方中文"
+   "zh": "未确认中文"
   },
   {
    "id": "ark-pets",
@@ -18937,7 +19540,7 @@
    "icon": "icons/rmg.png",
    "homepage": "https://github.com/Rosalie241/RMG",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "gdlauncher",
@@ -18962,7 +19565,8 @@
     "stripTopDir": false
    },
    "icon": "icons/gdlauncher.png",
-   "homepage": "https://github.com/gorilla-devs/GDLauncher"
+   "homepage": "https://github.com/gorilla-devs/GDLauncher",
+   "zh": "无中文"
   },
   {
    "id": "openbar",
@@ -18988,7 +19592,8 @@
    },
    "icon": "icons/openbar.png",
    "homepage": "https://github.com/margbug01/OpenBar",
-   "trending": "近7天 +543 星"
+   "trending": "近7天 +543 星",
+   "zh": "官方中文"
   },
   {
    "id": "rustyrar",
@@ -19014,7 +19619,9 @@
    },
    "icon": "icons/rustyrar.png",
    "homepage": "https://github.com/Sujalx77/Rustyrar",
-   "trending": "近7天 +1,127 星"
+   "trending": "近7天 +1,127 星",
+   "source": "抖音推荐",
+   "zh": "官方中文"
   },
   {
    "id": "wire",
@@ -19039,7 +19646,8 @@
     "stripTopDir": false
    },
    "icon": "icons/wire.png",
-   "homepage": "https://wire.com"
+   "homepage": "https://wire.com",
+   "zh": "官方中文"
   },
   {
    "id": "smplayer",
@@ -19117,7 +19725,8 @@
     "stripTopDir": false
    },
    "icon": "icons/zulip.png",
-   "homepage": "https://zulip.com"
+   "homepage": "https://zulip.com",
+   "zh": "官方中文"
   },
   {
    "id": "rare",
@@ -19144,7 +19753,7 @@
    "icon": "icons/rare.png",
    "homepage": "https://github.com/Dummerle/Rare",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "system-tray-menu",
@@ -19169,7 +19778,8 @@
     "stripTopDir": false
    },
    "icon": "icons/system-tray-menu.png",
-   "homepage": "https://github.com/Hofknecht/SystemTrayMenu"
+   "homepage": "https://github.com/Hofknecht/SystemTrayMenu",
+   "zh": "官方中文"
   },
   {
    "id": "danmakufactory",
@@ -19221,7 +19831,8 @@
     "stripTopDir": false
    },
    "icon": "icons/vidcoder.png",
-   "homepage": "https://vidcoder.net"
+   "homepage": "https://vidcoder.net",
+   "zh": "官方中文"
   },
   {
    "id": "atlauncher",
@@ -19246,7 +19857,8 @@
     "stripTopDir": false
    },
    "icon": "icons/atlauncher.png",
-   "homepage": "https://github.com/ATLauncher/ATLauncher"
+   "homepage": "https://github.com/ATLauncher/ATLauncher",
+   "zh": "官方中文"
   },
   {
    "id": "opentaskbar",
@@ -19271,7 +19883,8 @@
     "stripTopDir": false
    },
    "icon": "icons/opentaskbar.png",
-   "homepage": "https://github.com/alztrk/opentaskbar"
+   "homepage": "https://github.com/alztrk/opentaskbar",
+   "zh": "官方中文"
   },
   {
    "id": "cartridges",
@@ -19298,7 +19911,7 @@
    "icon": "icons/cartridges.png",
    "homepage": "https://github.com/kra-mo/cartridges",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "deskglaze",
@@ -19323,7 +19936,8 @@
     "stripTopDir": true
    },
    "icon": "icons/deskglaze.png",
-   "homepage": "https://github.com/perfree/deskglaze"
+   "homepage": "https://github.com/perfree/deskglaze",
+   "zh": "原生中文"
   },
   {
    "id": "rubyinstaller2",
@@ -19350,7 +19964,7 @@
    "icon": "icons/rubyinstaller2.png",
    "homepage": "https://github.com/oneclick/rubyinstaller2",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "octave",
@@ -19377,7 +19991,7 @@
    "icon": "icons/octave.png",
    "homepage": "https://github.com/gnu-octave/octave",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "blrec",
@@ -19485,7 +20099,7 @@
    "icon": "icons/processing4.png",
    "homepage": "https://github.com/processing/processing4",
    "source": "B站推荐",
-   "zh": "未确认中文"
+   "zh": "官方中文"
   },
   {
    "id": "lazpaint",
@@ -19510,7 +20124,8 @@
     "stripTopDir": true
    },
    "icon": "icons/lazpaint.png",
-   "homepage": "https://lazpaint.github.io"
+   "homepage": "https://lazpaint.github.io",
+   "zh": "官方中文"
   },
   {
    "id": "sgdboop",
@@ -19537,7 +20152,7 @@
    "icon": "icons/sgdboop.png",
    "homepage": "https://github.com/SteamGridDB/SGDBoop",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "opensurge",
@@ -19564,7 +20179,7 @@
    "icon": "icons/opensurge.png",
    "homepage": "https://github.com/alemart/opensurge",
    "source": "平台推荐汇总",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "lucent",
@@ -19589,7 +20204,8 @@
     "stripTopDir": false
    },
    "icon": "icons/lucent.png",
-   "homepage": "https://github.com/Ayoub-Yone/Lucent"
+   "homepage": "https://github.com/Ayoub-Yone/Lucent",
+   "zh": "官方中文"
   },
   {
    "id": "wisland",
@@ -19641,7 +20257,8 @@
     "stripTopDir": false
    },
    "icon": "icons/azr.png",
-   "homepage": "https://github.com/Ericismee/Azr"
+   "homepage": "https://github.com/Ericismee/Azr",
+   "zh": "无中文"
   },
   {
    "id": "notchpeninsula",
@@ -19747,7 +20364,8 @@
     "stripTopDir": false
    },
    "icon": "icons/filen.png",
-   "homepage": "https://filen.io"
+   "homepage": "https://filen.io",
+   "zh": "无中文"
   },
   {
    "id": "snowdesktop",
@@ -19880,7 +20498,8 @@
     "stripTopDir": false
    },
    "icon": "icons/internxt.png",
-   "homepage": "https://internxt.com"
+   "homepage": "https://internxt.com",
+   "zh": "无中文"
   },
   {
    "id": "atoll",
@@ -19905,7 +20524,8 @@
     "stripTopDir": false
    },
    "icon": "icons/atoll.png",
-   "homepage": "https://github.com/Fuwni/dynamic-island-windows"
+   "homepage": "https://github.com/Fuwni/dynamic-island-windows",
+   "zh": "官方中文"
   },
   {
    "id": "deskmakeover",
@@ -19957,7 +20577,8 @@
     "stripTopDir": false
    },
    "icon": "icons/folder-painter.png",
-   "homepage": "https://github.com/sizwinz/FolderPainter"
+   "homepage": "https://github.com/sizwinz/FolderPainter",
+   "zh": "官方中文"
   },
   {
    "id": "desksill",
@@ -20009,7 +20630,8 @@
     "stripTopDir": false
    },
    "icon": "icons/macdesk.png",
-   "homepage": "https://github.com/ibi6/macdesk"
+   "homepage": "https://github.com/ibi6/macdesk",
+   "zh": "原生中文"
   },
   {
    "id": "winislands",
@@ -20061,7 +20683,8 @@
     "stripTopDir": false
    },
    "icon": "icons/iconger.png",
-   "homepage": "https://github.com/rs4t/iconger"
+   "homepage": "https://github.com/rs4t/iconger",
+   "zh": "无中文"
   },
   {
    "id": "wacisland",
@@ -20115,7 +20738,7 @@
    "icon": "icons/rug.png",
    "homepage": "https://github.com/thecodeblanks/Rug",
    "source": "抖音推荐",
-   "zh": "未确认中文"
+   "zh": "无中文"
   },
   {
    "id": "codepet",
@@ -20221,7 +20844,8 @@
     "stripTopDir": false
    },
    "icon": "icons/icon-swapper-gui.png",
-   "homepage": "https://github.com/aj-phillips/IconSwapperGui"
+   "homepage": "https://github.com/aj-phillips/IconSwapperGui",
+   "zh": "无中文"
   },
   {
    "id": "virtualpaper",
@@ -20300,7 +20924,8 @@
     "stripTopDir": false
    },
    "icon": "icons/windows-dynamic-island.png",
-   "homepage": "https://github.com/thimira20011/windows-dynamic-island"
+   "homepage": "https://github.com/thimira20011/windows-dynamic-island",
+   "zh": "无中文"
   },
   {
    "id": "open-notes",
@@ -20327,7 +20952,7 @@
    "icon": "icons/open-notes.png",
    "homepage": "https://github.com/oph07smart/open-notes",
    "source": "平台推荐汇总",
-   "zh": "官方中文"
+   "zh": "未确认中文"
   },
   {
    "id": "wallpaper-studio",
@@ -20433,7 +21058,8 @@
     "stripTopDir": false
    },
    "icon": "icons/dynamic-island-kodali.png",
-   "homepage": "https://github.com/KODALIROSHAN2006/Dynamic_Island"
+   "homepage": "https://github.com/KODALIROSHAN2006/Dynamic_Island",
+   "zh": "无中文"
   },
   {
    "id": "bilikino",
@@ -20566,7 +21192,8 @@
     "stripTopDir": false
    },
    "icon": "icons/atelier.png",
-   "homepage": "https://github.com/polichdev/Atelier"
+   "homepage": "https://github.com/polichdev/Atelier",
+   "zh": "无中文"
   },
   {
    "id": "firefox",
@@ -20638,6 +21265,379 @@
     "checksumSource": "VideoLAN 官方 .sha256 旁文件",
     "uninstall": "安装目录\\uninstall.exe /S"
    }
+  },
+  {
+   "id": "blender",
+   "name": "Blender 3D创作套件",
+   "desc": "3D建模、动画、渲染全流程开源套件，官网直连下载",
+   "category": "图片设计",
+   "repo": "",
+   "license": "GPL-3.0",
+   "stars": 0,
+   "starsDate": "2026-12-29",
+   "version": "5.3.1",
+   "asset": {
+    "name": "blender-5.3.1-windows-x64.msi",
+    "url": "https://mirrors.ocf.berkeley.edu/blender/release/Blender5.3/blender-5.3.1-windows-x64.msi",
+    "size": 383569920,
+    "sha256": "7fee8f729b655c758097c70800d0e9c582f7308b6c619647d1cf0bfbe423e8b0"
+   },
+   "install": {
+    "type": "msi-silent",
+    "args": "/qn",
+    "exe": "blender.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/blender.png",
+   "homepage": "https://www.blender.org/",
+   "source": "抖音/B站推荐",
+   "zh": "官方中文",
+   "sourceType": "official",
+   "official": {
+    "kind": "blender",
+    "domain": "mirrors.ocf.berkeley.edu",
+    "versionProbe": "https://mirrors.ocf.berkeley.edu/blender/release/",
+    "checksumSource": "Blender 官方 .sha256（官方镜像网络）",
+    "uninstall": "msiexec /x（注册表捕获）",
+    "note": "最新版线 5.3（另有 LTS 线）；MSI 静默安装不支持自选目录，装到系统默认位置"
+   }
+  },
+  {
+   "id": "gimp",
+   "name": "GIMP 图像编辑",
+   "desc": "开源图像编辑器，PS 平替，官网直连下载",
+   "category": "图片设计",
+   "repo": "",
+   "license": "GPL-3.0",
+   "stars": 0,
+   "starsDate": "2026-12-29",
+   "version": "3.2.8",
+   "asset": {
+    "name": "gimp-3.2.8-setup.exe",
+    "url": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
+    "size": 185816224,
+    "sha256": "1d78874295661d791eaf149982e9b3564888631ea29186da5ff99e8114020a5b"
+   },
+   "install": {
+    "type": "exe-silent",
+    "args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=\"{dir}\"",
+    "exe": "gimp-3.2.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/gimp.png",
+   "homepage": "https://www.gimp.org/",
+   "source": "抖音/B站推荐",
+   "zh": "官方中文",
+   "sourceType": "official",
+   "official": {
+    "kind": "gimp",
+    "domain": "download.gimp.org",
+    "versionProbe": "https://download.gimp.org/gimp/v3.2/windows/",
+    "checksumSource": "GIMP 官方 SHA256SUMS",
+    "uninstall": "安装目录\\unins000.exe /VERYSILENT",
+    "note": "Inno Setup 静默参数 /VERYSILENT（网上另有 /S 说法为 NSIS 参数，不适用于 GIMP 的 Inno 安装器；未真机验证）"
+   }
+  },
+  {
+   "id": "libreoffice",
+   "name": "LibreOffice 办公套件",
+   "desc": "开源办公套件，Word/Excel/PPT 平替，官网直连下载",
+   "category": "办公学习",
+   "repo": "",
+   "license": "MPL-2.0",
+   "stars": 0,
+   "starsDate": "2026-12-29",
+   "version": "26.8.4",
+   "asset": {
+    "name": "LibreOffice_26.8.4_Win_x86-64.msi",
+    "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86_64/LibreOffice_26.8.4_Win_x86-64.msi",
+    "size": 376360960,
+    "sha256": "ee44cbdb322e78eb730ccc4f6a3363443f71918b8ac7970dd3297a44da4588db"
+   },
+   "install": {
+    "type": "msi-silent",
+    "args": "/qn INSTALLLOCATION=\"{dir}\"",
+    "exe": "soffice.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/libreoffice.png",
+   "homepage": "https://www.libreoffice.org/",
+   "source": "抖音/B站推荐",
+   "zh": "官方中文",
+   "sourceType": "official",
+   "official": {
+    "kind": "libreoffice",
+    "domain": "download.documentfoundation.org",
+    "versionProbe": "https://download.documentfoundation.org/libreoffice/stable/",
+    "checksumSource": "Document Foundation 官方 mirrorlist SHA256",
+    "uninstall": "msiexec /x（注册表捕获）"
+   }
+  },
+  {
+   "id": "krita",
+   "name": "Krita 数字绘画",
+   "desc": "专业开源数字绘画软件，官网直连下载",
+   "category": "图片设计",
+   "repo": "",
+   "license": "GPL-3.0",
+   "stars": 0,
+   "starsDate": "2026-12-29",
+   "version": "6.0.5",
+   "asset": {
+    "name": "krita-x64-6.0.5-setup.exe",
+    "url": "https://download.kde.org/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe",
+    "size": 180050976,
+    "sha256": "634375b0dc68e3fa36317c31780a45164436085450695e756396c1732b9d909e"
+   },
+   "install": {
+    "type": "exe-silent",
+    "args": "/S /D={dir}",
+    "exe": "krita.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/krita.png",
+   "homepage": "https://krita.org/",
+   "source": "抖音/B站推荐",
+   "zh": "官方中文",
+   "sourceType": "official",
+   "official": {
+    "kind": "krita",
+    "domain": "download.kde.org",
+    "versionProbe": "https://download.kde.org/stable/krita/",
+    "checksumSource": "KDE 官方 .sha256 旁文件（同时公布 MD5）",
+    "uninstall": "安装目录\\uninstall.exe /S"
+   }
+  },
+  {
+   "id": "inkscape",
+   "name": "Inkscape 矢量绘图",
+   "desc": "开源矢量图形编辑器，AI 平替，官网直连下载",
+   "category": "图片设计",
+   "repo": "",
+   "license": "GPL-3.0",
+   "stars": 0,
+   "starsDate": "2026-12-29",
+   "version": "1.4.4",
+   "asset": {
+    "name": "inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed.exe",
+    "url": "https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed.exe",
+    "size": 118507928,
+    "sha256": "fa21d25e56dbfe41e9b014a4f37689edda4bb41d5a3597fe2787dff6c10e651f"
+   },
+   "install": {
+    "type": "exe-silent",
+    "args": "/S /D={dir}",
+    "exe": "inkscape.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/inkscape.png",
+   "homepage": "https://inkscape.org/",
+   "source": "抖音/B站推荐",
+   "zh": "官方中文",
+   "sourceType": "official",
+   "official": {
+    "kind": "inkscape",
+    "domain": "media.inkscape.org",
+    "versionProbe": "https://inkscape.org/release/",
+    "checksumSource": "钉版 SHA256（winget 社区清单哈希与官网实下载核对一致）",
+    "uninstall": "安装目录\\Uninstall.exe /S",
+    "note": "升级前须先卸载旧版（官网明示）；钉版校验，新版经目录热更新下发"
+   }
+  },
+  {
+   "id": "dolphin",
+   "name": "Dolphin 模拟器",
+   "desc": "GameCube/Wii 开源模拟器（不带游戏 ROM），官网直连下载",
+   "category": "开源游戏",
+   "repo": "",
+   "license": "GPL-2.0",
+   "stars": 0,
+   "starsDate": "2026-12-29",
+   "version": "2612",
+   "asset": {
+    "name": "dolphin-2612-x64.7z",
+    "url": "https://dl.dolphin-emu.org/releases/2612/dolphin-2612-x64.7z",
+    "size": 20186772,
+    "sha256": "fc5a702ef369a822cd29c61e114ee36499ad747fe7acdc439bc2a907e890f5ad"
+   },
+   "install": {
+    "type": "portable-7z",
+    "args": "",
+    "exe": "Dolphin.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/dolphin.png",
+   "homepage": "https://dolphin-emu.org/",
+   "source": "抖音/B站推荐",
+   "zh": "官方中文",
+   "sourceType": "official",
+   "official": {
+    "kind": "dolphin",
+    "domain": "dl.dolphin-emu.org",
+    "versionProbe": "https://dolphin-emu.org/download/",
+    "checksumSource": "钉版 SHA256（官网无官方校验和，首次下载自算钉版）",
+    "uninstall": "便携版删目录",
+    "note": "需 VC++ 2022 运行库；钉版校验，新版经目录热更新下发"
+   }
+  },
+  {
+   "id": "rid-uninstaller",
+   "name": "RID Uninstaller",
+   "desc": "开源卸载工具：卸载后扫描残留文件与注册表，逐项说明判定依据，删除先进隔离区可整批还原",
+   "category": "系统工具",
+   "repo": "Buggo404/RID-Uninstaller",
+   "license": "MIT",
+   "stars": 955,
+   "starsDate": "2026-12-29",
+   "version": "v0.3.9",
+   "asset": {
+    "name": "RID-Uninstaller-0.3.9-portable.zip",
+    "url": "https://github.com/Buggo404/RID-Uninstaller/releases/download/v0.3.9/RID-Uninstaller-0.3.9-portable.zip",
+    "size": 8002209,
+    "sha256": "10d82ff91ceaaf4192b323f7f375dfed669380b45136269be212042e2d77129e"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "Rid Uninstaller.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/rid-uninstaller.png",
+   "homepage": "https://github.com/Buggo404/RID-Uninstaller",
+   "source": "抖音推荐",
+   "zh": "原生中文"
+  },
+  {
+   "id": "fluxdown",
+   "name": "FluxDown",
+   "desc": "Rust 驱动的开源多协议下载管理器，替代 IDM：HTTP/FTP/BitTorrent/磁力/HLS/DASH，动态分片加速，零广告",
+   "category": "网络通讯",
+   "repo": "zerx-lab/FluxDown",
+   "license": "AGPL-3.0",
+   "stars": 7046,
+   "starsDate": "2026-12-29",
+   "version": "v0.6.14",
+   "asset": {
+    "name": "FluxDown-0.6.14-windows-x64-portable.zip",
+    "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.14/FluxDown-0.6.14-windows-x64-portable.zip",
+    "size": 91354851,
+    "sha256": "41b22814015448ebfb18596d476003c43eca85c0006c85523155a9e4d1aeb78b"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "flux_down.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/fluxdown.png",
+   "homepage": "https://fluxdown.com",
+   "source": "抖音推荐",
+   "zh": "原生中文"
+  },
+  {
+   "id": "windinput",
+   "name": "清风输入法 WindInput",
+   "desc": "纯本地 Rust 开源中文输入法：五笔/全拼/双拼/码表，默认不联网，无广告，图形设置",
+   "category": "效率工具",
+   "repo": "huanfeng/WindInput",
+   "license": "GPL-3.0",
+   "stars": 2160,
+   "starsDate": "2026-12-29",
+   "version": "v0.136.0",
+   "asset": {
+    "name": "WindInput-Portable-0.136.0.zip",
+    "url": "https://github.com/huanfeng/WindInput/releases/download/v0.136.0/WindInput-Portable-0.136.0.zip",
+    "size": 42039406,
+    "sha256": "d86307e114875efc04894bb3686808cace48da845a7c5a97a663f149770bc03a"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "wind_portable.exe",
+    "stripTopDir": true
+   },
+   "icon": "icons/windinput.png",
+   "homepage": "https://windinput.com",
+   "source": "抖音推荐",
+   "zh": "原生中文",
+   "note": "便携版免安装就地运行；正式注册为系统输入法请用官网安装版"
+  },
+  {
+   "id": "pecofence",
+   "name": "PecoFence",
+   "desc": "开源桌面整理：毛玻璃分区收纳图标，标签页、实时文件夹、自动归类规则，替代收费 Fences",
+   "category": "桌面美化",
+   "repo": "DayuanJiang/PecoFence",
+   "license": "Apache-2.0",
+   "stars": 2484,
+   "starsDate": "2026-12-29",
+   "version": "v0.5.7",
+   "asset": {
+    "name": "pecofence-v0.5.7-x64-portable.zip",
+    "url": "https://github.com/DayuanJiang/PecoFence/releases/download/v0.5.7/pecofence-v0.5.7-x64-portable.zip",
+    "size": 9157076,
+    "sha256": "89df8e5fd9e8208b88951a6f439b78369daafa5f3b12e6dc41d604110fe2214b"
+   },
+   "install": {
+    "type": "portable-zip",
+    "args": "",
+    "exe": "pecofence.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/pecofence.png",
+   "homepage": "https://pecofence.jiang.jp",
+   "source": "抖音推荐",
+   "zh": "官方中文"
+  },
+  {
+   "id": "sniffnet",
+   "name": "Sniffnet",
+   "desc": "开源网络流量监控：实时图表看每个连接、主机与程序的流量，Rust 编写",
+   "category": "网络通讯",
+   "repo": "GyulyVGC/sniffnet",
+   "license": "Apache-2.0",
+   "stars": 44372,
+   "starsDate": "2026-12-29",
+   "version": "v1.6.0",
+   "asset": {
+    "name": "Sniffnet_Windows_x64.msi",
+    "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_x64.msi",
+    "size": 18268160,
+    "sha256": "37da7e813f75a9881a3a7133d60b7e634ac0c97edf7df66e9fc94022ad4f2f00"
+   },
+   "install": {
+    "type": "msi-silent",
+    "args": "/qn",
+    "exe": "sniffnet.exe",
+    "stripTopDir": false
+   },
+   "icon": "icons/sniffnet.png",
+   "homepage": "https://sniffnet.app",
+   "source": "抖音推荐",
+   "zh": "官方中文",
+   "note": "需另装 Npcap（勾选 WinPcap API-compatible Mode）才能抓包；MSI 静默安装不支持自选目录"
+  }
+ ],
+ "mirrors": [
+  {
+   "name": "gh-proxy",
+   "prefix": "https://gh-proxy.com/"
+  },
+  {
+   "name": "ghfast",
+   "prefix": "https://ghfast.top/"
+  },
+  {
+   "name": "ghproxy-mirror",
+   "prefix": "https://mirror.ghproxy.com/"
+  },
+  {
+   "name": "ghproxy.net",
+   "prefix": "https://ghproxy.net/"
+  },
+  {
+   "name": "gh.llkk",
+   "prefix": "https://gh.llkk.cc/"
   }
  ]
 }

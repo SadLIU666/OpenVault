@@ -1,0 +1,4904 @@
+{
+ "opencode": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 packages/data/app/src/i18n/zh.ts 等34处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "orca": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 mobile/locales/zh-Hans.json 等11处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "yt-dlp": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "ollama": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "cc-switch": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/i18n/locales/zh-TW.json 等15处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "scrcpy": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "moneyprinterturbo": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 webui/i18n/zh.json",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "powertoys": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：.github/ISSUE_TEMPLATE/translation_issue.yml",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "codex": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "rustdesk": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 fastlane/metadata/android/zh-CN/full_description.txt 等2处",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "pi": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/roam/plugins/translations/catalogs/zh-Hans.ts 等88处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "godot": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 editor/translations/editor/zh_Hans.po 等12处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "t3code": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/desktop/src/i18n/translations/zh.json 等5处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "open-design": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/web/src/i18n/content.zh-CN.ts 等5处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "deno": {
+  "zh": "无中文",
+  "evidence": "命中为 querystring 类型定义，CLI 界面英文",
+  "zhNote": "界面英文",
+  "confidence": "high"
+ },
+ "localsend": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/assets/i18n/_missing_translations_zh_CN.json 等10处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "windows-terminal": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 build/StoreSubmission/Preview/PDPs/zh-CN/PDP.xml 等25处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "neovim": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/nvim/po/zh_CN.UTF-8.po 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "stirling-pdf": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 frontend/public/locales/zh-BO/translation.toml 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "zed": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/zed/resources/windows/messages/Default.zh-cn.isl 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "bun": {
+  "zh": "无中文",
+  "evidence": "i18n 命中为 ICU locale 数据，CLI 界面英文",
+  "zhNote": "界面英文",
+  "confidence": "high"
+ },
+ "omniroute": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 bin/cli/locales/zh-CN.json 等11处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "openhands": {
+  "zh": "无中文",
+  "evidence": "src/i18n/translation.json 含多语言但无中文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "worldmonitor": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 pro-test/src/locales/zh-TW.json 等5处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ragflow": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 web/src/ee-stub/locales/zh-private.ts 等9处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "uv": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "syncthing": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 gui/default/assets/lang/lang-zh-CN.json 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rtk": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "lobechat": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 apps/desktop/resources/locales/zh-CN/common.json 等131处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "photocraft": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：crates/ui-base/src/i18n.rs",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "fzf": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "lazygit": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 pkg/i18n/translations/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "affine": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 packages/frontend/i18n/src/resources/zh-Hans.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "ventoy": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 INSTALL/grub/help/zh_CN.txt 等4处",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "obs-studio": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 frontend/data/locale/zh-CN.ini 等76处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "appflowy": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 frontend/resources/translations/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "caddy": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "daily-stock-analysis": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 apps/dsa-site/src/content/i18n/zh-CN.json",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "gpt4all": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 gpt4all-chat/translations/gpt4all_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "hindsight": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 hindsight-control-plane/src/messages/zh-CN.json 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "tabby": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locale/zh-CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "strata": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/host/src/locales/df2-zh.json 等25处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "freellmapi": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 client/src/i18n/locales/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "anythingllm": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 frontend/src/locales/zh/common.js 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "deeptutor": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 web/locales/zh-tw/app.json 等38处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "alacritty": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "marktext": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 packages/desktop/static/locales/zh-CN.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "memos": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 web/src/locales/zh-Hans.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "drawio": {
+  "zh": "官方中文",
+  "evidence": "桌面版打包 drawio 上游资源，含简体中文界面（src/main/menu-labels.js 含中文菜单）",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "open-code-review": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 extensions/idea/src/main/resources/messages/OcrBundle_zh_CN.properties 等6处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "rclone": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "cliproxyapi": {
+  "zh": "原生中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "motrix": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/shared/locales/zh-CN.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "goose": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 ui/desktop/src/i18n/messages/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "typst": {
+  "zh": "无中文",
+  "evidence": "crates/typst-library/translations/zh.txt 为排版文档本地化术语，CLI 界面无中文",
+  "zhNote": "界面英文",
+  "confidence": "high"
+ },
+ "colibri": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "joplin": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Assets/TinyMCE/langs/zh_CN.js 等11处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "lx-music-desktop": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/lang/zh-cn.json 等6处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "herdr": {
+  "zh": "未确认中文",
+  "evidence": "仅 Issue 模板提及简体中文，未找到界面语言文件",
+  "zhNote": "待核实",
+  "confidence": "low"
+ },
+ "powershell": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/Microsoft.Management.Infrastructure.CimCmdlets/resources/zh-Hans/CimCmdletStrings.zh-Hans.resx 等300处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "craft-anything": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/ui-egui/src/i18n/zh-hans/core.tsv 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "imhex": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 plugins/builtin/romfs/lang/zh_CN.json 等20处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "upscayl": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 renderer/locales/zh.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "cherry-studio": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 packages/file-preview/src/locales/zh-cn.json 等13处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "chatgpt-desktop": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "dive": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "lazydocker": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 pkg/i18n/chinese.go",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "magpie-agent": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 internal/agent/tui_zh_named_test.go",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "dbeaver": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 plugins/org.jkiss.dbeaver.cmp.simple.ui/OSGI-INF/l10n/bundle_zh.properties 等234处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "airi": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 packages/i18n/src/locales/zh-Hans/base.yaml 等33处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "jadx": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 jadx-gui/src/main/resources/i18n/Messages_zh_CN.properties 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ruff": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "spotube-2": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 composeApp/src/commonMain/composeResources/values-zh-rTW/strings.xml 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "spotube": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 composeApp/src/commonMain/composeResources/values-zh-rTW/strings.xml 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "localai": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 addons/calendar/ui/src/i18n/calendar.zh-CN.json 等55处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "x64dbg": {
+  "zh": "官方中文",
+  "evidence": "官方发行包含简体中文翻译（x64dbg/translations 独立仓库）",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "umi-ocr": {
+  "zh": "原生中文",
+  "evidence": "中国作者，简体中文为默认界面（仓库仅需 zh_TW 繁体语言文件 UmiOCR-data/i18n/zh_TW.qm）",
+  "zhNote": "中文界面（默认简体）",
+  "confidence": "high"
+ },
+ "bruno": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "nvm-windows": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "siyuan": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/appearance/langs/zh-CN.json 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "text-generation-webui": {
+  "zh": "无中文",
+  "evidence": "命中为 TTS 扩展语言表（coqui/silero languages.json），Web 界面英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "traffic-monitor": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 TrafficMonitor/language/Simplified_Chinese.ini 等2处；README 中文占比41%",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "helix": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "pandoc": {
+  "zh": "无中文",
+  "evidence": "仓库 data/translations/zh-Hans.yaml 为文档术语表（图/表等），CLI 界面无中文",
+  "zhNote": "界面英文",
+  "confidence": "high"
+ },
+ "jan": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 web-app/src/locales/zh-CN/assistants.json 等29处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "zen-browser": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locales/zh-CN/browser/browser/preferences/zen-preferences.ftl 等42处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "logseq": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/resources/dicts/zh-cn.edn 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "freefall": {
+  "zh": "无中文",
+  "evidence": "audio/languages.py 为转写语言表，界面无中文证据",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "sunshine": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src_assets/common/assets/web/public/assets/locale/zh.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "hyper": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "artcraft": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "yazi": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "handy": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/locales/zh-TW/translation.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "aria2": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "openhuman": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/src/lib/i18n/zh-CN.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "qbittorrent": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/lang/qbittorrent_zh_CN.ts 等8处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sharex": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 ShareX.Avalonia/Localization/Strings.zh-CN.resx 等22处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "nushell": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "argus": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 locales/zh-CN/actions.json 等38处；README 中文占比21%",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "croc": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "sculta": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "open-generative-ai": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 messages/zh/common.json 等19处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "filee": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/Filee.App/Assets/i18n/zh-CN.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "insomnia": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "openscreen": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/locales/zh-CN/common.json 等14处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "trilium": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 packages/pdfjs-viewer/viewer/locale/zh-CN/viewer.ftl 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "folo": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/landing/src/messages/zh.json 等35处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "lapce": {
+  "zh": "未确认中文",
+  "evidence": "命中为终端 locale 检测代码（lapce-proxy/src/terminal/locale.rs），未找到界面翻译文件",
+  "zhNote": "待核实",
+  "confidence": "low"
+ },
+ "rufus": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 res/loc/po/zh-CN.po 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "claude-code-router": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 blog/images/sponsors/glm-zh.jpg 等4处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "restic": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "pnpm": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "cua": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/cua-spaces/src/i18n/locales/zh-Hans/agents.json 等11处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "freecad": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/App/Resources/translations/App_zh-CN.qm 等83处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "czkawka": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 cedinia/i18n/zh-CN/cedinia.ftl 等8处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "k9s": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "balena-etcher": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 lib/gui/app/i18n/zh-CN.ts 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "another-redis": {
+  "zh": "原生中文",
+  "evidence": "i18n 入口文件含中文语言定义：src/i18n/i18n.js",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "dbx": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/desktop/src/i18n/locales/zh-CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "nginx-windows": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "explorerpatcher": {
+  "zh": "未确认中文",
+  "evidence": "命中为 Windows Shell 的 zh-CN .mui/.pri 资源，未确认应用自身界面中文",
+  "zhNote": "待核实",
+  "confidence": "low"
+ },
+ "vscodium": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 build/windows/msi/i18n/vscodium.zh-cn.wxl 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "shadps4": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "pear-desktop": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/resources/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "yesplaymusic": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 landing/src/i18n/zh-hant.ts 等7处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "telegram-desktop": {
+  "zh": "官方中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "anki": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：pylib/anki/lang.py",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "qtscrcpy": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 QtScrcpy/res/i18n/zh_CN.qm 等5处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "atuin": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "deskflow": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/deskflow_zh_CN.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "windterm": {
+  "zh": "未确认中文",
+  "evidence": "仓库无语言文件；作者为中国开发者，发行包或含中文但未核实",
+  "zhNote": "待核实",
+  "confidence": "low"
+ },
+ "brackets": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/extensions/default/JavaScriptQuickEdit/unittest-files/jquery-ui/ui/i18n/jquery.ui.datepicker-zh-CN.js 等7处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "minikube": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/zh-CN.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "flameshot": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 data/translations/Internationalization_zh_CN.ts 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "lux-downloader": {
+  "zh": "未确认中文",
+  "evidence": "中国作者项目，README 中文，但未找到界面语言文件，CLI 帮助语言未核实",
+  "zhNote": "待核实",
+  "confidence": "low"
+ },
+ "annie": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "composio": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "pixelle-video": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 web/i18n/locales/zh_CN.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "barrier": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/gui/res/lang/gui_zh-CN.qm 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "keepassxc": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 share/translations/keepassxc_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "gdevelop": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 newIDE/app/src/locales/zh_CN/extension-messages.js 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "gopeed": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 ui/flutter/lib/l10n/app_zh.arb 等3处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "notepad-plus-plus": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 PowerEditor/installer/nativeLang/chineseSimplified.xml",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "micro-editor": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "wezterm": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "concat": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 assets/windows/languages/ChineseSimplified.isl 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "arke": {
+  "zh": "未确认中文",
+  "evidence": "仅 Issue 模板/locale 代码提及简体中文，未找到界面语言文件",
+  "zhNote": "待核实",
+  "confidence": "low"
+ },
+ "koodo-reader": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/assets/locales/zh-CN.json 等4处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "cloudreve": {
+  "zh": "官方中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "void-editor": {
+  "zh": "社区汉化",
+  "evidence": "VS Code 分支，无内置中文；可装 VS Code 中文语言包扩展汉化",
+  "zhNote": "需另装中文语言包扩展",
+  "confidence": "medium"
+ },
+ "ultimatevocalremovergui": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 uvr6/ui/translations/qtbase_zh.qm 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "unigetui": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/Languages/lang_zh_CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "screentogif": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 ScreenToGif/Resources/Localization/StringResources.zh-Hant.xaml 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "xerj": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "readest": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 apps/readest-app/extensions/send-to-readest/src/locales/zh-CN.json 等55处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "wox": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 wox.core/resource/lang/zh_CN.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "misterdownloadmanager": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 i18n/zh-hans.tsv 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "fnm": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "switchhosts": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/common/i18n/languages/zh-hant.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "picgo": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 public/i18n/zh-CN.yml 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "cmder": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "calibre": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：.github/workflows/translations.yml",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "quicklook": {
+  "zh": "官方中文",
+  "evidence": "i18n 相关文件含中文语言定义：QuickLook.Plugin/QuickLook.Plugin.AppViewer/Translations.config",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "ghost-downloader-3": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 android/app/src/main/res/values-zh-rHK/strings.xml 等24处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "rembg": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "openlist": {
+  "zh": "原生中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "pulumi": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "cli": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "magnitude": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "radare2": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "moli": {
+  "zh": "未确认中文",
+  "evidence": "仓库无语言文件，未能核实中文界面",
+  "zhNote": "待核实",
+  "confidence": "low",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "navidrome": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/i18n/zh-Hans.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "handbrake": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 gtk/po/zh_CN.po 等45处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "autoclip": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 frontend/src/i18n/locales/zh-TW.json 等7处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "bongocat": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/bongocat-i18n/locales/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rustyfiles": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/rf-app/locales/zh-Hans.json 等7处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "super-productivity": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 packages/plugin-dev/azure-devops-issue-provider/i18n/zh-tw.json 等24处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sqlitebrowser": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/translations/sqlb_zh.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "pdfcraft": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：crates/ocr/src/languages.rs",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "brave": {
+  "zh": "官方中文",
+  "evidence": "基于 Chromium，官方发行版内置简体中文界面",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "superfile": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "jcode": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "beekeepers-studio": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "oh-my-posh": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "bulk-crap-uninstaller": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 installer/lang/ChineseSimplified.isl 等92处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "buzz": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 buzz/locale/zh_CN/LC_MESSAGES/buzz.po 等16处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "video2x": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "solidcraft": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 assets/locales/zh-TW.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "atlas": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/i18n/zh-Hans/atlas.ftl 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "wave-terminal": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "gitui": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "github-desktop": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "deskreen": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/client-viewer/public/locales/zh_CN/translation.json 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "fancontrol": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "openspeedy": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/locales/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "funasr": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 fun_text_processing/inverse_text_normalization/ja/data/char/punctuations_zh.tsv 等127处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "auto-claude-code-research-in-sleep": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "translucenttb": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 AppPackage/Strings/zh-CN/Resources.resw 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "dism-plus-plus": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 Languages/zh-Hans.xml 等54处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "contextmenumanager": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 languages/zh-CN.ini 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "lively-wallpaper": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/Lively/Lively.UI.WinUI/Strings/zh-CN/Resources.resw 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "moonlight": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/languages/qml_zh_CN.qm 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "phonebox": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 agent/PhoneBox.Agent/TrayStrings.zh-Hans.resx 等9处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sandboxie-plus": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 SandboxiePlus/SandMan/Troubleshooting/sbie/lang_zh_CN.json 等10处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "cutter": {
+  "zh": "官方中文",
+  "evidence": "i18n 相关文件含中文语言定义：cmake/Translations.cmake",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "filmcraft": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/ui-egui/src/i18n/zh-cn.tsv 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ab-download-manager": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 shared/resources/src/commonMain/resources/com/abdownloadmanager/resources/locales/zh_CN.properties 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "simplex": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/ios/SimpleX Localizations/zh-Hans.xcloc/Localized Contents/Shared/Assets.xcassets/AccentColor.colorset/Contents.json 等22处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "wordcraft": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：crates/engine/src/locale.rs",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "yaak": {
+  "zh": "官方中文",
+  "evidence": "i18n 相关文件含中文语言定义：packages/ui/src/lib/data/acceptLanguages.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "learnharness": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "kiri": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/kiri/src/ui/lang/zh-Hans.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "audacity": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 au3/locale/zh_CN.po 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ruffle": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 core/assets/texts/zh-CN/context_menu.ftl 等46处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "seelen-ui": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/background/i18n/zh-CN.yml 等36处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "pot": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/i18n/locales/zh_CN.json 等2处；README 中文占比25%",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "dsh-desktop": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 scripts/ppt/base-templates/curated-modular-logistics-system/source-zh/deck.pptd 等60处；README 中文占比51%",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "nuclear": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 packages/i18n/src/locales/zh_CN.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "tailremote": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 web/i18n/zh-Hans.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "optimizer": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：Optimizer/LanguageCatalog.cs",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "blood": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "winrust": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 scripts/check-zh-cn.py 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "rust-anything": {
+  "zh": "未确认中文",
+  "evidence": "命中为 .github 贡献者卡片与 demo，未找到界面语言文件",
+  "zhNote": "待核实",
+  "confidence": "low"
+ },
+ "imagemagick": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "mailspring": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/lang/zh-CN.json 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "openra": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "surfsense": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 plans/community-local/seo/data/intl/tw-zh.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "openidea": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/platform/locales/text/zh-TW.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "lightcraft": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/ui-egui/locales/zh-hans-formats.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "orcaslicer": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 localization/i18n/zh_CN/OrcaSlicer_zh_CN.po 等17处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "magpie": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 img/main-window-zh.png 等3处",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "system-informer": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "metrolist": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 shared/src/commonMain/composeResources/values-zh-rCN/strings.xml 等10处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "pakeplus": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 fastlane/ios/metadata/zh-Hans/description.txt 等19处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "cryptomator": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/main/resources/i18n/strings_zh.properties 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "openrct2": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 data/language/zh-CN.txt 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rscode": {
+  "zh": "社区汉化",
+  "evidence": "VS Code 分支，内置语言包仅 id/nb/vi；可装 VS Code 中文语言包扩展汉化",
+  "zhNote": "需另装中文语言包扩展",
+  "confidence": "medium"
+ },
+ "mpc-hc": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 distrib/Languages/ChineseSimplified.isl 等12处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "flow-launcher": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Flow.Launcher/Languages/zh-cn.xaml 等27处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "quarkdown": {
+  "zh": "无中文",
+  "evidence": "locale/zh.scss 等为文档排版本地化，无中文界面",
+  "zhNote": "界面英文",
+  "confidence": "high"
+ },
+ "pcsx2": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 pcsx2-qt/Translations/pcsx2-qt_zh-CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "horizon": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/horizon-client/assets/horizon/lang/zh_cn.json 等7处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "genoffice": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/html/src/renderer/i18n/ai/zh-TW.ts 等28处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "eigent": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 backend/app/component/pydantic/translations/zh_CN.json 等30处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "shotcut": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/shotcut_zh-Hans.ts 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "electerm": {
+  "zh": "原生中文",
+  "evidence": "i18n 入口文件含中文语言定义：src/app/lib/locales.js",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "xournalpp": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/zh_CN.po 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "musescore": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 share/locale/instruments_zh_CN.ts 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "transmission": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/zh_CN.po 等34处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "komorebi": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "imageglass": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 v9/_Setup/Assets/Language/Chinese Simplified.iglang.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "subtitle-edit": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 installer/WindowsInno/Languages/ChineseSimplified.isl 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ppsspp": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 assets/lang/zh_CN.ini 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "duplicati": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Localizations/duplicati/localization-zh-Hans.po 等18处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "everythingtoolbar": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 EverythingToolbar.Launcher/Properties/Resources.zh-Hans.resx 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "kopia": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "omniget": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 mobile/android/app/src/main/res/values-zh/strings.xml 等9处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "notesnook": {
+  "zh": "无中文",
+  "evidence": "仓库语言目录含 ts,de,en,es,fr,it,nl,pl 等语言，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "anarlog": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/desktop/locales/zh/messages.po",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "crossdesk": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 apps/mcp/ui/locales/zh-CN.ts 等5处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "espanso": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "notepadnext": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 i18n/NotepadNext_zh.ts 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "playnite": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 source/Playnite/Localization/zh_CN.xaml 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "bitwarden": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/desktop/src/locales/zh_CN/messages.json 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "zy-player": {
+  "zh": "原生中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "zettlr": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 static/lang/zh-CN.po 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "luanti": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 android/app/src/main/res/values-zh-rCN/strings.xml 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "apkstart": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/locales/zh-CN.json；README 中文占比57%",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "noca": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "darktable": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "bbdown": {
+  "zh": "原生中文",
+  "evidence": "中国作者项目，README 以中文为主（中文占比23%），CLI 输出中文",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "autohotkey": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "cataclysm-dda": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 android/app/src/main/res/values-zh-rCN/strings.xml 等10处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "chat": {
+  "zh": "未确认中文",
+  "evidence": "tinode 仅邮件/短信模板有 zh（server/templ/*-zh.templ），未确认客户端界面中文",
+  "zhNote": "待核实",
+  "confidence": "low"
+ },
+ "colmap": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "broot": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "meshroom": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "tiled": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/tiled_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "glazewm": {
+  "zh": "无中文",
+  "evidence": "仅 resources/assets/cheatsheet_cn_ZH.png 中文速查图，界面英文",
+  "zhNote": "界面英文",
+  "confidence": "high"
+ },
+ "note-gen": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 messages/common/zh.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "vnote": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/data/core/translations/qdialogbuttonbox_zh_CN.qm 等7处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "keeweb": {
+  "zh": "无中文",
+  "evidence": "仓库语言目录含 de,fr 等语言，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "volta": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "heroic": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 public/locales/zh_Hans/gamepage.json 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "copyq": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/copyq_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "dust": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "escrcpy": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 desktop/electron/resources/extra/common/locales/zh-CN.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "spotifast": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 assets/i18n/zh-Hans.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "vectorcraft": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/ui-egui/src/i18n/zh-hans.tsv 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "koboldcpp": {
+  "zh": "未确认中文",
+  "evidence": "命中为中文文本规范化代码（TTS），未找到界面语言文件",
+  "zhNote": "待核实",
+  "confidence": "low"
+ },
+ "discordchatexporter": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "veracrypt": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Translations/Language.zh-cn.xml 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "driverstoreexplorer": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Rapr/Lang/Language.zh-CN.resx 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "hex": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 android/app/src/main/res/values-zh-rCN/strings.xml 等13处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "apollo": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src_assets/common/assets/web/public/assets/locale/zh.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "ffmpeg-builds": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "deskbox": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 installer/Languages/ChineseSimplified.isl 等39处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "mactype": {
+  "zh": "原生中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "rnote": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/rnote-ui/po/zh_CN.po 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "memreduct": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 bin/i18n/Chinese (Simplified).ini 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "qutebrowser": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "unciv": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 android/assets/jsons/translations/Simplified_Chinese.properties 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rapidraw": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/locales/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "venera": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 android/app/src/main/res/values-zh-rCN/strings.xml 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "dnspyex": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Extensions/ILSpy.Decompiler/dnSpy.Decompiler.ILSpy.Core/Properties/dnSpy.Decompiler.ILSpy.Core.Resources.zh-CN.resx 等17处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "cindy": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/desktop/src/renderer/i18n/locales/zh-CN/aiRename.json 等149处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "lighttable": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "pixelorama": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Translations/zh_CN.po 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "chocolatey": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "openfilm": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/desktop/chat/src/i18n/locales/zh-CN.ts 等10处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "prism-launcher": {
+  "zh": "官方中文",
+  "evidence": "应用内可下载官方语言包，含简体中文（翻译在独立仓库）",
+  "zhNote": "设置中下载/切换语言包",
+  "confidence": "medium"
+ },
+ "listen1-desktop": {
+  "zh": "原生中文",
+  "evidence": "中国作者项目，README 以中文为主（中文占比37%），界面中文",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "vidbee": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 packages/i18n/src/locales/zh-TW.json 等3处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "kimi-cli": {
+  "zh": "原生中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "piper-tts": {
+  "zh": "无中文",
+  "evidence": "etc/test_sentences/zh.txt 为 TTS 测试句，界面/CLI 英文",
+  "zhNote": "界面英文（可合成中文语音）",
+  "confidence": "high"
+ },
+ "hmcl": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 HMCL/src/main/resources/assets/lang/I18N_zh_Hans.properties 等6处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "blinko": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 app/public/locales/zh-TW/translation.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "mremoteng": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 mRemoteNG/Language/Language.zh-CN.resx 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "duckstation": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/duckstation-qt/translations/duckstation-qt_zh-CN.ts 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "nectarlink": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 android/app/src/main/res/values-zh-rCN/strings.xml 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "lichii": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 dist/languages/zh_CN.ts 等8处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "openscad": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locale/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "captura": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/Captura.Loc/Languages/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "lmms": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 data/locale/zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "windhawk": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/windhawk-frontend/apps/windhawk-frontend/src/locales/zh-CN/DO_NOT_EDIT.txt 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "mame": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 language/Chinese_Simplified/strings.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "feishin": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/locales/zh-Hans.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "whisper-desktop": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "basalt": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 serve/web/i18n-zh.js",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "easy-diffusion": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "bili23-downloader": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/res/i18n/bili23.zh_CN.qm 等4处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "cemu": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 bin/resources/zh/cemu.mo",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "redis-windows": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "effectcraft": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "smooth-shell": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/core/src/lang/zh-cn.txt 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "gridea": {
+  "zh": "官方中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "webtorrent-desktop": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "devilutionx": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Translations/zh_CN.po 等5处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sioyek": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "rubick": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 feature/src/languages/langs/zh-CN.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "auto-dark-mode": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 AutoDarkModeApp/Strings/zh-hans/Resources.resw 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "open-video-downloader": {
+  "zh": "官方中文",
+  "evidence": "src/locales/zh-TW.json（仅繁体中文，无简体）",
+  "zhNote": "仅繁体中文",
+  "confidence": "high"
+ },
+ "weylus": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "keyviz": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/locales/zh-CN/translation.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "fluent-reader": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/scripts/i18n/zh-CN.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "librehardwaremonitor": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "pi-web": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 demo/lib/i18n/messages/zh-CN.ts 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "twinkle-tray": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/localization/zh-Hant.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "lf-file-manager": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "musicfreedesktop": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 res/lang/zh-CN.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "prusaslicer": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/localization/wx_locale/zh_CN.po 等8处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "git-for-windows": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 git-gui/po/glossary/zh_cn.po 等5处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "open-shell": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Src/Localization/Chinese/ClassicExplorerADMX.txt 等59处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "simplewall": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 bin/i18n/Chinese (Simplified).ini 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "winmerge": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Translations/InnoSetup/ChineseSimplified.islu 等14处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "terax-ai": {
+  "zh": "未确认中文",
+  "evidence": "仓库无语言文件，未能核实中文界面",
+  "zhNote": "待核实",
+  "confidence": "low",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "mediago": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 packages/common/src/i18n/resources/zh-TW.ts 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "xdm": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 xdm-app/src/main/resources/lang/zh-cn.txt 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "spyder": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 spyder/locale/zh_CN/LC_MESSAGES/spyder.mo 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "opensky": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：app/i18n.js",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "cadcraft": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/ui-egui/src/i18n/zh.tsv 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "robomongo": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "conemu": {
+  "zh": "未确认中文",
+  "evidence": "src/l10n/ 仅 ConEmu_en.yaml，未找到中文翻译",
+  "zhNote": "待核实",
+  "confidence": "low",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "min-browser": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 localization/languages/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "zyfun": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/shared/locales/lang/zh-CN/aigc.ts 等32处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "anytype": {
+  "zh": "官方中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "stabilitymatrix": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 StabilityMatrix.Avalonia/Languages/Resources.zh-Hans.resx 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "libresprite": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 data/languages/zh.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "love2d": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "redis-insight": {
+  "zh": "无中文",
+  "evidence": "仓库语言目录含 ts,bg,en 等语言，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "wireless-device-battery-monitor": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 installer/Languages/ChineseSimplified.isl 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "wsm": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 packaging/i18n/zh.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "weasel": {
+  "zh": "原生中文",
+  "evidence": "Rime 小狼毫输入法，中国作者，中文界面",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "git-extensions": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/app/GitUI/Translation/Simplified Chinese.Plugins.xlf 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "opentoonz": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 toonz/sources/translations/chinese/colorfx.ts 等14处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "cerebro": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "floorp": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 browser-features/pages-aboutDialog/src/lib/i18n/locales/zh-CN.json 等20处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "vibe": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 i18n/desktop/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "mockoon": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "stable-diffusion-cpp": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "pinokio": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "mumble": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/mumble/mumble_zh_CN.ts 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "ace-music-v1-flash": {
+  "zh": "原生中文",
+  "evidence": "i18n 入口文件含中文语言定义：src/crates/acemusic/src/language.rs",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "gridcraft": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/ui-egui/src/i18n/zh.rs",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "fast-anything": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "peazip": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 PeaZip.ShellEx/PeaZip.ShellEx/Strings/zh-Hans/Resources.resw 等5处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "podman-desktop": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "suwayomi": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 server/i18n/src/commonMain/moko-resources/values/zh-rCN/strings.xml",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "alvr": {
+  "zh": "未确认中文",
+  "evidence": "仓库无语言文件（仪表盘或为独立仓库），未能核实",
+  "zhNote": "待核实",
+  "confidence": "low",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "waifu2x-caffe": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 bin/lang/Chinese_Simplified.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "twindesk": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 android-tv/app/src/main/res/values-zh-rCN/strings.xml 等22处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "fontforge": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "parabolic": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/po/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "dupeguru": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locale/zh_CN/LC_MESSAGES/columns.po 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "taskbarx": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "bleachbit": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "nvidia-profile-inspector": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "rio-terminal": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "go-music-dl": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比45%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "headlamp": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 frontend/src/i18n/locales/zh-tw/app.json 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "endless-sky": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "veloren": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 assets/voxygen/i18n/zh-Hans/_manifest.ron 等134处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "winc": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 crates/winc-i18n/locales/zh-CN/commands.ftl 等13处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "mgba": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/platform/qt/ts/mgba-zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "ditto": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Debug/Language/Chinese Simplified.xml 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "aidlc-workflows": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "wickedengine": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "prism-download-manager": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/src/locales/zh-TW.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "persepolis": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/locales/ui_zh_CN.qm 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rancher-desktop": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 pkg/rancher-desktop/assets/translations/zh-hans.yaml",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "dbgate": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/zh.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "caprine": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "splayer": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比36%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "capswriter-offline": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 core/server/engines/force_aligner_gguf/inference/chinese_itn.py 等12处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "maibot": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 dashboard/src/i18n/locales/zh-TW.json 等18处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "renpy": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 launcher/game/tl/schinese/common.rpy 等47处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "sigil": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 3rdparty/hunspell/po/zh_Hans.gmo 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "cura": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/i18n/zh_CN/cura.po 等21处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "zword": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "shattered-pixel-dungeon": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 core/src/main/assets/messages/actors/actors_zh-hant.properties 等18处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sharpkeys": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "openshot": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/language/OpenShot_zh_CN.qm 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "eglantine": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 dist/languages/zh_CN.ts 等10处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "lorien": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 lorien/Assets/I18n/zh-CN.txt 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sourcegit": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/Resources/Locales/zh_CN.axaml 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "mydouyin": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比32%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "supercollider": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 editors/sc-ide/translations/scide_zh.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "aeri": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locales/zh-CN/activity.ftl 等38处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "openmw": {
+  "zh": "无中文",
+  "evidence": "仓库语言目录含 bg,de,en,fr,pl,ru,sv 等语言，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "notepad3": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 grepWin/translations/Chinese Simplified.lang 等56处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "little-big-mouse": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 LittleBigMouse.Plugins/LittleBigMouse.Plugins.Core/Localization/Strings/zh-CN.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "deskdive": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "material-maker": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 material_maker/locale/translations/zh.csv",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ludusavi": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 lang/zh-CN.ftl 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "standard-notes": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 packages/desktop/locales/zh_CN.json 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sharpemu": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/SharpEmu.GUI/Languages/zh.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "librecad": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 librecad/ts/librecad_zh_cn.ts 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "gephi": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 modules/AlgorithmsPlugin/src/main/resources/org/gephi/algorithms/Bundle_zh_CN.properties 等280处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "stretchly": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/locales/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ainiee": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比37%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "lite-xl": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "dua-cli": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：src/interactive/widgets/i18n.rs",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "caesium": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/i18n/caesium_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "defold": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 editor/resources/localization/zh_CN.editor_localization",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "vikunja": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 frontend/src/i18n/lang/zh-CN.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "bloatynosy": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Localization/zh-CN.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "community-edition": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/languages/zh-CN.js 等8处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "heidisql": {
+  "zh": "未确认中文",
+  "evidence": "仓库仅 out/locale/en，翻译经 Transifex 分发，未确认发行包含简体中文",
+  "zhNote": "待核实",
+  "confidence": "low"
+ },
+ "tagui": {
+  "zh": "官方中文",
+  "evidence": "src/languages/chinese.csv 支持中文指令语言",
+  "zhNote": "支持中文指令（非图形界面）",
+  "confidence": "medium"
+ },
+ "telegram-drive": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/src/i18n/locales/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rainmeter": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Language/zh-CN.ini 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "1remote": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 Ui/Resources/Languages/glossary/zh-cn.csv 等4处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "chainner": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/common/locales/zh-CN.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "tic80": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "jellyfin-media-player": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "redot-engine": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 editor/translations/editor/zh_Hans.po 等12处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "pdf-arranger": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "vcmi": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 CI/wininstaller/lang/ChineseSimplified.isl 等10处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "onlyoffice": {
+  "zh": "官方中文",
+  "evidence": "ONLYOFFICE Desktop Editors 官方发行版内置简体中文",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "meshlab": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "qownnotes": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/languages/QOwnNotes_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "landrop": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 LANDrop/locales/LANDrop.zh_CN.qm 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "freelens": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "nekodrop": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/client/Locales/zh-Hant.json 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "bililive-go": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比29%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "tmodloader": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 tModCodeAssist/tModCodeAssist.CodeFixes/Resources.zh.resx 等12处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "natron": {
+  "zh": "无中文",
+  "evidence": "仓库无 i18n/语言文件，界面英文",
+  "zhNote": "界面英文",
+  "confidence": "medium",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "tabularis": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 packages/web-ui/src/i18n/locales/zh-TW.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "reims-go": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 internal/plugin/testdata/official.lang.zh-tw/locales/core.json 等12处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "floral-notepaper": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/locales/zh-CN/tips.json 等6处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "mail": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 lang/zh_Hans/LC_MESSAGES/flectar-mail.po 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "duplicacy": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "wewechat": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "pomotroid": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/messages/zh.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "mpv-net": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 lang/po/zh_CN.po",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "supertuxkart": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 data/po/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "bambu-studio": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 bbl/i18n/zh_CN/BambuStudio_zh_CN.po 等34处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "altsnap": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Lang/zh_CN.ini 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "picard": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 installer/i18n/sources/zh_CN.json 等23处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "bilibilidown": {
+  "zh": "原生中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "ballonstranslator": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 resources/translate/zh_CN.qm 等5处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "tribler": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/tribler/ui/public/locales/zh_CN.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "pcl2-ce": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 PCL.Localization/Languages/zh-CN.axaml 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "greenshot": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/Greenshot-Installer/Languages/ChineseSimplified.isl 等30处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "melonds": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "simplenote": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "panda3d": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "angry-ip-scanner": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/messages_zh_CN.properties 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "colanode": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "ldtk": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "thisiswin11": {
+  "zh": "未确认中文",
+  "evidence": "仓库无语言文件，未能核实中文界面",
+  "zhNote": "待核实",
+  "confidence": "low",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "86box": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/qt/languages/zh-CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "kmonad": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "simplenes": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "win-dynamic-desktop": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/locale/zh-Hans.mo 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "desktopnaotu": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 locale/zh_CN.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "ghostwriter": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 poqm/zh_CN/ghostwriter_qt.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "catime": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 resource/languages/zh-Hant.ini 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "nanomuse": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 android/src/android/app/src/main/res/values-zh-rTW/nm_strings.xml 等15处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "jabref": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 jablib/src/main/resources/l10n/JabRef_zh_CN.properties 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "double-commander": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 language/doublecmd.zh_CN.po 等16处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "cyberduck": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 i18n/src/main/resources/zh_CN.lproj/Alert.strings 等122处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "qtox": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "fxsound": {
+  "zh": "未确认中文",
+  "evidence": "仅旧版 Installer/Apps/Version13/dfxui_zh-CN.exe，未确认现行界面中文",
+  "zhNote": "待核实",
+  "confidence": "low"
+ },
+ "bililiverecorder": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 BililiveRecorder.WPF/Properties/Strings.zh-Hant.resx",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "lap": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src-vite/src/locales/zh-CN.json 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "windirstat": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 windirstat/res/langs/lang_zh-HK.txt 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "7-zip": {
+  "zh": "官方中文",
+  "evidence": "官方发行包内置 Lang/zh-cn.txt 简体中文语言文件（源码仓库未含）",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "oink": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/oink/src/i18n/messages/zh-Hant.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "gameboy-live": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "mpc-be": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 distrib/Languages/ChineseSimplified.isl 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ferdium": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/locales/zh-HANS.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "openrgb": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 qt/i18n/OpenRGB_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "betterjoy": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "openhashtab": {
+  "zh": "官方中文",
+  "evidence": "i18n 相关文件含中文语言定义：OpenHashTab/Localization/strings.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "corsixth": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 CorsixTH/Lua/languages/simplified_chinese.lua 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "mtranserver": {
+  "zh": "原生中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "dwm-blur-glass": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Languagefiles/zh-CN.xml 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "franz": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/locales/zh-HANS.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "pdfsam": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 pdfsam-i18n/po/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "desktop-cc-gui": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/zh.ts 等9处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "starward": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/Starward.Core/Localization/CoreLang.zh-CN.resx 等12处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ueli": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：src/common/Core/Translator/Translations.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "freeplane": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 freeplane/src/editor/resources/translations/Resources_zh_CN.properties 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "streamcap": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 locales/zh_CN.json",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "carnac": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "bob": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "retrobar": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "shaderglass": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "opentabletdriver": {
+  "zh": "未确认中文",
+  "evidence": "仓库无语言文件，未能核实中文界面",
+  "zhNote": "待核实",
+  "confidence": "low",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "rizin": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "buttercup": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 source/shared/i18n/translations/zh_cn.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rawtherapee": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 rtdata/languages/Chinese (Simplified)",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "jupyterlab-desktop": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "solvespace": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 res/locales/zh_CN.po",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "clementine": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/translations/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "surge-xt": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "sonora": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 assets/i18n/zh-CN/common.ftl 等14处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "pulsar": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "antimicrox": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 share/antimicrox/translations/antimicrox_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "twitchdownloader": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 TwitchDownloaderWPF/Translations/Strings.zh-cn.resx 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "pinta": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/zh_CN.po 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "eac-desktop": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 dsh-desktop/assets/plugins/ds-harness-remote/locale/zh.json 等5处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "githubstarsmanager": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/locales/zh-TW/ai.json 等28处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "warzone2100": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 pkg/nsis/i18n/win_installer-zh_CN.nsh 等8处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "p2p": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "rusty-teams": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/ui/base/locales/zh-CN.yml 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "devzat": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "thonny": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 thonny/locale/zh_CN/LC_MESSAGES/registered.json 等9处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "picview": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/PicView.Core/Config/Languages/zh-CN.json 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "boostnote-app": {
+  "zh": "无中文",
+  "evidence": "src/cloud/lib/i18n/ 仅 enUS/fr/ja，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "high",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "cherrytree": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 .old.pygtk2/locale/zh_CN.po 等5处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "furnace": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/locale/zh/LC_MESSAGES/furnace.mo 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "blood-browser": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "openbiliclaw": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/openbiliclaw/i18n/catalogs/zh-Hans.json 等4处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "visualboyadvance-m": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/wxvbam/zh_CN.po",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "pe-bear": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Language/zh_CN/PELanguage.qm",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ai-novel-writing-assistant": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 client/src/i18n/locales/zh-CN/authorFeedback.ts 等327处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "ambient": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "fort-firewall": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 deploy/languages/custom/ChineseSimplified.isl 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "dosbox-x": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 contrib/translations/zh/zh_CN.lng 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "qview": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 i18n/qview_zh_Hans.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "tuicr": {
+  "zh": "无中文",
+  "evidence": "命中为 CJK 文本宽度测试字符串，界面英文",
+  "zhNote": "界面英文",
+  "confidence": "high"
+ },
+ "piclist": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/main/i18n/locales/zh-CN.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "fheroes2": {
+  "zh": "无中文",
+  "evidence": "仓库语言目录含 be,bg,cs,da,de,el,es,fr 等语言，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "geany": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "texstudio": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translation/qt_zh.qm 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "yakyak": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/locales/zh_CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "desmume": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "privatezilla": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/Privatezilla/Locales/Locale.zh.resx 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "echobird": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/zh-Hans.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "daggerfall-unity": {
+  "zh": "社区汉化",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "需社区汉化包",
+  "confidence": "medium"
+ },
+ "soundswitch": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Installer/Languages/ChineseSimplified.isl 等11处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "arduino-ide": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 i18n/zh-Hant.json 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "any-auto-register": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比33%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "nomacs": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 ImageLounge/translations/nomacs_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "tern": {
+  "zh": "官方中文",
+  "evidence": "i18n 相关文件含中文语言定义：app/tern-acpchat/locales/messages.toml",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "detect-it-easy": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/die_zh.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "openuu": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 apps/ios/Resources/zh-Hans.lproj/InfoPlist.strings 等4处",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "cairo-shell": {
+  "zh": "官方中文",
+  "evidence": "i18n 相关文件含中文语言定义：Cairo Desktop/CairoDesktop.Common/Localization/DisplayString.cs",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "ksnip": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/ksnip_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "clypra": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/catalogs/zh-CN.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "fluffychat": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 lib/l10n/intl_zh.arb 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "armory-legacy": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "kicad-source-mirror": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translation/pofiles/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "explorer-plus-plus": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "openspot-music-app": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 openspot-desktop/locales/zh-TW.json 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "novelwriter": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 i18n/nw_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "goldendict-ng": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locale/zh_CN.ts 等7处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "kew": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locale/zh_CN/LC_MESSAGES/kew.mo 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "supertux": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 data/levels/bonus1/zh_CN.po 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "hexchat": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/zh_CN.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "mod-organizer-2": {
+  "zh": "官方中文",
+  "evidence": "官方发行包含简体中文翻译（翻译在独立仓库）",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "zebar": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "hain": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "secure-ux-theme": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "widelands": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 data/i18n/locales/zh_CN.json 等68处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "contour-terminal": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "gzdoom": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "tdl-next": {
+  "zh": "无中文",
+  "evidence": "命中为中文文件名测试样本，界面无中文证据",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "tauon": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locale/zh_CN/LC_MESSAGES/tauon.po 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "roundedtb": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "gortex": {
+  "zh": "无中文",
+  "evidence": "仓库语言目录含 ts,id 等语言，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "dev-cpp": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Lang/Chinese.lng 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "jpegview": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/JPEGView/Config/strings_zh-tw.txt 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "h3-ncnn-vulkan": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "comic-translate": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/translations/compiled/ct_zh-CN.qm 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "greenlight": {
+  "zh": "无中文",
+  "evidence": "仓库语言目录含 de,en,pl,ru,uk,ts 等语言，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "mypaint": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 data/po/zh_CN.po 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "descent3": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "thorium": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/resources/locales/zh-cn.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "exifcleaner": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 .resources/locales/zh.json 等9处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "lume-desktop": {
+  "zh": "原生中文",
+  "evidence": "中国作者，native-rebuild/apps/settings-shell/settings_text.h 等含中文界面文本",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "trenchbroom": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "gitnuro": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "fastsh": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "rssguard": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 localization/qtbase_zh_CN.ts 等10处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "daozai": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比62%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "lightbulb": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 LightBulb/Localization/LocalizationManager.ChineseSimplified.cs 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "bizhawk": {
+  "zh": "无中文",
+  "evidence": "仓库语言目录含 cs,am 等语言，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "smapi": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/SMAPI/i18n/zh.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "extraterm": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "normcap": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 normcap/resources/locales/zh_CN/LC_MESSAGES/messages.po",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sabaki": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "infernux": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 python/infernux/engine/locales/zh.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "presentmon": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "opentv": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 web/src/i18n/zh.ts 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "picotorrent": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 lang/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "flycast": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/i18n/zh_CN.po 等8处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "syncplay": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 syncplay/messages_zh_CN.py",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ckan": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 AutoUpdate/Properties/Resources.zh-CN.resx 等41处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ungoogled-chromium": {
+  "zh": "官方中文",
+  "evidence": "Chromium 上游简体中文 locale 随发行包提供",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rpi-imager": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/rpi-imager_zh-TW.ts 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "data-analysis-agent": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 static/drawio/resources/dia_zh-tw.txt 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "antares": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/renderer/i18n/zh-CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "universal-media-server": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/main/resources/i18n/messages_zh_Hans.properties 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "steam-rom-manager": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/lang/zh-CN/langStrings.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "firecamp": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "wsa-next": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/resources/language/zh-cn.lng 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "modrinth-app": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/app-frontend/src/locales/zh-CN/index.json 等10处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "fluidsynth": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "git-cola": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 cola/i18n/glossary/zh_cn.po 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "wireless-device-battery-monitor-2": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 addons/components/lang/zh-CN.txt 等10处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "synfig": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 synfig-core/po/zh_CN.po 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "tools3000": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 i18n/locales/zh-TW.json 等12处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "sidebar-diagnostics": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 SidebarDiagnostics/Properties/Resources.zh.resx 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "hyperbox": {
+  "zh": "无中文",
+  "evidence": "仓库语言目录含 ar,de,es,fr 等语言，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "nheko": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/langs/nheko_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "frame-rust": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/ui/assets/i18n/zh-CN.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "elevenclock": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 elevenclock/lang/lang_zh_CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "manuskript": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 i18n/manuskript_zh_CN.qm 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "dopamine": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/assets/i18n/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "markflowy": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locales/web/zh/common.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "unetbootin": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/zh_CN.po 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "supersonic": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 res/translations/zh.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ttkmusicplayer": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 TTKUtils/resource/ChineseSimp.isl",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "r2modman": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/zh-CN/banners/BannerTranslation.ts 等16处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "celestia": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locale/COPYING_zh_CN 等12处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "tokentracker": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 dashboard/src/content/i18n/zh-TW/core.json 等8处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "pixel-perch": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/lang/zh-CN.txt 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "paperlib": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 app/locales/locales/zh.CN.json 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "open-cowork": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/renderer/i18n/locales/zh.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "vim": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 nsis/lang/simpchinese.nsi 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "mattermost": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 i18n/glossary/zh-CN.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "dngrep": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 dnGREP.Localization/Properties/Resources.zh-CN.resx 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sameboy": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "arcmd": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 internal/i18n/zh_hant.go 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "chatmcp": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 lib/l10n/app_zh.arb 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "grepwin": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/Chinese Simplified.lang 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "soundux": {
+  "zh": "未确认中文",
+  "evidence": "i18n 目录未含中文语言文件，未能核实",
+  "zhNote": "待核实",
+  "confidence": "low",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "kopuz": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/common/i18n/locales/zh-CN.ftl 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "interception": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "tidgi-desktop": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 localization/locales/zh-Hans/agent.json 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "vidcutter": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "pencil2d": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/translations/mui_zh_CN.po 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ferrite": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locales/zh_Hans.yaml",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "haka-comic": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 fastlane/metadata/android/zh-CN/full_description.txt 等8处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "crow-translate": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 data/translations/crow-translate_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "boilr": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "muelle": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/settings/src/i18n/zh-TW.json 等8处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "winpaletter": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Languages/1.0.8.0/Chinese - by LiuJiewenTT & yo ktyi.json 等5处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "md3music": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比27%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "iwe": {
+  "zh": "未确认中文",
+  "evidence": "仓库无语言文件，未能核实中文界面",
+  "zhNote": "待核实",
+  "confidence": "low",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "splayer-next": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/locales/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rustyard": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/rustyard/locales/zh-CN.toml",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "livesplit": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/LiveSplit.Core/Localization/Locales/zh-CN.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "dosbox-staging": {
+  "zh": "无中文",
+  "evidence": "仓库语言目录含 de,es,fr,it,nl,pl,pt,ru 等语言，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "t-clock": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "atrium-desktop": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 locales/zh-Hans.json",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "loot": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 resources/l10n/zh_CN/LC_MESSAGES/installer.islu 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "workspacer": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "funes": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "amical": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 apps/desktop/src/i18n/locales/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "snowair": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 \"Native/Lang/\\347\\256\\200\\344\\275\\223\\344\\270\\255\\346\\226\\207.zh-CN.json\" 等4处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "tuxguitar": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 common/resources/lang/messages_zh_CN.properties 等13处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rocket-chat": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/zh-CN.i18n.json 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sucrose": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/Library/Sucrose.Resources/Locales/Discord/Discord.ZH.xaml 等63处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "delta-chat": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 _locales/zh_CN.xml 等5处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "hidhide": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "jitsi-meet": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/i18n/lang/zh-CN.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "fastflix": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "brimdeck": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 scripts/holiday-data/names.zh-CN.txt",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "markpad": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/lib/locales/zh-CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "vortex": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "fceux": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "mdx-notes": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/utils/locales/zh-CN/translation.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "pdf4qt": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/PDF4QT_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "taskbarxi": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "session": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 _locales/zh-CN/messages.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "qucs-s": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 translations/qucs_zh_CN.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "mongodb-compass": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "mu": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 mu/locale/zh_CN/LC_MESSAGES/mu.mo 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "ddtv": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比51%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "editkin": {
+  "zh": "无中文",
+  "evidence": "命中为测试文件，界面无中文证据",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "owncloud-desktop": {
+  "zh": "无中文",
+  "evidence": "仓库语言目录含 en,de,pt,bg,es,et,fr,it 等语言，无中文语言文件",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "mpv-easy-player": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比43%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "capframex": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 source/CapFrameX.Contracts/Localization/zh.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "fedora-media-writer": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/mediawriter_zh-CN.po 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "smarttaskbar": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Sources/SmartTaskbar.Win10/Languages/Resource.zh-CN.resx 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "cat-cursor": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Languages/zh-Hans.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "teledrive": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 android/src/main/res/values-zh-rCN/plurals.xml 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "fly-island": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/i18n/locales/zh-CN.ts 等3处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "beaver-notes": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/assets/locales/zh.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "hydrogen": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 data/i18n/hydrogen_zh_CN.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "drawpile": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/desktop/i18n/drawpile_zh_CN.ts 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "beeftext": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Beeftext/Translations/beeftext_zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rigs-of-rods": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 languages/zh/ror.mo 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "nohboard": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "tablacusexplorer": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Debug/addons/undoclosetab/lang/zh.xml 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "wandao": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比34%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "beutl": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/Beutl.ExceptionHandler/Properties/Resources.zh-CN.resx 等21处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "af-media-bar": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 installer/languages/ChineseSimplified.isl 等3处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "hexoeditor": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比38%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "realsr-ncnn-vulkan": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "qmplay2": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 lang/zh_CN.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "stashdock": {
+  "zh": "未确认中文",
+  "evidence": "仓库无语言文件，未能核实中文界面",
+  "zhNote": "待核实",
+  "confidence": "low",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "ark-pets": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比40%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "rmg": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Source/3rdParty/mupen64plus-video-GLideN64/translations/gliden64_zh.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "gdlauncher": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "openbar": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：work/lang/lang.go",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "rustyrar": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：crates/rustyrar-native/src/i18n.rs",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "wire": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 electron/src/locale/zh-CN.json 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "smplayer": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 setup/translations/po_files/simpchinese.po 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "zendesktop": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比48%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "zulip": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 public/translations/zh-Hans.json 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rare": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 rare/resources/languages/rare_zh_CN.qm 等4处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "system-tray-menu": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Resources/Languages/lang.zh-CN.resx 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "danmakufactory": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 gui/VBGUI/DanmakuFactory/MainWindow.zh-CN.resx 等2处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "vidcoder": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 VidCoder/Resources/Translations/ChapterMarkersRes.zh-Hant.resx 等28处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "atlauncher": {
+  "zh": "官方中文",
+  "evidence": "i18n 入口文件含中文语言定义：src/main/java/com/atlauncher/data/Language.java",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "opentaskbar": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 crates/opentaskbar-core/locales/zh-CN.json 等7处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "cartridges": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 po/zh_Hans.po",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "deskglaze": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 lang/zh.ini 等4处；README 中文占比58%",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "rubyinstaller2": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "octave": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 liboctgui/languages/zh_CN.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "blrec": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比41%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "fuyu": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 src/desktop/tauri/msix/Strings/zh-CN/Resources.resw 等112处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "sunnycapturer": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 history-version-code/1st_FLIPPED-Screenshot-Code/src/translations/zh_CN.ts 等5处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "processing4": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 app/src/main/resources/languages/PDE_zh-CN.properties 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "lazpaint": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 lazpaint/release/bin/i18n/lazpaint.zh_CN.po 等3处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sgdboop": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "opensurge": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "lucent": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/i18n/locales/zh.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "wisland": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比53%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "azr": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "notchpeninsula": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比46%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "7paws": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比50%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "freefall-windows": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 clients/windows-app/ui/zh-TW.js",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "filen": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "snowdesktop": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 lang/zh-CN.json 等24处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "alife": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 Sources/Alife.Function/Alife.Function.Speech.BertVITS2/ChinesePronunciation.cs",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "nodelane-island": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比29%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "video-to-note": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比53%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "internxt": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "atoll": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 Assets/lang/zh.json",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "deskmakeover": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/lib/i18n/zh-hans.ts",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "folder-painter": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 src/lib/locales/zh-TW.ts 等2处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "desksill": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比43%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "macdesk": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比64%），界面中文",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "winislands": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 build/languages/ChineseSimplified.isl",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "iconger": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "wacisland": {
+  "zh": "官方中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "设置中切换语言",
+  "confidence": "medium"
+ },
+ "rug": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "codepet": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比48%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "snipglyph": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比26%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "danmufree": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比58%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "icon-swapper-gui": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "virtualpaper": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 localization/Strings/zh-CN/Resources.resw 等6处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "wisland-rs": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比48%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "windows-dynamic-island": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "open-notes": {
+  "zh": "未确认中文",
+  "evidence": "仓库无语言文件，未能核实中文界面",
+  "zhNote": "待核实",
+  "confidence": "low",
+  "changed": true,
+  "previousZh": "官方中文"
+ },
+ "wallpaper-studio": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比57%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "shiying": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比57%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "xiaotang-desktop-pet": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比45%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "dynamic-island-kodali": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "bilikino": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比58%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "bili": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比58%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "naiwa-windows-toolkit": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 installer/ChineseSimplified.isl",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "mimi": {
+  "zh": "原生中文",
+  "evidence": "README 以中文为主（中文占比52%），中文界面硬编码/中文优先",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "atelier": {
+  "zh": "无中文",
+  "evidence": "全仓库文件树无中文语言文件/i18n 目录，README 为英文",
+  "zhNote": "界面英文",
+  "confidence": "medium"
+ },
+ "firefox": {
+  "zh": "官方中文",
+  "evidence": "官网直连版，官方发行包内置简体中文（主线 v0.7 已标注）",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "vlc": {
+  "zh": "官方中文",
+  "evidence": "官网直连版，官方发行包内置简体中文（主线 v0.7 已标注）",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "blender": {
+  "zh": "官方中文",
+  "evidence": "官网直连版，官方发行包内置简体中文（主线 v0.7 已标注）",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "gimp": {
+  "zh": "官方中文",
+  "evidence": "官网直连版，官方发行包内置简体中文（主线 v0.7 已标注）",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "libreoffice": {
+  "zh": "官方中文",
+  "evidence": "官网直连版，官方发行包内置简体中文（主线 v0.7 已标注）",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "krita": {
+  "zh": "官方中文",
+  "evidence": "官网直连版，官方发行包内置简体中文（主线 v0.7 已标注）",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "inkscape": {
+  "zh": "官方中文",
+  "evidence": "官网直连版，官方发行包内置简体中文（主线 v0.7 已标注）",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "dolphin": {
+  "zh": "官方中文",
+  "evidence": "官网直连版，官方发行包内置简体中文（主线 v0.7 已标注）",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "rid-uninstaller": {
+  "zh": "原生中文",
+  "evidence": "沿用现有标注；仓库树未找到语言文件（可能为硬编码中文/独立翻译仓库/在线语言包），未推翻",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "fluxdown": {
+  "zh": "原生中文",
+  "evidence": "仓库语言文件 assets/i18n/zh-TW.json 等43处",
+  "zhNote": "中文界面",
+  "confidence": "high"
+ },
+ "windinput": {
+  "zh": "原生中文",
+  "evidence": "中国作者输入法项目，README 中文占比30%，中文界面",
+  "zhNote": "中文界面",
+  "confidence": "medium"
+ },
+ "pecofence": {
+  "zh": "官方中文",
+  "evidence": "仓库语言文件 locales/zh-TW.json 等35处",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ },
+ "sniffnet": {
+  "zh": "官方中文",
+  "evidence": "src/translations/types/language.rs 定义 Language::ZH 简体中文，翻译内嵌于 src/translations/*.rs",
+  "zhNote": "设置中切换语言",
+  "confidence": "high"
+ }
+}

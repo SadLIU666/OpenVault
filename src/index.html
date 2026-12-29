@@ -146,7 +146,7 @@
         <div class="setting-label">软件更新</div>
         <button class="btn btn-ghost btn-small" id="selfUpdateCheckBtn" type="button">检查更新</button>
       </div>
-      <p class="about-text">当前版本 <span id="selfUpdateCurrent">v0.6.1</span><span class="update-mode" id="selfUpdateMode"></span></p>
+      <p class="about-text">当前版本 <span id="selfUpdateCurrent">v0.7.0</span><span class="update-mode" id="selfUpdateMode"></span></p>
       <label class="setting-label" for="updateMirrorSelect">更新镜像源</label>
       <select class="text-input select-input" id="updateMirrorSelect"></select>
       <p class="setting-hint">检查更新和下载更新包都走这里选的线路：自动测速会多线竞速、失败自动切换、官方源兜底，国内不开 VPN 也能更新；手动选线失败时可一键切自动重试。此设置独立于上方软件下载的镜像模式。</p>
@@ -167,6 +167,32 @@
     </div>
 
     <div class="setting-group">
+      <div class="setting-row-between">
+        <div class="setting-label">目录热更新</div>
+        <button class="btn btn-ghost btn-small" id="catalogRefreshBtn" type="button">刷新目录</button>
+      </div>
+      <p class="about-text" id="catalogMetaText">目录版本 —</p>
+      <p class="setting-hint">新软件与新版本经远程目录下发，不用升级商店本体；远程目录经 SHA-256 校验，失败自动回退当前目录。镜像线路表也随目录一起更新。</p>
+      <div class="update-status" id="catalogRefreshStatus" aria-live="polite"></div>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-label">托盘与提醒</div>
+      <label class="check-row"><input type="checkbox" id="trayMinimizeCheck"> 关窗口最小化到系统托盘</label>
+      <label class="check-row"><input type="checkbox" id="updateNotifyCheck"> 已装软件有新版时系统通知提醒</label>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-label">收藏与已装清单</div>
+      <div class="update-actions">
+        <button class="btn btn-ghost btn-small" id="exportListBtn" type="button">导出清单</button>
+        <button class="btn btn-ghost btn-small" id="importListBtn" type="button">导入清单</button>
+        <input type="file" id="importListFile" accept=".json,application/json" hidden>
+      </div>
+      <p class="setting-hint">导出 JSON 清单（收藏+已装），换电脑导入后恢复收藏并排队安装清单里的软件。</p>
+    </div>
+
+    <div class="setting-group">
       <div class="setting-label">外观</div>
       <div class="segmented" id="themeSeg" role="radiogroup" aria-label="主题">
         <button type="button" data-theme="warm" role="radio">暖橙</button>
@@ -179,7 +205,7 @@
 
     <div class="setting-group about-group">
       <div class="setting-label">关于</div>
-      <p class="about-text">开源宝库 <span id="aboutVersion">v0.6.1</span></p>
+      <p class="about-text">开源宝库 <span id="aboutVersion">v0.7.0</span></p>
       <p class="about-text dim">精选 GitHub 开源软件，支持镜像加速下载、SHA-256 校验与一键安装。软件版权归各自作者所有，许可证见各软件详情。</p>
     </div>
   </div>

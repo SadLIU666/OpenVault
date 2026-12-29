@@ -15,7 +15,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATEGORIES = {"AI工具", "视频剪辑", "图片设计", "效率工具", "办公学习", "影音播放", "开发工具", "桌面美化", "开源游戏", "系统工具", "网络通讯"}
-INSTALL_TYPES = {"portable-zip", "portable-exe", "exe-silent", "msi-silent", "wizard"}
+INSTALL_TYPES = {"portable-zip", "portable-exe", "portable-7z", "exe-silent", "msi-silent", "wizard"}
 
 
 def check_url(url):
@@ -90,7 +90,11 @@ def main():
         url = str(asset.get("url", ""))
         if app.get("sourceType") == "official":
             hosts = ("download.mozilla.org", "ftp.mozilla.org", "download-installer.cdn.mozilla.net",
-                     "get.videolan.org", "download.videolan.org", "www.videolan.org")
+                     "get.videolan.org", "download.videolan.org", "www.videolan.org",
+                     "download.blender.org", "www.blender.org", "mirrors.ocf.berkeley.edu",
+                     "download.gimp.org", "www.gimp.org", "download.documentfoundation.org",
+                     "www.libreoffice.org", "download.kde.org", "krita.org",
+                     "media.inkscape.org", "inkscape.org", "dl.dolphin-emu.org", "dolphin-emu.org")
             if not url.startswith("https://") or url.split("/")[2] not in hosts:
                 problems.append("官网直链 asset.url 域名不在白名单")
             off = app.get("official", {})
@@ -102,7 +106,7 @@ def main():
         inst = app.get("install", {})
         if inst.get("type") not in INSTALL_TYPES:
             problems.append(f"install.type 非法: {inst.get('type')}")
-        if inst.get("type") in ("portable-zip", "portable-exe", "wizard") and inst.get("args"):
+        if inst.get("type") in ("portable-zip", "portable-exe", "portable-7z", "wizard") and inst.get("args"):
             problems.append("portable/wizard 的 args 应为空")
         if inst.get("type") in ("exe-silent", "msi-silent") and not inst.get("args"):
             problems.append("silent 安装 args 为空")

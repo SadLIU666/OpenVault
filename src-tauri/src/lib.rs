@@ -5,7 +5,8 @@ use core::{
     display_name_score, is_allowed_official_url, mirror_url, normalize_product_code,
     normalize_win_path, notes_summary, parse_firefox_latest_version, parse_sha256_sidecar,
     parse_sha256sums, parse_vlc_latest_version,
-    parse_self_release, process_image_running, remove_installed_record, restart_helper_script,
+    parse_export_list, parse_gimp_latest_version, parse_highest_version, parse_libreoffice_latest_version,
+    parse_mirrorlist_sha256, parse_self_release, process_image_running, validate_remote_catalog, remove_installed_record, restart_helper_script,
     safe_zip_entry, shortcut_file_name, silent_install_args, sort_uninstaller_candidates,
     split_args, synthesize_release_from_tag, tag_from_release_url,
     uninstall_exit_ok, validate_portable_delete_dir, verify_download, UninstallKind,
@@ -36,7 +37,14 @@ struct Settings {
     update_mirror_mode: String,
     #[serde(default)]
     update_mirror: String, // 自更新手动线路名
+    /// 关窗口最小化到托盘（v0.7.0，默认开，设置可关）
+    #[serde(default = "default_true")]
+    tray_minimize: bool,
+    /// 已装软件有新版时系统通知（v0.7.0，默认开，设置可关）
+    #[serde(default = "default_true")]
+    update_notify: bool,
 }
+fn default_true() -> bool { true }
 
 fn default_update_mirror_mode() -> String { "auto".into() }
 
@@ -86,7 +94,7 @@ fn default_settings() -> Settings {
     };
     #[cfg(not(windows))]
     let dir = "~/OpenVaultApps".to_string();
-    Settings { default_dir: dir, mirror_mode: "auto".into(), mirror: String::new(), update_mirror_mode: "auto".into(), update_mirror: String::new() }
+    Settings { default_dir: dir, mirror_mode: "auto".into(), mirror: String::new(), update_mirror_mode: "auto".into(), update_mirror: String::new(), tray_minimize: true, update_notify: true }
 }
 
 fn load_persist(data_dir: &Path) -> Persist {
@@ -107,8 +115,35 @@ fn save_persist(state: &AppState) {
     }
 }
 
-fn catalog() -> serde_json::Value {
+fn builtin_catalog() -> serde_json::Value {
     serde_json::from_str(CATALOG_JSON).unwrap_or_else(|_| serde_json::json!({"version":1,"apps":[]}))
+}
+
+/// 远程热更新目录（校验通过后注入；None 时用内置目录）。
+static REMOTE_CATALOG: std::sync::OnceLock<Mutex<Option<serde_json::Value>>> = std::sync::OnceLock::new();
+/// 当前镜像线路表（远程 catalog 下发，异常回退内置表）。
+static CURRENT_MIRRORS: std::sync::OnceLock<Mutex<Vec<(String, String)>>> = std::sync::OnceLock::new();
+
+fn catalog() -> serde_json::Value {
+    let cell = REMOTE_CATALOG.get_or_init(|| Mutex::new(None));
+    if let Some(v) = cell.lock().unwrap().clone() {
+        return v;
+    }
+    builtin_catalog()
+}
+
+fn current_mirrors() -> Vec<(String, String)> {
+    CURRENT_MIRRORS
+        .get_or_init(|| Mutex::new(MIRRORS.iter().map(|(n, p)| (n.to_string(), p.to_string())).collect()))
+        .lock().unwrap().clone()
+}
+
+fn apply_remote_catalog(v: serde_json::Value) -> Result<usize, String> {
+    let mirrors = validate_remote_catalog(&v)?;
+    let count = v["apps"].as_array().map(|a| a.len()).unwrap_or(0);
+    *CURRENT_MIRRORS.get_or_init(|| Mutex::new(Vec::new())).lock().unwrap() = mirrors;
+    *REMOTE_CATALOG.get_or_init(|| Mutex::new(None)).lock().unwrap() = Some(v);
+    Ok(count)
 }
 
 fn find_app(id: &str) -> Option<serde_json::Value> {
@@ -129,7 +164,13 @@ fn get_state(state: State<Shared>) -> serde_json::Value {
         "installed": s.installed,
         "appVersion": env!("CARGO_PKG_VERSION"),
         "portable": portable,
-        "mirrors": MIRRORS.iter().map(|(n,p)| serde_json::json!({"name":n,"prefix":p})).collect::<Vec<_>>()
+        "mirrors": current_mirrors().iter().map(|(n,p)| serde_json::json!({"name":n,"prefix":p})).collect::<Vec<_>>(),
+        "catalogMeta": {
+            "version": catalog()["version"],
+            "generated": catalog()["generated"],
+            "count": catalog()["apps"].as_array().map(|a| a.len()).unwrap_or(0),
+            "remote": REMOTE_CATALOG.get_or_init(|| Mutex::new(None)).lock().unwrap().is_some()
+        }
     })
 }
 
@@ -190,8 +231,8 @@ async fn probe(client: &reqwest::Client, prefix: &str) -> Option<u64> {
 async fn speed_test() -> serde_json::Value {
     let client = http_client();
     let mut results = Vec::new();
-    for (name, prefix) in MIRRORS {
-        let ms = probe(&client, prefix).await;
+    for (name, prefix) in current_mirrors() {
+        let ms = probe(&client, &prefix).await;
         results.push(serde_json::json!({"name": name, "prefix": prefix, "ms": ms, "ok": ms.is_some()}));
     }
     serde_json::Value::Array(results)
@@ -209,25 +250,26 @@ async fn candidate_urls_ex(client: &reqwest::Client, settings: &Settings, origin
     if is_allowed_official_url(original) {
         return vec![("官网直连".to_string(), original.to_string())];
     }
-    let mut order: Vec<(&str, &str)> = Vec::new();
+    let mirrors = current_mirrors();
+    let mut order: Vec<(String, String)> = Vec::new();
     if settings.mirror_mode == "manual" {
-        if let Some(m) = MIRRORS.iter().find(|(n, _)| *n == settings.mirror) {
-            order.push(*m);
+        if let Some(m) = mirrors.iter().find(|(n, _)| *n == settings.mirror) {
+            order.push(m.clone());
         }
     }
     if strict && !order.is_empty() {
         return order.iter()
-            .filter_map(|(name, prefix)| mirror_url(prefix, original).map(|u| (name.to_string(), u)))
+            .filter_map(|(name, prefix)| mirror_url(prefix, original).map(|u| (name.clone(), u)))
             .collect();
     }
     // 测速其余线路
-    let mut scored: Vec<(u64, &str, &str)> = Vec::new();
-    for (name, prefix) in MIRRORS {
+    let mut scored: Vec<(u64, String, String)> = Vec::new();
+    for (name, prefix) in &mirrors {
         if order.iter().any(|(n, _)| n == name) {
             continue;
         }
         if let Some(ms) = probe(client, prefix).await {
-            scored.push((ms, name, prefix));
+            scored.push((ms, name.clone(), prefix.clone()));
         }
     }
     scored.sort_by_key(|(ms, _, _)| *ms);
@@ -235,14 +277,14 @@ async fn candidate_urls_ex(client: &reqwest::Client, settings: &Settings, origin
         order.push((name, prefix));
     }
     // 测速失败的线路也排在后面尝试，最后官方源兜底
-    for m in MIRRORS {
-        if !order.iter().any(|(n, _)| *n == m.0) {
-            order.push(*m);
+    for m in &mirrors {
+        if !order.iter().any(|(n, _)| n == &m.0) {
+            order.push(m.clone());
         }
     }
     order
         .iter()
-        .filter_map(|(name, prefix)| mirror_url(prefix, original).map(|u| (name.to_string(), u)))
+        .filter_map(|(name, prefix)| mirror_url(prefix, original).map(|u| (name.clone(), u)))
         .collect()
 }
 
@@ -450,6 +492,11 @@ fn extract_zip(pkg: &Path, dir: &Path, strip_top: bool) -> Result<(), String> {
     Ok(())
 }
 
+fn extract_7z(pkg: &Path, dir: &Path) -> Result<(), String> {
+    std::fs::create_dir_all(dir).map_err(|e| e.to_string())?;
+    sevenz_rust::decompress_file(pkg, dir).map_err(|e| format!("7z 解压失败: {}", e))
+}
+
 fn find_exe(dir: &Path, exe_name: &str) -> Option<PathBuf> {
     if exe_name.is_empty() {
         return None;
@@ -507,7 +554,128 @@ fn now_string() -> String {
 }
 
 
-/* ---------------- 官网直链通道（Firefox + VLC 先行） ---------------- */
+
+/* ---------------- 目录热更新 + 死链巡检（v0.7.0） ---------------- */
+
+const REMOTE_CATALOG_URL: &str = "https://raw.githubusercontent.com/SadLIU666/OpenVault/main/catalog.json";
+const REMOTE_CATALOG_SHA_URL: &str = "https://raw.githubusercontent.com/SadLIU666/OpenVault/main/catalog.sha256";
+
+/// 拉远程 catalog（官方 raw + 镜像双源），SHA256 校验+结构校验通过才启用，
+/// 失败回退当前目录（内置或上次缓存），如实报告每条线路结果。
+#[tauri::command]
+async fn refresh_catalog(state: State<'_, Shared>) -> Result<serde_json::Value, String> {
+    let data_dir = state.lock().unwrap().data_dir.clone();
+    let client = http_client();
+    let mut sources: Vec<(String, String, String)> = vec![(
+        "官方源".into(), REMOTE_CATALOG_URL.into(), REMOTE_CATALOG_SHA_URL.into())];
+    for (name, prefix) in current_mirrors().into_iter().skip(1) {
+        sources.push((name,
+            format!("{}{}", prefix, REMOTE_CATALOG_URL),
+            format!("{}{}", prefix, REMOTE_CATALOG_SHA_URL)));
+    }
+    let mut attempts = Vec::new();
+    for (name, url, sha_url) in sources {
+        let res: Result<(Vec<u8>, String), String> = async {
+            let resp = client.get(&url).timeout(Duration::from_secs(25)).send().await
+                .map_err(|e| e.to_string())?;
+            if !resp.status().is_success() { return Err(format!("HTTP {}", resp.status().as_u16())); }
+            let bytes = resp.bytes().await.map_err(|e| e.to_string())?.to_vec();
+            let sha_resp = client.get(&sha_url).timeout(Duration::from_secs(15)).send().await
+                .map_err(|e| e.to_string())?;
+            if !sha_resp.status().is_success() { return Err(format!("校验文件 HTTP {}", sha_resp.status().as_u16())); }
+            let sha_text = sha_resp.text().await.map_err(|e| e.to_string())?;
+            Ok((bytes, sha_text))
+        }.await;
+        match res {
+            Ok((bytes, sha_text)) => {
+                let expect = sha_text.split_whitespace().next().unwrap_or("").to_ascii_lowercase();
+                let actual = format!("{:x}", Sha256::digest(&bytes));
+                if expect.len() != 64 || actual != expect {
+                    attempts.push(format!("{}：SHA256 校验不一致，已拒绝", name));
+                    continue;
+                }
+                let v: serde_json::Value = match serde_json::from_slice(&bytes) {
+                    Ok(v) => v,
+                    Err(e) => { attempts.push(format!("{}：目录解析失败 {}", name, e)); continue; }
+                };
+                match apply_remote_catalog(v) {
+                    Ok(count) => {
+                        let _ = std::fs::write(data_dir.join("catalog-remote.json"), &bytes);
+                        return Ok(serde_json::json!({
+                            "ok": true, "source": name, "count": count,
+                            "version": catalog()["version"], "generated": catalog()["generated"],
+                            "message": format!("目录已更新：{} 款（{}）", count, name)
+                        }));
+                    }
+                    Err(e) => attempts.push(format!("{}：{}", name, e)),
+                }
+            }
+            Err(e) => attempts.push(format!("{}：{}", name, e)),
+        }
+    }
+    Ok(serde_json::json!({
+        "ok": false,
+        "message": format!("目录热更新失败，继续使用当前目录。{}", attempts.join("；"))
+    }))
+}
+
+/// 死链巡检：对指定 id（空=全部）的资产链接做 Range 可达检查。
+#[tauri::command]
+async fn check_dead_links(ids: Vec<String>) -> Result<serde_json::Value, String> {
+    let cat = catalog();
+    let apps = cat["apps"].as_array().cloned().unwrap_or_default();
+    let targets: Vec<(String, String)> = apps.iter()
+        .filter(|a| ids.is_empty() || ids.iter().any(|i| Some(i.as_str()) == a["id"].as_str()))
+        .filter_map(|a| Some((a["id"].as_str()?.to_string(), a["asset"]["url"].as_str()?.to_string())))
+        .collect();
+    let client = http_client();
+    let mut out = Vec::new();
+    for chunk in targets.chunks(12) {
+        let mut futs = Vec::new();
+        for (id, url) in chunk {
+            let c = client.clone();
+            let (id, url) = (id.clone(), url.clone());
+            futs.push(tokio::spawn(async move {
+                let r = c.get(&url).header("Range", "bytes=0-0")
+                    .timeout(Duration::from_secs(12)).send().await;
+                match r {
+                    Ok(resp) => {
+                        let code = resp.status().as_u16();
+                        serde_json::json!({"id": id, "ok": code == 200 || code == 206, "status": code})
+                    }
+                    Err(e) => serde_json::json!({"id": id, "ok": false, "status": e.to_string()}),
+                }
+            }));
+        }
+        for f in futs {
+            if let Ok(v) = f.await { out.push(v); }
+        }
+    }
+    Ok(serde_json::Value::Array(out))
+}
+
+/// 导入清单校验（收藏+已装导出文件）。
+#[tauri::command]
+fn parse_import_list(text: String) -> Result<serde_json::Value, String> {
+    let v: serde_json::Value = serde_json::from_str(&text).map_err(|e| format!("清单解析失败: {}", e))?;
+    let (favorites, installed) = parse_export_list(&v)?;
+    Ok(serde_json::json!({"favorites": favorites, "installed": installed}))
+}
+
+/// 已装软件更新系统通知（设置可关，前端检查更新后调用）。
+#[tauri::command]
+fn notify_updates(app: AppHandle, state: State<Shared>, count: u32, names: String) {
+    if count == 0 || !state.lock().unwrap().settings.update_notify {
+        return;
+    }
+    use tauri_plugin_notification::NotificationExt;
+    let _ = app.notification().builder()
+        .title("开源宝库 · 软件更新")
+        .body(format!("{} 款已装软件有新版本：{}", count, names))
+        .show();
+}
+
+/* ---------------- 官网直链通道 ---------------- */
 
 struct OfficialAsset {
     version: String,
@@ -568,6 +736,89 @@ async fn resolve_official_asset(meta: &serde_json::Value) -> Result<OfficialAsse
                 name,
                 version,
                 sha256,
+            })
+        }
+        "blender" => {
+            // 官网 download.blender.org 对程序化访问返回 403，走 Blender 官方镜像网络
+            // （mirrors.ocf.berkeley.edu 为官方镜像），官方 .sha256 校验兜底。
+            let listing = fetch_text(&client, "https://mirrors.ocf.berkeley.edu/blender/release/").await
+                .map_err(|e| format!("Blender 官网版本探测失败（{}）", e))?;
+            let series = parse_highest_version(&listing, "Blender")
+                .ok_or("Blender 官网版本探测失败（无法解析系列）")?;
+            let dir = fetch_text(&client, &format!("https://mirrors.ocf.berkeley.edu/blender/release/Blender{}/", series)).await
+                .map_err(|e| format!("Blender 官网版本探测失败（{}）", e))?;
+            let version = parse_highest_version(&dir, "blender-")
+                .ok_or("Blender 官网版本探测失败（无法解析版本号）")?;
+            let base = format!("https://mirrors.ocf.berkeley.edu/blender/release/Blender{}", series);
+            let sums = fetch_text(&client, &format!("{}/blender-{}.sha256", base, version)).await
+                .map_err(|e| format!("Blender 官方校验和获取失败（{}），拒绝无校验安装", e))?;
+            let name = format!("blender-{}-windows-x64.msi", version);
+            let sha256 = parse_sha256sums(&sums, &name)
+                .ok_or("Blender 官方 .sha256 中未找到 Windows MSI 哈希，拒绝无校验安装")?;
+            Ok(OfficialAsset { url: format!("{}/{}", base, name), name, version, sha256 })
+        }
+        "gimp" => {
+            // 先探 v3.x 目录的 LATEST 标记；大版本目录变化时回退目录快照系列
+            let mut found: Option<(String, String)> = None;
+            for series in ["3.2", "3.0", "2.10"] {
+                if let Ok(html) = fetch_text(&client,
+                    &format!("https://download.gimp.org/gimp/v{}/windows/", series)).await {
+                    if let Some(v) = parse_gimp_latest_version(&html) {
+                        found = Some((series.to_string(), v));
+                        break;
+                    }
+                }
+            }
+            let (series, version) = found.ok_or("GIMP 官网版本探测失败，未安装旧版冒充新版")?;
+            let name = format!("gimp-{}-setup.exe", version);
+            let sums = fetch_text(&client,
+                &format!("https://download.gimp.org/gimp/v{}/windows/SHA256SUMS", series)).await
+                .map_err(|e| format!("GIMP 官方校验和获取失败（{}），拒绝无校验安装", e))?;
+            let sha256 = parse_sha256sums(&sums, &name)
+                .ok_or("GIMP 官方 SHA256SUMS 中未找到该版本哈希，拒绝无校验安装")?;
+            Ok(OfficialAsset {
+                url: format!("https://download.gimp.org/gimp/v{}/windows/{}", series, name),
+                name, version, sha256 })
+        }
+        "libreoffice" => {
+            let listing = fetch_text(&client,
+                "https://download.documentfoundation.org/libreoffice/stable/").await
+                .map_err(|e| format!("LibreOffice 官网版本探测失败（{}）", e))?;
+            let version = parse_libreoffice_latest_version(&listing)
+                .ok_or("LibreOffice 官网版本探测失败（无法解析版本号）")?;
+            let name = format!("LibreOffice_{}_Win_x86-64.msi", version);
+            let base = format!("https://download.documentfoundation.org/libreoffice/stable/{}/win/x86_64", version);
+            let ml = fetch_text(&client, &format!("{}/{}.mirrorlist", base, name)).await
+                .map_err(|e| format!("LibreOffice 官方校验和获取失败（{}），拒绝无校验安装", e))?;
+            let sha256 = parse_mirrorlist_sha256(&ml)
+                .ok_or("LibreOffice 官方 mirrorlist 中未找到 SHA256，拒绝无校验安装")?;
+            Ok(OfficialAsset { url: format!("{}/{}", base, name), name, version, sha256 })
+        }
+        "krita" => {
+            let listing = fetch_text(&client, "https://download.kde.org/stable/krita/").await
+                .map_err(|e| format!("Krita 官网版本探测失败（{}）", e))?;
+            let version = parse_highest_version(&listing, "href=\"")
+                .filter(|v| v.matches('.').count() >= 2)
+                .ok_or("Krita 官网版本探测失败（无法解析版本号）")?;
+            let name = format!("krita-x64-{}-setup.exe", version);
+            let sidecar = fetch_text(&client,
+                &format!("https://download.kde.org/stable/krita/{}/{}.sha256", version, name)).await
+                .map_err(|e| format!("Krita 官方校验和获取失败（{}），拒绝无校验安装", e))?;
+            let sha256 = parse_sha256_sidecar(&sidecar)
+                .ok_or("Krita 官方 .sha256 文件无法解析，拒绝无校验安装")?;
+            Ok(OfficialAsset {
+                url: format!("https://download.kde.org/stable/krita/{}/{}", version, name),
+                name, version, sha256 })
+        }
+        "inkscape" | "dolphin" => {
+            // 钉版校验：官网无稳定版本探测+官方 SHA256 通道（Inkscape 哈希经
+            // winget 社区清单与实下载核对钉版；Dolphin 无官方校验和，首次下载
+            // 自算 SHA256 钉版）。只装目录快照版本，目录热更新下发新版配方。
+            Ok(OfficialAsset {
+                version: meta["version"].as_str().unwrap_or("").to_string(),
+                url: meta["asset"]["url"].as_str().unwrap_or("").to_string(),
+                name: meta["asset"]["name"].as_str().unwrap_or("package.bin").to_string(),
+                sha256: meta["asset"]["sha256"].as_str().unwrap_or("").to_ascii_lowercase(),
             })
         }
         _ => Err("未知官网源类型".into()),
@@ -681,6 +932,24 @@ async fn install_inner(
         "portable-zip" => {
             let strip = install["stripTopDir"].as_bool().unwrap_or(true);
             extract_zip(&pkg, &target_dir, strip)?;
+        }
+        "portable-7z" => {
+            extract_7z(&pkg, &target_dir)?;
+            // 单层顶目录时上移一层（Dolphin-x64/Dolphin.exe 结构）
+            if find_exe(&target_dir, &exe_name).map(|p| p.parent() != Some(target_dir.as_path())).unwrap_or(false) {
+                if let Ok(entries) = std::fs::read_dir(&target_dir) {
+                    let dirs: Vec<_> = entries.flatten().filter(|e| e.path().is_dir()).collect();
+                    if dirs.len() == 1 {
+                        let inner = dirs[0].path();
+                        if let Ok(items) = std::fs::read_dir(&inner) {
+                            for it in items.flatten() {
+                                let _ = std::fs::rename(it.path(), target_dir.join(it.file_name()));
+                            }
+                        }
+                        let _ = std::fs::remove_dir(&inner);
+                    }
+                }
+            }
         }
         "portable-exe" => {
             let dest_name = if exe_name.is_empty() { asset_name } else { &exe_name };
@@ -1930,10 +2199,65 @@ async fn download_self_update_inner(
 pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
+        .plugin(tauri_plugin_notification::init())
+        .on_window_event(|window, event| {
+            // 关窗口最小化到托盘（设置可关）
+            if let tauri::WindowEvent::CloseRequested { api, .. } = event {
+                let tray = window.state::<Shared>().lock().map(|s| s.settings.tray_minimize).unwrap_or(false);
+                if tray {
+                    api.prevent_close();
+                    let _ = window.hide();
+                }
+            }
+        })
         .setup(|app| {
             let data_dir = app.path().app_data_dir().unwrap_or_else(|_| PathBuf::from("."));
             let _ = std::fs::create_dir_all(&data_dir);
             let persist = load_persist(&data_dir);
+            // 启动加载上次热更新缓存目录（校验通过且不旧于内置才启用）
+            if let Ok(bytes) = std::fs::read(data_dir.join("catalog-remote.json")) {
+                if let Ok(v) = serde_json::from_slice::<serde_json::Value>(&bytes) {
+                    let remote_ver = v["version"].as_u64().unwrap_or(0);
+                    let builtin_ver = builtin_catalog()["version"].as_u64().unwrap_or(0);
+                    if remote_ver >= builtin_ver {
+                        let _ = apply_remote_catalog(v);
+                    }
+                }
+            }
+            // 系统托盘：显示主窗口 / 退出
+            {
+                use tauri::menu::{Menu, MenuItem};
+                use tauri::tray::{MouseButton, MouseButtonState, TrayIconBuilder, TrayIconEvent};
+                let show = MenuItem::with_id(app, "show", "显示开源宝库", true, None::<&str>)?;
+                let quit = MenuItem::with_id(app, "quit", "退出", true, None::<&str>)?;
+                let menu = Menu::with_items(app, &[&show, &quit])?;
+                let icon = app.default_window_icon().cloned();
+                let mut builder = TrayIconBuilder::new()
+                    .menu(&menu)
+                    .tooltip("开源宝库")
+                    .on_menu_event(|app, event| match event.id.as_ref() {
+                        "show" => {
+                            if let Some(w) = app.get_webview_window("main") {
+                                let _ = w.show();
+                                let _ = w.set_focus();
+                            }
+                        }
+                        "quit" => app.exit(0),
+                        _ => {}
+                    })
+                    .on_tray_icon_event(|tray, event| {
+                        if let TrayIconEvent::Click { button: MouseButton::Left, button_state: MouseButtonState::Up, .. } = event {
+                            if let Some(w) = tray.app_handle().get_webview_window("main") {
+                                let _ = w.show();
+                                let _ = w.set_focus();
+                            }
+                        }
+                    });
+                if let Some(icon) = icon {
+                    builder = builder.icon(icon);
+                }
+                let _ = builder.build(app);
+            }
             app.manage(Mutex::new(AppState {
                 settings: persist.settings.unwrap_or_else(default_settings),
                 installed: persist.installed,
@@ -1958,7 +2282,11 @@ pub fn run() {
             check_updates,
             check_self_update,
             download_self_update,
-            cancel_self_update
+            cancel_self_update,
+            refresh_catalog,
+            check_dead_links,
+            parse_import_list,
+            notify_updates
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

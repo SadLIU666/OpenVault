@@ -963,3 +963,11 @@ html[data-theme="dark"] .btn-danger-outline:hover { background: rgba(255, 130, 1
 html:not([data-theme="dark"]) .tag-source { background: rgba(255, 150, 70, 0.2); color: #8f4c0c; border-color: rgba(220, 130, 50, 0.55); }
 html:not([data-theme="dark"]) .tag-zh { background: rgba(80, 200, 130, 0.2); color: #1c6336; border-color: rgba(60, 170, 105, 0.55); }
 html:not([data-theme="dark"]) .tag-official { background: rgba(90, 150, 240, 0.18); color: #17457e; border-color: rgba(70, 130, 220, 0.55); }
+
+/* v0.7.0：已安装批量操作条 / 死链标灰 / 设置勾选行 */
+.installed-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--tan,#e8d5bd)}
+.tag-dead{background:#8a8a8a;color:#fff}
+.check-row{display:flex;align-items:center;gap:8px;padding:6px 0;cursor:pointer}
+
+.installed-bar .btn-ghost { color: #5b3a1e; background: rgba(255,238,212,.65); border: 1px solid rgba(122,72,20,.25); }
+.installed-bar .btn-ghost:hover { background: rgba(255,238,212,.95); }
