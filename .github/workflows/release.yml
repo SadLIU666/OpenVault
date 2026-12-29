@@ -25,22 +25,61 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - uses: dtolnay/rust-toolchain@stable
-      - name: Fetch app icons from previous release source pack
+      - name: Fetch binary assets from previous release source pack
         shell: pwsh
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          # 软件图标为二进制文件不在源码 snapshot 内，从上一版 Release 源码包取回；
-          # 本版新增图标已随源码包更新时以包内为准，缺失则构建失败如实暴露。
+          # 软件图标与 Tauri bundle 图标为二进制文件，不在源码 snapshot 内，
+          # 从上一版 Release 源码包取回；缺失则构建失败如实暴露。
           gh release download --repo $env:GITHUB_REPOSITORY --pattern "open-source-store-repo-source.zip" --dir "$env:RUNNER_TEMP"
           Expand-Archive "$env:RUNNER_TEMP/open-source-store-repo-source.zip" -DestinationPath "$env:RUNNER_TEMP/sourcepack" -Force
+
           $icons = Get-ChildItem "$env:RUNNER_TEMP/sourcepack" -Recurse -Directory -Filter icons |
-            Where-Object { $_.FullName -match "src[\\/]icons$" } | Select-Object -First 1
+            Where-Object { $_.FullName -match "[\\/]src[\\/]icons$" } | Select-Object -First 1
           if (-not $icons) { throw "source pack has no src/icons dir" }
           New-Item -ItemType Directory -Force "src/icons" | Out-Null
           Copy-Item "$($icons.FullName)/*" "src/icons/" -Force
           $count = (Get-ChildItem "src/icons" -Filter *.png).Count
-          Write-Host "icons: $count"
-          if ($count -lt 800) { throw "icons incomplete: $count" }
+          $catalog = Get-Content "src/catalog.json" -Raw | ConvertFrom-Json
+          $expected = @($catalog.apps).Count
+          Write-Host "catalog icons: $count (catalog apps: $expected)"
+          if ($count -lt $expected) { throw "catalog icons incomplete: $count < $expected" }
+
+          # tauri.conf.json 的 bundle.icon 指向 src-tauri/icons/icon.{png,ico}；
+          # 仓库 snapshot 推不了二进制，runner checkout 中没有该目录，必须一并取回。
+          $bundleIcons = Get-ChildItem "$env:RUNNER_TEMP/sourcepack" -Recurse -Directory -Filter icons |
+            Where-Object { $_.FullName -match "[\\/]src-tauri[\\/]icons$" } | Select-Object -First 1
+          if (-not $bundleIcons) { throw "source pack has no src-tauri/icons dir" }
+          New-Item -ItemType Directory -Force "src-tauri/icons" | Out-Null
+          foreach ($name in @("icon.png", "icon.ico")) {
+            $source = Join-Path $bundleIcons.FullName $name
+            if (-not (Test-Path $source) -or (Get-Item $source).Length -eq 0) {
+              throw "source pack missing or empty src-tauri/icons/$name"
+            }
+            Copy-Item $source "src-tauri/icons/$name" -Force
+            if (-not (Test-Path "src-tauri/icons/$name") -or (Get-Item "src-tauri/icons/$name").Length -eq 0) {
+              throw "failed to restore src-tauri/icons/$name"
+            }
+          }
+          Write-Host "bundle icons restored: icon.png, icon.ico"
+
+          # capabilities 与 gen/schemas 正常随文本 snapshot 入仓；若未来缺失，
+          # 从同一源码包补回，仍缺失则在构建前明确失败。
+          $restoreDirs = @(
+            @{ SourcePattern = "[\\/]src-tauri[\\/]capabilities$"; Destination = "src-tauri/capabilities"; Required = "default.json" },
+            @{ SourcePattern = "[\\/]src-tauri[\\/]gen[\\/]schemas$"; Destination = "src-tauri/gen/schemas"; Required = "desktop-schema.json" }
+          )
+          foreach ($item in $restoreDirs) {
+            $requiredPath = Join-Path $item.Destination $item.Required
+            if (-not (Test-Path $requiredPath)) {
+              $sourceDir = Get-ChildItem "$env:RUNNER_TEMP/sourcepack" -Recurse -Directory |
+                Where-Object { $_.FullName -match $item.SourcePattern } | Select-Object -First 1
+              if (-not $sourceDir) { throw "source pack has no $($item.Destination) dir" }
+              New-Item -ItemType Directory -Force $item.Destination | Out-Null
+              Copy-Item "$($sourceDir.FullName)/*" "$($item.Destination)/" -Recurse -Force
+            }
+            if (-not (Test-Path $requiredPath)) { throw "required build file missing: $requiredPath" }
+          }
       - name: Install Tauri CLI
         run: npm install
       - name: Build NSIS installer
