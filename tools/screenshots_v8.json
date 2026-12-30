@@ -1,0 +1,737 @@
+{
+ "ollama": {
+  "screenshot": "https://raw.githubusercontent.com/ollama/ollama/HEAD/docs/images/codex-app-home.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "windows-terminal": {
+  "screenshot": "https://raw.githubusercontent.com/microsoft/terminal/HEAD/samples/PixelShaders/Screenshots/TerminalDefault.PNG",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "sunshine": {
+  "screenshot": "https://raw.githubusercontent.com/LizardByte/Sunshine/HEAD/docs/images/featured-apps.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "sniffnet": {
+  "screenshot": "https://sniffnet.app/assets/img/wiki/overview_page.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "sculta": {
+  "screenshot": "https://raw.githubusercontent.com/wrong-nebula/sculta/HEAD/assets/readme_quad_views.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "filee": {
+  "screenshot": "https://raw.githubusercontent.com/KnifeLemon/Filee/HEAD/docs/media/page-toolbar-en.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "insomnia": {
+  "screenshot": "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "openscreen": {
+  "screenshot": "https://raw.githubusercontent.com/siddharthvaddem/openscreen/HEAD/public/demo.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "trilium": {
+  "screenshot": "https://raw.githubusercontent.com/TriliumNext/Trilium/HEAD/docs/app.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "lapce": {
+  "screenshot": "https://raw.githubusercontent.com/lapce/lapce/master/extra/images/screenshot.png?raw=true",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "rufus": {
+  "screenshot": "https://raw.githubusercontent.com/pbatard/rufus/HEAD/res/appstore/listing/bg-bg/Screenshot1.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "claude-code-router": {
+  "screenshot": "https://raw.githubusercontent.com/musistudio/claude-code-router/HEAD/blog/images/claude-code-router.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "cua": {
+  "screenshot": "https://raw.githubusercontent.com/trycua/cua/HEAD/apps/cua-spaces-macos/docs/webui/agents-dark.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "freecad": {
+  "screenshot": "https://raw.githubusercontent.com/FreeCAD/FreeCAD/HEAD/.github/images/partdesign.jpg",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "czkawka": {
+  "screenshot": "https://github.com/user-attachments/assets/b0409515-1bec-4e13-8fac-7bdfa15f5848",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "k9s": {
+  "screenshot": "https://raw.githubusercontent.com/derailed/k9s/HEAD/assets/screen_po.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "another-redis": {
+  "screenshot": "https://cdn.jsdelivr.net/gh/qishibo/img/ardm/20260729160531924.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "dbx": {
+  "screenshot": "https://dl.dbxio.com/assets/screenshot-light.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "vscodium": {
+  "screenshot": "https://vscodium.com/img/vscodium.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "pear-desktop": {
+  "screenshot": "https://raw.githubusercontent.com/th-ch/youtube-music/HEAD/web/screenshot.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "yesplaymusic": {
+  "screenshot": "https://raw.githubusercontent.com/qier222/YesPlayMusic/HEAD/docs/screenshots/en/library_bcb62.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "telegram-desktop": {
+  "screenshot": "https://raw.githubusercontent.com/telegramdesktop/tdesktop/HEAD/docs/assets/preview.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "anki": {
+  "screenshot": "https://raw.githubusercontent.com/ankitects/anki/HEAD/docs-site/media/decks_screen.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "qtscrcpy": {
+  "screenshot": "https://raw.githubusercontent.com/barry-ran/QtScrcpy/HEAD/screenshot/win-en.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "windterm": {
+  "screenshot": "https://raw.githubusercontent.com/kingToolbox/WindTerm/master/images/screenshots/WindTerm.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "brackets": {
+  "screenshot": "https://raw.githubusercontent.com/adobe/brackets/HEAD/samples/da/Kom%20godt%20i%20gang/screenshots/quick-edit.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "minikube": {
+  "screenshot": "https://raw.githubusercontent.com/kubernetes/minikube/master/site/static/images/screenshot.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "flameshot": {
+  "screenshot": "https://flameshot.org/img/flameshot-hero.jpg",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "pixelle-video": {
+  "screenshot": "https://raw.githubusercontent.com/AIDC-AI/Pixelle-Video/HEAD/resources/webui.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "keepassxc": {
+  "screenshot": "https://keepassxc.org/assets/img/screenshots/thumbs/welcome_screen.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "gdevelop": {
+  "screenshot": "https://raw.githubusercontent.com/4ian/GDevelop/master/newIDE/GDevelop%20screenshot.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "gopeed": {
+  "screenshot": "https://raw.githubusercontent.com/GopeedLab/gopeed/HEAD/_docs/img/ui-concept-en.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "notepad-plus-plus": {
+  "screenshot": "https://notepad-plus-plus.org/assets/images/notepad4ever.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "micro-editor": {
+  "screenshot": "https://raw.githubusercontent.com/zyedidia/micro/HEAD/assets/micro-solarized.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "wezterm": {
+  "screenshot": "https://raw.githubusercontent.com/wez/wezterm/HEAD/docs/screenshots/two.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "concat": {
+  "screenshot": "https://cdn.jsdelivr.net/gh/jub0t/Concat@main/assets/editor.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "arke": {
+  "screenshot": "https://raw.githubusercontent.com/Koimsurai/Arke/HEAD/.github/assets/hero.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "koodo-reader": {
+  "screenshot": "https://dl.koodoreader.com/screenshots/1.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "cloudreve": {
+  "screenshot": "https://raw.githubusercontent.com/cloudreve/docs/master/images/homepage.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "ultimatevocalremovergui": {
+  "screenshot": "https://raw.githubusercontent.com/Anjok07/ultimatevocalremovergui/HEAD/docs/images/UVR6_screenshot.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "unigetui": {
+  "screenshot": "https://raw.githubusercontent.com/marticliment/UniGetUI/HEAD/media/UniGetUI_1.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "screentogif": {
+  "screenshot": "https://nickemanarin.github.io/ScreenToGif-Website/media/Recorder.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "xerj": {
+  "screenshot": "https://raw.githubusercontent.com/xerj-org/xerj/HEAD/demo/screenshots/05_section-dashboards.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "readest": {
+  "screenshot": "https://raw.githubusercontent.com/readest/readest/HEAD/data/screenshots/theming_dark_mode.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "wox": {
+  "screenshot": "https://raw.githubusercontent.com/Wox-launcher/Wox/HEAD/screenshots/interactive_shell.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "misterdownloadmanager": {
+  "screenshot": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/HEAD/docs/images/arabic-main.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "switchhosts": {
+  "screenshot": "https://raw.githubusercontent.com/oldj/SwitchHosts/HEAD/screenshots/switchhosts-light.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "picgo": {
+  "screenshot": "https://raw.githubusercontent.com/Molunerfinn/PicGo/dev/assets/picgo-v3.gif",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "cmder": {
+  "screenshot": "http://i.imgur.com/g1nNf0I.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "quicklook": {
+  "screenshot": "https://raw.githubusercontent.com/QL-Win/QuickLook/refs/heads/master/Build/Assets/Branding/01.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "ghost-downloader-3": {
+  "screenshot": "https://github.com/user-attachments/assets/6763c9e0-cd5d-450e-80f5-1e22adcff36e",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "radare2": {
+  "screenshot": "https://raw.githubusercontent.com/radareorg/radare2/HEAD/doc/images/shot.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "moli": {
+  "screenshot": "https://raw.githubusercontent.com/lexmount/moli/HEAD/assets/moli-game.jpg",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "navidrome": {
+  "screenshot": "https://raw.githubusercontent.com/navidrome/navidrome/master/.github/screenshots/ss-desktop-player.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "handbrake": {
+  "screenshot": "https://handbrake.fr/img/slides/slide1_lin.jpg",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "autoclip": {
+  "screenshot": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/HEAD/docs/analytics/screenshots/import-flag-off-light.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "bongocat": {
+  "screenshot": "https://i0.hdslb.com/bfs/openplatform/65129576aa3062f840d0640c060298c1d52b9be2.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "rustyfiles": {
+  "screenshot": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/HEAD/docs/readme/projects-light.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "super-productivity": {
+  "screenshot": "https://raw.githubusercontent.com/johannesjo/super-productivity/HEAD/fastlane/metadata/android/en-US/images/sevenInchScreenshots/2.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "sqlitebrowser": {
+  "screenshot": "https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/master/images/sqlitebrowser.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "pdfcraft": {
+  "screenshot": "https://raw.githubusercontent.com/storytold/pdfcraft/HEAD/docs/images/pdfcraft-organize.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "superfile": {
+  "screenshot": "https://raw.githubusercontent.com/yorukot/superfile/HEAD/website/src/assets/demo.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "jcode": {
+  "screenshot": "https://jcode.sh/screenshots/thumbs/resume-menu.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "beekeepers-studio": {
+  "screenshot": "https://user-images.githubusercontent.com/279769/203650152-4a34af1f-8a38-47cf-a273-d34d1c84feeb.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "bulk-crap-uninstaller": {
+  "screenshot": "https://www.bcuninstaller.com/assets/1.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "buzz": {
+  "screenshot": "https://raw.githubusercontent.com/chidiwilliams/buzz/main/share/screenshots/buzz-1-import.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "video2x": {
+  "screenshot": "https://github.com/user-attachments/assets/9b1cc8a7-2903-4d2c-80a2-8d81f007e45b",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "solidcraft": {
+  "screenshot": "https://raw.githubusercontent.com/tangency-labs/solidcraft/HEAD/docs/screenshots/demo.gif",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "atlas": {
+  "screenshot": "https://raw.githubusercontent.com/Atlas-OS/Atlas/HEAD/docs/images/atlas-manager-get-ready-dark.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "wave-terminal": {
+  "screenshot": "https://raw.githubusercontent.com/wavetermdev/waveterm/HEAD/assets/wave-screenshot.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "gitui": {
+  "screenshot": "https://raw.githubusercontent.com/gitui-org/gitui/HEAD/assets/light-theme.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "github-desktop": {
+  "screenshot": "https://user-images.githubusercontent.com/634063/202742985-bb3b3b94-8aca-404a-8d8a-fd6a6f030672.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "fancontrol": {
+  "screenshot": "https://raw.githubusercontent.com/Rem0o/FanControl.Releases/HEAD/Images/MainUI.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "openspeedy": {
+  "screenshot": "https://github.com/user-attachments/assets/9cd56353-1906-44c5-ba29-b5b4d2db2b80",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "translucenttb": {
+  "screenshot": "https://i.imgur.com/QbG7KQA.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "dism-plus-plus": {
+  "screenshot": "https://raw.githubusercontent.com/Chuyu-Team/Dism-Multi-language/HEAD/www.chuyu.me/en/images/MainUI.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "contextmenumanager": {
+  "screenshot": "https://raw.githubusercontent.com/BluePointLilac/ContextMenuManager/HEAD/Screenshot/Screenshot.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "lively-wallpaper": {
+  "screenshot": "https://raw.githubusercontent.com/lively-community/lively/HEAD/resources/main_preview.gif",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "moonlight": {
+  "screenshot": "https://moonlight-stream.org/images/steam_framed.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "phonebox": {
+  "screenshot": "https://raw.githubusercontent.com/ersinkoc/phonebox/HEAD/docs/screenshots/home.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "cutter": {
+  "screenshot": "https://raw.githubusercontent.com/rizinorg/cutter/dev/docs/source/images/screenshot.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "filmcraft": {
+  "screenshot": "https://raw.githubusercontent.com/storytold/filmcraft/HEAD/docs/images/filmcraft-export.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "ab-download-manager": {
+  "screenshot": "https://raw.githubusercontent.com/amir1376/ab-download-manager/HEAD/assets/screenshots/app-home_dark.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "wordcraft": {
+  "screenshot": "https://raw.githubusercontent.com/storytold/wordcraft/HEAD/docs/images/design.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "yaak": {
+  "screenshot": "https://yaak.app/static/screenshot.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "learnharness": {
+  "screenshot": "https://raw.githubusercontent.com/amosblomqvist/learnharness/HEAD/docs/assets/teaching-session.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "kiri": {
+  "screenshot": "https://raw.githubusercontent.com/libracoder/kiri/HEAD/docs/images/kiri-window.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "audacity": {
+  "screenshot": "https://www.audacityteam.org/_astro/hero-surface-studio-darkened.Bg6vZ4zE_Z1E7Af.webp",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "ruffle": {
+  "screenshot": "https://raw.githubusercontent.com/ruffle-rs/ruffle/HEAD/desktop/packages/linux/screenshots/dark-launcher.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "seelen-ui": {
+  "screenshot": "https://raw.githubusercontent.com/eythaann/Seelen-UI/HEAD/documentation/images/preview.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "pot": {
+  "screenshot": "https://raw.githubusercontent.com/pot-app/pot-desktop/HEAD/asset/1.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "nuclear": {
+  "screenshot": "https://raw.githubusercontent.com/nukeop/nuclear/HEAD/packages/docs/.gitbook/assets/dashboard-main.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "winrust": {
+  "screenshot": "https://raw.githubusercontent.com/HuhDept/WinRust/HEAD/docs/screenshots/personalization.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "mailspring": {
+  "screenshot": "https://raw.githubusercontent.com/Foundry376/Mailspring/HEAD/screenshots/views-demo.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "surfsense": {
+  "screenshot": "https://raw.githubusercontent.com/MODSetter/SurfSense/HEAD/www/public/guides/organise-sources/04-preview.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "lightcraft": {
+  "screenshot": "https://raw.githubusercontent.com/storytold/lightcraft/HEAD/docs/images/grid-demo.jpg",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "magpie": {
+  "screenshot": "https://raw.githubusercontent.com/Blinue/Magpie/HEAD/img/main-window.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "system-informer": {
+  "screenshot": "https://systeminformer.io/include/screenshots/main_window.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "metrolist": {
+  "screenshot": "https://raw.githubusercontent.com/MetrolistGroup/Metrolist/HEAD/fastlane/metadata/android/en-US/images/Screenshots/desktop-3.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "pakeplus": {
+  "screenshot": "https://raw.githubusercontent.com/Sjj1024/PakePlus/HEAD/fastlane/screenshots/e2.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "rscode": {
+  "screenshot": "https://raw.githubusercontent.com/rokartur/rscode/HEAD/port/assets/readme-editor.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "flow-launcher": {
+  "screenshot": "https://user-images.githubusercontent.com/6903107/207159213-662999d3-2c18-4256-b473-c417efca0069.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "quarkdown": {
+  "screenshot": "https://raw.githubusercontent.com/quarkdown-labs/quarkdown-vscode/refs/heads/project-files/live-preview.gif",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "pcsx2": {
+  "screenshot": "https://raw.githubusercontent.com/PCSX2/pcsx2/HEAD/.github/workflows/scripts/linux/flatpak/screenshots/screenshot1.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "genoffice": {
+  "screenshot": "https://raw.githubusercontent.com/genspark-ai/genoffice/HEAD/docs/assets/readme/html-dashboard.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "eigent": {
+  "screenshot": "https://www.eigent.ai/docs/docs_content/assets/v2/automation.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "shotcut": {
+  "screenshot": "https://www.shotcut.org/assets/img/screenshots/Shotcut-18.11.18.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "xournalpp": {
+  "screenshot": "https://gitlab.com/TheOneWithTheBraid/xournalpp_mobile/-/raw/master/fastlane/metadata/android/en_US/images/tenInchScreenshots/03.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "musescore": {
+  "screenshot": "https://musescore.org/themes/musescore_theme/images/frontpage/laptop/laptop_desktop_1x.png?cache-v1",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "transmission": {
+  "screenshot": "https://transmissionbt.com/assets/images/homepage/carousel_homepage/screenshot_windows.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "komorebi": {
+  "screenshot": "https://user-images.githubusercontent.com/13164844/184027064-f5a6cec2-2865-4d65-a549-a1f1da589abf.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "imageglass": {
+  "screenshot": "https://github.com/user-attachments/assets/ca49c1be-4ab6-4714-b23b-8b094b5eda90",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "subtitle-edit": {
+  "screenshot": "https://subtitleedit.github.io/subtitleedit/screenshots/main-window-light.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "duplicati": {
+  "screenshot": "https://asset-cdn-duplicati.sfo3.cdn.digitaloceanspaces.com/y6eojA2gKDIVl9AulMxN2pXB9Y.webp",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "everythingtoolbar": {
+  "screenshot": "https://raw.githubusercontent.com/srwi/EverythingToolbar/develop/.github/images/compatible.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "kopia": {
+  "screenshot": "https://img.youtube.com/vi/sHJjSpasWIo/0.jpg",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "omniget": {
+  "screenshot": "https://raw.githubusercontent.com/tonhowtf/omniget/HEAD/assets/readme/canvas.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "notesnook": {
+  "screenshot": "https://notesnook.com/assets/static/hero-image-dark-6.Cos6t7z5.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "crossdesk": {
+  "screenshot": "https://raw.githubusercontent.com/kunkundi/crossdesk/HEAD/docs/images/desktop-main-en.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "notepadnext": {
+  "screenshot": "https://raw.githubusercontent.com/dail8859/NotepadNext/HEAD/doc/screenshot.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "zy-player": {
+  "screenshot": "https://i.loli.net/2020/09/02/ZAfGjcqLxoslpWQ.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "zettlr": {
+  "screenshot": "https://raw.githubusercontent.com/Zettlr/Zettlr/HEAD/resources/screenshots/zettlr_view_dark.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "luanti": {
+  "screenshot": "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "apkstart": {
+  "screenshot": "https://raw.githubusercontent.com/RoutineMiku/apkstart/HEAD/docs/images/app.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "darktable": {
+  "screenshot": "https://raw.githubusercontent.com/darktable-org/darktable/HEAD/.github/screenshot_lighttable.jpg",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "cataclysm-dda": {
+  "screenshot": "https://raw.githubusercontent.com/CleverRaven/Cataclysm-DDA/HEAD/data/screenshots/game.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "chat": {
+  "screenshot": "https://raw.githubusercontent.com/tinode/chat/HEAD/docs/web-desktop.jpg",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "broot": {
+  "screenshot": "https://raw.githubusercontent.com/Canop/broot/HEAD/website/src/img/20230930-preview.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "meshroom": {
+  "screenshot": "https://alicevision.org/img/buddha_dataset.jpg",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "tiled": {
+  "screenshot": "https://www.mapeditor.org/img/screenshot-front.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "glazewm": {
+  "screenshot": "https://raw.githubusercontent.com/glzr-io/glazewm/HEAD/resources/assets/demo.webp",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "note-gen": {
+  "screenshot": "https://s2.loli.net/2025/12/22/jlpEP2c6ogwHhIA.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "vnote": {
+  "screenshot": "https://raw.githubusercontent.com/vnotex/vnote/HEAD/pics/vnote-md.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "keeweb": {
+  "screenshot": "https://raw.githubusercontent.com/keeweb/keeweb/HEAD/img/screenshot.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "heroic": {
+  "screenshot": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/assets/26871415/70c9e0f2-3fa8-4e56-9bb0-0e5f8713c968",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "copyq": {
+  "screenshot": "https://hluk.github.io/CopyQ/images/application.png",
+  "screenshotSource": "官网真截图",
+  "verified": true
+ },
+ "escrcpy": {
+  "screenshot": "https://cdn.jsdelivr.net/gh/viarotel/resources@latest/screenshots/escrcpy/en-US/overview.png?version=3.0.8",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "spotifast": {
+  "screenshot": "https://raw.githubusercontent.com/crmne/spotifast/HEAD/docs/screenshot.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "vectorcraft": {
+  "screenshot": "https://raw.githubusercontent.com/storytold/vectorcraft/HEAD/docs/images/shot-7-dimensions.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "koboldcpp": {
+  "screenshot": "https://raw.githubusercontent.com/LostRuins/koboldcpp/HEAD/media/preview3.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "discordchatexporter": {
+  "screenshot": "https://raw.githubusercontent.com/Tyrrrz/DiscordChatExporter/HEAD/.assets/list.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "veracrypt": {
+  "screenshot": "https://raw.githubusercontent.com/veracrypt/VeraCrypt/HEAD/doc/html/zh-cn/TrueCrypt%20Support_truecrypt_mode_gui.jpg",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "driverstoreexplorer": {
+  "screenshot": "https://github.com/user-attachments/assets/2d7df896-494d-4bcd-b064-5f05696cd0d3",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "hex": {
+  "screenshot": "https://raw.githubusercontent.com/anomalyco/hex/HEAD/docs/images/history.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "apollo": {
+  "screenshot": "https://raw.githubusercontent.com/ClassicOldSong/Apollo/HEAD/gh-pages-template/assets/img/screenshots/01-sunshine-welcome-page.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "deskbox": {
+  "screenshot": "https://raw.githubusercontent.com/Tianyu199509/DeskBox/HEAD/docs/images/screenshots/en-us/studio-stage.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ },
+ "rnote": {
+  "screenshot": "https://raw.githubusercontent.com/flxzt/rnote/HEAD/crates/rnote-ui/data/screenshots/overview.png",
+  "screenshotSource": "README真截图",
+  "verified": true
+ }
+}

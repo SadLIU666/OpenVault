@@ -13,7 +13,7 @@ const isPreview = !invoke;
 /* ---------------- 常量 ---------------- */
 
 const CATEGORIES = ["AI工具", "视频剪辑", "图片设计", "效率工具", "办公学习", "影音播放", "开发工具", "桌面美化", "开源游戏", "系统工具", "网络通讯"];
-const APP_VERSION = "0.7.0";
+const APP_VERSION = "0.8.0";
 // 目录里 category 写法未必与导航完全一致，用关键词兜底匹配
 const CATEGORY_KEYWORDS = {
   "AI工具": ["ai", "人工智能", "大模型"],
@@ -123,6 +123,9 @@ const BUNDLES = [
   { id: "ai", name: "AI 工具套装", desc: "本地大模型、AI 客户端与 OCR",
     ids: ["ollama", "cherry-studio", "umi-ocr", "anythingllm", "upscayl"] },
 ];
+let customBundles = [];
+try { customBundles = JSON.parse(localStorage.getItem("ov-custom-bundles") || "[]"); } catch (e) { customBundles = []; }
+function saveCustomBundles() { localStorage.setItem("ov-custom-bundles", JSON.stringify(customBundles)); }
 const ALIAS_KEYWORDS = [
   ["灵动岛", ["灵动岛", "dynamic island", "atoll", "刘海"]],
   ["任务栏", ["任务栏", "taskbar", "translucenttb", "roundedtb"]],
@@ -137,7 +140,7 @@ const ALIAS_KEYWORDS = [
   ["解压", ["解压", "7-zip", "peazip", "压缩"]],
   ["下载", ["下载", "motrix", "qbittorrent", "aria2"]],
 ];
-const PINYIN = {"灵":"ling","动":"dong","岛":"dao","任":"ren","务":"wu","栏":"lan","截":"jie","图":"tu","录":"lu","屏":"ping","壁":"bi","纸":"zhi","剪":"jian","贴":"tie","板":"ban","启":"qi","模":"mo","拟":"ni","器":"qi","大":"da","型":"xing","笔":"bi","记":"ji","解":"jie","压":"ya","下":"xia","载":"zai","桌":"zhuo","面":"mian","美":"mei","化":"hua","游":"you","戏":"xi","开":"kai","源":"yuan","软":"ruan","件":"jian","工":"gong","具":"ju","效":"xiao","率":"lv","办":"ban","公":"gong","学":"xue","习":"xi","影":"ying","音":"yin","播":"bo","放":"fang","视":"shi","频":"pin","辑":"ji","图":"tu","片":"pian","设":"she","计":"ji","系":"xi","统":"tong","网":"wang","络":"luo","通":"tong","讯":"xun","发":"fa","现":"xian","热":"re","门":"men","中":"zhong","文":"wen","思":"si","源":"yuan","输":"shu","入":"ru","法":"fa","浏":"liu","览":"lan","邮":"you","箱":"xiang","聊":"liao","天":"tian","会":"hui","议":"yi","远":"yuan","程":"cheng","文":"wen","档":"dang","阅":"yue","读":"du","翻":"fan","译":"yi","词":"ci","典":"dian","音":"yin","乐":"le","电":"dian","影":"ying","照":"zhao","相":"xiang","机":"ji","绘":"hui","画":"hua","编":"bian","程":"cheng","代":"dai","码":"ma","终":"zhong","端":"duan","数":"shu","据":"ju","库":"ku","清":"qing","理":"li","驱":"qu","动":"dong","硬":"ying","件":"jian","监":"jian","控":"kong","备":"bei","份":"fen","同":"tong","步":"bu","云":"yun","盘":"pan","密":"mi","码":"ma","安":"an","全":"quan","杀":"sha","毒":"du","防":"fang","火":"huo","墙":"qiang"};
+const PINYIN = {"工": "gong", "具": "ju", "开": "kai", "器": "qi", "面": "mian", "源": "yuan", "桌": "zhuo", "文": "wen", "图": "tu", "化": "hua", "游": "you", "戏": "xi", "与": "yu", "件": "jian", "发": "fa", "理": "li", "动": "dong", "统": "tong", "端": "duan", "系": "xi", "效": "xiao", "网": "wang", "音": "yin", "率": "lv", "美": "mei", "视": "shi", "辑": "ji", "管": "guan", "频": "pin", "播": "bo", "放": "fang", "通": "tong", "片": "pian", "多": "duo", "中": "zhong", "编": "bian", "模": "mo", "办": "ban", "络": "luo", "学": "xue", "讯": "xun", "习": "xi", "作": "zuo", "代": "dai", "公": "gong", "设": "she", "本": "ben", "计": "ji", "的": "de", "键": "jian", "语": "yu", "用": "yong", "剪": "jian", "影": "ying", "制": "zhi", "台": "tai", "生": "sheng", "平": "ping", "支": "zhi", "客": "ke", "线": "xian", "户": "hu", "持": "chi", "量": "liang", "务": "wu", "载": "zai", "地": "di", "自": "zi", "含": "han", "体": "ti", "索": "suo", "程": "cheng", "言": "yan", "速": "su", "行": "xing", "下": "xia", "一": "yi", "合": "he", "版": "ban", "界": "jie", "替": "ti", "流": "liu", "原": "yuan", "拟": "ni", "式": "shi", "方": "fang", "引": "yin", "盘": "pan", "任": "ren", "栏": "lan", "简": "jian", "终": "zhong", "分": "fen", "态": "tai", "写": "xie", "加": "jia", "码": "ma", "机": "ji", "快": "kuai", "擎": "qing", "数": "shu", "轻": "qing", "成": "cheng", "软": "ruan", "启": "qi", "现": "xian", "标": "biao", "格": "ge", "大": "da", "复": "fu", "形": "xing", "小": "xiao", "库": "ku", "字": "zi", "风": "feng", "灵": "ling", "岛": "dao", "型": "xing", "应": "ying", "官": "guan", "时": "shi", "跨": "kua", "能": "neng", "记": "ji", "运": "yun", "换": "huan", "控": "kong", "全": "quan", "录": "lu", "实": "shi", "存": "cun", "转": "zhuan", "乐": "le", "画": "hua", "电": "dian", "屏": "ping", "包": "bao", "口": "kou", "直": "zhi", "单": "dan", "可": "ke", "板": "ban", "笔": "bi", "窗": "chuang", "幕": "mu", "插": "cha", "览": "lan", "组": "zu", "类": "lei", "安": "an", "强": "qiang", "示": "shi", "手": "shou", "据": "ju", "密": "mi", "增": "zeng", "重": "zhong", "离": "li", "站": "zhan", "三": "san", "备": "bei", "出": "chu", "识": "shi", "切": "qie", "到": "dao", "同": "tong", "天": "tian", "服": "fu", "内": "nei", "鼠": "shu", "险": "xian", "整": "zheng", "装": "zhuang", "优": "you", "高": "gao", "极": "ji", "聊": "liao", "导": "dao", "国": "guo", "产": "chan", "无": "wu", "译": "yi", "经": "jing", "清": "qing", "浏": "liu", "贴": "tie", "提": "ti", "入": "ru", "步": "bu", "析": "xi", "绘": "hui", "云": "yun", "像": "xiang", "典": "dian", "第": "di", "传": "chuan", "免": "mian", "接": "jie", "知": "zhi", "连": "lian", "输": "shu", "查": "cha", "费": "fei", "向": "xiang", "截": "jie", "套": "tao", "命": "ming", "令": "ling", "主": "zhu", "度": "du", "压": "ya", "驱": "qu", "好": "hao", "建": "jian", "词": "ci", "待": "dai", "壁": "bi", "纸": "zhi", "翻": "fan", "并": "bing", "置": "zhi", "色": "se", "调": "diao", "神": "shen", "推": "tui", "看": "kan", "定": "ding", "容": "rong", "页": "ye", "注": "zhu", "玻": "bo", "璃": "li", "上": "shang", "点": "dian", "脑": "nao", "先": "xian", "缩": "suo", "刻": "ke", "显": "xian", "见": "jian", "阅": "yue", "宠": "chong", "续": "xu", "读": "du", "改": "gai", "区": "qu", "搜": "sou", "按": "an", "歌": "ge", "个": "ge", "等": "deng", "题": "ti", "签": "qian", "去": "qu", "级": "ji", "聚": "ju", "日": "ri", "边": "bian", "说": "shuo", "菜": "cai", "精": "jing", "核": "he", "部": "bu", "集": "ji", "打": "da", "表": "biao", "为": "wei", "性": "xing", "即": "ji", "者": "zhe", "磁": "ci", "印": "yin", "批": "pi", "前": "qian", "隐": "yin", "联": "lian", "序": "xu", "弹": "dan", "卓": "zhuo", "档": "dang", "间": "jian", "进": "jin", "协": "xie", "后": "hou", "硬": "ying", "话": "hua", "逆": "ni", "镜": "jing", "媒": "mei", "试": "shi", "别": "bie", "维": "wei", "监": "jian", "节": "jie", "品": "pin", "子": "zi", "框": "kuang", "配": "pei", "局": "ju", "渲": "xuan", "染": "ran", "新": "xin", "空": "kong", "串": "chuan", "卡": "ka", "路": "lu", "构": "gou", "力": "li", "友": "you", "曲": "qu", "双": "shuang", "浮": "fu", "操": "cao", "创": "chuang", "使": "shi", "社": "she", "易": "yi", "钟": "zhong", "私": "si", "法": "fa", "猫": "mao", "微": "wei", "远": "yuan", "互": "hu", "箱": "xiang", "解": "jie", "项": "xiang", "场": "chang", "储": "chu", "架": "jia", "意": "yi", "排": "pai", "会": "hui", "层": "ceng", "链": "lian", "占": "zhan", "预": "yu", "议": "yi", "广": "guang", "告": "gao", "修": "xiu", "测": "ce", "历": "li", "映": "ying", "验": "yan", "明": "ming", "把": "ba", "牌": "pai", "素": "su", "值": "zhi", "夹": "jia", "漫": "man", "古": "gu", "隔": "ge", "投": "tou", "短": "duan", "域": "yu", "关": "guan", "感": "gan", "目": "mu", "找": "zhao", "景": "jing", "家": "jia", "种": "zhong", "超": "chao", "利": "li", "捷": "jie", "反": "fan", "悬": "xuan", "爽": "shuang", "不": "bu", "功": "gong", "份": "fen", "照": "zhao", "算": "suan", "资": "zi", "始": "shi", "更": "geng", "还": "hai", "展": "zhan", "抖": "dou", "书": "shu", "基": "ji", "低": "di", "于": "yu", "帧": "zhen", "变": "bian", "毛": "mao", "做": "zuo", "息": "xi", "防": "fang", "处": "chu", "谱": "pu", "果": "guo", "物": "wu", "老": "lao", "护": "hu", "立": "li", "选": "xuan", "心": "xin", "长": "zhang", "期": "qi", "忆": "yi", "消": "xiao", "兼": "jian", "所": "suo", "里": "li", "论": "lun", "常": "chang", "脚": "jiao", "各": "ge", "虚": "xu", "共": "gong", "万": "wan", "热": "re", "粘": "zhan", "结": "jie", "拖": "tuo", "拽": "zhuai", "史": "shi", "丰": "feng", "富": "fu", "便": "bian", "延": "yan", "段": "duan", "柄": "bing", "番": "fan", "号": "hao", "划": "hua", "顶": "ding", "铺": "pu", "外": "wai", "壳": "ke", "邮": "you", "门": "men", "带": "dai", "布": "bu", "状": "zhuang", "对": "dui", "摄": "she", "哔": "bi", "矢": "shi", "担": "dan", "款": "kuan", "颜": "yan", "专": "zhuan", "在": "zai", "射": "she", "团": "tuan", "队": "dui", "液": "ye", "伴": "ban", "千": "qian", "跑": "pao", "供": "gong", "商": "shang", "取": "qu", "独": "du", "活": "huo", "拆": "chai", "缘": "yuan", "糊": "hu", "事": "shi", "智": "zhi", "策": "ce", "零": "ling", "观": "guan", "审": "shen", "雪": "xue", "助": "zhu", "水": "shui", "思": "si", "块": "kuai", "侧": "ce", "完": "wan", "床": "chuang", "室": "shi", "人": "ren", "巧": "qiao", "参": "can", "烧": "shao", "拦": "lan", "背": "bei", "享": "xiang", "保": "bao", "叉": "cha", "质": "zhi", "茄": "jia", "账": "zhang", "符": "fu", "卸": "xie", "温": "wen", "透": "tou", "右": "you", "都": "dou", "信": "xin", "非": "fei", "环": "huan", "境": "jing", "过": "guo", "车": "che", "需": "xu", "扩": "kuo", "术": "shu", "哩": "li", "剧": "ju", "士": "shi", "略": "lve", "员": "yuan", "头": "tou", "叠": "die", "街": "jie", "移": "yi", "火": "huo", "除": "chu", "狗": "gou", "战": "zhan", "世": "shi", "扫": "sao", "描": "miao", "咪": "mi", "样": "yang", "沉": "chen", "浸": "jin", "义": "yi", "暂": "zan", "托": "tuo", "收": "shou", "侣": "lv", "条": "tiao", "首": "shou", "秒": "miao", "跃": "yue", "球": "qiu", "仪": "yi", "闻": "wen", "省": "sheng", "就": "jiu", "情": "qing", "额": "e", "给": "gei", "师": "shi", "径": "jing", "得": "de", "忘": "wang", "阿": "a", "十": "shi", "订": "ding", "纯": "chun", "驻": "zhu", "让": "rang", "积": "ji", "然": "ran", "百": "bai", "玩": "wan", "检": "jian", "二": "er", "纲": "gang", "断": "duan", "由": "you", "依": "yi", "群": "qun", "稳": "wen", "魔": "mo", "失": "shi", "请": "qing", "遥": "yao", "声": "sheng", "携": "xie", "荐": "jian", "彩": "cai", "残": "can", "留": "liu", "补": "bu", "飞": "fei", "扇": "shan", "沙": "sha", "盒": "he", "教": "jiao", "规": "gui", "桶": "tong", "有": "you", "红": "hong", "滤": "lv", "齐": "qi", "击": "ji", "其": "qi", "航": "hang", "必": "bi", "听": "ting", "瑞": "rui", "回": "hui", "想": "xiang", "念": "nian", "植": "zhi", "黑": "hei", "落": "luo", "位": "wei", "亮": "liang", "墙": "qiang", "差": "cha", "异": "yi", "比": "bi", "探": "tan", "科": "ke", "象": "xiang", "吉": "ji", "居": "ju", "细": "xi", "酷": "ku", "太": "tai", "交": "jiao", "雅": "ya", "觉": "jue", "册": "ce", "卷": "juan", "轴": "zhou", "正": "zheng", "醒": "xing", "删": "shan", "几": "ji", "乎": "hu", "幻": "huan", "拉": "la", "随": "sui", "干": "gan", "灯": "deng", "光": "guang", "哈": "ha", "校": "xiao", "和": "he", "横": "heng", "名": "ming", "未": "wei", "眼": "yan", "星": "xing", "棋": "qi", "则": "ze", "他": "ta", "最": "zui", "盖": "gai", "藏": "cang", "坊": "fang", "气": "qi", "纳": "na", "拼": "pin", "龙": "long", "执": "zhi", "故": "gu", "障": "zhang", "势": "shi", "金": "jin", "融": "rong", "白": "bai", "拷": "kao", "准": "zhun", "混": "hun", "市": "shi", "股": "gu", "票": "piao", "决": "jue", "送": "song", "察": "cha", "问": "wen", "答": "da", "喂": "wei", "身": "shen", "党": "dang", "洛": "luo", "六": "liu", "膨": "peng", "胀": "zhang", "志": "zhi", "了": "le", "择": "ze", "陪": "pei", "靠": "kao", "赖": "lai", "考": "kao", "已": "yi", "停": "ting", "己": "ji", "顿": "dun", "奏": "zou", "抠": "kou", "挂": "gua", "础": "chu", "施": "shi", "适": "shi", "汇": "hui", "碑": "bei", "根": "gen", "辨": "bian", "副": "fu", "旧": "jiu", "毒": "du", "氓": "mang", "警": "jing", "戒": "jie", "征": "zheng"};
 function pinyinOf(text) {
   let full = "", initials = "";
   for (const ch of String(text || "")) {
@@ -327,6 +330,8 @@ function applyState(state) {
       updateMirror: state.settings.updateMirror || "",
       trayMinimize: state.settings.trayMinimize !== false,
       updateNotify: state.settings.updateNotify !== false,
+      concurrency: Math.min(5, Math.max(1, Number(state.settings.concurrency) || 2)),
+      proxy: state.settings.proxy || "",
     };
   }
   installed = state.installed || {};
@@ -348,7 +353,7 @@ async function refreshState() {
 function navCount(p) {
   if (p === "discover") return apps.length;
   if (p === "favorites") return favorites.size;
-  if (p === "bundles") return BUNDLES.length;
+  if (p === "bundles") return BUNDLES.length + customBundles.length;
   if (p === "installed") return Object.keys(installed).length;
   if (p === "downloads") return tasks.length;
   if (p === "settings") return null;
@@ -595,7 +600,32 @@ function sectionHTML(title, items, targetPage) {
     '<div class="section-row">' + items.slice(0, 15).map(cardHTML).join("") + "</div></section>";
 }
 function bundleHTML() {
-  return '<div class="bundle-grid">' + BUNDLES.map((b) => {
+  const customHTML = customBundles.map((b) => {
+    const members = b.ids.map((id) => appById.get(id)).filter(Boolean);
+    const total = members.reduce((sum, a) => sum + ((a.asset || {}).size || 0), 0);
+    return '<article class="bundle-card"><h3>' + esc(b.name) + '（我的套装）</h3><p>' +
+      members.length + " 款 · 共 " + esc(fmtSize(total)) + '</p><div class="bundle-members">' +
+      members.map((a) =>
+        '<label class="bundle-member"><input type="checkbox" data-bundle-member="' +
+        esc(b.id) + '" value="' + esc(a.id) + '"' +
+        (isInstalled(a.id) ? " disabled" : " checked") + "> " + esc(a.name) +
+        (isInstalled(a.id) ? "（已装）" : "") + "</label>").join("") +
+      '</div><div class="update-actions"><button type="button" class="btn btn-primary" data-bundle-install="' +
+      esc(b.id) + '">一键安装所选</button>' +
+      '<button type="button" class="btn btn-ghost btn-small" data-bundle-export="' + esc(b.id) + '">导出分享</button>' +
+      '<button type="button" class="btn btn-ghost btn-small" data-bundle-delete="' + esc(b.id) + '">删除</button></div></article>';
+  }).join("");
+  const createHTML = page === "bundles"
+    ? '<article class="bundle-card"><h3>新建我的套装</h3>' +
+      '<p>把收藏或已装的软件存成套装，换电脑导入就能一键装回。</p>' +
+      '<div class="dir-row"><input class="text-input" id="customBundleName" type="text" placeholder="套装名称，如 我的装机包">' +
+      '<select class="text-input select-input" id="customBundleSource">' +
+      '<option value="favorites">来自我的收藏</option><option value="installed">来自已安装</option></select></div>' +
+      '<div class="update-actions"><button type="button" class="btn btn-primary" id="customBundleCreate">创建套装</button>' +
+      '<button type="button" class="btn btn-ghost btn-small" id="customBundleImportBtn">导入套装 JSON</button>' +
+      '<input type="file" id="customBundleImportFile" accept=".json,application/json" hidden></div></article>'
+    : "";
+  return '<div class="bundle-grid">' + createHTML + customHTML + BUNDLES.map((b) => {
     const members = b.ids.map((id) => appById.get(id)).filter(Boolean);
     const total = members.reduce((sum, a) => sum + ((a.asset || {}).size || 0), 0);
     const done = members.filter((a) => isInstalled(a.id)).length;
@@ -685,6 +715,41 @@ function bindGridActions(grid) {
       startBundle(bid, ids);
     });
   });
+  grid.querySelectorAll("[data-bundle-export]").forEach((el) => {
+    el.addEventListener("click", (e) => { e.stopPropagation(); exportBundle(el.dataset.bundleExport); });
+  });
+  grid.querySelectorAll("[data-bundle-delete]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.stopPropagation();
+      customBundles = customBundles.filter((b) => b.id !== el.dataset.bundleDelete);
+      saveCustomBundles(); toast("套装已删除"); renderAll();
+    });
+  });
+  const createBtn = grid.querySelector("#customBundleCreate");
+  if (createBtn) createBtn.addEventListener("click", () => {
+    const name = (grid.querySelector("#customBundleName").value || "").trim() || "我的套装";
+    const src = grid.querySelector("#customBundleSource").value;
+    const ids = (src === "installed" ? Object.keys(installed) : [...favorites])
+      .filter((id) => appById.has(id));
+    if (!ids.length) { toast(src === "installed" ? "还没有已装软件，先装几款再建套装" : "收藏是空的，先收藏几款软件"); return; }
+    customBundles.push({ id: "custom-" + Date.now(), name: name, ids: ids });
+    saveCustomBundles(); toast("套装「" + name + "」已创建（" + ids.length + " 款）"); renderAll();
+  });
+  const impBtn = grid.querySelector("#customBundleImportBtn");
+  const impFile = grid.querySelector("#customBundleImportFile");
+  if (impBtn && impFile) {
+    impBtn.addEventListener("click", () => impFile.click());
+    impFile.addEventListener("change", async () => {
+      try {
+        const v = JSON.parse(await impFile.files[0].text());
+        const ids = (v.ids || []).filter((id) => appById.has(id));
+        if (!ids.length) throw new Error("套装里没有目录中存在的软件");
+        customBundles.push({ id: "custom-" + Date.now(), name: v.name || "导入的套装", ids: ids });
+        saveCustomBundles(); toast("套装已导入（" + ids.length + " 款）"); renderAll();
+      } catch (err) { toast("导入套装失败：" + errText(err)); }
+      impFile.value = "";
+    });
+  }
   const cancelBtn = grid.querySelector("#bundleCancelBtn");
   if (cancelBtn) cancelBtn.addEventListener("click", () => {
     if (bundleQueue) bundleQueue.cancelled = true;
@@ -928,16 +993,31 @@ function renderDrawer() {
           : app.zh === "无中文" ? "无中文界面，为英文界面。" : "未确认中文界面，可能为英文界面。") + "</p></div>"
       : "") +
     (() => {
-      const similar = apps.filter((a) => a.id !== app.id && appCategory(a) === appCategory(app))
-        .sort((a, b) => (b.stars || 0) - (a.stars || 0)).slice(0, 4);
+      const similar = apps.filter((a) => a.id !== app.id)
+        .map((a) => ({ a: a, score:
+          (appCategory(a) === appCategory(app) ? 100 : 0) +
+          (a.source && a.source === app.source ? 20 : 0) +
+          (a.zh && a.zh === app.zh ? 10 : 0) +
+          Math.min(30, Math.log10((a.stars || 0) + 1) * 5) }))
+        .filter((x) => x.score >= 100)
+        .sort((x, y) => y.score - x.score).slice(0, 4).map((x) => x.a);
       return similar.length
         ? '<div class="drawer-section"><div class="drawer-section-title">同类推荐</div>' +
+          '<p class="setting-hint">按同分类、来源与星标本地排序，非用户行为数据。</p>' +
           '<div class="similar-row">' + similar.map((a) =>
             '<button type="button" class="similar-item" data-similar="' + esc(a.id) + '">' +
             iconHTML(a) + "<span>" + esc(a.name) + "</span></button>").join("") +
           "</div></div>"
         : "";
     })() +
+    '<div class="drawer-section"><div class="drawer-section-title">安装前预检</div>' +
+      '<div id="preflightResult"><p class="setting-hint">检查磁盘空间、VC++ 运行库与 WebView2。</p></div>' +
+      '<button type="button" class="btn btn-ghost btn-small" data-drawer-action="preflight">开始预检</button>' +
+      (app.prev && app.prev.version
+        ? ' <button type="button" class="btn btn-ghost btn-small" data-drawer-action="install-prev">回滚到上一版 ' +
+          esc(fmtVersion(app.prev.version)) + "</button>"
+        : "") +
+    "</div>" +
     '<div class="drawer-actions">' + mainBtn +
       '<button type="button" class="btn btn-ghost" data-drawer-action="favorite">' +
       (favorites.has(app.id) ? "★ 已收藏" : "☆ 收藏") + "</button>" +
@@ -985,6 +1065,12 @@ async function handleDrawerAction(action, el) {
     const dir = $("#drawerDirInput").value.trim() || defaultDirFor(app);
     closeDrawer();
     startInstall(app, dir);
+  } else if (action === "preflight") {
+    runPreflight(app);
+  } else if (action === "install-prev") {
+    const dir = $("#drawerDirInput").value.trim() || defaultDirFor(app);
+    closeDrawer();
+    startInstallPrev(app, dir);
   }
 }
 
@@ -1026,6 +1112,10 @@ function renderSettings() {
       ((m.generated || catalog.generated) ? " · 更新于 " + fmtDate(m.generated || catalog.generated) : "") +
       (m.remote ? " · 远程目录" : " · 内置目录");
   }
+  const concSel = $("#concurrencySelect");
+  if (concSel) concSel.value = String(Math.min(5, Math.max(1, Number(settings.concurrency) || 2)));
+  const proxyInput = $("#proxyInput");
+  if (proxyInput && document.activeElement !== proxyInput) proxyInput.value = settings.proxy || "";
   const trayCheck = $("#trayMinimizeCheck");
   if (trayCheck) trayCheck.checked = settings.trayMinimize !== false;
   const notifyCheck = $("#updateNotifyCheck");
@@ -1543,10 +1633,30 @@ function phaseLabel(phase) {
   return PHASE_LABELS[key] || String(phase);
 }
 
-async function startInstall(app, dir) {
-  if (activeTask && activeTask.status === "running") {
-    toast("已有安装任务进行中，请等它完成");
+async function startInstall(app, dir, opts) {
+  const running = tasks.filter((t) => t.status === "running").length;
+  const limit = Math.min(5, Math.max(1, Number(settings.concurrency) || 2));
+  if (running >= limit) {
+    toast("同时下载上限 " + limit + " 个（设置里可调），等一个完成再装");
     return false;
+  }
+  if (tasks.some((t) => t.id === app.id && t.status === "running")) {
+    toast(app.name + " 正在安装中");
+    return false;
+  }
+  // 安装前预检：空间不足阻止；运行库缺失提醒（不阻止）
+  if (invoke && !(opts && opts.skipPreflight)) {
+    try {
+      const pf = await invoke("preflight_install", { dir: dir, size: (app.asset && app.asset.size) || 0 });
+      if (pf && pf.spaceOk === false) {
+        toast("磁盘空间不足：需要约 " + fmtSize(pf.needBytes) + "，剩余 " + fmtSize(pf.freeBytes) + "，已阻止安装");
+        return false;
+      }
+      if (pf && (pf.vcpp === false || pf.webview2 === false)) {
+        toast("提醒：检测到缺少" + [pf.vcpp === false ? "VC++ 运行库" : "", pf.webview2 === false ? "WebView2" : ""]
+          .filter(Boolean).join("、") + "，详情页预检里有官方下载入口");
+      }
+    } catch (e) { /* 预检失败不阻塞安装 */ }
   }
   const task = {
     id: app.id, name: app.name, dir: dir,
@@ -1565,7 +1675,7 @@ async function startInstall(app, dir) {
     });
   }
   try {
-    const res = await invoke("install_app", { id: app.id, dir: dir });
+    const res = await invoke((opts && opts.prev) ? "install_prev" : "install_app", { id: app.id, dir: dir });
     if (task.status === "cancelled" || task.status === "paused") return false;
     if (res && res.ok === false) throw new Error(res.message || "安装失败");
     await finishTask(task, true, (res && res.message) || "安装完成");
@@ -1716,16 +1826,21 @@ async function runQueue(name, ids) {
   if (bundleQueue) { toast("已有队列进行中"); return; }
   bundleQueue = { name: name, ids: ids.slice(), idx: 0, results: [], cancelled: false };
   renderAll();
-  for (const id of bundleQueue.ids) {
-    if (bundleQueue.cancelled) break;
-    bundleQueue.idx++;
-    const app = appById.get(id);
-    if (!app) { bundleQueue.results.push({ id: id, ok: false, msg: "目录中不存在" }); continue; }
-    const rec = installed[id];
-    const ok = await startInstall(app, rec && rec.dir ? rec.dir : defaultDirFor(app));
-    bundleQueue.results.push({ id: id, ok: !!ok });
-    renderAll();
+  const limit = Math.min(5, Math.max(1, Number(settings.concurrency) || 2));
+  let cursor = 0;
+  async function worker() {
+    while (cursor < bundleQueue.ids.length && !bundleQueue.cancelled) {
+      const id = bundleQueue.ids[cursor++];
+      bundleQueue.idx = cursor;
+      const app = appById.get(id);
+      if (!app) { bundleQueue.results.push({ id: id, ok: false, msg: "目录中不存在" }); continue; }
+      const rec = installed[id];
+      const ok = await startInstall(app, rec && rec.dir ? rec.dir : defaultDirFor(app));
+      bundleQueue.results.push({ id: id, ok: !!ok });
+      renderAll();
+    }
   }
+  await Promise.all(Array.from({ length: Math.min(limit, ids.length) }, worker));
   const done = bundleQueue.results.filter((r) => r.ok).length;
   const failed = bundleQueue.results.filter((r) => !r.ok);
   toast(name + "完成：" + done + "/" + bundleQueue.ids.length + " 成功" +
@@ -1754,6 +1869,19 @@ async function runDeadLinkCheck() {
       : "巡检完成：链接全部可用");
     renderAll();
   } catch (e) { toast("巡检失败：" + errText(e)); }
+}
+
+function exportBundle(bundleId) {
+  const b = customBundles.find((x) => x.id === bundleId);
+  if (!b) return;
+  const blob = new Blob([JSON.stringify({ app: "OpenVault", kind: "bundle", name: b.name, ids: b.ids }, null, 2)],
+    { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "openvault-bundle.json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+  toast("套装已导出，分享给朋友导入即可");
 }
 
 function exportList() {
@@ -1815,21 +1943,26 @@ async function refreshCatalog() {
 }
 
 async function startBundle(bundleId, ids) {
-  const bundle = BUNDLES.find((b) => b.id === bundleId);
+  const bundle = BUNDLES.concat(customBundles).find((b) => b.id === bundleId);
   if (!bundle || !ids.length) { toast("请先勾选要安装的软件"); return; }
   if (bundleQueue) { toast("已有套装队列进行中"); return; }
   bundleQueue = { name: bundle.name, ids: ids.slice(), idx: 0,
                   results: [], cancelled: false };
   renderAll();
-  for (const id of bundleQueue.ids) {
-    if (bundleQueue.cancelled) break;
-    const app = appById.get(id);
-    if (!app || isInstalled(id)) { bundleQueue.idx++; continue; }
-    const ok = await startInstall(app, defaultDirFor(app));
-    bundleQueue.results.push({ id, name: app.name, ok: !!ok });
-    bundleQueue.idx++;
-    renderAll();
+  const limit = Math.min(5, Math.max(1, Number(settings.concurrency) || 2));
+  let cursor = 0;
+  async function worker() {
+    while (cursor < bundleQueue.ids.length && !bundleQueue.cancelled) {
+      const id = bundleQueue.ids[cursor++];
+      bundleQueue.idx = cursor;
+      const app = appById.get(id);
+      if (!app || isInstalled(id)) continue;
+      const ok = await startInstall(app, defaultDirFor(app));
+      bundleQueue.results.push({ id, name: app.name, ok: !!ok });
+      renderAll();
+    }
   }
+  await Promise.all(Array.from({ length: Math.min(limit, ids.length) }, worker));
   const done = bundleQueue.results.filter((r) => r.ok).length;
   const failed = bundleQueue.results.filter((r) => !r.ok);
   toast(bundle.name + " 完成：成功 " + done + " 款" +
@@ -1848,6 +1981,67 @@ function handleAction(action, id, el) {
   else if (action === "uninstall") openUninstallModal(app);
   else if (action === "check-update") checkUpdates(true);
   else if (action === "cancel") cancelInstall(activeTask && activeTask.id === id ? activeTask : tasks.find((t) => t.id === id && t.status === "running"));
+}
+
+async function runPreflight(app) {
+  const el = $("#preflightResult");
+  if (!el) return;
+  const dir = ($("#drawerDirInput") || {}).value || defaultDirFor(app);
+  if (!invoke) {
+    el.innerHTML = '<p class="setting-hint">预览模式：正式版将检测磁盘空间（需约 ' +
+      esc(fmtSize(((app.asset && app.asset.size) || 0) * 2.2)) + '）、VC++ 运行库与 WebView2。</p>';
+    return;
+  }
+  el.innerHTML = '<p class="setting-hint">预检中…</p>';
+  try {
+    const pf = await invoke("preflight_install", { dir: dir, size: (app.asset && app.asset.size) || 0 });
+    const yn = (v) => v === true ? "✓ 已具备" : v === false ? "✗ 缺失" : "未知";
+    el.innerHTML =
+      '<p class="setting-hint">磁盘：需要约 ' + esc(fmtSize(pf.needBytes)) + '，剩余 ' +
+      (pf.freeBytes != null ? esc(fmtSize(pf.freeBytes)) : "未知") +
+      (pf.spaceOk === false ? "（不足，将阻止安装）" : pf.spaceOk ? "（充足）" : "") + "</p>" +
+      '<p class="setting-hint">VC++ 运行库：' + yn(pf.vcpp) +
+      (pf.vcpp === false ? ' <button type="button" class="btn btn-ghost btn-small" id="pfVcppBtn">官方下载</button>' : "") + "</p>" +
+      '<p class="setting-hint">WebView2：' + yn(pf.webview2) +
+      (pf.webview2 === false ? ' <button type="button" class="btn btn-ghost btn-small" id="pfWvBtn">官方下载</button>' : "") + "</p>";
+    const vb = $("#pfVcppBtn"); if (vb) vb.addEventListener("click", () => openExternal(pf.vcppUrl));
+    const wb = $("#pfWvBtn"); if (wb) wb.addEventListener("click", () => openExternal(pf.webview2Url));
+  } catch (e) {
+    el.innerHTML = '<p class="setting-hint">预检失败：' + esc(errText(e)) + "</p>";
+  }
+}
+
+async function startInstallPrev(app, dir) {
+  toast("正在回滚 " + app.name + " 到上一版 " + fmtVersion(app.prev && app.prev.version));
+  await startInstall(app, dir, { prev: true });
+}
+
+async function resolveRepoUrl(url) {
+  if (!invoke) { toast("预览模式：正式版粘贴 GitHub 仓库链接即可自动识别安装包"); return; }
+  toast("正在识别仓库最新版安装包…");
+  try {
+    const res = await invoke("resolve_repo", { url: url });
+    if (res && res.ok && res.app) {
+      toast(res.message || "已添加");
+      await loadData();
+      renderAll();
+      openDrawer(res.app.id);
+    } else {
+      toast((res && res.message) || "识别失败");
+    }
+  } catch (e) {
+    toast("识别失败：" + errText(e));
+  }
+}
+
+function openFeedback() {
+  const title = encodeURIComponent("[反馈] ");
+  const body = encodeURIComponent(
+    "开源宝库版本：" + fmtVersion(appVersion) + "\n" +
+    "目录版本：v" + ((catalogMeta && catalogMeta.version) || catalog.version || "—") +
+    "（" + apps.length + " 款）\n" +
+    "系统：Windows（请补充版本）\n\n问题描述：\n");
+  openExternal("https://github.com/SadLIU666/OpenVault/issues/new?title=" + title + "&body=" + body);
 }
 
 function bindEvents() {
@@ -1976,6 +2170,32 @@ function bindEvents() {
   const notifyCheck = $("#updateNotifyCheck");
   if (notifyCheck) notifyCheck.addEventListener("change", () => {
     settings.updateNotify = notifyCheck.checked; saveSettings();
+  });
+  const concSel = $("#concurrencySelect");
+  if (concSel) concSel.addEventListener("change", () => {
+    settings.concurrency = Number(concSel.value) || 2; saveSettings();
+    toast("同时下载数已设为 " + settings.concurrency);
+  });
+  const proxyInput = $("#proxyInput");
+  if (proxyInput) proxyInput.addEventListener("change", () => {
+    settings.proxy = proxyInput.value.trim(); saveSettings();
+    toast(settings.proxy ? "代理已设置，下载与更新检查将走代理" : "代理已清除，直连");
+  });
+  const fbBtn = $("#feedbackBtn");
+  if (fbBtn) fbBtn.addEventListener("click", openFeedback);
+  const addBtn = $("#addRepoBtn");
+  if (addBtn) addBtn.addEventListener("click", () => {
+    const m = $("#repoModal"); m.hidden = false;
+    const input = $("#repoUrlInput"); input.value = ""; input.focus();
+  });
+  const repoCancel = $("#repoCancelBtn");
+  if (repoCancel) repoCancel.addEventListener("click", () => { $("#repoModal").hidden = true; });
+  const repoGo = $("#repoGoBtn");
+  if (repoGo) repoGo.addEventListener("click", () => {
+    const url = $("#repoUrlInput").value.trim();
+    if (!url) { toast("先粘贴 GitHub 仓库链接"); return; }
+    $("#repoModal").hidden = true;
+    resolveRepoUrl(url);
   });
   const expBtn = $("#exportListBtn");
   if (expBtn) expBtn.addEventListener("click", exportList);

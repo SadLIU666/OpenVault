@@ -9,6 +9,7 @@ use core::{
     parse_mirrorlist_sha256, parse_self_release, process_image_running, validate_remote_catalog, remove_installed_record, restart_helper_script,
     safe_zip_entry, shortcut_file_name, silent_install_args, sort_uninstaller_candidates,
     split_args, synthesize_release_from_tag, tag_from_release_url,
+    parse_github_repo_url, score_windows_asset, infer_install_type, preflight_need_bytes,
     uninstall_exit_ok, validate_portable_delete_dir, verify_download, UninstallKind,
     UninstallPlan, UninstallProbe, UpdateStatus, VerifyOutcome, MIRRORS,
 };
@@ -43,7 +44,14 @@ struct Settings {
     /// 已装软件有新版时系统通知（v0.7.0，默认开，设置可关）
     #[serde(default = "default_true")]
     update_notify: bool,
+    /// 下载并发数 1-5（v0.8.0）
+    #[serde(default = "default_concurrency")]
+    concurrency: u32,
+    /// HTTP 代理，如 http://127.0.0.1:7890（v0.8.0，空为直连）
+    #[serde(default)]
+    proxy: String,
 }
+fn default_concurrency() -> u32 { 2 }
 fn default_true() -> bool { true }
 
 fn default_update_mirror_mode() -> String { "auto".into() }
@@ -72,11 +80,15 @@ struct InstalledApp {
 struct Persist {
     settings: Option<Settings>,
     installed: HashMap<String, InstalledApp>,
+    /// 粘贴仓库链接添加的自定义软件 meta（v0.8.0）
+    #[serde(default)]
+    custom_apps: Vec<serde_json::Value>,
 }
 
 struct AppState {
     settings: Settings,
     installed: HashMap<String, InstalledApp>,
+    custom_apps: Vec<serde_json::Value>,
     cancels: HashMap<String, Arc<AtomicBool>>,
     data_dir: PathBuf,
 }
@@ -94,7 +106,7 @@ fn default_settings() -> Settings {
     };
     #[cfg(not(windows))]
     let dir = "~/OpenVaultApps".to_string();
-    Settings { default_dir: dir, mirror_mode: "auto".into(), mirror: String::new(), update_mirror_mode: "auto".into(), update_mirror: String::new(), tray_minimize: true, update_notify: true }
+    Settings { default_dir: dir, mirror_mode: "auto".into(), mirror: String::new(), update_mirror_mode: "auto".into(), update_mirror: String::new(), tray_minimize: true, update_notify: true, concurrency: 2, proxy: String::new() }
 }
 
 fn load_persist(data_dir: &Path) -> Persist {
@@ -108,6 +120,7 @@ fn save_persist(state: &AppState) {
     let p = Persist {
         settings: Some(state.settings.clone()),
         installed: state.installed.clone(),
+        custom_apps: state.custom_apps.clone(),
     };
     let _ = std::fs::create_dir_all(&state.data_dir);
     if let Ok(s) = serde_json::to_string_pretty(&p) {
@@ -146,13 +159,44 @@ fn apply_remote_catalog(v: serde_json::Value) -> Result<usize, String> {
     Ok(count)
 }
 
+/// 自定义添加软件（粘贴仓库链接，v0.8.0），与目录合并展示。
+static CUSTOM_APPS: std::sync::OnceLock<Mutex<Vec<serde_json::Value>>> = std::sync::OnceLock::new();
+fn custom_apps() -> Vec<serde_json::Value> {
+    CUSTOM_APPS.get_or_init(|| Mutex::new(Vec::new())).lock().unwrap().clone()
+}
+fn set_custom_apps(v: Vec<serde_json::Value>) {
+    *CUSTOM_APPS.get_or_init(|| Mutex::new(Vec::new())).lock().unwrap() = v;
+}
+/// HTTP 代理（设置页配置，下载与更新检查共用，v0.8.0）。
+static PROXY_URL: std::sync::OnceLock<Mutex<String>> = std::sync::OnceLock::new();
+fn set_proxy(p: &str) {
+    *PROXY_URL.get_or_init(|| Mutex::new(String::new())).lock().unwrap() = p.trim().to_string();
+}
+fn proxy_url() -> String {
+    PROXY_URL.get_or_init(|| Mutex::new(String::new())).lock().unwrap().clone()
+}
+
 fn find_app(id: &str) -> Option<serde_json::Value> {
-    catalog()["apps"].as_array()?.iter().find(|a| a["id"] == id).cloned()
+    if let Some(a) = catalog()["apps"].as_array().and_then(|arr| arr.iter().find(|a| a["id"] == id).cloned()) {
+        return Some(a);
+    }
+    custom_apps().into_iter().find(|a| a["id"] == id)
 }
 
 #[tauri::command]
 fn get_catalog() -> serde_json::Value {
-    catalog()
+    let mut cat = catalog();
+    let custom = custom_apps();
+    if !custom.is_empty() {
+        if let Some(apps) = cat["apps"].as_array_mut() {
+            for c in custom {
+                if !apps.iter().any(|a| a["id"] == c["id"]) {
+                    apps.push(c);
+                }
+            }
+        }
+    }
+    cat
 }
 
 #[tauri::command]
@@ -177,6 +221,9 @@ fn get_state(state: State<Shared>) -> serde_json::Value {
 #[tauri::command]
 fn save_settings(state: State<Shared>, settings: Settings) -> serde_json::Value {
     let mut s = state.lock().unwrap();
+    let mut settings = settings;
+    settings.concurrency = settings.concurrency.clamp(1, 5);
+    set_proxy(&settings.proxy);
     s.settings = settings;
     save_persist(&s);
     serde_json::json!({"ok": true})
@@ -193,11 +240,16 @@ async fn pick_directory(app: AppHandle) -> Option<String> {
 }
 
 fn http_client() -> reqwest::Client {
-    reqwest::Client::builder()
+    let mut builder = reqwest::Client::builder()
         .user_agent(concat!("OpenVault/", env!("CARGO_PKG_VERSION")))
-        .connect_timeout(Duration::from_secs(10))
-        .build()
-        .unwrap_or_default()
+        .connect_timeout(Duration::from_secs(10));
+    let proxy = proxy_url();
+    if !proxy.is_empty() {
+        if let Ok(p) = reqwest::Proxy::all(&proxy) {
+            builder = builder.proxy(p);
+        }
+    }
+    builder.build().unwrap_or_default()
 }
 
 async fn probe(client: &reqwest::Client, prefix: &str) -> Option<u64> {
@@ -1003,7 +1055,24 @@ async fn install_inner(
         }
     }
 
-    let mut exe_path = find_exe(&target_dir, &exe_name);
+    let mut exe_path = if exe_name.is_empty() {
+        // 自定义添加的便携包不知道主程序名：取目录内最大的 exe
+        let mut found: Vec<PathBuf> = Vec::new();
+        fn collect(dir: &Path, depth: usize, out: &mut Vec<PathBuf>) {
+            if depth > 3 { return; }
+            if let Ok(entries) = std::fs::read_dir(dir) {
+                for e in entries.flatten() {
+                    let p = e.path();
+                    if p.is_dir() { collect(&p, depth + 1, out); }
+                    else if p.extension().map(|x| x.eq_ignore_ascii_case("exe")).unwrap_or(false) { out.push(p); }
+                }
+            }
+        }
+        collect(&target_dir, 0, &mut found);
+        found.into_iter().max_by_key(|p| std::fs::metadata(p).map(|m| m.len()).unwrap_or(0))
+    } else {
+        find_exe(&target_dir, &exe_name)
+    };
     if exe_path.is_none() {
         if let Ok(local) = std::env::var("LOCALAPPDATA") {
             exe_path = find_exe(&PathBuf::from(local), &exe_name);
@@ -1023,6 +1092,184 @@ async fn install_inner(
         quiet_uninstall_string: String::new(),
         product_code: String::new(),
     })
+}
+
+
+/// v0.8.0 粘贴 GitHub 仓库链接安装：解析 latest release，选 Windows x64 资产，
+/// 推断安装类型（exe 推断不了静默参数如实标 wizard），存入自定义软件并返回 meta。
+#[tauri::command]
+async fn resolve_repo(state: State<'_, Shared>, url: String) -> Result<serde_json::Value, String> {
+    let (owner, repo) = parse_github_repo_url(&url)
+        .ok_or("不是 GitHub 仓库链接。粘贴形如 https://github.com/作者/仓库 的链接")?;
+    let client = http_client();
+    let api = format!("https://api.github.com/repos/{}/{}/releases/latest", owner, repo);
+    let resp = client.get(&api)
+        .header("Accept", "application/vnd.github+json")
+        .send().await.map_err(|e| format!("访问 GitHub 失败：{}", e))?;
+    if resp.status() == reqwest::StatusCode::NOT_FOUND {
+        return Err(format!("仓库 {}/{} 没有发布 Release，无法自动安装", owner, repo));
+    }
+    if !resp.status().is_success() {
+        return Err(format!("GitHub 返回 {}，稍后重试", resp.status()));
+    }
+    let rel: serde_json::Value = serde_json::from_str(&resp.text().await.map_err(|e| e.to_string())?).map_err(|e| e.to_string())?;
+    let version = rel["tag_name"].as_str().unwrap_or("").to_string();
+    let assets = rel["assets"].as_array().cloned().unwrap_or_default();
+    let mut best: Option<(i32, serde_json::Value)> = None;
+    for a in &assets {
+        let name = a["name"].as_str().unwrap_or("");
+        if let Some(score) = score_windows_asset(name) {
+            if best.as_ref().map(|(s, _)| score > *s).unwrap_or(true) {
+                best = Some((score, a.clone()));
+            }
+        }
+    }
+    let (_, asset) = best.ok_or(format!(
+        "仓库 {}/{} 最新版 {} 没有可识别的 Windows x64 安装包（exe/msi/zip/7z）",
+        owner, repo, version))?;
+    let asset_name = asset["name"].as_str().unwrap_or("package.bin").to_string();
+    let digest = asset["digest"].as_str().unwrap_or("")
+        .strip_prefix("sha256:").unwrap_or("").to_ascii_lowercase();
+    // 仓库元信息（名称/简介/星标/许可证），失败不阻断
+    let mut desc = String::new();
+    let mut stars = 0u64;
+    let mut license = String::new();
+    if let Ok(r) = client.get(format!("https://api.github.com/repos/{}/{}", owner, repo))
+        .header("Accept", "application/vnd.github+json").send().await {
+        if let Ok(t) = r.text().await { if let Ok(v) = serde_json::from_str::<serde_json::Value>(&t) {
+            desc = v["description"].as_str().unwrap_or("").to_string();
+            stars = v["stargazers_count"].as_u64().unwrap_or(0);
+            license = v["license"]["spdx_id"].as_str().unwrap_or("").to_string();
+        } }
+    }
+    let id = format!("custom-{}-{}", owner.to_ascii_lowercase(), repo.to_ascii_lowercase())
+        .chars().map(|c| if c.is_ascii_alphanumeric() || c == '-' { c } else { '-' }).collect::<String>();
+    let install_type = infer_install_type(&asset_name);
+    let meta = serde_json::json!({
+        "id": id,
+        "name": repo,
+        "desc": if desc.is_empty() { format!("自定义添加 · {}/{}", owner, repo) } else { desc },
+        "category": "效率工具",
+        "repo": format!("{}/{}", owner, repo),
+        "license": if license.is_empty() { "未标注".to_string() } else { license },
+        "stars": stars,
+        "version": version,
+        "asset": {
+            "name": asset_name,
+            "url": asset["browser_download_url"].as_str().unwrap_or(""),
+            "size": asset["size"].as_u64().unwrap_or(0),
+            "sha256": digest,
+            "shaSource": if digest.is_empty() { "无官方校验值，下载后自算标注" } else { "GitHub 官方 digest" }
+        },
+        "install": { "type": install_type, "args": "", "exe": "", "stripTopDir": true },
+        "icon": "",
+        "homepage": format!("https://github.com/{}/{}", owner, repo),
+        "source": "自定义添加",
+        "zh": "未确认"
+    });
+    {
+        let mut s = state.lock().unwrap();
+        s.custom_apps.retain(|a| a["id"] != meta["id"]);
+        s.custom_apps.push(meta.clone());
+        set_custom_apps(s.custom_apps.clone());
+        save_persist(&s);
+    }
+    Ok(serde_json::json!({ "ok": true, "app": meta,
+        "message": format!("已识别 {} {}，安装类型 {}（{}）", repo, version, install_type,
+            if install_type == "wizard" { "exe 静默参数无法推断，将打开安装向导" } else { "可一键安装" }) }))
+}
+
+/// v0.8.0 安装前预检：磁盘空间 / VC++ 运行库 / WebView2。
+#[tauri::command]
+fn preflight_install(dir: String, size: u64) -> serde_json::Value {
+    let need = preflight_need_bytes(size);
+    let free = disk_free_bytes(&dir);
+    let space_ok = free.map(|f| f >= need);
+    #[cfg(windows)]
+    let (vcpp, webview2) = {
+        let sys = std::env::var("SystemRoot").unwrap_or_else(|_| "C:\\Windows".into());
+        let vcpp = Path::new(&format!("{}\\System32\\vcruntime140.dll", sys)).exists()
+            || Path::new(&format!("{}\\System32\\msvcp140.dll", sys)).exists();
+        let webview2 = registry_uninstall_entries().iter()
+            .any(|e| e.display_name.to_ascii_lowercase().contains("webview2"))
+            || Path::new(&format!("{}\\System32\\MicrosoftEdgeWebView", sys)).exists();
+        (Some(vcpp), Some(webview2))
+    };
+    #[cfg(not(windows))]
+    let (vcpp, webview2): (Option<bool>, Option<bool>) = (None, None);
+    serde_json::json!({
+        "needBytes": need,
+        "freeBytes": free,
+        "spaceOk": space_ok,
+        "vcpp": vcpp,
+        "webview2": webview2,
+        "vcppUrl": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+        "webview2Url": "https://developer.microsoft.com/microsoft-edge/webview2/"
+    })
+}
+
+#[cfg(windows)]
+fn disk_free_bytes(dir: &str) -> Option<u64> {
+    use std::os::windows::ffi::OsStrExt;
+    extern "system" {
+        fn GetDiskFreeSpaceExW(
+            dir: *const u16,
+            free_to_caller: *mut u64,
+            total: *mut u64,
+            total_free: *mut u64,
+        ) -> i32;
+    }
+    // 取盘符根目录；目录不存在时退到盘根
+    let root = if dir.len() >= 2 && dir.as_bytes()[1] == b':' {
+        format!("{}\\", &dir[..2])
+    } else {
+        dir.to_string()
+    };
+    let wide: Vec<u16> = std::ffi::OsStr::new(&root).encode_wide().chain(Some(0)).collect();
+    let mut free: u64 = 0;
+    let ok = unsafe { GetDiskFreeSpaceExW(wide.as_ptr(), &mut free, std::ptr::null_mut(), std::ptr::null_mut()) };
+    if ok != 0 { Some(free) } else { None }
+}
+#[cfg(not(windows))]
+fn disk_free_bytes(_dir: &str) -> Option<u64> { None }
+
+/// v0.8.0 旧版本回滚：用目录 prev 配方装回上一版。
+#[tauri::command]
+async fn install_prev(app: AppHandle, state: State<'_, Shared>, id: String, dir: String) -> Result<serde_json::Value, String> {
+    let mut meta = find_app(&id).ok_or("目录中找不到该软件")?;
+    let prev = meta["prev"].clone();
+    if prev.is_null() || prev["asset"]["url"].as_str().unwrap_or("").is_empty() {
+        return Ok(serde_json::json!({ "ok": false, "message": "该软件没有保留的上一版配方，无法回滚" }));
+    }
+    meta["version"] = prev["version"].clone();
+    meta["asset"] = prev["asset"].clone();
+    if !prev["install"].is_null() {
+        meta["install"] = prev["install"].clone();
+    }
+    let (settings, data_dir, cancel) = {
+        let mut s = state.lock().unwrap();
+        let cancel = Arc::new(AtomicBool::new(false));
+        s.cancels.insert(id.clone(), cancel.clone());
+        (s.settings.clone(), s.data_dir.clone(), cancel)
+    };
+    let result = install_inner(&app, &meta, &settings, &data_dir, &id, &dir, cancel).await;
+    let mut s = state.lock().unwrap();
+    s.cancels.remove(&id);
+    match result {
+        Ok(mut installed) => {
+            if !installed.install_type.starts_with("portable") {
+                capture_registry_uninstall(&meta, &mut installed);
+            }
+            s.installed.insert(id.clone(), installed);
+            save_persist(&s);
+            emit_progress(&app, &id, "完成", 100.0, 0, 0, 0, "已回滚到上一版");
+            Ok(serde_json::json!({ "ok": true, "message": "已回滚到上一版" }))
+        }
+        Err(e) => {
+            emit_progress(&app, &id, "失败", 0.0, 0, 0, 0, &e);
+            Ok(serde_json::json!({ "ok": false, "message": e }))
+        }
+    }
 }
 
 #[tauri::command]
@@ -2258,9 +2505,13 @@ pub fn run() {
                 }
                 let _ = builder.build(app);
             }
+            let settings0 = persist.settings.unwrap_or_else(default_settings);
+            set_proxy(&settings0.proxy);
+            set_custom_apps(persist.custom_apps.clone());
             app.manage(Mutex::new(AppState {
-                settings: persist.settings.unwrap_or_else(default_settings),
+                settings: settings0,
                 installed: persist.installed,
+                custom_apps: persist.custom_apps,
                 cancels: HashMap::new(),
                 data_dir,
             }));
@@ -2286,7 +2537,10 @@ pub fn run() {
             refresh_catalog,
             check_dead_links,
             parse_import_list,
-            notify_updates
+            notify_updates,
+            resolve_repo,
+            preflight_install,
+            install_prev
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

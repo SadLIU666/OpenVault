@@ -971,3 +971,8 @@ html:not([data-theme="dark"]) .tag-official { background: rgba(90, 150, 240, 0.1
 
 .installed-bar .btn-ghost { color: #5b3a1e; background: rgba(255,238,212,.65); border: 1px solid rgba(122,72,20,.25); }
 .installed-bar .btn-ghost:hover { background: rgba(255,238,212,.95); }
+
+/* v0.8.0 自定义套装卡片控件可读性 */
+.bundle-card .text-input { color: var(--ink); background: #fff7ea; }
+.bundle-card .text-input::placeholder { color: #8a6a4a; }
+.bundle-card .btn-ghost { color: var(--ink); border: 1px solid rgba(90,50,20,.35); background: rgba(255,247,234,.7); }

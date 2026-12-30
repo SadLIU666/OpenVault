@@ -71,6 +71,10 @@
       <h1 class="main-title" id="mainTitle">热门发现</h1>
       <p class="main-sub" id="mainSub">正在加载目录…</p>
     </div>
+    <button class="head-action glass" id="addRepoBtn" type="button" title="粘贴 GitHub 仓库链接安装目录外软件">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      添加软件
+    </button>
     <button class="head-action glass" id="checkUpdatesBtn" type="button">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 3v4h-4"/></svg>
       检查更新
@@ -146,7 +150,7 @@
         <div class="setting-label">软件更新</div>
         <button class="btn btn-ghost btn-small" id="selfUpdateCheckBtn" type="button">检查更新</button>
       </div>
-      <p class="about-text">当前版本 <span id="selfUpdateCurrent">v0.7.0</span><span class="update-mode" id="selfUpdateMode"></span></p>
+      <p class="about-text">当前版本 <span id="selfUpdateCurrent">v0.8.0</span><span class="update-mode" id="selfUpdateMode"></span></p>
       <label class="setting-label" for="updateMirrorSelect">更新镜像源</label>
       <select class="text-input select-input" id="updateMirrorSelect"></select>
       <p class="setting-hint">检查更新和下载更新包都走这里选的线路：自动测速会多线竞速、失败自动切换、官方源兜底，国内不开 VPN 也能更新；手动选线失败时可一键切自动重试。此设置独立于上方软件下载的镜像模式。</p>
@@ -174,6 +178,18 @@
       <p class="about-text" id="catalogMetaText">目录版本 —</p>
       <p class="setting-hint">新软件与新版本经远程目录下发，不用升级商店本体；远程目录经 SHA-256 校验，失败自动回退当前目录。镜像线路表也随目录一起更新。</p>
       <div class="update-status" id="catalogRefreshStatus" aria-live="polite"></div>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-label">下载设置</div>
+      <label class="setting-label" for="concurrencySelect">同时下载数</label>
+      <select class="text-input select-input" id="concurrencySelect">
+        <option value="1">1 个</option><option value="2">2 个</option>
+        <option value="3">3 个</option><option value="4">4 个</option><option value="5">5 个</option>
+      </select>
+      <label class="setting-label" for="proxyInput">HTTP 代理（可选）</label>
+      <input class="text-input" id="proxyInput" type="text" spellcheck="false" placeholder="例如 http://127.0.0.1:7890，留空直连">
+      <p class="setting-hint">公司/校园网需要代理时填写；下载、目录刷新与更新检查都会走代理。</p>
     </div>
 
     <div class="setting-group">
@@ -205,8 +221,12 @@
 
     <div class="setting-group about-group">
       <div class="setting-label">关于</div>
-      <p class="about-text">开源宝库 <span id="aboutVersion">v0.7.0</span></p>
+      <p class="about-text">开源宝库 <span id="aboutVersion">v0.8.0</span></p>
       <p class="about-text dim">精选 GitHub 开源软件，支持镜像加速下载、SHA-256 校验与一键安装。软件版权归各自作者所有，许可证见各软件详情。</p>
+      <div class="update-actions">
+        <button class="btn btn-ghost btn-small" id="feedbackBtn" type="button">反馈问题</button>
+      </div>
+      <p class="setting-hint">跳到 GitHub Issues 并自动带上版本号与目录版本，描述问题即可提交。</p>
     </div>
   </div>
 </aside>
@@ -232,6 +252,19 @@
       <button class="btn btn-ghost btn-small" id="uninstallOpenControlBtn" type="button">打开控制面板</button>
       <button class="btn btn-ghost btn-small" id="uninstallRemoveRecordBtn" type="button">仅移除本应用记录（不卸载软件）</button>
       <button class="btn btn-ghost btn-small" id="uninstallCloseBtn" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 粘贴仓库链接弹窗 -->
+<div class="modal-scrim" id="repoModal" hidden>
+  <div class="modal glass" role="dialog" aria-modal="true" aria-labelledby="repoTitle">
+    <h2 class="modal-title" id="repoTitle">添加目录外软件</h2>
+    <p class="modal-text">粘贴 GitHub 仓库链接，自动识别最新版 Windows 安装包、校验并一键安装。exe 静默参数无法推断时会打开安装向导，不假装一键。</p>
+    <input class="text-input" id="repoUrlInput" type="text" spellcheck="false" placeholder="https://github.com/作者/仓库">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="repoCancelBtn" type="button">取消</button>
+      <button class="btn btn-primary" id="repoGoBtn" type="button">识别并添加</button>
     </div>
   </div>
 </div>

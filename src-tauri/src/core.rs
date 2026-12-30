@@ -1240,6 +1240,74 @@ pub fn remove_installed_record<V>(
     installed.remove(id)
 }
 
+
+/// v0.8.0 粘贴仓库链接：解析 GitHub 仓库 URL -> (owner, repo)。
+/// 只接受 github.com 域名；支持 https://github.com/owner/repo[/...] 与 owner/repo 简写。
+pub fn parse_github_repo_url(input: &str) -> Option<(String, String)> {
+    let s = input.trim().trim_end_matches('/');
+    let path = if let Some(rest) = s.strip_prefix("https://github.com/") {
+        rest
+    } else if let Some(rest) = s.strip_prefix("http://github.com/") {
+        rest
+    } else if let Some(rest) = s.strip_prefix("github.com/") {
+        rest
+    } else if s.contains("://") || s.contains('.') && !s.contains('/') {
+        return None;
+    } else {
+        s
+    };
+    let mut parts = path.split('/').filter(|p| !p.is_empty());
+    let owner = parts.next()?;
+    let repo = parts.next()?.trim_end_matches(".git");
+    let valid = |v: &str| !v.is_empty() && v.chars().all(|c| c.is_ascii_alphanumeric() || "-_ .".contains(c));
+    if valid(owner) && valid(repo) {
+        Some((owner.to_string(), repo.to_string()))
+    } else {
+        None
+    }
+}
+
+/// v0.8.0 粘贴安装：给 release 资产打分选 Windows x64 包，None 表示不像 Windows 包。
+pub fn score_windows_asset(name: &str) -> Option<i32> {
+    let n = name.to_ascii_lowercase();
+    if n.ends_with(".sha256") || n.ends_with(".sig") || n.ends_with(".asc")
+        || n.contains("source") || n.ends_with(".tar.gz") || n.ends_with(".dmg")
+        || n.ends_with(".deb") || n.ends_with(".rpm") || n.ends_with(".appimage") {
+        return None;
+    }
+    let ext_ok = n.ends_with(".exe") || n.ends_with(".msi") || n.ends_with(".zip") || n.ends_with(".7z");
+    if !ext_ok { return None; }
+    if n.contains("arm64") || n.contains("aarch64") || n.contains("linux") || n.contains("macos")
+        || n.contains("darwin") || n.contains("-mac") || n.contains("win32") || n.contains("i386")
+        || n.contains("x86_32") || n.contains("32bit") || n.contains("32-bit") {
+        return None;
+    }
+    let mut score = 0;
+    if n.contains("windows") || n.contains("win64") || n.contains("win") { score += 40; }
+    if n.contains("x64") || n.contains("amd64") || n.contains("x86_64") { score += 30; }
+    if n.contains("setup") || n.contains("installer") { score += 10; }
+    if n.contains("portable") { score += 8; }
+    if n.ends_with(".msi") { score += 6; }
+    if n.ends_with(".exe") { score += 5; }
+    if n.ends_with(".zip") { score += 4; }
+    Some(score)
+}
+
+/// v0.8.0 粘贴安装：按资产名推断安装类型。exe 推断不了静默参数，如实标 wizard。
+pub fn infer_install_type(name: &str) -> &'static str {
+    let n = name.to_ascii_lowercase();
+    if n.ends_with(".zip") { "portable-zip" }
+    else if n.ends_with(".7z") { "portable-7z" }
+    else if n.ends_with(".msi") { "msi-silent" }
+    else { "wizard" }
+}
+
+/// v0.8.0 安装前预检：需要空间 = 包大小 * 2.2（下载包+解压/安装余量），至少 200MB。
+pub fn preflight_need_bytes(pkg_size: u64) -> u64 {
+    let need = (pkg_size as f64 * 2.2) as u64;
+    need.max(200 * 1024 * 1024)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -1710,5 +1778,20 @@ mod tests {
             println!("simulate current=0.3.0 -> up-to-date; current=0.2.0 -> update-available ({})",
                 d.asset.unwrap().name);
         }
+    }
+    #[test]
+    fn v8_paste_repo_parse_and_asset_score() {
+        assert_eq!(parse_github_repo_url("https://github.com/owner/repo"), Some(("owner".into(),"repo".into())));
+        assert_eq!(parse_github_repo_url("https://github.com/owner/repo/releases"), Some(("owner".into(),"repo".into())));
+        assert_eq!(parse_github_repo_url("owner/repo"), Some(("owner".into(),"repo".into())));
+        assert_eq!(parse_github_repo_url("https://example.com/owner/repo"), None);
+        assert!(score_windows_asset("app-windows-x64.zip").unwrap() > score_windows_asset("app.zip").unwrap());
+        assert_eq!(score_windows_asset("app-linux-x64.tar.gz"), None);
+        assert_eq!(score_windows_asset("app-windows-arm64.exe"), None);
+        assert_eq!(infer_install_type("a.zip"), "portable-zip");
+        assert_eq!(infer_install_type("a.msi"), "msi-silent");
+        assert_eq!(infer_install_type("setup.exe"), "wizard");
+        assert!(preflight_need_bytes(100*1024*1024) >= 200*1024*1024);
+        assert_eq!(preflight_need_bytes(1024*1024*1024), (1024.0*1024.0*1024.0*2.2) as u64);
     }
 }
