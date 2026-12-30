@@ -1,0 +1,97 @@
+name: Catalog Refresh
+# 目录自动刷新机器人：每天查 GitHub 源款 stars/latest release 并巡检死链，
+# 校验门通过且 catalog 有变化时才以 github-actions bot 身份推回 main。
+# 脚本/校验失败时整条流水线失败、不推送（见 tools/refresh_catalog.py 退出码）。
+on:
+  schedule:
+    - cron: "23 19 * * *" # 每天 19:23 UTC = 次日 03:23 北京时间
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "只检查出报告，不写回不推送"
+        type: boolean
+        default: false
+      limit:
+        description: "只查前 N 款 GitHub 源（留空=全部 805 款）"
+        type: string
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: catalog-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline self-test (asset matching / validation gate)
+        run: python3 tools/refresh_catalog.py --self-test
+      - name: Refresh catalog (stars / latest release / dead links)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          args=(--dead-check-all --report tools/refresh_report.json)
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          if [ -n "$LIMIT" ]; then args+=(--limit "$LIMIT"); fi
+          python3 tools/refresh_catalog.py "${args[@]}"
+      - name: Upload refresh report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-refresh-report
+          path: tools/refresh_report.json
+          retention-days: 14
+          if-no-files-found: ignore
+      - name: Verify catalog and checksum
+        run: |
+          python3 - <<'PY'
+          import json, os
+          path = "catalog.json" if os.path.isfile("catalog.json") else "src/catalog.json"
+          with open(path, encoding="utf-8") as f:
+              catalog = json.load(f)
+          apps = catalog["apps"]
+          assert len(apps) == 813, f"apps={len(apps)} != 813"
+          assert len({a["id"] for a in apps}) == 813, "id not unique"
+          for a in apps:
+              assert a["asset"]["url"].startswith("https://"), a["id"]
+          print(f"catalog OK: {path} {len(apps)} apps")
+          PY
+          if [ -f catalog.sha256 ]; then sha256sum -c catalog.sha256; fi
+          if [ -f catalog.json ] && [ -f src/catalog.json ]; then
+            cmp catalog.json src/catalog.json
+          fi
+      - name: Warn on dead links (report only, never delete apps)
+        run: |
+          python3 - <<'PY'
+          import json
+          with open("tools/refresh_report.json", encoding="utf-8") as f:
+              r = json.load(f)
+          print(f"checked={r['checked']} updated={r['updated']} "
+                f"stars_updated={r['stars_updated']} dead={r['dead']} "
+                f"pending_verify={len(r['pending_verify'])} skipped={r['skipped']}")
+          for d in r["dead_links"]:
+              print(f"::warning title=Dead link::{d['id']} {d['status']} {d['url']}")
+          PY
+      - name: Commit and push only when catalog changed
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          paths=()
+          for p in catalog.json catalog.sha256 src/catalog.json; do
+            [ -f "$p" ] && paths+=("$p")
+          done
+          if git diff --quiet -- "${paths[@]}"; then
+            echo "catalog 无变化，不提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "${paths[@]}"
+          git commit -m "chore(catalog): 每日自动刷新 stars/版本/资产 $(date -u +%F)"
+          git push origin "HEAD:${{ github.ref_name }}"
